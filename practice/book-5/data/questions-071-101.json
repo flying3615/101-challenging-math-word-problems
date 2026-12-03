@@ -8,37 +8,45 @@
     "hint": "Subtract the computer payment from the total to find the television's sale price. That is 80% of its original price; then use 60% for 1 computer.",
     "solution": {
       "en": {
-        "strategy": "Separate the sale payments for the television and the two computers, then undo each discount.",
+        "strategy": "Find the television's sale price first. Then undo each discount to find the original prices.",
         "steps": [
           {
-            "title": "Find the television’s sale price",
-            "text": "Jenny paid $5970 in total and $4980 for the computers, so the television cost $5970 − $4980 = $990 during the sale."
+            "title": "Find the television's sale price",
+            "text": "Jenny paid $5970 in total, and $4980 for the computers. So the television cost $5970 − $4980 = $990 during the sale."
           },
           {
             "title": "Undo the television discount",
-            "text": "A 20% discount means $990 is 80% of the original price. The original television price was $990 ÷ 80 × 100 = $1237.50."
+            "text": "The 20% discount means $990 is 80% of the original price. So the original price = $990 ÷ 80 × 100 = $1237.50."
           },
           {
             "title": "Undo the computer discount",
-            "text": "Each computer’s sale price was $4980 ÷ 2 = $2490. This is 60% after a 40% discount, so one computer originally cost $2490 ÷ 60 × 100 = $4150."
+            "text": "Each computer cost $4980 ÷ 2 = $2490 during the sale. This is 60% of the original price after the 40% discount. So the original price = $2490 ÷ 60 × 100 = $4150."
+          },
+          {
+            "title": "Check",
+            "text": "$4150 × 60% = $2490, which is correct."
           }
         ],
         "answerCheck": "(a) $1237.50; (b) $4150"
       },
       "zh-Hans": {
-        "strategy": "先把电视机和2台电脑的售价分开，再分别还原折扣前的价格。",
+        "strategy": "先求电视的售价，再倒推每种商品的原价。",
         "steps": [
           {
-            "title": "求电视机的售价",
-            "text": "总共付了$5970，其中电脑付了$4980，所以电视机售价为$5970 − $4980 = $990。"
+            "title": "求电视的售价",
+            "text": "Jenny 共付 $5970，其中电脑是 $4980。所以电视的售价是 $5970 − $4980 = $990。"
           },
           {
-            "title": "还原电视机的原价",
-            "text": "打20%折表示$990是原价的80%。电视机原价为$990 ÷ 80 × 100 = $1237.50。"
+            "title": "倒推电视的原价",
+            "text": "电视打 8 折，$990 是原价的 80%。所以原价 = $990 ÷ 80 × 100 = $1237.50。"
           },
           {
-            "title": "还原每台电脑的原价",
-            "text": "每台电脑的售价是$4980 ÷ 2 = $2490。这是打40%折扣后原价的60%，所以原价是$2490 ÷ 60 × 100 = $4150。"
+            "title": "倒推电脑的原价",
+            "text": "每台电脑的售价是 $4980 ÷ 2 = $2490。这是原价的 60%，因为电脑优惠 40%。所以原价 = $2490 ÷ 60 × 100 = $4150。"
+          },
+          {
+            "title": "检查",
+            "text": "$4150 × 60% = $2490，正确。"
           }
         ],
         "answerCheck": "答案：(a) $1237.50；(b) $4150。"
@@ -70,37 +78,45 @@
     "hint": "Show the boys' remaining 1/3 and the girls' remaining 4/5 as bars. The remaining girls are 2 times the remaining boys.",
     "solution": {
       "en": {
-        "strategy": "Link the remaining fractions using the final 2:1 girls-to-boys relationship, then use the total of 1518.",
+        "strategy": "Use the ratio of the people who remained to find the original girls and boys.",
         "steps": [
           {
-            "title": "Write the numbers remaining",
+            "title": "Find the fractions remaining",
             "text": "After 2/3 of the boys left, 1/3 of the boys remained. After 1/5 of the girls left, 4/5 of the girls remained."
           },
           {
-            "title": "Relate the original numbers",
-            "text": "The remaining girls were twice the remaining boys: 4/5 of girls = 2 × 1/3 of boys. Thus girls : boys = 5 : 6."
+            "title": "Write the ratio",
+            "text": "The remaining girls were twice the remaining boys: 4/5 of the girls = 2 × 1/3 of the boys. So girls : boys = 5 : 6."
           },
           {
-            "title": "Split the original total",
-            "text": "There were 5 + 6 = 11 equal parts. 1518 ÷ 11 = 138, so girls = 5 × 138 = 690 and boys = 6 × 138 = 828."
+            "title": "Find the original numbers",
+            "text": "5 + 6 = 11 equal parts. 1518 ÷ 11 = 138. So girls = 5 × 138 = 690, and boys = 6 × 138 = 828."
+          },
+          {
+            "title": "Check",
+            "text": "690 + 828 = 1518, which is correct."
           }
         ],
         "answerCheck": "(a) 690 girls; (b) 828 boys"
       },
       "zh-Hans": {
-        "strategy": "利用离开后男女剩下的分数和最后2:1的关系，再用总人数1518求原来人数。",
+        "strategy": "用剩下人数的比例求出最初的女生和男生人数。",
         "steps": [
           {
-            "title": "写出剩下的人数分数",
-            "text": "2/3的男孩离开后，男孩剩下1/3。1/5的女孩离开后，女孩剩下4/5。"
+            "title": "求剩下的比例",
+            "text": "男生离开 2/3 后，剩下 1/3。女生离开 1/5 后，剩下 4/5。"
           },
           {
-            "title": "建立原来人数的比",
-            "text": "剩下的女孩是剩下男孩的2倍：女孩的4/5 = 2 × 男孩的1/3。因此女孩 : 男孩 = 5 : 6。"
+            "title": "写出比例",
+            "text": "剩下的女生是剩下男生的 2 倍：4/5 的女生 = 2 × 1/3 的男生。所以女生 : 男生 = 5 : 6。"
           },
           {
-            "title": "按总人数分配",
-            "text": "一共有5 + 6 = 11份。1518 ÷ 11 = 138，所以女孩有5 × 138 = 690人，男孩有6 × 138 = 828人。"
+            "title": "求最初的人数",
+            "text": "5 + 6 = 11 份。1518 ÷ 11 = 138。所以女生 = 5 × 138 = 690，男生 = 6 × 138 = 828。"
+          },
+          {
+            "title": "检查",
+            "text": "690 + 828 = 1518，正确。"
           }
         ],
         "answerCheck": "答案：(a) 690名女孩；(b) 828名男孩。"
@@ -132,37 +148,45 @@
     "hint": "Represent the men remaining as 2/7 of their original number and the women remaining as 2/3 of theirs. Match those bars in a 2:1 final ratio.",
     "solution": {
       "en": {
-        "strategy": "Use the fractions still in the room and the final 2:1 women-to-men ratio to form the original ratio.",
+        "strategy": "Use the ratio of the people who remained to find the original women and men.",
         "steps": [
           {
-            "title": "Find the remaining fractions",
+            "title": "Find the fractions remaining",
             "text": "When 5/7 of the men left, 2/7 remained. When 1/3 of the women left, 2/3 remained."
           },
           {
-            "title": "Find the original ratio",
-            "text": "The remaining women were twice the remaining men, so 2/3 of women = 2 × 2/7 of men. Therefore women : men = 6 : 7."
+            "title": "Write the ratio",
+            "text": "The remaining women were twice the remaining men: 2/3 of the women = 2 × 2/7 of the men. So women : men = 6 : 7."
           },
           {
-            "title": "Use the total of 741",
-            "text": "The 6 + 7 = 13 parts total 741, so 1 part = 741 ÷ 13 = 57. Women = 6 × 57 = 342; men = 7 × 57 = 399."
+            "title": "Find the original numbers",
+            "text": "6 + 7 = 13 equal parts, and 741 ÷ 13 = 57. So women = 6 × 57 = 342, and men = 7 × 57 = 399."
+          },
+          {
+            "title": "Check",
+            "text": "342 + 399 = 741, which is correct."
           }
         ],
         "answerCheck": "(a) 342 women; (b) 399 men"
       },
       "zh-Hans": {
-        "strategy": "先写出留在房间里的男女所占原来人数的分数，再利用最后2:1的关系建立原来人数比。",
+        "strategy": "用剩下人数的比例求出最初的女士和男士人数。",
         "steps": [
           {
-            "title": "求留下的分数",
-            "text": "5/7的男士离开后，剩下2/7。1/3的女士离开后，剩下2/3。"
+            "title": "求剩下的比例",
+            "text": "男士离开 5/7 后，剩下 2/7。女士离开 1/3 后，剩下 2/3。"
           },
           {
-            "title": "求原来人数比",
-            "text": "留下的女士是留下男士的2倍，所以女士的2/3 = 2 × 男士的2/7。因此女士 : 男士 = 6 : 7。"
+            "title": "写出比例",
+            "text": "剩下的女士是剩下男士的 2 倍：2/3 的女士 = 2 × 2/7 的男士。所以女士 : 男士 = 6 : 7。"
           },
           {
-            "title": "利用总人数741",
-            "text": "6 + 7 = 13份，共741人，所以1份是741 ÷ 13 = 57。女士有6 × 57 = 342人；男士有7 × 57 = 399人。"
+            "title": "求最初的人数",
+            "text": "6 + 7 = 13 份，741 ÷ 13 = 57。所以女士 = 6 × 57 = 342，男士 = 7 × 57 = 399。"
+          },
+          {
+            "title": "检查",
+            "text": "342 + 399 = 741，正确。"
           }
         ],
         "answerCheck": "答案：(a) 342名女士；(b) 399名男士。"
@@ -194,37 +218,45 @@
     "hint": "Convert each average to a total. Find Linda and Adeline's combined mark from the 5-person and 3-person totals, then use the other 3-person total.",
     "solution": {
       "en": {
-        "strategy": "Turn every average into a total. The five-person and Joel–Zack–Alvin totals reveal Linda and Adeline’s total first.",
+        "strategy": "Change the averages into totals. Then use the overlapping groups to find Zack's mark and the total of Joel and Alvin.",
         "steps": [
           {
-            "title": "Convert averages to totals",
+            "title": "Change the averages into totals",
             "text": "All 5 marks total 5 × 87 = 435. Joel, Zack and Alvin total 3 × 85 = 255. Linda, Adeline and Zack total 3 × 88 = 264."
           },
           {
-            "title": "Find Linda and Adeline’s marks",
-            "text": "Linda and Adeline together scored 435 − 255 = 180. Since their marks were equal, each scored 180 ÷ 2 = 90."
+            "title": "Find Linda and Adeline's marks",
+            "text": "Linda and Adeline together scored 435 − 255 = 180. Their marks are equal, so each scored 180 ÷ 2 = 90."
           },
           {
-            "title": "Find Zack and the requested total",
+            "title": "Find Zack's mark and the total",
             "text": "Zack scored 264 − 180 = 84. Joel and Alvin together scored 255 − 84 = 171."
+          },
+          {
+            "title": "Check",
+            "text": "84 + 171 = 255, which is Joel, Zack and Alvin's total."
           }
         ],
         "answerCheck": "(a) 84 marks; (b) 171 marks"
       },
       "zh-Hans": {
-        "strategy": "把每个平均分换成总分。先用5人的总分和Joel、Zack、Alvin的总分求Linda和Adeline的总分。",
+        "strategy": "把平均分换成总分。再用重叠的人求出 Zack 的分数，以及 Joel 与 Alvin 的合计分数。",
         "steps": [
           {
             "title": "把平均分换成总分",
-            "text": "5人的总分是5 × 87 = 435。Joel、Zack和Alvin的总分是3 × 85 = 255。Linda、Adeline和Zack的总分是3 × 88 = 264。"
+            "text": "5 人共 5 × 87 = 435 分。Joel、Zack 和 Alvin 共 3 × 85 = 255 分。Linda、Adeline 和 Zack 共 3 × 88 = 264 分。"
           },
           {
-            "title": "求Linda和Adeline的分数",
-            "text": "Linda和Adeline的总分是435 − 255 = 180。她们分数相同，所以每人得180 ÷ 2 = 90分。"
+            "title": "求 Linda 和 Adeline 的分数",
+            "text": "Linda 和 Adeline 共 435 − 255 = 180 分。两人分数相同，每人 180 ÷ 2 = 90 分。"
           },
           {
-            "title": "求Zack及Joel和Alvin的总分",
-            "text": "Zack得264 − 180 = 84分。Joel和Alvin的总分是255 − 84 = 171分。"
+            "title": "求 Zack 的分数和合计分数",
+            "text": "Zack 得 264 − 180 = 84 分。Joel 和 Alvin 共 255 − 84 = 171 分。"
+          },
+          {
+            "title": "检查",
+            "text": "84 + 171 = 255，即 Joel、Zack 和 Alvin 的总分，正确。"
           }
         ],
         "answerCheck": "答案：(a) 84分；(b) 171分。"
@@ -256,37 +288,45 @@
     "hint": "1st subtract the January readings. Apply the charge to each complete block of 1000 units and then the final partial block; reverse that process for February.",
     "solution": {
       "en": {
-        "strategy": "Count the units used in January and charge each started 1000-unit block. Then reverse the block charges for February.",
+        "strategy": "Find January's usage and charge. Then work back from February's bill to find the largest possible reading.",
         "steps": [
           {
-            "title": "Find January’s usage",
-            "text": "The meter increased from 1045 to 4090, so January usage was 4090 − 1045 = 3045 units."
+            "title": "Find January's usage",
+            "text": "The meter went from 1045 to 4090, so January's usage = 4090 − 1045 = 3045 units."
           },
           {
-            "title": "Apply January’s tier charges",
+            "title": "Find January's charge",
             "text": "3045 units use four charge blocks: $2.20 + $2.50 + $2.80 + $3.00 = $10.50."
           },
           {
-            "title": "Work backwards from February’s bill",
-            "text": "$7.50 = $2.20 + $2.50 + $2.80, so February usage could be at most 3000 units. The maximum meter reading was 4090 + 3000 = 7090 units."
+            "title": "Work back from February's bill",
+            "text": "$7.50 = $2.20 + $2.50 + $2.80, which uses the first three blocks. So February's usage could be at most 3000 units."
+          },
+          {
+            "title": "Find the largest meter reading",
+            "text": "The largest reading = 4090 + 3000 = 7090 units."
           }
         ],
         "answerCheck": "(a) $10.50; (b) 7090 units"
       },
       "zh-Hans": {
-        "strategy": "先求1月的用电量，并按每个不超过1000单位的收费档计算；再根据2月账单反推最多可用多少单位。",
+        "strategy": "先求 1 月的用电量和电费，再由 2 月的账单倒推出最大的电表读数。",
         "steps": [
           {
-            "title": "求1月用电量",
-            "text": "电表从1045变为4090，所以1月用电量是4090 − 1045 = 3045单位。"
+            "title": "求 1 月的用电量",
+            "text": "电表从 1045 升到 4090，所以 1 月用电 4090 − 1045 = 3045 个单位。"
           },
           {
-            "title": "按档次计算1月电费",
-            "text": "3045单位要用4个收费档：$2.20 + $2.50 + $2.80 + $3.00 = $10.50。"
+            "title": "求 1 月的电费",
+            "text": "3045 个单位用了 4 个收费段：$2.20 + $2.50 + $2.80 + $3.00 = $10.50。"
           },
           {
-            "title": "由2月账单反推",
-            "text": "$7.50 = $2.20 + $2.50 + $2.80，所以2月最多可用3000单位。电表最高读数为4090 + 3000 = 7090单位。"
+            "title": "由 2 月的账单倒推",
+            "text": "$7.50 = $2.20 + $2.50 + $2.80，即只用了前 3 个收费段。所以 2 月用电最多 3000 个单位。"
+          },
+          {
+            "title": "求最大的电表读数",
+            "text": "最大读数 = 4090 + 3000 = 7090 个单位。"
           }
         ],
         "answerCheck": "答案：(a) $10.50；(b) 7090单位。"
@@ -318,7 +358,7 @@
     "hint": "Use the equivalent fractions to make a 6-unit bar for box A and an 8-unit bar for box B. The 240 removed shows the size of a unit.",
     "solution": {
       "en": {
-        "strategy": "Convert the equivalent fractions into the original ratio A:B = 3:4, then use the 240-sweet change to determine one ratio unit.",
+        "strategy": "Find the original ratio of the two boxes. Then use the change in box B to find one unit.",
         "steps": [
           {
             "title": "Find the original ratio",
@@ -326,29 +366,37 @@
           },
           {
             "title": "Use the removal from box B",
-            "text": "Let A = 3 units and B = 4 units. After 240 sweets are removed from B, A is 3 times B: 3u = 3(4u − 240). Thus 9u = 720 and u = 80."
+            "text": "Let A = 3u and B = 4u. After 240 sweets are removed from B, A is 3 times B: 3u = 3(4u − 240). So 9u = 720, and u = 80."
           },
           {
-            "title": "Answer both parts",
-            "text": "Originally A = 240 and B = 320, so the total was 560 sweets. After the 240 are removed, B has 80; to leave A as 1/4 of 80 = 20, remove 240 − 20 = 220 sweets from A."
+            "title": "Answer part (a)",
+            "text": "Originally A = 240 and B = 320, so the total was 240 + 320 = 560 sweets."
+          },
+          {
+            "title": "Answer part (b)",
+            "text": "After the removal, B has 80 sweets. A must be 1/4 of B, which is 80 ÷ 4 = 20 sweets. So 240 − 20 = 220 sweets must come out of A."
           }
         ],
         "answerCheck": "(a) 560 sweets; (b) 220 sweets"
       },
       "zh-Hans": {
-        "strategy": "把等量分数化为原来的A:B = 3:4，再用从B箱取出240颗糖后的关系求每一份。",
+        "strategy": "先求两个盒子的原始比例，再用盒子 B 的变化求出一份的数量。",
         "steps": [
           {
-            "title": "求原来两箱的比",
-            "text": "A的1/2 = B的3/8。两边乘8，得到4A = 3B，因此A : B = 3 : 4。"
+            "title": "求原始比例",
+            "text": "A 的 1/2 等于 B 的 3/8。两边乘以 8，得到 4A = 3B，所以 A : B = 3 : 4。"
           },
           {
-            "title": "利用从B箱取出的糖",
-            "text": "设A = 3份，B = 4份。B取出240颗后，A是B的3倍：3u = 3(4u − 240)。所以9u = 720，u = 80。"
+            "title": "用盒子 B 的变化列式",
+            "text": "设 A = 3u，B = 4u。从 B 拿走 240 颗后，A 是 B 的 3 倍：3u = 3(4u − 240)。所以 9u = 720，u = 80。"
           },
           {
-            "title": "回答两问",
-            "text": "原来A = 240，B = 320，总数是560颗。B取出240颗后还剩80颗；要使A为80的1/4 = 20颗，应从A取出240 − 20 = 220颗。"
+            "title": "回答第 (a) 题",
+            "text": "最初 A = 240，B = 320，所以两盒共 240 + 320 = 560 颗。"
+          },
+          {
+            "title": "回答第 (b) 题",
+            "text": "拿走后 B 剩 80 颗。A 要变成 B 的 1/4，即 80 ÷ 4 = 20 颗。所以要从 A 拿走 240 − 20 = 220 颗。"
           }
         ],
         "answerCheck": "答案：(a) 560颗糖；(b) 220颗糖。"
@@ -380,37 +428,45 @@
     "hint": "The men remaining are 5/6 of the original men. Make their remaining bar equal to the women's bar after 24 have left.",
     "solution": {
       "en": {
-        "strategy": "Use the total number of guests and equate the men remaining to the women remaining after 24 leave.",
+        "strategy": "Let M be the number of men at first. Then set the remaining numbers equal.",
         "steps": [
           {
-            "title": "Represent the women’s number",
-            "text": "If there were M men at first, there were 156 − M women."
+            "title": "Name the unknown",
+            "text": "Let there be M men at first. Then there were 156 − M women."
           },
           {
             "title": "Set the remaining numbers equal",
-            "text": "After 1/6 of the men left, 5/6 M men remained. After 24 women left, 156 − M − 24 women remained. Thus 5/6 M = 132 − M."
+            "text": "After 1/6 of the men left, 5/6 M men remained. After 24 women left, 156 − M − 24 = 132 − M women remained. These are equal, so 5/6 M = 132 − M."
           },
           {
-            "title": "Solve for both groups",
-            "text": "5/6 M + M = 132, so 11/6 M = 132 and M = 72. The number of women was 156 − 72 = 84."
+            "title": "Solve for M",
+            "text": "5/6 M + M = 132, so 11/6 M = 132 and M = 72. The number of women = 156 − 72 = 84."
+          },
+          {
+            "title": "Check",
+            "text": "5/6 × 72 = 60 men left, and 84 − 24 = 60 women left. These are equal, which is correct."
           }
         ],
         "answerCheck": "(a) 72 men; (b) 84 women"
       },
       "zh-Hans": {
-        "strategy": "利用总人数156，并令离开后剩下的男士人数等于剩下的女士人数。",
+        "strategy": "设男士人数为 M，再让剩下的男士和女士人数相等，列出方程。",
         "steps": [
           {
-            "title": "表示女士人数",
-            "text": "如果原来有M名男士，那么原来有156 − M名女士。"
+            "title": "设未知数",
+            "text": "设最初有 M 名男士，则有 156 − M 名女士。"
           },
           {
-            "title": "令剩下的人数相等",
-            "text": "1/6的男士离开后，剩下5/6M名男士。24名女士离开后，剩下156 − M − 24名女士。因此5/6M = 132 − M。"
+            "title": "让剩下的人数相等",
+            "text": "男士离开 1/6 后，剩 5/6 M。女士离开 24 人后，剩 156 − M − 24 = 132 − M。两者相等，所以 5/6 M = 132 − M。"
           },
           {
-            "title": "求两组人数",
-            "text": "5/6M + M = 132，所以11/6M = 132，M = 72。女士人数为156 − 72 = 84。"
+            "title": "解出 M",
+            "text": "5/6 M + M = 132，即 11/6 M = 132，所以 M = 72。女士 = 156 − 72 = 84。"
+          },
+          {
+            "title": "检查",
+            "text": "5/6 × 72 = 60 名男士剩下，84 − 24 = 60 名女士剩下，两者相等，正确。"
           }
         ],
         "answerCheck": "答案：(a) 72名男士；(b) 84名女士。"
@@ -442,37 +498,37 @@
     "hint": "Find machine B's daily output, add both daily outputs, and multiply by 7. Convert biscuits to packs before finding complete boxes.",
     "solution": {
       "en": {
-        "strategy": "Find both machines’ weekly biscuit output, then change biscuits into packs and complete boxes.",
+        "strategy": "Find machine B's daily output first. Then find the packs and boxes for one week.",
         "steps": [
           {
-            "title": "Find machine B’s output",
-            "text": "Machine B makes 7500 + 240 = 7740 biscuits per day. Together, the machines make 7500 + 7740 = 15240 biscuits per day."
+            "title": "Find machine B's output",
+            "text": "Machine B makes 7500 + 240 = 7740 biscuits per day. Together the two machines make 7500 + 7740 = 15240 biscuits per day."
           },
           {
-            "title": "Convert a week’s output into packs",
-            "text": "In 1 week they make 15240 × 7 = 106680 biscuits. Since 20 biscuits make 1 pack, there are 106680 ÷ 20 = 5334 packs."
+            "title": "Find the packs in one week",
+            "text": "In 1 week they make 15240 × 7 = 106680 biscuits. Each pack holds 20 biscuits, so there are 106680 ÷ 20 = 5334 packs."
           },
           {
-            "title": "Find complete boxes",
+            "title": "Find the complete boxes",
             "text": "Each box holds 1000 packs. 5334 ÷ 1000 gives 5 complete boxes, with 334 packs left over."
           }
         ],
         "answerCheck": "(a) 5334 packs of biscuits; (b) 5 complete boxes of biscuits"
       },
       "zh-Hans": {
-        "strategy": "先求两台机器1周生产的饼干数，再把饼干换算成小包和完整的箱数。",
+        "strategy": "先求机器 B 每天的产量，再求一周的包数和整箱数。",
         "steps": [
           {
-            "title": "求机器B的日产量",
-            "text": "机器B每天生产7500 + 240 = 7740块饼干。两台机器每天共生产7500 + 7740 = 15240块。"
+            "title": "求机器 B 的产量",
+            "text": "机器 B 每天生产 7500 + 240 = 7740 块饼干。两台机器每天共生产 7500 + 7740 = 15240 块。"
           },
           {
-            "title": "把1周产量换成小包",
-            "text": "1周共生产15240 × 7 = 106680块饼干。每20块装1包，所以有106680 ÷ 20 = 5334包。"
+            "title": "求一周的包数",
+            "text": "一周共生产 15240 × 7 = 106680 块。每包 20 块，所以有 106680 ÷ 20 = 5334 包。"
           },
           {
-            "title": "求完整的箱数",
-            "text": "每箱装1000包。5334 ÷ 1000，可装满5箱，还剩334包。"
+            "title": "求整箱数",
+            "text": "每箱 1000 包。5334 ÷ 1000 得 5 整箱，余 334 包。"
           }
         ],
         "answerCheck": "答案：(a) 5334包饼干；(b) 5个完整的饼干箱。"
@@ -504,37 +560,45 @@
     "hint": "Find the number of sets bought by Benjamin and Kelly, then select the correct price tier for each separate purchase. Compare their total with the combined-purchase tier.",
     "solution": {
       "en": {
-        "strategy": "Determine each person’s number of sets and tier price, then compare three separate purchases with one 29-set purchase.",
+        "strategy": "Find how many sets each person bought and the price per set. Then compare the separate total with the joint purchase.",
         "steps": [
           {
-            "title": "Find the quantities and separate costs",
-            "text": "Linda bought 4 sets, Benjamin bought 2 × 4 = 8 sets, and Kelly bought 8 + 9 = 17 sets. Their costs are 4 × $15.50 = $62, 8 × $13 = $104, and 17 × $12 = $204."
+            "title": "Find the sets each person bought",
+            "text": "Linda bought 4 sets. Benjamin bought 2 × 4 = 8 sets. Kelly bought 8 + 9 = 17 sets."
           },
           {
-            "title": "Find the separate-purchase total",
-            "text": "Together they paid $62 + $104 + $204 = $370 when buying separately."
+            "title": "Find each person's payment",
+            "text": "Linda: 4 × $15.50 = $62. Benjamin: 8 × $13 = $104. Kelly: 17 × $12 = $204. Each price follows the set-quantity band."
+          },
+          {
+            "title": "Find the separate total",
+            "text": "Buying separately, they paid $62 + $104 + $204 = $370."
           },
           {
             "title": "Compare with buying together",
-            "text": "They would buy 4 + 8 + 17 = 29 sets together. More than 25 sets cost $8 each, so 29 × $8 = $232. Their saving would be $370 − $232 = $138."
+            "text": "Together they buy 4 + 8 + 17 = 29 sets. More than 25 sets cost $8 each, so 29 × $8 = $232. They save $370 − $232 = $138."
           }
         ],
         "answerCheck": "(a) Benjamin: $104; Linda: $62; Kelly: $204; (b) $138"
       },
       "zh-Hans": {
-        "strategy": "先求每个人买的套数和适用单价，再比较分别购买与合并购买29套的费用。",
+        "strategy": "先求每人买的套数和单价，再比较分开买和一起买的总价。",
         "steps": [
           {
-            "title": "求套数和分别购买的费用",
-            "text": "Linda买4套，Benjamin买2 × 4 = 8套，属于6-15套档；Kelly买8 + 9 = 17套，属于16-25套档。他们分别付4 × $15.50 = $62、8 × $13 = $104、17 × $12 = $204。"
+            "title": "求每人买的套数",
+            "text": "Linda 买 4 套。Benjamin 买 2 × 4 = 8 套。Kelly 买 8 + 9 = 17 套。"
           },
           {
-            "title": "求分别购买的总价",
-            "text": "分别购买共付$62 + $104 + $204 = $370。"
+            "title": "求每人的付款",
+            "text": "Linda：4 × $15.50 = $62。Benjamin：8 × $13 = $104。Kelly：17 × $12 = $204。每个单价按套数档位决定。"
           },
           {
-            "title": "比较合并购买",
-            "text": "合并购买有4 + 8 + 17 = 29套。超过25套，每套$8，所以29 × $8 = $232。可节省$370 − $232 = $138。"
+            "title": "求分开买的总价",
+            "text": "分开买时，他们共付 $62 + $104 + $204 = $370。"
+          },
+          {
+            "title": "与一起买比较",
+            "text": "一起买共 4 + 8 + 17 = 29 套。超过 25 套的每套 $8，所以 29 × $8 = $232。节省 $370 − $232 = $138。"
           }
         ],
         "answerCheck": "答案：(a) Benjamin：$104；Linda：$62；Kelly：$204；(b) $138。"
@@ -566,37 +630,45 @@
     "hint": "Find the sister's age, then use the 3:14 ratio to find the mother's current age. Their age difference stays constant.",
     "solution": {
       "en": {
-        "strategy": "Find the sister’s age, use the 3:14 ratio for the mother’s age, then keep the mother–Eugene age difference fixed.",
+        "strategy": "Find the sister's and mother's ages. Then find the age difference, which does not change over time.",
         "steps": [
           {
-            "title": "Find the sister’s and mother’s current ages",
-            "text": "Eugene’s sister is 3/5 × 15 = 9 years old. In the 3:14 ratio, 3 parts are 9, so 1 part is 3 and the mother is 14 × 3 = 42 years old."
+            "title": "Find the sister's and mother's ages",
+            "text": "Eugene's sister is 3/5 × 15 = 9 years old. In the 3 : 14 ratio, 3 parts are 9, so 1 part is 3. The mother is 14 × 3 = 42 years old."
           },
           {
-            "title": "Answer the current age difference",
+            "title": "Find the current age difference",
             "text": "The mother is 42 − 15 = 27 years older than Eugene."
           },
           {
-            "title": "Find when the mother is twice Eugene’s age",
-            "text": "Their age difference stays 27. When the mother is twice Eugene’s age, Eugene’s age is 27, so this is 27 − 15 = 12 years from now."
+            "title": "Find when the mother is twice Eugene's age",
+            "text": "The age difference stays 27. When the mother is twice Eugene's age, Eugene is 27. This is 27 − 15 = 12 years from now."
+          },
+          {
+            "title": "Check",
+            "text": "In 12 years, Eugene is 27 and his mother is 54. 54 is 2 times 27, which is correct."
           }
         ],
         "answerCheck": "(a) 27 years older; (b) 12 years' time"
       },
       "zh-Hans": {
-        "strategy": "先求妹妹年龄，再按3:14的比求母亲年龄；母亲与Eugene的年龄差会保持不变。",
+        "strategy": "先求妹妹和母亲的年龄，再求年龄差。年龄差不会随时间改变。",
         "steps": [
           {
-            "title": "求妹妹和母亲现在的年龄",
-            "text": "Eugene的妹妹年龄是3/5 × 15 = 9岁。在3:14中，3份是9，所以1份是3，母亲年龄是14 × 3 = 42岁。"
+            "title": "求妹妹和母亲的年龄",
+            "text": "Eugene 的妹妹是 3/5 × 15 = 9 岁。比例 3 : 14 中，3 份是 9 岁，所以 1 份是 3 岁。母亲是 14 × 3 = 42 岁。"
           },
           {
             "title": "求现在的年龄差",
-            "text": "母亲比Eugene大42 − 15 = 27岁。"
+            "text": "母亲比 Eugene 大 42 − 15 = 27 岁。"
           },
           {
-            "title": "求母亲年龄是2倍时的时间",
-            "text": "两人的年龄差始终是27。母亲年龄是Eugene的2倍时，Eugene是27岁，所以还要27 − 15 = 12年。"
+            "title": "求母亲是 Eugene 两倍年龄的时间",
+            "text": "年龄差始终是 27 岁。母亲是 Eugene 的 2 倍时，Eugene 是 27 岁。即 27 − 15 = 12 年后。"
+          },
+          {
+            "title": "检查",
+            "text": "12 年后 Eugene 是 27 岁，母亲是 54 岁，54 是 27 的 2 倍，正确。"
           }
         ],
         "answerCheck": "答案：(a) 大27岁；(b) 12年后。"
@@ -628,37 +700,37 @@
     "hint": "Change 3/4 hour to minutes. Find each machine's output by then; machine B must make up that difference at its own rate.",
     "solution": {
       "en": {
-        "strategy": "Compare the machines’ output after 3/4 hour, then let machine B make up the output gap at 90 tarts per minute.",
+        "strategy": "Find each machine's output in 3/4 hour. Then find how long machine A was stopped and what it missed.",
         "steps": [
           {
             "title": "Find the output after 3/4 hour",
-            "text": "3/4 hour = 45 minutes. Machine A made 120 × 45 = 5400 tarts, while B made 90 × 45 = 4050 tarts."
+            "text": "3/4 hour = 45 minutes. Machine A made 120 × 45 = 5400 tarts. Machine B made 90 × 45 = 4050 tarts."
           },
           {
-            "title": "Find machine A’s stopping time",
-            "text": "Machine B had to make up 5400 − 4050 = 1350 tarts. At 90 tarts per minute, this took 1350 ÷ 90 = 15 minutes."
+            "title": "Find how long machine A was stopped",
+            "text": "Machine B had to make up 5400 − 4050 = 1350 tarts. At 90 tarts per minute, this takes 1350 ÷ 90 = 15 minutes."
           },
           {
-            "title": "Find A’s missed output",
-            "text": "If machine A had not stopped, it would have made 120 × 15 = 1800 more tarts during those 15 minutes."
+            "title": "Find what machine A missed",
+            "text": "If machine A had not stopped, it would have made 120 × 15 = 1800 more tarts in those 15 minutes."
           }
         ],
         "answerCheck": "(a) 15 minutes; (b) 1800 tarts"
       },
       "zh-Hans": {
-        "strategy": "比较两台机器在3/4小时后的产量，再让机器B按每分钟90个挞补上差额。",
+        "strategy": "先求 3/4 小时两台机器各自的产量，再求 A 停机的时间和它少生产的数量。",
         "steps": [
           {
-            "title": "求3/4小时后的产量",
-            "text": "3/4小时 = 45分钟。机器A生产120 × 45 = 5400个挞，机器B生产90 × 45 = 4050个挞。"
+            "title": "求 3/4 小时后的产量",
+            "text": "3/4 小时 = 45 分钟。A 生产 120 × 45 = 5400 个。B 生产 90 × 45 = 4050 个。"
           },
           {
-            "title": "求机器A停机时间",
-            "text": "机器B要补上5400 − 4050 = 1350个挞。按每分钟90个计算，需要1350 ÷ 90 = 15分钟。"
+            "title": "求 A 停机的时间",
+            "text": "B 要追上 5400 − 4050 = 1350 个。每分钟 90 个，所以需要 1350 ÷ 90 = 15 分钟。"
           },
           {
-            "title": "求机器A少生产的数量",
-            "text": "如果机器A不停机，它在这15分钟可多生产120 × 15 = 1800个挞。"
+            "title": "求 A 少生产的数量",
+            "text": "如果 A 不停机，这 15 分钟内会多生产 120 × 15 = 1800 个。"
           }
         ],
         "answerCheck": "答案：(a) 15分钟；(b) 1800个挞。"
@@ -690,37 +762,45 @@
     "hint": "The handbags and wallet give the amount spent. Draw bars for the 1/3 spent and then divide the remaining 2/3 into the amount given and saved.",
     "solution": {
       "en": {
-        "strategy": "Use the handbag and wallet cost as the 1/3 spent, then follow the fractions of the remaining money.",
+        "strategy": "Find Lydia's original money from her spending. Then find how much she saved.",
         "steps": [
           {
-            "title": "Find Lydia’s original money",
+            "title": "Find Lydia's original money",
             "text": "She spent 2 × $74 + $56 = $204. This was 1/3 of her money, so she had $204 × 3 = $612."
           },
           {
             "title": "Find the amount saved",
-            "text": "After spending, $612 − $204 = $408 remained. She gave 1/6 × $408 = $68 to her mother, so she saved $408 − $68 = $340."
+            "text": "After spending, $612 − $204 = $408 remained. She gave 1/6 × $408 = $68 to her mother. So she saved $408 − $68 = $340."
           },
           {
             "title": "Answer both parts",
             "text": "She saved $340 − $204 = $136 more than she spent. Saving another $136 gives $340 + $136 = $476, and $476 ÷ $612 = 7/9."
+          },
+          {
+            "title": "Check",
+            "text": "$612 × 7/9 = $476, which is correct."
           }
         ],
         "answerCheck": "(a) $136; (b) 7/9 of her money"
       },
       "zh-Hans": {
-        "strategy": "先用手袋和钱包的总价求花掉的1/3，再按剩余钱的分数求储蓄。",
+        "strategy": "先由购物金额求出 Lydia 原有的钱，再求她存下的钱。",
         "steps": [
           {
-            "title": "求Lydia原有的钱",
-            "text": "她花了2 × $74 + $56 = $204。这是她的钱的1/3，所以原来有$204 × 3 = $612。"
+            "title": "求 Lydia 原有的钱",
+            "text": "她购物共 2 × $74 + $56 = $204。这是她钱的 1/3，所以她原有 $204 × 3 = $612。"
           },
           {
-            "title": "求储蓄金额",
-            "text": "花钱后剩下$612 − $204 = $408。她给母亲1/6 × $408 = $68，所以储蓄$408 − $68 = $340。"
+            "title": "求存下的钱",
+            "text": "花完后剩 $612 − $204 = $408。她给母亲 1/6，即 $68。所以存下 $408 − $68 = $340。"
           },
           {
-            "title": "回答两问",
-            "text": "她比花掉的多储蓄$340 − $204 = $136。再储蓄$136后，共储蓄$340 + $136 = $476，且$476 ÷ $612 = 7/9。"
+            "title": "回答两个问题",
+            "text": "存下的比花的多 $340 − $204 = $136。若再存 $136，共存 $340 + $136 = $476，而 $476 ÷ $612 = 7/9。"
+          },
+          {
+            "title": "检查",
+            "text": "$612 × 7/9 = $476，正确。"
           }
         ],
         "answerCheck": "答案：(a) $136；(b) 她的钱的7/9。"
@@ -752,37 +832,45 @@
     "hint": "Use Felicia's 3 ratio units to find the daughters' total. That total is the part left after the spending and the amount given to Samuel's wife.",
     "solution": {
       "en": {
-        "strategy": "Find the daughters' share, then the salary unit, then compare the units Samuel spent with the unit he gave his wife.",
+        "strategy": "Use Felicia's share to find the amount the daughters shared. Then find the salary and compare the amounts.",
         "steps": [
           {
-            "title": "Find the daughters’ shared amount",
-            "text": "The ratio 1:3:2 has 6 units. Felicia’s 3 units are $1080, so 1 unit is $360 and all daughters received 6 × $360 = $2160."
+            "title": "Find the total shared by the daughters",
+            "text": "The ratio 1 : 3 : 2 has 6 units. Felicia has 3 units, which is $1080. So 1 unit = $360, and the daughters received 6 × $360 = $2160."
           },
           {
-            "title": "Find the salary parts",
-            "text": "The daughters receive 2 of 6 equal salary units, so 1 salary unit is $2160 ÷ 2 = $1080. The 6-unit salary is 6 × $1080 = $6480."
+            "title": "Find the salary",
+            "text": "The salary is split into 6 equal units: 3 for spending, 1 for his wife, and 2 for the daughters. The daughters' 2 units are $2160, so 1 unit = $1080. The salary = 6 × $1080 = $6480."
           },
           {
-            "title": "Compare with the full salary",
-            "text": "Samuel spent 3 units and gave his wife 1 unit. He spent 3 − 1 = 2 units more than he gave, so 2 ÷ 1 × 100% = 200%."
+            "title": "Compare spending with the gift to his wife",
+            "text": "Samuel spent 3 units and gave his wife 1 unit. He spent 3 − 1 = 2 units more, so the difference is 2 ÷ 1 × 100% = 200%."
+          },
+          {
+            "title": "Check",
+            "text": "Spent $3240. Wife $1080. Daughters $2160. These add up to $6480."
           }
         ],
         "answerCheck": "(a) $6480; (b) 200%"
       },
       "zh-Hans": {
-        "strategy": "先用Felicia的3份求女儿们的金额，再求薪水的单位份，最后把Samuel花掉的份数与给妻子的份数比较。",
+        "strategy": "用 Felicia 的钱求出女儿们分到的总额，再求薪水，最后比较金额。",
         "steps": [
           {
-            "title": "求女儿们分得的总金额",
-            "text": "比1:3:2共有6份。Felicia的3份是$1080，所以1份是$360，3个女儿共得6 × $360 = $2160。"
+            "title": "求女儿们分到的总额",
+            "text": "比例 1 : 3 : 2 共 6 份。Felicia 占 3 份，即 $1080，所以 1 份 = $360。女儿们共得 6 × $360 = $2160。"
           },
           {
-            "title": "求薪水的单位份",
-            "text": "女儿们得到薪水6等份中的2份，所以1份薪水是$2160 ÷ 2 = $1080。6份薪水是6 × $1080 = $6480。"
+            "title": "求薪水",
+            "text": "把薪水分为 6 等份：3 份用于花费，1 份给妻子，2 份给女儿。女儿的 2 份是 $2160，所以 1 份 = $1080。薪水 = 6 × $1080 = $6480。"
           },
           {
-            "title": "与整份薪水比较",
-            "text": "Samuel花掉3份，给妻子1份，多花了3 − 1 = 2份，所以2 ÷ 1 × 100% = 200%。"
+            "title": "比较花费和给妻子的钱",
+            "text": "Samuel 花了 3 份，给妻子 1 份。他多花了 3 − 1 = 2 份。所以多出 2 ÷ 1 × 100% = 200%。"
+          },
+          {
+            "title": "检查",
+            "text": "花费 $3240，妻子 $1080，女儿 $2160。合计 $6480，正确。"
           }
         ],
         "answerCheck": "（a）$6480；（b）200%。"
@@ -814,37 +902,37 @@
     "hint": "Use the January spending to find the full January salary and its saving. Increase the salary by 20%, then use the stated increase in savings.",
     "solution": {
       "en": {
-        "strategy": "Recover January’s full salary from its 40% spending, then increase the salary by 20% and use the stated saving increase.",
+        "strategy": "Find January's salary and saving. Then find February's saving and spending.",
         "steps": [
           {
-            "title": "Find January’s salary and saving",
-            "text": "$1650 was 40% of January’s salary, so the salary was $1650 ÷ 40 × 100 = $4125. January saving was $4125 − $1650 = $2475."
+            "title": "Find January's salary and saving",
+            "text": "$1650 was 40% of January's salary. So the salary = $1650 ÷ 40 × 100 = $4125. January's saving = $4125 − $1650 = $2475."
           },
           {
-            "title": "Find February’s saving",
-            "text": "Tom saved $190 more in February, so February saving was $2475 + $190 = $2665."
+            "title": "Find February's saving",
+            "text": "Tom saved $190 more in February, so his February saving = $2475 + $190 = $2665."
           },
           {
-            "title": "Find February’s spending",
-            "text": "February salary was $4125 × 120% = $4950. Therefore February spending was $4950 − $2665 = $2285."
+            "title": "Find February's spending",
+            "text": "February's salary = $4125 × 120% = $4950. So February's spending = $4950 − $2665 = $2285."
           }
         ],
         "answerCheck": "(a) $2665; (b) $2285"
       },
       "zh-Hans": {
-        "strategy": "先由1月花掉的40%还原整个月薪，再把月薪增加20%，并使用储蓄多$190的条件。",
+        "strategy": "先求一月的薪水和存款，再求二月的存款和开销。",
         "steps": [
           {
-            "title": "求1月薪水和储蓄",
-            "text": "$1650是1月薪水的40%，所以薪水是$1650 ÷ 40 × 100 = $4125。1月储蓄为$4125 − $1650 = $2475。"
+            "title": "求一月的薪水和存款",
+            "text": "$1650 是薪水的 40%。所以薪水 = $1650 ÷ 40 × 100 = $4125。一月存款 = $4125 − $1650 = $2475。"
           },
           {
-            "title": "求2月储蓄",
-            "text": "2月多储蓄$190，所以2月储蓄是$2475 + $190 = $2665。"
+            "title": "求二月的存款",
+            "text": "二月比一月多存 $190，所以二月存款 = $2475 + $190 = $2665。"
           },
           {
-            "title": "求2月花费",
-            "text": "2月薪水是$4125 × 120% = $4950。因此2月花费为$4950 − $2665 = $2285。"
+            "title": "求二月的开销",
+            "text": "二月薪水 = $4125 × 120% = $4950。二月开销 = $4950 − $2665 = $2285。"
           }
         ],
         "answerCheck": "答案：(a) $2665；(b) $2285。"
@@ -876,37 +964,37 @@
     "hint": "Work backwards from the basin. Its 1/5-full volume is 700 cm³, so find the transferred water, then the container volume and the original tank volume.",
     "solution": {
       "en": {
-        "strategy": "Work backwards from the basin’s known 1/5-full volume to find the water transferred, the container volume, and then the tank water depth.",
+        "strategy": "Work back from the basin to the container, then from the container to the tank. Then find both heights.",
         "steps": [
           {
             "title": "Find the water poured into the basin",
-            "text": "If 1/5 of the basin is 700 cm³, its full capacity is 700 × 5 = 3500 cm³. At 1/2 full it holds 3500 ÷ 2 = 1750 cm³, so the transfer was 1750 − 700 = 1050 cm³."
+            "text": "1/5 of the basin is 700 cm3, so its full capacity is 3500 cm3. At 1/2 full it holds 1750 cm3. So 1750 − 700 = 1050 cm3 was poured in."
           },
           {
-            "title": "Find the original tank water volume",
-            "text": "The 1050 cm³ was 2/3 of the container’s water, so the full container held 1050 ÷ 2 × 3 = 1575 cm³. This was 1/2 of the tank’s original water, so the tank originally held 1575 × 2 = 3150 cm³."
+            "title": "Find the tank's original water",
+            "text": "1050 cm3 was 2/3 of the container's water, so the container held 1050 ÷ 2 × 3 = 1575 cm3. This was 1/2 of the tank's original water. So the tank held 1575 × 2 = 3150 cm3."
           },
           {
             "title": "Find both heights",
-            "text": "The square base area is 10 × 10 = 100 cm². Original water level = 3150 ÷ 100 = 31.5 cm. Since this was 3/4 of the tank height, height = 31.5 ÷ 3 × 4 = 42 cm."
+            "text": "The base area = 10 × 10 = 100 cm2. The original water level = 3150 ÷ 100 = 31.5 cm. This was 3/4 of the tank's height, so the height = 31.5 ÷ 3 × 4 = 42 cm."
           }
         ],
         "answerCheck": "(a) 31.5 cm; (b) 42 cm"
       },
       "zh-Hans": {
-        "strategy": "从水盆已知的1/5装有700 cm³倒推，先求倒入水盆的水量、容器体积，再求水箱中水的高度。",
+        "strategy": "从水盆倒推到容器，再从容器倒推到水箱。然后求两个高度。",
         "steps": [
           {
-            "title": "求倒入水盆的水量",
-            "text": "水盆的1/5是700 cm³，所以水盆容量是700 × 5 = 3500 cm³。水盆装到1/2时有3500 ÷ 2 = 1750 cm³，因此倒入了1750 − 700 = 1050 cm³。"
+            "title": "求倒入水盆的水",
+            "text": "水盆的 1/5 是 700 cm3，所以它的容量是 3500 cm3。半满时是 1750 cm3。所以倒入了 1750 − 700 = 1050 cm3。"
           },
           {
-            "title": "求水箱原有的水量",
-            "text": "1050 cm³是容器中水的2/3，所以容器装满时有1050 ÷ 2 × 3 = 1575 cm³。这是水箱原有水量的1/2，因此水箱原有1575 × 2 = 3150 cm³。"
+            "title": "求水箱原来的水量",
+            "text": "1050 cm3 是容器水量的 2/3，所以容器原有 1050 ÷ 2 × 3 = 1575 cm3。这是水箱原水量的一半。所以水箱原有 1575 × 2 = 3150 cm3。"
           },
           {
             "title": "求两个高度",
-            "text": "正方形底面积是10 × 10 = 100 cm²。原来水位是3150 ÷ 100 = 31.5 cm。它是水箱高度的3/4，所以水箱高31.5 ÷ 3 × 4 = 42 cm。"
+            "text": "底面积 = 10 × 10 = 100 cm2。原水位 = 3150 ÷ 100 = 31.5 cm。这是水箱高的 3/4，所以水箱高 = 31.5 ÷ 3 × 4 = 42 cm。"
           }
         ],
         "answerCheck": "答案：(a) 31.5 cm；(b) 42 cm。"
@@ -938,37 +1026,45 @@
     "hint": "Compare the 16-shirt and 7-shirt situations. The difference of 9 shirts accounts for both the $8 shortage and the $19 left.",
     "solution": {
       "en": {
-        "strategy": "Compare the two possible purchases so that the same amount of Cleo's money is represented twice.",
+        "strategy": "Write both situations as equations. Then use the difference to find one T-shirt's price.",
         "steps": [
           {
             "title": "Match the two situations",
-            "text": "For 16 T-shirts, Cleo needs $8 more, so her money is 16 shirt-prices minus $8. For 7 T-shirts, she has $19 left, so her money is 7 shirt-prices plus $19."
+            "text": "For 16 T-shirts, Cleo is $8 short. So her money = 16 shirt-prices − $8. For 7 T-shirts, she has $19 left. So her money = 7 shirt-prices + $19."
           },
           {
-            "title": "Find one shirt price",
-            "text": "The difference is 16 - 7 = 9 T-shirts, and the money difference is $8 + $19 = $27. So 9 T-shirts cost $27, and 1 T-shirt costs $3."
+            "title": "Find one T-shirt's price",
+            "text": "The two expressions are equal, so 16 shirt-prices − $8 = 7 shirt-prices + $19. Then 9 shirt-prices = $27, and 1 shirt costs $3."
           },
           {
             "title": "Answer both parts",
             "text": "2 T-shirts cost 2 × $3 = $6. Cleo had 7 × $3 + $19 = $40."
+          },
+          {
+            "title": "Check",
+            "text": "16 × $3 − $8 = $40, which is correct."
           }
         ],
         "answerCheck": "Check: (a) $6; (b) $40"
       },
       "zh-Hans": {
-        "strategy": "比较 2 种购买情况，把 Cleo 的相同金额用 2 个式子表示。",
+        "strategy": "把两种情况写成式子。再用两式相等求出一件 T 恤的价格。",
         "steps": [
           {
-            "title": "对应 2 种情况",
-            "text": "买 16 件 T 恤时还差 $8，所以她的钱是 16 件的价钱减 $8。买 7 件 T 恤时余下 $19，所以她的钱是 7 件的价钱加 $19。"
+            "title": "列出两种情况",
+            "text": "买 16 件时差 $8，所以她的钱 = 16 件的价格 − $8。买 7 件时剩 $19，所以她的钱 = 7 件的价格 + $19。"
           },
           {
-            "title": "求每件价钱",
-            "text": "相差 16 - 7 = 9 件 T 恤，钱数相差 $8 + $19 = $27。于是 9 件共 $27，每件是 $3。"
+            "title": "求一件 T 恤的价格",
+            "text": "两式相等：16 件的价格 − $8 = 7 件的价格 + $19。所以 9 件的价格 = $27，1 件 = $3。"
           },
           {
-            "title": "求 2 个答案",
-            "text": "2 件 T 恤的价钱是 2 × $3 = $6。Cleo 原有 7 × $3 + $19 = $40。"
+            "title": "回答两个问题",
+            "text": "2 件 T 恤 = 2 × $3 = $6。Cleo 的钱 = 7 × $3 + $19 = $40。"
+          },
+          {
+            "title": "检查",
+            "text": "16 × $3 − $8 = $40，正确。"
           }
         ],
         "answerCheck": "验算：(a) $6；(b) $40"
@@ -1000,37 +1096,45 @@
     "hint": "Use the 5:2 price ratio to find the money Cindy gave her brother. This is 6/11 of the amount left after food and transport.",
     "solution": {
       "en": {
-        "strategy": "Use the watch-to-book ratio to find the amount given to Cindy's brother, then work backward through the fractions.",
+        "strategy": "Find the brother's share first. Then work back to Cindy's starting money. Then find transport and savings.",
         "steps": [
           {
             "title": "Find the brother's share",
-            "text": "3 books cost 3 × $8 = $24. In the ratio 5 : 2, the 2 units are the 3 books, so 1 unit is $12 and the watch costs 5 × $12 = $60. Cindy gave her brother $24 + $60 = $84."
+            "text": "3 books cost 3 × $8 = $24. In the 5 : 2 ratio, the 2 units are the books, so 1 unit = $12. The watch costs 5 × $12 = $60. Cindy gave her brother $24 + $60 = $84."
           },
           {
-            "title": "Find the remainder before sharing",
-            "text": "$84 is 6/11 of the money left after food and transport. That remainder is $84 × 11/6 = $154."
+            "title": "Find the money before sharing",
+            "text": "$84 is 6/11 of the money left after food and transport. So that remainder = $84 × 11/6 = $154."
           },
           {
-            "title": "Find transport and saving",
-            "text": "After spending 1/7 + 1/3 = 10/21, Cindy had 11/21 of her money left. So her starting money was $154 × 21/11 = $294. Transport cost 1/3 × $294 = $98, and she saved 5/11 × $154 = $70."
+            "title": "Find transport and savings",
+            "text": "After spending 1/7 + 1/3 = 10/21, Cindy had 11/21 left. So her starting money = $154 × 21/11 = $294. Transport = 1/3 × $294 = $98. Savings = 5/11 × $154 = $70."
+          },
+          {
+            "title": "Check",
+            "text": "The brother's $84 is 6/11 of $154, which is correct."
           }
         ],
         "answerCheck": "Check: (a) $98; (b) $70"
       },
       "zh-Hans": {
-        "strategy": "先用手表和书的价格比求 Cindy 给弟弟的钱，再按分数倒推。",
+        "strategy": "先求弟弟得到的钱，再倒推 Cindy 的原有钱数，最后求交通费和存款。",
         "steps": [
           {
             "title": "求弟弟得到的钱",
-            "text": "3 本书共 3 × $8 = $24。在 5 : 2 中，2 份对应 3 本书，所以 1 份是 $12，手表是 5 × $12 = $60。Cindy 给弟弟 $24 + $60 = $84。"
+            "text": "3 本书共 3 × $8 = $24。比例 5 : 2 中，2 份是书，所以 1 份 = $12。手表 = 5 × $12 = $60。弟弟共得到 $24 + $60 = $84。"
           },
           {
-            "title": "求食物和交通后的余款",
-            "text": "$84 是余款的 6/11，所以余款是 $84 × 11/6 = $154。"
+            "title": "求分钱前的余额",
+            "text": "$84 是食物和交通费之后剩下的钱的 6/11。所以那部分余额 = $84 × 11/6 = $154。"
           },
           {
-            "title": "求交通费和储蓄",
-            "text": "食物和交通共用 1/7 + 1/3 = 10/21，所以余下 11/21。原有钱数是 $154 × 21/11 = $294。交通费是 1/3 × $294 = $98，储蓄是 5/11 × $154 = $70。"
+            "title": "求交通费和存款",
+            "text": "花掉 1/7 + 1/3 = 10/21 后，剩 11/21。所以她原有 $154 × 21/11 = $294。交通费 = 1/3 × $294 = $98。存款 = 5/11 × $154 = $70。"
+          },
+          {
+            "title": "检查",
+            "text": "弟弟的 $84 是 $154 的 6/11，正确。"
           }
         ],
         "answerCheck": "验算：(a) $98；(b) $70"
@@ -1062,37 +1166,45 @@
     "hint": "Find the container's full volume. The jug increases the initial 1/2-full amount by 1/3 of that initial amount, so find the new fraction full.",
     "solution": {
       "en": {
-        "strategy": "Find the full container volume, then track the fraction full after the jug water is added.",
+        "strategy": "Find the full capacity and the half-full volume. Then add the jug water and find the missing volume and the time.",
         "steps": [
           {
             "title": "Find the container capacity",
-            "text": "The full volume is 18 cm × 22 cm × 30 cm = 11,880 cm³. At 1/2 full, it contains 11,880 ÷ 2 = 5,940 cm³."
+            "text": "The full volume = 18 × 22 × 30 = 11,880 cm3. At 1/2 full, it holds 11,880 ÷ 2 = 5940 cm3."
           },
           {
             "title": "Add the jug water",
-            "text": "The jug increases the original water volume by 1/3 × 5,940 = 1,980 cm³. The container then holds 5,940 + 1,980 = 7,920 cm³, which is 2/3 full."
+            "text": "The jug adds 1/3 × 5940 = 1980 cm3. So the container now holds 5940 + 1980 = 7920 cm3."
           },
           {
-            "title": "Find the missing volume and time",
-            "text": "The missing water is 11,880 - 7,920 = 3,960 cm³. At 660 cm³ per minute, the time is 3,960 ÷ 660 = 6 minutes."
+            "title": "Find the missing water and the time",
+            "text": "The missing water = 11,880 − 7920 = 3960 cm3. At 660 cm3 per minute, the time = 3960 ÷ 660 = 6 minutes."
+          },
+          {
+            "title": "Check",
+            "text": "660 × 6 = 3960, which is correct."
           }
         ],
         "answerCheck": "Check: (a) 3960 cm³; (b) 6 minutes"
       },
       "zh-Hans": {
-        "strategy": "先求容器总体积，再追踪加入壶中水后的装满分数。",
+        "strategy": "先求容器容积和半满时的水量，再加入水壶的水，最后求缺少的水量和所需时间。",
         "steps": [
           {
-            "title": "求容器容量",
-            "text": "总体积是 18 cm × 22 cm × 30 cm = 11,880 cm³。装到 1/2 时有 11,880 ÷ 2 = 5,940 cm³。"
+            "title": "求容器的容积",
+            "text": "容积 = 18 × 22 × 30 = 11,880 cm3。半满时有 11,880 ÷ 2 = 5940 cm3。"
           },
           {
-            "title": "加入壶中的水",
-            "text": "壶中水使原有水量增加 1/3 × 5,940 = 1,980 cm³。加入后有 5,940 + 1,980 = 7,920 cm³，即装到 2/3。"
+            "title": "加入水壶的水",
+            "text": "水壶加入的水是 1/3 × 5940 = 1980 cm3。所以容器现在有 5940 + 1980 = 7920 cm3。"
           },
           {
-            "title": "求还需水量和时间",
-            "text": "还需 11,880 - 7,920 = 3,960 cm³。水龙头每分钟流 660 cm³，所需时间是 3,960 ÷ 660 = 6 分钟。"
+            "title": "求缺少的水量和时间",
+            "text": "缺少的水 = 11,880 − 7920 = 3960 cm3。每分钟 660 cm3，所需时间 = 3960 ÷ 660 = 6 分钟。"
+          },
+          {
+            "title": "检查",
+            "text": "660 × 6 = 3960，正确。"
           }
         ],
         "answerCheck": "验算：(a) 3960 cm³；(b) 6 分钟"
@@ -1124,37 +1236,45 @@
     "hint": "Use the son's $24 as 3 ratio units to find the amount Agnes gave him. Then relate it to 5/14 of her starting money.",
     "solution": {
       "en": {
-        "strategy": "Use the son's spending-and-saving ratio to find his full share, then use that share as 5/14 of Agnes's starting money.",
+        "strategy": "Use the son's spending-to-saving ratio to find his total. Then work back to Agnes's starting money.",
         "steps": [
           {
-            "title": "Find the son's full share",
-            "text": "The son's spending:saving ratio is 3 : 7. His $24 spending is 3 units, so 1 unit is $8 and his saving is 7 × $8 = $56. Agnes gave him $24 + $56 = $80."
+            "title": "Find the son's total",
+            "text": "The son spent $24, and his spending : saving ratio is 3 : 7. So 1 unit = $8, and his saving = 7 × $8 = $56. Agnes gave him $24 + $56 = $80."
           },
           {
             "title": "Find Agnes's starting money",
-            "text": "The $80 given to her son was 5/14 of Agnes's money. Her starting amount was $80 × 14/5 = $224."
+            "text": "$80 was 5/14 of Agnes's money. So her starting amount = $80 × 14/5 = $224."
           },
           {
             "title": "Find Agnes's final amount",
-            "text": "Charity was 3/7 × $224 = $96. After giving $96 and $80, Agnes had $224 - $96 - $80 = $48. After the $20 watch and $17 book, she had $48 - $20 - $17 = $11."
+            "text": "Charity received 3/7 × $224 = $96. After the charity and her son, Agnes had $224 − $96 − $80 = $48. After the watch ($20) and the book ($17), she had $48 − $20 − $17 = $11."
+          },
+          {
+            "title": "Check",
+            "text": "3/7 + 5/14 = 11/14 went away, and 3/14 of $224 = $48, which matches the amount before the watch and book."
           }
         ],
         "answerCheck": "Check: (a) $11; (b) $224"
       },
       "zh-Hans": {
-        "strategy": "先用儿子花钱和储蓄的比求他的总钱数，再把这笔钱看作 Agnes 原有钱数的 5/14。",
+        "strategy": "用儿子的花费与储蓄比例求出他拿到的总钱数，再倒推 Agnes 的原有钱数。",
         "steps": [
           {
-            "title": "求儿子得到的总钱数",
-            "text": "儿子花钱 : 储蓄 = 3 : 7。$24 对应 3 份，所以 1 份是 $8，储蓄是 7 × $8 = $56。Agnes 给儿子的钱是 $24 + $56 = $80。"
+            "title": "求儿子拿到的总钱数",
+            "text": "儿子花了 $24，花费 : 储蓄 = 3 : 7。所以 1 份 = $8，储蓄 = 7 × $8 = $56。Agnes 给儿子 $24 + $56 = $80。"
           },
           {
-            "title": "求 Agnes 原有钱数",
-            "text": "$80 是 Agnes 钱数的 5/14，所以原有钱数是 $80 × 14/5 = $224。"
+            "title": "求 Agnes 的原有钱数",
+            "text": "$80 是 Agnes 钱的 5/14。所以她原有 $80 × 14/5 = $224。"
           },
           {
-            "title": "求 Agnes 最后余款",
-            "text": "慈善款是 3/7 × $224 = $96。给出 $96 和 $80 后余下 $224 - $96 - $80 = $48。再买 $20 的手表和 $17 的书后余下 $48 - $20 - $17 = $11。"
+            "title": "求 Agnes 最后的钱",
+            "text": "慈善捐款 = 3/7 × $224 = $96。捐款和给儿子之后，Agnes 剩 $224 − $96 − $80 = $48。买手表 $20 和书 $17 后，她剩 $48 − $20 − $17 = $11。"
+          },
+          {
+            "title": "检查",
+            "text": "3/7 + 5/14 = 11/14 被拿走，剩下 3/14 的 $224 = $48，与买东西前的余额一致。"
           }
         ],
         "answerCheck": "验算：(a) $11；(b) $224"
@@ -1186,37 +1306,45 @@
     "hint": "The roller skates show the full amount given to her son. That amount is 2/5 of the money left after shopping.",
     "solution": {
       "en": {
-        "strategy": "Use the roller-skate price to find the son's full share, then work backward to Mrs Wise's shopping money.",
+        "strategy": "Work back from the roller skates to the money given to the son. Then find the money left and the necklace price.",
         "steps": [
           {
-            "title": "Find the amount given to the son",
-            "text": "The $150 roller skates used 1/2 of the money given to the son. Therefore, Mrs Wise gave him 2 × $150 = $300."
+            "title": "Find the money given to the son",
+            "text": "The $150 roller skates used 1/2 of the son's money. So she gave him 2 × $150 = $300."
           },
           {
-            "title": "Find the money after shopping",
-            "text": "$300 was 2/5 of the remainder after shopping. So the remainder was $300 × 5/2 = $750. Mrs Wise kept 3/5 of $750, which is $450."
+            "title": "Find the money left",
+            "text": "$300 was 2/5 of the remainder after shopping. So the remainder = $300 × 5/2 = $750. Mrs Wise kept 3/5 of $750, which is $450."
           },
           {
-            "title": "Find the necklace cost",
-            "text": "The $750 remainder is 2/3 of Mrs Wise's original money, so she started with $750 × 3/2 = $1,125. Her shop spending was 1/3 × $1,125 = $375. The necklace cost $375 - $180 = $195."
+            "title": "Find the necklace price",
+            "text": "$750 is 2/3 of her original money, so she started with $750 × 3/2 = $1125. Her shop spending was 1/3 × $1125 = $375. The necklace cost $375 − $180 = $195."
+          },
+          {
+            "title": "Check",
+            "text": "$1125 × 1/3 = $375, which is correct."
           }
         ],
         "answerCheck": "Check: (a) $450; (b) $195"
       },
       "zh-Hans": {
-        "strategy": "用旱冰鞋价格求儿子得到的总钱数，再倒推 Mrs Wise 在商店花的钱。",
+        "strategy": "由滑冰鞋的价格倒推给儿子的钱，再求购物后剩下的钱和项链的价格。",
         "steps": [
           {
             "title": "求给儿子的钱",
-            "text": "$150 的旱冰鞋用掉儿子所得钱数的 1/2，所以 Mrs Wise 给儿子 2 × $150 = $300。"
+            "text": "$150 的滑冰鞋用了儿子钱的 1/2。所以她给了儿子 2 × $150 = $300。"
           },
           {
-            "title": "求购物后的钱",
-            "text": "$300 是购物后余款的 2/5，所以余款是 $300 × 5/2 = $750。Mrs Wise 留下其中的 3/5，即 $450。"
+            "title": "求剩下的钱",
+            "text": "$300 是购物后剩下的钱的 2/5。所以剩下的钱 = $300 × 5/2 = $750。Mrs Wise 留下 3/5，即 $450。"
           },
           {
-            "title": "求项链价格",
-            "text": "$750 是原有钱数的 2/3，所以原有 $750 × 3/2 = $1,125。在商店花了 1/3 × $1,125 = $375。项链价格是 $375 - $180 = $195。"
+            "title": "求项链的价格",
+            "text": "$750 是她原有钱的 2/3，所以她原有 $750 × 3/2 = $1125。购物花了 1/3 × $1125 = $375。项链 = $375 − $180 = $195。"
+          },
+          {
+            "title": "检查",
+            "text": "$1125 × 1/3 = $375，正确。"
           }
         ],
         "answerCheck": "验算：(a) $450；(b) $195"
@@ -1248,37 +1376,45 @@
     "hint": "1st find Dick and Andrew's original combined amount. Represent Andrew as 1 unit, Mark as 1 unit plus $480, and Dick as 3 Mark units.",
     "solution": {
       "en": {
-        "strategy": "Recover Dick's original amount first, then use Andrew as an unknown amount.",
+        "strategy": "Work back to the total before Dick spent $600. Then use Andrew's unknown amount to write an equation.",
         "steps": [
           {
             "title": "Undo Dick's spending",
-            "text": "After Dick used $600, Dick and Andrew had $1,500 altogether. Before he used it, Dick and Andrew had $1,500 + $600 = $2,100."
+            "text": "After Dick used $600, Dick and Andrew had $1500 together. So before that, they had $1500 + $600 = $2100."
           },
           {
             "title": "Set up Andrew's amount",
-            "text": "Let Andrew have $x. Mark then had $x + $480, and Dick had 3 × ($x + $480) = $3x + $1,440. Thus Dick plus Andrew was $3x + $1,440 + $x = $2,100."
+            "text": "Let Andrew have $x. Mark has $x + $480, and Dick has 3 × ($x + $480) = $3x + $1440. So Dick and Andrew together = $3x + $1440 + $x = $2100."
           },
           {
-            "title": "Solve and total",
-            "text": "4x = $660, so Andrew had $165. Mark had $165 + $480 = $645, and Dick had 3 × $645 = $1,935. Altogether they had $165 + $645 + $1,935 = $2,745."
+            "title": "Solve and find the total",
+            "text": "4x = $660, so x = $165. Mark has $645, and Dick has 3 × $645 = $1935. The three boys had $165 + $645 + $1935 = $2745 altogether."
+          },
+          {
+            "title": "Check",
+            "text": "Dick after spending: $1935 − $600 = $1335. Then $1335 + $165 = $1500, which is correct."
           }
         ],
         "answerCheck": "Check: (a) Andrew: $165; Mark: $645; Dick: $1935; (b) $2745"
       },
       "zh-Hans": {
-        "strategy": "先还原 Dick 花钱前的金额，再把 Andrew 的钱设为未知数。",
+        "strategy": "先倒推 Dick 花掉 $600 之前的总钱数，再用 Andrew 的未知数列出方程。",
         "steps": [
           {
-            "title": "还原 Dick 花的钱",
-            "text": "Dick 花掉 $600 后，他和 Andrew 共有 $1,500。花钱前共有 $1,500 + $600 = $2,100。"
+            "title": "倒推 Dick 花钱前的总数",
+            "text": "Dick 花掉 $600 后，他和 Andrew 共有 $1500。所以花钱前共有 $1500 + $600 = $2100。"
           },
           {
-            "title": "设 Andrew 的钱数",
-            "text": "设 Andrew 有 $x。Mark 有 $x + $480，Dick 有 3 × ($x + $480) = $3x + $1,440。因此 Dick 和 Andrew 共有 $3x + $1,440 + $x = $2,100。"
+            "title": "设 Andrew 的钱",
+            "text": "设 Andrew 有 $x。Mark 有 $x + $480，Dick 有 3 ×（$x + $480）= $3x + $1440。所以 Dick 和 Andrew 共 $3x + $1440 + $x = $2100。"
           },
           {
-            "title": "求各人钱数和总数",
-            "text": "4x = $660，所以 Andrew 有 $165。Mark 有 $165 + $480 = $645，Dick 有 3 × $645 = $1,935。总数是 $165 + $645 + $1,935 = $2,745。"
+            "title": "解出并求总数",
+            "text": "4x = $660，所以 x = $165。Mark 有 $645，Dick 有 3 × $645 = $1935。三人共 $165 + $645 + $1935 = $2745。"
+          },
+          {
+            "title": "检查",
+            "text": "Dick 花掉 $600 后剩 $1335。$1335 + $165 = $1500，正确。"
           }
         ],
         "answerCheck": "验算：(a) Andrew: $165；Mark: $645；Dick: $1935；(b) $2745"
@@ -1310,37 +1446,45 @@
     "hint": "After Ryan gives 1/3 away, show his remaining 2/3 as 1 unit and Sally's final amount as 4 equal units. Their total is unchanged.",
     "solution": {
       "en": {
-        "strategy": "Use the unchanged total after the transfer and express both final amounts in equal parts.",
+        "strategy": "Use the final ratio to set Ryan's final amount as 1 unit. Find both starting amounts, then the final difference.",
         "steps": [
           {
-            "title": "Represent the final amounts",
-            "text": "After giving away 1/3, Ryan has 2/3 of his original money. Let this final amount be 1 unit. Sally then has 4 units, so together they have 5 units."
+            "title": "Write the final amounts",
+            "text": "After giving away 1/3, Ryan has 2/3 of his money. Let Ryan's final amount be 1 unit. Sally then has 4 units. Together they have 5 units."
           },
           {
-            "title": "Find Ryan's original amount",
-            "text": "5 units = $297, so 1 unit = $297 ÷ 5 = $59.40. This is 2/3 of Ryan's original money, so Ryan originally had $59.40 × 3/2 = $89.10."
+            "title": "Find Ryan's starting amount",
+            "text": "5 units = $297, so 1 unit = $297 ÷ 5 = $59.40. Ryan's starting amount = $59.40 × 3/2 = $89.10."
           },
           {
-            "title": "Find Sally's original amount and the final difference",
-            "text": "Ryan gave Sally 1/3 × $89.10 = $29.70. Sally originally had $297 - $89.10 = $207.90. In the end, Sally had 4 × $59.40 = $237.60, so she had $237.60 - $59.40 = $178.20 more than Ryan."
+            "title": "Find Sally's starting amount and the final difference",
+            "text": "Ryan gave Sally 1/3 × $89.10 = $29.70. Sally started with $297 − $89.10 = $207.90. At the end, Sally had 4 × $59.40 = $237.60, which is $237.60 − $59.40 = $178.20 more than Ryan."
+          },
+          {
+            "title": "Check",
+            "text": "$207.90 + $29.70 = $237.60, which is correct."
           }
         ],
         "answerCheck": "Check: (a) Ryan: $89.10; Sally: $207.90; (b) $178.20"
       },
       "zh-Hans": {
-        "strategy": "利用转钱后总数不变，把最后 2 人的钱表示成相等份数。",
+        "strategy": "用最终的比例把 Ryan 的最终钱数设为 1 份。求出两人原有的钱，再求最终差额。",
         "steps": [
           {
-            "title": "表示最后的钱数",
-            "text": "Ryan 给出 1/3 后，余下原有钱数的 2/3。把这个最后钱数看作 1 份，Sally 最后有 4 份，共有 5 份。"
+            "title": "写出最终的钱数",
+            "text": "Ryan 给出 1/3 后剩 2/3。设 Ryan 的最终钱数为 1 份，Sally 为 4 份，共 5 份。"
           },
           {
-            "title": "求 Ryan 原有钱数",
-            "text": "5 份 = $297，所以 1 份 = $297 ÷ 5 = $59.40。这是 Ryan 原有钱数的 2/3，所以 Ryan 原有 $59.40 × 3/2 = $89.10。"
+            "title": "求 Ryan 原有的钱",
+            "text": "5 份 = $297，所以 1 份 = $297 ÷ 5 = $59.40。Ryan 原有 $59.40 × 3/2 = $89.10。"
           },
           {
-            "title": "求 Sally 原有钱数和最后差额",
-            "text": "Ryan 给 Sally 1/3 × $89.10 = $29.70。Sally 原有 $297 - $89.10 = $207.90。最后 Sally 有 4 × $59.40 = $237.60，比 Ryan 多 $237.60 - $59.40 = $178.20。"
+            "title": "求 Sally 原有的钱和最终差额",
+            "text": "Ryan 给了 Sally 1/3 × $89.10 = $29.70。Sally 原有 $297 − $89.10 = $207.90。最终 Sally 有 4 × $59.40 = $237.60，比 Ryan 多 $237.60 − $59.40 = $178.20。"
+          },
+          {
+            "title": "检查",
+            "text": "$207.90 + $29.70 = $237.60，正确。"
           }
         ],
         "answerCheck": "验算：(a) Ryan: $89.10；Sally: $207.90；(b) $178.20"
@@ -1372,37 +1516,45 @@
     "hint": "Represent 1 blouse as 2 units and 1 skirt as 5 units. The 3 blouses and 2 skirts form 16 units worth $288.",
     "solution": {
       "en": {
-        "strategy": "Turn the blouse-to-skirt price relationship into ratio units, then use the 30% spending statement.",
+        "strategy": "Use a ratio to give the blouse and skirt price units. Then use 30% to find the original money.",
         "steps": [
           {
-            "title": "Build price units",
-            "text": "A blouse costs 2/5 as much as a skirt, so use 2 units for 1 blouse and 5 units for 1 skirt. The 3 blouses and 2 skirts cost 3 × 2 + 2 × 5 = 16 units."
+            "title": "Set up price units",
+            "text": "A blouse costs 2/5 as much as a skirt. So 1 blouse = 2 units and 1 skirt = 5 units. The 3 blouses and 2 skirts cost 3 × 2 + 2 × 5 = 16 units."
           },
           {
             "title": "Find each clothing price",
-            "text": "16 units cost $288, so 1 unit costs $288 ÷ 16 = $18. A blouse costs 2 × $18 = $36 and a skirt costs 5 × $18 = $90."
+            "text": "16 units cost $288, so 1 unit = $288 ÷ 16 = $18. A blouse costs 2 × $18 = $36, and a skirt costs 5 × $18 = $90."
           },
           {
-            "title": "Find the original money",
-            "text": "$288 was 30% of Carol's money, so her original amount was $288 ÷ 30% = $960. The skirt cost $90 - $36 = $54 more than the blouse."
+            "title": "Find the original money and the price difference",
+            "text": "$288 was 30% of Carol's money, so her original money = $288 ÷ 30% = $960. The skirt costs $90 − $36 = $54 more than the blouse."
+          },
+          {
+            "title": "Check",
+            "text": "3 × $36 + 2 × $90 = $108 + $180 = $288, which is correct."
           }
         ],
         "answerCheck": "Check: (a) $960; (b) $54"
       },
       "zh-Hans": {
-        "strategy": "把衬衫和裙子的价格关系化成份数，再使用 30% 的条件。",
+        "strategy": "用比例给衬衫和裙子设定价格单位。再用 30% 求出原有的钱。",
         "steps": [
           {
-            "title": "建立价格份数",
-            "text": "衬衫价格是裙子的 2/5，所以 1 件衬衫用 2 份表示，1 条裙子用 5 份表示。3 件衬衫和 2 条裙子共 3 × 2 + 2 × 5 = 16 份。"
+            "title": "设定价格单位",
+            "text": "衬衫的价格是裙子的 2/5。所以 1 件衬衫 = 2 份，1 条裙子 = 5 份。3 件衬衫和 2 条裙子共 3 × 2 + 2 × 5 = 16 份。"
           },
           {
-            "title": "求每件衣服价格",
-            "text": "16 份共 $288，所以 1 份是 $288 ÷ 16 = $18。衬衫是 2 × $18 = $36，裙子是 5 × $18 = $90。"
+            "title": "求每件的价格",
+            "text": "16 份 = $288，所以 1 份 = $288 ÷ 16 = $18。衬衫 = 2 × $18 = $36，裙子 = 5 × $18 = $90。"
           },
           {
-            "title": "求原有钱数",
-            "text": "$288 是 Carol 钱数的 30%，所以原有 $288 ÷ 30% = $960。裙子比衬衫贵 $90 - $36 = $54。"
+            "title": "求原有的钱和价差",
+            "text": "$288 是 Carol 钱的 30%，所以她原有 $288 ÷ 30% = $960。裙子比衬衫贵 $90 − $36 = $54。"
+          },
+          {
+            "title": "检查",
+            "text": "3 × $36 + 2 × $90 = $108 + $180 = $288，正确。"
           }
         ],
         "answerCheck": "验算：(a) $960；(b) $54"
@@ -1434,37 +1586,45 @@
     "hint": "Use the rectangle perimeter to find the garden's breadth and area. The garden is 1/4 of the 40% land remaining after the house is built.",
     "solution": {
       "en": {
-        "strategy": "Find the garden area from its perimeter, then use the land fractions to scale back to the original area.",
+        "strategy": "Find the garden's breadth and area. Then find the garden's share of the whole land.",
         "steps": [
           {
-            "title": "Find the garden area",
-            "text": "For a rectangle, 2 × (length + breadth) = 96 m. Thus length + breadth = 48 m, so breadth = 48 - 32 = 16 m. The garden area is 32 m × 16 m = 512 m²."
+            "title": "Find the garden's area",
+            "text": "For a rectangle, 2 × (length + breadth) = 96 m, so length + breadth = 48 m. The breadth = 48 − 32 = 16 m. The garden's area = 32 × 16 = 512 m2."
           },
           {
-            "title": "Relate the garden to the whole land",
-            "text": "After the house used 60%, 40% remained. The garden used 1/4 of that 40%, so the garden is 1/4 × 40% = 10% of the original land."
+            "title": "Find the garden's share of the land",
+            "text": "The house used 60%, so 40% remained. The garden used 1/4 of that 40%, which is 1/4 × 40% = 10% of the whole land."
           },
           {
             "title": "Find both requested areas",
-            "text": "If 10% is 512 m², the original land area is 512 m² ÷ 10% = 5,120 m². The house area is 60% × 5,120 m² = 3,072 m², which is 3,072 m² - 512 m² = 2,560 m² bigger than the garden."
+            "text": "512 m2 is 10% of the land. So the whole land = 512 ÷ 10% = 5120 m2. The house = 60% × 5120 = 3072 m2. The house is 3072 − 512 = 2560 m2 bigger than the garden."
+          },
+          {
+            "title": "Check",
+            "text": "The house (60%) and garden (10%) cover 70% of the land. So 30%, which is 1536 m2, is left over."
           }
         ],
         "answerCheck": "Check: (a) 5120 m²; (b) 2560 m²"
       },
       "zh-Hans": {
-        "strategy": "先由花园周长求面积，再用土地所占分数倒推原有面积。",
+        "strategy": "先求花园的宽和面积，再求花园占整块土地的百分比。",
         "steps": [
           {
-            "title": "求花园面积",
-            "text": "长方形周长为 2 × (长 + 宽) = 96 m，所以长 + 宽 = 48 m，宽 = 48 - 32 = 16 m。花园面积是 32 m × 16 m = 512 m²。"
+            "title": "求花园的面积",
+            "text": "长方形的 2 ×（长 + 宽）= 96 m，所以长 + 宽 = 48 m。宽 = 48 − 32 = 16 m。花园面积 = 32 × 16 = 512 m2。"
           },
           {
-            "title": "把花园和整块地联系起来",
-            "text": "房屋占 60% 后余下 40%。花园占余下土地的 1/4，所以花园占原有土地的 1/4 × 40% = 10%。"
+            "title": "求花园占土地的比例",
+            "text": "房子用了 60%，剩 40%。花园用了这 40% 的 1/4，即整块土地的 1/4 × 40% = 10%。"
           },
           {
-            "title": "求 2 个面积",
-            "text": "10% 对应 512 m²，原有土地面积是 512 m² ÷ 10% = 5,120 m²。房屋面积是 60% × 5,120 m² = 3,072 m²，比花园大 3,072 m² - 512 m² = 2,560 m²。"
+            "title": "求两个面积",
+            "text": "512 m2 是土地的 10%。所以整块土地 = 512 ÷ 10% = 5120 m2。房子 = 60% × 5120 = 3072 m2。房子比花园大 3072 − 512 = 2560 m2。"
+          },
+          {
+            "title": "检查",
+            "text": "房子占 60%，花园占 10%，合计 70%。所以剩下 30%，即 1536 m2。"
           }
         ],
         "answerCheck": "验算：(a) 5120 m²；(b) 2560 m²"
@@ -1496,37 +1656,37 @@
     "hint": "The $24 paid for 10 pencils gives the cost of 1 pencil. Use the total cost of 15 pencils, which equals the cost of 9 pens.",
     "solution": {
       "en": {
-        "strategy": "Use the pencils Joanne bought to get a pencil price, then use the equal-total condition for 15 pencils and 9 pens.",
+        "strategy": "Find the pencil price and the money for 15 pencils. Then find the pen price and the number of pens.",
         "steps": [
           {
-            "title": "Find the pencil price and total money",
-            "text": "10 pencils cost $24, so 1 pencil costs $24 ÷ 10 = $2.40. The money for 15 pencils is 15 × $2.40 = $36."
+            "title": "Find the pencil price",
+            "text": "10 pencils cost $24, so 1 pencil costs $24 ÷ 10 = $2.40. The money for 15 pencils = 15 × $2.40 = $36."
           },
           {
             "title": "Find the pen price",
-            "text": "The same $36 could buy 9 pens. Therefore, 1 pen costs $36 ÷ 9 = $4."
+            "text": "The same $36 could buy 9 pens. So 1 pen costs $36 ÷ 9 = $4."
           },
           {
-            "title": "Find the number of pens bought",
-            "text": "After buying pencils, Joanne had $36 - $24 = $12 left. At $4 per pen, she bought $12 ÷ $4 = 3 pens."
+            "title": "Find the number of pens",
+            "text": "After buying the pencils, Joanne had $36 − $24 = $12 left. At $4 per pen, she bought $12 ÷ $4 = 3 pens."
           }
         ],
         "answerCheck": "Check: (a) $4; (b) 3 pens"
       },
       "zh-Hans": {
-        "strategy": "先用 Joanne 买的铅笔求单价，再用 15 支铅笔和 9 支钢笔总价相等的条件。",
+        "strategy": "先求铅笔的价格和 15 支铅笔的钱，再求钢笔的价格和买的钢笔数。",
         "steps": [
           {
-            "title": "求铅笔单价和总钱数",
-            "text": "10 支铅笔共 $24，所以每支是 $24 ÷ 10 = $2.40。买 15 支铅笔需要 15 × $2.40 = $36。"
+            "title": "求铅笔的价格",
+            "text": "10 支铅笔 $24，所以 1 支 = $24 ÷ 10 = $2.40。15 支铅笔的钱 = 15 × $2.40 = $36。"
           },
           {
-            "title": "求钢笔单价",
-            "text": "同样的 $36 可以买 9 支钢笔，所以每支钢笔是 $36 ÷ 9 = $4。"
+            "title": "求钢笔的价格",
+            "text": "同样的 $36 可以买 9 支钢笔。所以 1 支 = $36 ÷ 9 = $4。"
           },
           {
-            "title": "求买了多少支钢笔",
-            "text": "买铅笔后余下 $36 - $24 = $12。每支 $4，所以买了 $12 ÷ $4 = 3 支钢笔。"
+            "title": "求买的钢笔数",
+            "text": "买完铅笔后，Joanne 剩 $36 − $24 = $12。每支 $4，所以她买了 $12 ÷ $4 = 3 支钢笔。"
           }
         ],
         "answerCheck": "验算：(a) $4；(b) 3 支钢笔"
@@ -1558,37 +1718,45 @@
     "hint": "Find how many people are in each of the 3 payment groups. Add their payments and the $110 shortage before dividing by 132.",
     "solution": {
       "en": {
-        "strategy": "Split the 132 people into the 3 payment groups, add their payments, then include the shortage.",
+        "strategy": "Count the people in each group. Then add the money collected and the shortfall, and divide by the number of people.",
         "steps": [
           {
             "title": "Count each group",
-            "text": "1/2 of 132 is 66 people, leaving 66 people. Then 2/3 of 66 is 44 people, leaving 22 people for the last group."
+            "text": "Half of 132 is 66 people. That leaves 66 people. Then 2/3 of 66 = 44 people, which leaves 22 people for the last group."
           },
           {
             "title": "Add the money collected",
-            "text": "The groups paid 66 × $40.60 = $2,679.60, 44 × $50 = $2,200, and 22 × $55.20 = $1,214.40. The total collected was $2,679.60 + $2,200 + $1,214.40 = $6,094."
+            "text": "The groups paid 66 × $40.60 = $2679.60, 44 × $50 = $2200, and 22 × $55.20 = $1214.40. The total collected was $6094."
           },
           {
-            "title": "Include the shortage",
-            "text": "The organisers were still $110 short, so dinner cost $6,094 + $110 = $6,204. Shared equally, each person would pay $6,204 ÷ 132 = $47."
+            "title": "Include the shortfall",
+            "text": "The organisers were $110 short, so the dinner cost $6094 + $110 = $6204."
+          },
+          {
+            "title": "Find the cost per person",
+            "text": "Shared equally, each person pays $6204 ÷ 132 = $47. Check: 132 × $47 = $6204, which is correct."
           }
         ],
         "answerCheck": "Check: (a) $6204; (b) $47"
       },
       "zh-Hans": {
-        "strategy": "把 132 人分成 3 个付款组，先加总已收款，再加上不足的金额。",
+        "strategy": "先数出每组的人数，再加上收到的钱和缺口，最后除以总人数。",
         "steps": [
           {
-            "title": "求每组人数",
-            "text": "132 人的 1/2 是 66 人，余下 66 人。余下人数的 2/3 是 44 人，最后 1 组有 22 人。"
+            "title": "数出每组的人数",
+            "text": "132 人的一半是 66 人，剩 66 人。其中 2/3 是 44 人，最后一组是 22 人。"
           },
           {
-            "title": "求已收总款",
-            "text": "3 组付款分别是 66 × $40.60 = $2,679.60，44 × $50 = $2,200，22 × $55.20 = $1,214.40。已收总款是 $2,679.60 + $2,200 + $1,214.40 = $6,094。"
+            "title": "加上收到的钱",
+            "text": "66 × $40.60 = $2679.60。44 × $50 = $2200。22 × $55.20 = $1214.40。共收到 $6094。"
           },
           {
-            "title": "加上不足金额",
-            "text": "还差 $110，所以晚餐总费用是 $6,094 + $110 = $6,204。平均分摊时，每人付 $6,204 ÷ 132 = $47。"
+            "title": "加上缺口",
+            "text": "主办方还差 $110，所以晚餐费用 = $6094 + $110 = $6204。"
+          },
+          {
+            "title": "求每人的费用",
+            "text": "平均每人付 $6204 ÷ 132 = $47。检查：132 × $47 = $6204，正确。"
           }
         ],
         "answerCheck": "验算：(a) $6204；(b) $47"
@@ -1620,37 +1788,37 @@
     "hint": "The $30 transfer tells you the difference between Shawn and Jeffrey. Find their 2 original amounts from their $150 total, then use Shawn's new amount for Tony.",
     "solution": {
       "en": {
-        "strategy": "Use the $30 that makes Shawn equal to Jeffrey to find their original difference.",
+        "strategy": "Use Shawn's mother gift to find the gap with Jeffrey. Then find Shawn's and Jeffrey's money, and Tony's money.",
         "steps": [
           {
-            "title": "Find Shawn and Jeffrey's amounts",
-            "text": "If Shawn receives $30, he equals Jeffrey. Therefore, Jeffrey originally has $30 more than Shawn. Their total is $150, so remove the $30 difference: $150 - $30 = $120."
+            "title": "Find the gap between Shawn and Jeffrey",
+            "text": "After Shawn receives $30, he equals Jeffrey. So Jeffrey has $30 more than Shawn at first. Remove this $30 from the $150 total: $150 − $30 = $120."
           },
           {
-            "title": "Solve Shawn's amount",
+            "title": "Find Shawn's and Jeffrey's money",
             "text": "The remaining $120 is 2 equal amounts, so Shawn has $120 ÷ 2 = $60. Jeffrey has $60 + $30 = $90."
           },
           {
-            "title": "Find Tony's amount",
-            "text": "After receiving $30, Shawn has $60 + $30 = $90. Tony has 1/3 of this, so Tony has $90 ÷ 3 = $30."
+            "title": "Find Tony's money",
+            "text": "After receiving $30, Shawn has $90. Tony has 1/3 of this, so Tony has $90 ÷ 3 = $30."
           }
         ],
         "answerCheck": "Check: (a) $60; (b) $30"
       },
       "zh-Hans": {
-        "strategy": "利用 Shawn 得到 $30 后和 Jeffrey 相等，求出他们原有钱数的差。",
+        "strategy": "由 Shawn 从母亲那里收到的 $30 求出他与 Jeffrey 的差额。再求 Shawn、Jeffrey 和 Tony 的钱。",
         "steps": [
           {
-            "title": "求 Shawn 和 Jeffrey 的关系",
-            "text": "Shawn 得到 $30 后与 Jeffrey 相等，所以 Jeffrey 原有的钱比 Shawn 多 $30。他们共有 $150，去掉相差的 $30 后有 $150 - $30 = $120。"
+            "title": "求 Shawn 和 Jeffrey 的差额",
+            "text": "Shawn 收到 $30 后与 Jeffrey 相等。所以最初 Jeffrey 比 Shawn 多 $30。从 $150 的总额中去掉这 $30：$150 − $30 = $120。"
           },
           {
-            "title": "求 Shawn 的钱数",
-            "text": "余下的 $120 分成 2 份相等的钱，所以 Shawn 有 $120 ÷ 2 = $60。Jeffrey 有 $60 + $30 = $90。"
+            "title": "求 Shawn 和 Jeffrey 的钱",
+            "text": "$120 平分为 2 份，所以 Shawn 有 $120 ÷ 2 = $60。Jeffrey 有 $60 + $30 = $90。"
           },
           {
-            "title": "求 Tony 的钱数",
-            "text": "Shawn 得到 $30 后有 $60 + $30 = $90。Tony 有这个数的 1/3，所以 Tony 有 $90 ÷ 3 = $30。"
+            "title": "求 Tony 的钱",
+            "text": "Shawn 收到 $30 后有 $90。Tony 是这个数的 1/3，所以 Tony 有 $90 ÷ 3 = $30。"
           }
         ],
         "answerCheck": "验算：(a) $60；(b) $30"
@@ -1682,37 +1850,37 @@
     "hint": "At 60 words per minute for 1 hour, find the total words in 8 sets. Divide that total by 3 hours for the original speed, then scale to 10 sets.",
     "solution": {
       "en": {
-        "strategy": "Use the 2-hour time reduction to find the total words in 8 sets, then scale that work to the other time and number of sets.",
+        "strategy": "Find the total words in 8 sets first. Then find the original speed and the speed needed for 10 sets.",
         "steps": [
           {
-            "title": "Find words in 8 sets",
-            "text": "Andrew originally took 3 hours. At 60 words per minute, he would take 2 hours less, or 1 hour. Thus 8 sets contain 60 × 60 = 3,600 words."
+            "title": "Find the words in 8 sets",
+            "text": "Andrew originally took 3 hours. At 60 words per minute, he would finish 2 hours sooner, so he would take 1 hour. So 8 sets contain 60 × 60 = 3600 words."
           },
           {
             "title": "Find the original speed",
-            "text": "Typing 3,600 words in 3 hours means 1,200 words per hour. Since 1 hour has 60 minutes, his original speed was 1,200 ÷ 60 = 20 words per minute."
+            "text": "3600 words in 3 hours is 1200 words per hour. Since 1 hour has 60 minutes, his original speed = 1200 ÷ 60 = 20 words per minute."
           },
           {
             "title": "Scale to 10 sets",
-            "text": "10 sets contain 10/8 × 3,600 = 4,500 words. In 2.5 hours = 150 minutes, he needs 4,500 ÷ 150 = 30 words per minute."
+            "text": "10 sets contain 10/8 × 3600 = 4500 words. In 2.5 hours (150 minutes), he needs 4500 ÷ 150 = 30 words per minute."
           }
         ],
         "answerCheck": "Check: (a) 20 words per minute; (b) 30 words per minute"
       },
       "zh-Hans": {
-        "strategy": "利用时间减少 2 小时求 8 组笔记的总词数，再按新组数和时间换算速度。",
+        "strategy": "先求 8 份笔记的总字数，再求 Andrew 原来的打字速度和 10 份笔记所需的速度。",
         "steps": [
           {
-            "title": "求 8 组笔记的词数",
-            "text": "Andrew 原来用 3 小时。速度为 60 words per minute 时少用 2 小时，即用 1 小时。因此 8 组共有 60 × 60 = 3,600 个词。"
+            "title": "求 8 份笔记的字数",
+            "text": "Andrew 原来用 3 小时。若以每分钟 60 个字打字，他会少用 2 小时，即只用 1 小时。所以 8 份笔记共 60 × 60 = 3600 个字。"
           },
           {
-            "title": "求原来速度",
-            "text": "3 小时输入 3,600 个词，即每小时 1,200 个词。1 小时有 60 分钟，所以原来速度是 1,200 ÷ 60 = 20 words per minute。"
+            "title": "求原来的打字速度",
+            "text": "3600 个字用 3 小时，即每小时 1200 个字。1 小时有 60 分钟，所以原速度 = 1200 ÷ 60 = 20 个字每分钟。"
           },
           {
-            "title": "换算到 10 组",
-            "text": "10 组共有 10/8 × 3,600 = 4,500 个词。2.5 小时 = 150 分钟，所以需要 4,500 ÷ 150 = 30 words per minute。"
+            "title": "换算到 10 份",
+            "text": "10 份共 10/8 × 3600 = 4500 个字。2.5 小时（150 分钟）内，他需要每分钟 4500 ÷ 150 = 30 个字。"
           }
         ],
         "answerCheck": "验算：(a) 20 words per minute；(b) 30 words per minute"
@@ -1744,37 +1912,37 @@
     "hint": "A 9 cm water level is 1/4 of the tank height. Use the 7:3 length-to-height ratio, then take 1/4 of the length for the breadth.",
     "solution": {
       "en": {
-        "strategy": "Use the 1/4-full water level to find the tank height, then use the given ratios for the other dimensions.",
+        "strategy": "Find the tank's height and length from the water level. Then find the capacity and the filling time.",
         "steps": [
           {
-            "title": "Find height and length",
-            "text": "A 9 cm water level is 1/4 of the height, so height = 9 × 4 = 36 cm. The length:height ratio is 7 : 3, so length = 36 × 7/3 = 84 cm."
+            "title": "Find the height and length",
+            "text": "The 9 cm water level is 1/4 of the tank's height, so the height = 9 × 4 = 36 cm. The length : height ratio is 7 : 3, so the length = 36 × 7/3 = 84 cm."
           },
           {
-            "title": "Find breadth and capacity",
-            "text": "The breadth is 1/4 of the length, so it is 84 ÷ 4 = 21 cm. Capacity = 84 cm × 21 cm × 36 cm = 63,504 cm³."
+            "title": "Find the breadth and capacity",
+            "text": "The breadth is 1/4 of the length, so it is 84 ÷ 4 = 21 cm. The capacity = 84 × 21 × 36 = 63,504 cm3."
           },
           {
-            "title": "Find filling time",
-            "text": "63,504 cm³ = 63.504 litres. At 7 litres per minute, the time is 63.504 ÷ 7 = 9.072 minutes, which rounds to 9 minutes."
+            "title": "Find the filling time",
+            "text": "63,504 cm3 = 63.504 litres. At 7 litres per minute, the time = 63.504 ÷ 7 ≈ 9.07 minutes, which rounds to 9 minutes."
           }
         ],
         "answerCheck": "Check: (a) 63,504 cm³; (b) 9 minutes"
       },
       "zh-Hans": {
-        "strategy": "先用装到 1/4 时的水位求水箱高度，再根据比求其他尺寸。",
+        "strategy": "先由水位求出水箱的高和长，再求容积和注满所需的时间。",
         "steps": [
           {
-            "title": "求高度和长度",
-            "text": "水位 9 cm 是高度的 1/4，所以高度 = 9 × 4 = 36 cm。长 : 高 = 7 : 3，所以长 = 36 × 7/3 = 84 cm。"
+            "title": "求高和长",
+            "text": "9 cm 的水位是高度的 1/4，所以高 = 9 × 4 = 36 cm。长 : 高 = 7 : 3，所以长 = 36 × 7/3 = 84 cm。"
           },
           {
-            "title": "求宽和容量",
-            "text": "宽是长的 1/4，所以宽是 84 ÷ 4 = 21 cm。容量 = 84 cm × 21 cm × 36 cm = 63,504 cm³。"
+            "title": "求宽和容积",
+            "text": "宽是长的 1/4，所以宽 = 84 ÷ 4 = 21 cm。容积 = 84 × 21 × 36 = 63,504 cm3。"
           },
           {
-            "title": "求装满时间",
-            "text": "63,504 cm³ = 63.504 litres。水龙头每分钟流 7 litres，时间是 63.504 ÷ 7 = 9.072 分钟，按最接近的分钟取整为 9 分钟。"
+            "title": "求注满的时间",
+            "text": "63,504 cm3 = 63.504 升。每分钟 7 升，所需时间 = 63.504 ÷ 7 ≈ 9.07 分钟，四舍五入为 9 分钟。"
           }
         ],
         "answerCheck": "验算：(a) 63,504 cm³；(b) 9 分钟"
@@ -1806,37 +1974,45 @@
     "hint": "Express the blue cards as a percentage of all cards, then split the remaining percentage into green and white in a 2:3 ratio.",
     "solution": {
       "en": {
-        "strategy": "Express red, blue, green, and white as percentages before using the 150-card total for green and white.",
+        "strategy": "Find the blue share from the red share. Then find the green share from the remaining percentage. Then find the total.",
         "steps": [
           {
-            "title": "Find the blue percentage",
-            "text": "Red cards are 20% of all cards. Blue cards are 1/4 as many as red cards, so blue cards are 1/4 × 20% = 5% of all cards."
+            "title": "Find the blue share",
+            "text": "Red cards are 20% of all cards. Blue cards are 1/4 as many as red cards, so blue = 1/4 × 20% = 5% of all cards."
           },
           {
-            "title": "Split the remaining percentage",
-            "text": "Green and white cards make up 100% - 20% - 5% = 75%. Their ratio is 2 : 3, which has 5 parts, so green cards are 2/5 × 75% = 30%."
+            "title": "Find the green share",
+            "text": "Green and white cards make up 100% − 20% − 5% = 75%. Their ratio is 2 : 3, which has 5 parts. So green = 2/5 × 75% = 30%."
           },
           {
             "title": "Find the total number of cards",
-            "text": "The 150 green and white cards are 75% of the box. Therefore, the total is 150 ÷ 75% = 200 cards."
+            "text": "The 150 green and white cards are 75% of the box. So the total = 150 ÷ 75% = 200 cards."
+          },
+          {
+            "title": "Check",
+            "text": "Red = 20% × 200 = 40. Blue = 10 cards. Green = 60 cards. White = 90 cards. 40 + 10 + 60 + 90 = 200, which is correct."
           }
         ],
         "answerCheck": "Check: (a) 30%; (b) 200 cards"
       },
       "zh-Hans": {
-        "strategy": "先把红、蓝、绿、白卡片都表示成占比，再利用绿卡和白卡共有 150 张。",
+        "strategy": "由红色的比例求出蓝色的比例，再由剩下的百分比求出绿色的比例，最后求总数。",
         "steps": [
           {
-            "title": "求蓝卡占比",
-            "text": "红卡占全部的 20%。蓝卡数量是红卡的 1/4，所以蓝卡占 1/4 × 20% = 5%。"
+            "title": "求蓝色的比例",
+            "text": "红色卡片占全部的 20%。蓝色是红色的 1/4，所以蓝色 = 1/4 × 20% = 全部的 5%。"
           },
           {
-            "title": "分配余下占比",
-            "text": "绿卡和白卡共占 100% - 20% - 5% = 75%。绿卡 : 白卡 = 2 : 3，共 5 份，所以绿卡占 2/5 × 75% = 30%。"
+            "title": "求绿色的比例",
+            "text": "绿色和白色共占 100% − 20% − 5% = 75%。它们的比例是 2 : 3，共 5 份。所以绿色 = 2/5 × 75% = 30%。"
           },
           {
             "title": "求卡片总数",
-            "text": "150 张绿卡和白卡占总数的 75%，所以总数是 150 ÷ 75% = 200 张。"
+            "text": "150 张绿色和白色卡片占 75%。所以总数 = 150 ÷ 75% = 200 张。"
+          },
+          {
+            "title": "检查",
+            "text": "红色 40 张，蓝色 10 张，绿色 60 张，白色 90 张。40 + 10 + 60 + 90 = 200，正确。"
           }
         ],
         "answerCheck": "验算：(a) 30%；(b) 200 张"
@@ -1868,37 +2044,45 @@
     "hint": "Find 80% of $1700 for the discounted price. Since that purchase left 4/5 of Sylvia's money, work backwards to find the amount left before taking 30%.",
     "solution": {
       "en": {
-        "strategy": "Apply the discount first, then use the 4/5 remaining condition to find the money left before the television purchase.",
+        "strategy": "Find the refrigerator's sale price first. Then find Sylvia's original money from what she had left. Then find the television price.",
         "steps": [
           {
             "title": "Find the refrigerator price",
-            "text": "A 20% discount means Sylvia pays 100% - 20% = 80% of $1700. The refrigerator cost 80% × $1700 = $1360."
+            "text": "A 20% discount means Sylvia paid 100% − 20% = 80% of $1700. The refrigerator cost 80% × $1700 = $1360."
           },
           {
-            "title": "Find Sylvia's money after the refrigerator",
+            "title": "Find Sylvia's money before the refrigerator",
             "text": "Paying $1360 left 4/5 of her money, so $1360 was 1/5 of her original money. Her original money was $1360 × 5 = $6800, and the amount left was 4/5 × $6800 = $5440."
           },
           {
             "title": "Find the television cost",
             "text": "The television cost 30% of the $5440 left, so it cost 30% × $5440 = $1632."
+          },
+          {
+            "title": "Check",
+            "text": "$5440 − $1632 = $3808, which is the money Sylvia has left after the television."
           }
         ],
         "answerCheck": "Check: (a) $1360; (b) $1632"
       },
       "zh-Hans": {
-        "strategy": "先计算折扣后的冰箱价格，再用余下 4/5 的条件求买电视前的余款。",
+        "strategy": "先求冰箱的售价，再由剩下的钱求 Sylvia 原有的钱，最后求电视的价格。",
         "steps": [
           {
-            "title": "求冰箱折后价格",
-            "text": "打 20% 折扣表示付 100% - 20% = 80%。冰箱价格是 80% × $1700 = $1360。"
+            "title": "求冰箱的售价",
+            "text": "打 8 折，即 Sylvia 付原价的 100% − 20% = 80%。冰箱售价 = 80% × $1700 = $1360。"
           },
           {
-            "title": "求买冰箱后的余款",
-            "text": "付出 $1360 后余下原有钱数的 4/5，所以 $1360 是原有钱数的 1/5。原有 $1360 × 5 = $6800，余下 4/5 × $6800 = $5440。"
+            "title": "求买冰箱前的钱",
+            "text": "付 $1360 后，她剩下 4/5 的钱，所以 $1360 是原有钱的 1/5。原有钱 = $1360 × 5 = $6800，剩下 4/5 × $6800 = $5440。"
           },
           {
-            "title": "求电视价格",
-            "text": "电视用掉余下 $5440 的 30%，所以价格是 30% × $5440 = $1632。"
+            "title": "求电视的价格",
+            "text": "电视是剩下钱的 30%，即 30% × $5440 = $1632。"
+          },
+          {
+            "title": "检查",
+            "text": "$5440 − $1632 = $3808，即买电视后 Sylvia 剩下的钱。"
           }
         ],
         "answerCheck": "验算：(a) $1360；(b) $1632"

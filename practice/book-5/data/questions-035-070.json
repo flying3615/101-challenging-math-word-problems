@@ -8,37 +8,61 @@
     "hint": "Use the 1st average to find the total cost of the 3 items. Split that total into 16 ratio units, then use the 2nd average to find the belt's cost.",
     "solution": {
       "en": {
-        "strategy": "Use the first average to find the 3-item total and the ratio unit, then use the 4-item average to find the belt.",
+        "strategy": "Find the cost of the book and the belt, then find the difference.",
         "steps": [
           {
-            "title": "Find the book's cost",
-            "text": "The book, toy, and hat cost 3 × $32 = $96 altogether. Their ratio has 5 + 2 + 9 = 16 units, so 1 unit is $96 ÷ 16 = $6. The book costs 5 × $6 = $30."
+            "title": "Find the total of 3 items",
+            "text": "Average × number of items gives the total. So 3 × $32 = $96."
           },
           {
-            "title": "Find the belt's cost",
-            "text": "With the belt, the 4 items cost 4 × $30 = $120. Therefore the belt costs $120 − $96 = $24."
+            "title": "Find 1 part",
+            "text": "We split by 5 : 2 : 9, so there are 16 equal parts. 1 part = $96 ÷ 16 = $6."
           },
           {
-            "title": "Compare the costs",
-            "text": "The difference is $30 − $24 = $6."
+            "title": "Find the book",
+            "text": "The book has 5 parts. So the book costs 5 × $6 = $30."
+          },
+          {
+            "title": "Find the belt",
+            "text": "4 items now cost 4 × $30 = $120. The belt is the extra: $120 − $96 = $24."
+          },
+          {
+            "title": "Find the difference",
+            "text": "$30 − $24 = $6. So the book costs $6 more than the belt."
+          },
+          {
+            "title": "Check",
+            "text": "Toy: 2 × $6 = $12. Hat: 9 × $6 = $54. $30 + $12 + $54 + $24 = $120, and $120 ÷ 4 = $30."
           }
         ],
         "answerCheck": "The checked difference between the book and the belt is $6."
       },
       "zh-Hans": {
-        "strategy": "先用第1个平均数求3件物品的总价和比的每份金额，再用4件物品的平均数求皮带价格。",
+        "strategy": "先求书和皮带的价格，再求相差多少。",
         "steps": [
           {
+            "title": "求3件物品的总价",
+            "text": "平均数 × 件数 = 总价。所以3 × $32 = $96。"
+          },
+          {
+            "title": "求1份",
+            "text": "按5 : 2 : 9分，共16份，每份一样多。1份 = $96 ÷ 16 = $6。"
+          },
+          {
             "title": "求书的价格",
-            "text": "书、玩具和帽子的总价是3 × $32 = $96。比为5 : 2 : 9，共5 + 2 + 9 = 16份，所以1份是$96 ÷ 16 = $6。书的价格是5 × $6 = $30。"
+            "text": "书是5份。所以书的价格是5 × $6 = $30。"
           },
           {
             "title": "求皮带的价格",
-            "text": "加上皮带后，4件物品总价是4 × $30 = $120。因此皮带价格是$120 − $96 = $24。"
+            "text": "现在4件物品共4 × $30 = $120。多出来的就是皮带：$120 − $96 = $24。"
           },
           {
-            "title": "比较价格",
-            "text": "相差$30 − $24 = $6。"
+            "title": "求相差多少",
+            "text": "$30 − $24 = $6。所以书比皮带贵$6。"
+          },
+          {
+            "title": "检查",
+            "text": "玩具：2 × $6 = $12。帽子：9 × $6 = $54。$30 + $12 + $54 + $24 = $120，$120 ÷ 4 = $30，正确。"
           }
         ],
         "answerCheck": "答案：书和皮带的价格相差$6。"
@@ -70,37 +94,61 @@
     "hint": "Find the rectangle's breadth from its length-to-breadth relationship. Find the area of the whole rectangle, then subtract the areas of triangles BCD and BFG.",
     "solution": {
       "en": {
-        "strategy": "Find the rectangle's dimensions, calculate its area, and subtract the two unshaded triangles.",
+        "strategy": "Find the rectangle's area, then take away the 2 unshaded triangles.",
         "steps": [
           {
+            "title": "Find the breadth",
+            "text": "The length of 30 cm is 5 times the breadth. So the breadth = 30 ÷ 5 = 6 cm."
+          },
+          {
             "title": "Find the rectangle area",
-            "text": "The breadth is 30 ÷ 5 = 6 cm, so rectangle ACEH has area 30 × 6 = 180 cm2."
+            "text": "Area = length × breadth. So 30 × 6 = 180 cm2."
           },
           {
             "title": "Find triangle BCD",
-            "text": "D is the midpoint of CE, so CD = 6 ÷ 2 = 3 cm. Area of triangle BCD = 1/2 × 12 × 3 = 18 cm2."
+            "text": "D is the midpoint of CE, so CD = 6 ÷ 2 = 3 cm. Area = 1/2 × 12 × 3 = 18 cm2."
           },
           {
-            "title": "Find triangle BFG and subtract",
-            "text": "BF = 6 cm and HF = 30 − 12 = 18 cm, so midpoint G gives FG = 18 ÷ 2 = 9 cm. Area of triangle BFG = 1/2 × 9 × 6 = 27 cm2. Shaded area = 180 − 18 − 27 = 135 cm2."
+            "title": "Find triangle BFG",
+            "text": "HF = 30 − 12 = 18 cm. G is its midpoint, so FG = 9 cm. With BF = 6 cm, area = 1/2 × 9 × 6 = 27 cm2."
+          },
+          {
+            "title": "Take away the triangles",
+            "text": "The shaded part is the rectangle without the 2 triangles. 180 − 18 − 27 = 135 cm2."
+          },
+          {
+            "title": "Check",
+            "text": "135 + 18 + 27 = 180, which is the rectangle area. The 3 parts fit together, so this is correct."
           }
         ],
         "answerCheck": "The checked total shaded area is 135 cm2."
       },
       "zh-Hans": {
-        "strategy": "先求长方形的尺寸和面积，再减去2个未阴影三角形的面积。",
+        "strategy": "先求长方形的面积，再减去2个未阴影三角形。",
         "steps": [
           {
+            "title": "求宽",
+            "text": "长30 cm是宽的5倍。所以宽 = 30 ÷ 5 = 6 cm。"
+          },
+          {
             "title": "求长方形面积",
-            "text": "宽是30 ÷ 5 = 6 cm，所以长方形ACEH的面积是30 × 6 = 180 cm2。"
+            "text": "面积 = 长 × 宽。所以30 × 6 = 180 cm2。"
           },
           {
-            "title": "求三角形BCD的面积",
-            "text": "D是CE的中点，所以CD = 6 ÷ 2 = 3 cm。三角形BCD的面积是1/2 × 12 × 3 = 18 cm2。"
+            "title": "求三角形BCD",
+            "text": "D是CE的中点，所以CD = 6 ÷ 2 = 3 cm。面积 = 1/2 × 12 × 3 = 18 cm2。"
           },
           {
-            "title": "求三角形BFG并相减",
-            "text": "BF = 6 cm，HF = 30 − 12 = 18 cm；G是HF的中点，所以FG = 18 ÷ 2 = 9 cm。三角形BFG的面积是1/2 × 9 × 6 = 27 cm2。阴影总面积是180 − 18 − 27 = 135 cm2。"
+            "title": "求三角形BFG",
+            "text": "HF = 30 − 12 = 18 cm。G是它的中点，所以FG = 9 cm。BF = 6 cm，面积 = 1/2 × 9 × 6 = 27 cm2。"
+          },
+          {
+            "title": "减去三角形",
+            "text": "阴影部分就是长方形去掉2个三角形。180 − 18 − 27 = 135 cm2。"
+          },
+          {
+            "title": "检查",
+            "text": "135 + 18 + 27 = 180，等于长方形面积，正确。"
           }
         ],
         "answerCheck": "答案：阴影部分总面积是135 cm2。"
@@ -132,37 +180,61 @@
     "hint": "Express the flour for 1 pie and for 2 bags as fractions of the original amount. Their difference represents 250 g.",
     "solution": {
       "en": {
-        "strategy": "Express one pie and two packed bags as fractions of the original flour, then use their 250 g difference.",
+        "strategy": "Find what fraction of the flour is 250 g, then share all the flour into 25 bags.",
         "steps": [
           {
-            "title": "Express the pie and bag amounts",
-            "text": "1/4 of the flour makes 6 pies, so 1 pie is 1/4 ÷ 6 = 1/24 of the original flour. The remaining 3/4 is split into 9 bags, so 1 bag is 3/4 ÷ 9 = 1/12; 2 bags hold 1/6."
+            "title": "Find 1 pie's share",
+            "text": "1/4 of the flour makes 6 equal pies. So 1 pie uses 1/4 ÷ 6 = 1/24 of the flour."
           },
           {
-            "title": "Find the original amount",
-            "text": "The difference is 1/6 − 1/24 = 3/24 = 1/8 of the flour, and it is 250 g. Thus all the flour is 8 × 250 g = 2000 g."
+            "title": "Find 2 bags' share",
+            "text": "The other 3/4 fills 9 equal bags. So 1 bag is 3/4 ÷ 9 = 1/12, and 2 bags are 1/6."
           },
           {
-            "title": "Repack into 25 bags",
-            "text": "2000 g ÷ 25 = 80 g per bag."
+            "title": "Find the 250 g share",
+            "text": "Use 24ths so we can subtract. 1/6 − 1/24 = 4/24 − 1/24 = 3/24 = 1/8."
+          },
+          {
+            "title": "Find all the flour",
+            "text": "1/8 of the flour is 250 g. So all the flour is 8 × 250 g = 2000 g."
+          },
+          {
+            "title": "Share into 25 bags",
+            "text": "Each of the 25 bags gets the same amount. 2000 g ÷ 25 = 80 g."
+          },
+          {
+            "title": "Check",
+            "text": "2 bags hold 1/6 of 2000 g, and 1 pie uses 1/24 of 2000 g. The gap is 1/8 of 2000 g = 250 g."
           }
         ],
         "answerCheck": "The checked amount in each of 25 bags is 80 g."
       },
       "zh-Hans": {
-        "strategy": "把1个派和2袋面粉表示为原有面粉的分数，再利用250 g的差额求总量。",
+        "strategy": "先求250 g占全部面粉的几分之几，再把全部面粉分进25个袋子。",
         "steps": [
           {
-            "title": "表示派和袋中的面粉",
-            "text": "1/4的面粉做6个派，所以1个派是1/4 ÷ 6 = 1/24。剩下的3/4平均装入9袋，所以1袋是3/4 ÷ 9 = 1/12，2袋是1/6。"
+            "title": "求1个派用的部分",
+            "text": "全部面粉的1/4做了6个一样的派。所以1个派用1/4 ÷ 6 = 1/24。"
           },
           {
-            "title": "求原有面粉总量",
-            "text": "差额是1/6 − 1/24 = 3/24 = 1/8，等于250 g。因此原有面粉是8 × 250 g = 2000 g。"
+            "title": "求2个袋子的部分",
+            "text": "另外3/4平均装进9个袋子。所以1袋是3/4 ÷ 9 = 1/12，2袋是1/6。"
           },
           {
-            "title": "平均装入25袋",
-            "text": "2000 g ÷ 25 = 80 g。"
+            "title": "求250 g对应的部分",
+            "text": "化成二十四分之几才好相减。1/6 − 1/24 = 4/24 − 1/24 = 3/24 = 1/8。"
+          },
+          {
+            "title": "求全部面粉",
+            "text": "全部面粉的1/8是250 g。所以全部是8 × 250 g = 2000 g。"
+          },
+          {
+            "title": "分进25个袋子",
+            "text": "25个袋子每袋一样多。2000 g ÷ 25 = 80 g。"
+          },
+          {
+            "title": "检查",
+            "text": "2袋是2000 g的1/6，1个派是2000 g的1/24。相差2000 g的1/8 = 250 g，正确。"
           }
         ],
         "answerCheck": "答案：每袋有80 g面粉。"
@@ -194,37 +266,61 @@
     "hint": "Compare the 2 averages to find the mass of the items from bag A. Use the 7 : 3 ratio and the 20 kg difference to find the masses in bags B and C.",
     "solution": {
       "en": {
-        "strategy": "Use the change in the averages to find bag A's contents, use the 7:3 ratio for bags B and C, then subtract all item masses from the full-bag mass.",
+        "strategy": "Find the mass of all the items, then take it away from the full bags.",
         "steps": [
           {
-            "title": "Find bag A's item mass",
-            "text": "The full bags weigh 3 × 38 = 114 kg. After bag A is emptied, they weigh 3 × 30 = 90 kg, so bag A's items weigh 114 − 90 = 24 kg."
+            "title": "Find the items in bag A",
+            "text": "Full bags: 3 × 38 = 114 kg. After A is emptied: 3 × 30 = 90 kg. So A's items are 114 − 90 = 24 kg."
           },
           {
-            "title": "Find the masses in B and C",
-            "text": "The 7 : 3 ratio differs by 4 units, which is 20 kg. Thus 1 unit is 20 ÷ 4 = 5 kg, so bags B and C contain 7 × 5 = 35 kg and 3 × 5 = 15 kg."
+            "title": "Find 1 part for B and C",
+            "text": "B has 7 parts and C has 3 parts. The gap of 4 parts is 20 kg, so 1 part = 5 kg."
           },
           {
-            "title": "Subtract the item masses",
-            "text": "All items weigh 24 + 35 + 15 = 74 kg. The 3 empty bags weigh 114 − 74 = 40 kg."
+            "title": "Find the items in B and C",
+            "text": "B's items: 7 × 5 = 35 kg. C's items: 3 × 5 = 15 kg."
+          },
+          {
+            "title": "Find all the items",
+            "text": "We need all the items to find the bags. 24 + 35 + 15 = 74 kg."
+          },
+          {
+            "title": "Find the empty bags",
+            "text": "Full bags = empty bags + items. So the empty bags weigh 114 − 74 = 40 kg."
+          },
+          {
+            "title": "Check",
+            "text": "35 − 15 = 20 kg, and 35 : 15 = 7 : 3. Without A's items: 40 + 35 + 15 = 90 = 3 × 30."
           }
         ],
         "answerCheck": "The checked total mass of the 3 empty bags is 40 kg."
       },
       "zh-Hans": {
-        "strategy": "先用平均质量的变化求A袋物品的质量，再按7 : 3求B、C袋物品质量，最后从满袋总质量中减去物品质量。",
+        "strategy": "先求所有物品的质量，再从满袋的质量中减去。",
         "steps": [
           {
-            "title": "求A袋物品质量",
-            "text": "3个满袋的总质量是3 × 38 = 114 kg。取出A袋物品后总质量是3 × 30 = 90 kg，所以A袋物品质量是114 − 90 = 24 kg。"
+            "title": "求A袋中的物品",
+            "text": "满袋：3 × 38 = 114 kg。取出A袋物品后：3 × 30 = 90 kg。所以A袋物品重114 − 90 = 24 kg。"
           },
           {
-            "title": "求B、C袋物品质量",
-            "text": "7 : 3相差4份，对应20 kg。因此1份是20 ÷ 4 = 5 kg，B袋和C袋物品质量分别是7 × 5 = 35 kg和3 × 5 = 15 kg。"
+            "title": "求B和C的1份",
+            "text": "B是7份，C是3份。相差4份是20 kg，所以1份 = 5 kg。"
           },
           {
-            "title": "减去物品质量",
-            "text": "所有物品质量是24 + 35 + 15 = 74 kg。3个空袋总质量是114 − 74 = 40 kg。"
+            "title": "求B和C中的物品",
+            "text": "B袋物品：7 × 5 = 35 kg。C袋物品：3 × 5 = 15 kg。"
+          },
+          {
+            "title": "求所有物品",
+            "text": "要先知道全部物品，才能求空袋。24 + 35 + 15 = 74 kg。"
+          },
+          {
+            "title": "求空袋子",
+            "text": "满袋 = 空袋 + 物品。所以3个空袋重114 − 74 = 40 kg。"
+          },
+          {
+            "title": "检查",
+            "text": "35 − 15 = 20 kg，35 : 15 = 7 : 3。没有A袋物品时：40 + 35 + 15 = 90 = 3 × 30，正确。"
           }
         ],
         "answerCheck": "答案：3个空袋的总质量是40 kg。"
@@ -256,37 +352,53 @@
     "hint": "Find the volume poured in, add it to the sand already in the container, then divide by the base area.",
     "solution": {
       "en": {
-        "strategy": "Find the sand poured into the container, add it to the sand already there, and divide by the base area.",
+        "strategy": "Find the total sand in the container, then divide by the base area.",
         "steps": [
           {
-            "title": "Find the added sand",
-            "text": "The poured sand is 1/5 × 2520 = 504 cm3."
+            "title": "Find the sand poured in",
+            "text": "1/5 of 2520 cm3 is poured in. 2520 ÷ 5 = 504 cm3."
           },
           {
-            "title": "Find the final volume and base area",
-            "text": "Final sand volume = 7112 + 504 = 7616 cm3. The base area is 16 × 28 = 448 cm2."
+            "title": "Find the total sand",
+            "text": "The container already had 7112 cm3. So now it has 7112 + 504 = 7616 cm3."
+          },
+          {
+            "title": "Find the base area",
+            "text": "Base area = length × width = 16 × 28 = 448 cm2."
           },
           {
             "title": "Find the height",
-            "text": "Height = 7616 cm3 ÷ 448 cm2 = 17 cm."
+            "text": "Volume = base area × height. So height = 7616 ÷ 448 = 17 cm."
+          },
+          {
+            "title": "Check",
+            "text": "16 × 28 × 17 = 7616 cm3. 7616 − 7112 = 504, which is 1/5 of 2520."
           }
         ],
         "answerCheck": "The checked final sand height is 17 cm."
       },
       "zh-Hans": {
-        "strategy": "先求倒入容器的沙量，加上原有沙量，再除以底面积。",
+        "strategy": "先求容器里沙的总体积，再除以底面积。",
         "steps": [
           {
-            "title": "求倒入的沙量",
-            "text": "倒入的沙量是1/5 × 2520 = 504 cm3。"
+            "title": "求倒入的沙",
+            "text": "倒入2520 cm3的1/5。2520 ÷ 5 = 504 cm3。"
           },
           {
-            "title": "求最后体积和底面积",
-            "text": "最后的沙量是7112 + 504 = 7616 cm3。底面积是16 × 28 = 448 cm2。"
+            "title": "求沙的总量",
+            "text": "容器里原来有7112 cm3。所以现在有7112 + 504 = 7616 cm3。"
           },
           {
-            "title": "求沙的高度",
-            "text": "高度 = 7616 cm3 ÷ 448 cm2 = 17 cm。"
+            "title": "求底面积",
+            "text": "底面积 = 长 × 宽 = 16 × 28 = 448 cm2。"
+          },
+          {
+            "title": "求高度",
+            "text": "体积 = 底面积 × 高。所以高 = 7616 ÷ 448 = 17 cm。"
+          },
+          {
+            "title": "检查",
+            "text": "16 × 28 × 17 = 7616 cm3。7616 − 7112 = 504，是2520的1/5，正确。"
           }
         ],
         "answerCheck": "答案：最后沙的高度是17 cm。"
@@ -318,37 +430,61 @@
     "hint": "Use the 5 : 3 split to find the shaded and unshaded areas inside the rectangle. Then use the triangle-area ratio and add the appropriate outside triangles.",
     "solution": {
       "en": {
-        "strategy": "Split rectangle ABEG by the 5:3 area ratio, then use the given triangle information to total all shaded and unshaded parts.",
+        "strategy": "Find each shaded and unshaded part, then find the difference of the totals.",
         "steps": [
           {
-            "title": "Split rectangle ABEG",
-            "text": "The 5 : 3 split has 8 units. Each unit is 152 ÷ 8 = 19 cm2, so the shaded part in the rectangle is 5 × 19 = 95 cm2 and the unshaded part is 3 × 19 = 57 cm2."
+            "title": "Split the rectangle",
+            "text": "We split 152 cm2 by 5 : 3, so there are 8 parts. 1 part = 152 ÷ 8 = 19 cm2."
           },
           {
-            "title": "Find the outside triangle areas",
-            "text": "Triangle CDE is 1/4 × 152 = 38 cm2. Triangle AGF is the 57 cm2 unshaded triangle. Since BCE : AGF = 3 : 2, triangle BCE has area 57 ÷ 2 × 3 = 85.5 cm2."
+            "title": "Find the 2 parts",
+            "text": "Shaded: 5 × 19 = 95 cm2. Unshaded triangle AGF: 3 × 19 = 57 cm2."
           },
           {
-            "title": "Compare the totals",
-            "text": "Total shaded area = 95 + 85.5 = 180.5 cm2. Total unshaded area = 57 + 38 = 95 cm2. Difference = 180.5 − 95 = 85.5 cm2."
+            "title": "Find triangle CDE",
+            "text": "Triangle CDE is 1/4 of the rectangle. 152 ÷ 4 = 38 cm2."
+          },
+          {
+            "title": "Find triangle BCE",
+            "text": "BCE : AGF = 3 : 2. So BCE = 57 ÷ 2 × 3 = 85.5 cm2."
+          },
+          {
+            "title": "Find the totals",
+            "text": "Shaded: 95 + 85.5 = 180.5 cm2. Unshaded: 57 + 38 = 95 cm2. 180.5 − 95 = 85.5 cm2."
+          },
+          {
+            "title": "Check",
+            "text": "95 : 57 = 5 : 3, and 95 + 57 = 152. Also 85.5 : 57 = 3 : 2. All are correct."
           }
         ],
         "answerCheck": "The checked difference between total shaded and unshaded area is 85.5 cm2."
       },
       "zh-Hans": {
-        "strategy": "先按5 : 3分出长方形ABEG的面积，再用三角形条件分别合计阴影和未阴影面积。",
+        "strategy": "先求每个阴影和未阴影部分，再求两个总面积的差。",
         "steps": [
           {
-            "title": "分出长方形ABEG的面积",
-            "text": "5 : 3共8份。每份是152 ÷ 8 = 19 cm2，所以长方形内的阴影面积是5 × 19 = 95 cm2，未阴影面积是3 × 19 = 57 cm2。"
+            "title": "分长方形",
+            "text": "把152 cm2按5 : 3分，共8份。1份 = 152 ÷ 8 = 19 cm2。"
           },
           {
-            "title": "求外部三角形面积",
-            "text": "三角形CDE的面积是1/4 × 152 = 38 cm2。三角形AGF是面积为57 cm2的未阴影三角形。BCE : AGF = 3 : 2，所以三角形BCE的面积是57 ÷ 2 × 3 = 85.5 cm2。"
+            "title": "求2个部分",
+            "text": "阴影：5 × 19 = 95 cm2。未阴影三角形AGF：3 × 19 = 57 cm2。"
           },
           {
-            "title": "比较总面积",
-            "text": "阴影总面积是95 + 85.5 = 180.5 cm2。未阴影总面积是57 + 38 = 95 cm2。差是180.5 − 95 = 85.5 cm2。"
+            "title": "求三角形CDE",
+            "text": "三角形CDE是长方形的1/4。152 ÷ 4 = 38 cm2。"
+          },
+          {
+            "title": "求三角形BCE",
+            "text": "BCE : AGF = 3 : 2。所以BCE = 57 ÷ 2 × 3 = 85.5 cm2。"
+          },
+          {
+            "title": "求总面积",
+            "text": "阴影：95 + 85.5 = 180.5 cm2。未阴影：57 + 38 = 95 cm2。180.5 − 95 = 85.5 cm2。"
+          },
+          {
+            "title": "检查",
+            "text": "95 : 57 = 5 : 3，95 + 57 = 152。85.5 : 57 = 3 : 2。都正确。"
           }
         ],
         "answerCheck": "答案：阴影总面积与未阴影总面积相差85.5 cm2。"
@@ -380,29 +516,53 @@
     "hint": "Subtract Aaron's purchase from Sharon's to get the cost of 1 book and 2 rulers. Compare that result with Aaron's total.",
     "solution": {
       "en": {
-        "strategy": "Subtract the two purchases to obtain one book and two rulers, then compare that with Aaron's purchase to obtain one book and one ruler.",
+        "strategy": "Compare the 2 purchases to find 1 book and 1 ruler.",
         "steps": [
           {
-            "title": "Subtract the purchases",
-            "text": "Sharon bought 1 more book and 2 more rulers than Aaron, costing $61 − $40.30 = $20.70. Thus 1 book + 2 rulers costs $20.70."
+            "title": "Find the extra items",
+            "text": "Sharon bought 1 more book and 2 more rulers than Aaron."
           },
           {
-            "title": "Compare with Aaron's total",
-            "text": "Aaron's total is 2 books + 3 rulers = $40.30. Subtracting 1 book + 2 rulers leaves 1 book + 1 ruler: $40.30 − $20.70 = $19.60."
+            "title": "Find the extra cost",
+            "text": "The extra items cost the extra money. $61 − $40.30 = $20.70 for 1 book + 2 rulers."
+          },
+          {
+            "title": "Take it from Aaron's items",
+            "text": "2 books + 3 rulers minus 1 book + 2 rulers leaves 1 book + 1 ruler."
+          },
+          {
+            "title": "Find the combined cost",
+            "text": "So 1 book + 1 ruler = $40.30 − $20.70 = $19.60."
+          },
+          {
+            "title": "Check",
+            "text": "Ruler: $20.70 − $19.60 = $1.10. Book: $18.50. Aaron: $37.00 + $3.30 = $40.30. Sharon: $55.50 + $5.50 = $61."
           }
         ],
         "answerCheck": "The checked combined cost of 1 book and 1 ruler is $19.60."
       },
       "zh-Hans": {
-        "strategy": "先用2次购买相减求1本书和2把尺子的价格，再与Aaron的购买总价比较。",
+        "strategy": "比较两人的购物，求出1本书和1把尺子的价格。",
         "steps": [
           {
-            "title": "2次购买相减",
-            "text": "Sharon比Aaron多买1本书和2把尺子，价格是$61 − $40.30 = $20.70。因此1本书和2把尺子共$20.70。"
+            "title": "找出多买的东西",
+            "text": "Sharon比Aaron多买了1本书和2把尺子。"
           },
           {
-            "title": "与Aaron的总价比较",
-            "text": "Aaron的总价是2本书和3把尺子，共$40.30。减去1本书和2把尺子后，剩1本书和1把尺子：$40.30 − $20.70 = $19.60。"
+            "title": "求多付的钱",
+            "text": "多付的钱就是多买的东西的价钱。$61 − $40.30 = $20.70，是1本书 + 2把尺子。"
+          },
+          {
+            "title": "从Aaron的东西中减去",
+            "text": "2本书 + 3把尺子减去1本书 + 2把尺子，剩下1本书 + 1把尺子。"
+          },
+          {
+            "title": "求总价",
+            "text": "所以1本书 + 1把尺子 = $40.30 − $20.70 = $19.60。"
+          },
+          {
+            "title": "检查",
+            "text": "尺子：$20.70 − $19.60 = $1.10。书：$18.50。Aaron：$37.00 + $3.30 = $40.30。Sharon：$55.50 + $5.50 = $61，正确。"
           }
         ],
         "answerCheck": "答案：1本书和1把尺子共$19.60。"
@@ -434,29 +594,53 @@
     "hint": "Find the tank's water volume first. The transferred water is 2/5 of the basin, so scale it from 2 units to 5 units.",
     "solution": {
       "en": {
-        "strategy": "Find the water volume in the tank, take half of it, and scale that amount from 2/5 to the whole basin.",
+        "strategy": "Find the water poured into the basin, then find the full basin.",
         "steps": [
           {
-            "title": "Find the tank's water",
-            "text": "Tank capacity = 12 × 16 × 24 = 4608 cm3. It is 2/3 full, so its water volume is 2/3 × 4608 = 3072 cm3."
+            "title": "Find the tank capacity",
+            "text": "Volume = length × width × height. 12 × 16 × 24 = 4608 cm3."
           },
           {
-            "title": "Scale from 2/5 to the whole basin",
-            "text": "Half the tank water is 3072 ÷ 2 = 1536 cm3, and this is 2/5 of the basin. Therefore 1/5 is 1536 ÷ 2 = 768 cm3, so the basin capacity is 5 × 768 = 3840 cm3."
+            "title": "Find the water in the tank",
+            "text": "The tank is 2/3 full. 4608 ÷ 3 × 2 = 3072 cm3."
+          },
+          {
+            "title": "Find the water poured",
+            "text": "Half of the water goes into the basin. 3072 ÷ 2 = 1536 cm3."
+          },
+          {
+            "title": "Find the basin capacity",
+            "text": "1536 cm3 is 2/5 of the basin. So 1/5 is 768 cm3, and 5/5 is 5 × 768 = 3840 cm3."
+          },
+          {
+            "title": "Check",
+            "text": "2/5 of 3840 = 1536. 1536 × 2 = 3072, and 3072 is 2/3 of 4608. All are correct."
           }
         ],
         "answerCheck": "The checked capacity of the basin is 3840 cm3."
       },
       "zh-Hans": {
-        "strategy": "先求水箱中的水量，取其中的1/2，再把对应2/5的水量还原成整个盆的容量。",
+        "strategy": "先求倒进盆里的水，再求整个盆的容量。",
         "steps": [
           {
-            "title": "求水箱中的水量",
-            "text": "水箱容量 = 12 × 16 × 24 = 4608 cm3。水箱装了2/3，所以水量是2/3 × 4608 = 3072 cm3。"
+            "title": "求水箱容量",
+            "text": "体积 = 长 × 宽 × 高。12 × 16 × 24 = 4608 cm3。"
           },
           {
-            "title": "从2/5还原成整个盆",
-            "text": "水箱中水的1/2是3072 ÷ 2 = 1536 cm3，这等于盆的2/5。因此1/5是1536 ÷ 2 = 768 cm3，盆的容量是5 × 768 = 3840 cm3。"
+            "title": "求水箱里的水",
+            "text": "水箱装了2/3。4608 ÷ 3 × 2 = 3072 cm3。"
+          },
+          {
+            "title": "求倒出的水",
+            "text": "一半的水倒进盆里。3072 ÷ 2 = 1536 cm3。"
+          },
+          {
+            "title": "求盆的容量",
+            "text": "1536 cm3是盆的2/5。所以1/5是768 cm3，整个盆是5 × 768 = 3840 cm3。"
+          },
+          {
+            "title": "检查",
+            "text": "3840的2/5 = 1536。1536 × 2 = 3072，3072是4608的2/3。都正确。"
           }
         ],
         "answerCheck": "答案：盆的容量是3840 cm3。"
@@ -488,37 +672,61 @@
     "hint": "Use the perimeter to find the value of 1 ratio unit and hence both rectangle dimensions. Then subtract the midpoint triangle from the rectangle.",
     "solution": {
       "en": {
-        "strategy": "Use the perimeter and 7:3 ratio to find the rectangle dimensions, then subtract the midpoint triangle from the rectangle.",
+        "strategy": "Find the length and breadth, then take the unshaded triangle from the rectangle.",
         "steps": [
           {
-            "title": "Find the dimensions",
-            "text": "2(length + breadth) = 280, so length + breadth = 140. The ratio has 7 + 3 = 10 units, so 1 unit is 140 ÷ 10 = 14 cm. Length = 7 × 14 = 98 cm and breadth = 3 × 14 = 42 cm."
+            "title": "Find length + breadth",
+            "text": "The perimeter has 2 lengths and 2 breadths. So length + breadth = 280 ÷ 2 = 140 cm."
           },
           {
-            "title": "Find the rectangle and triangle areas",
-            "text": "Rectangle area = 98 × 42 = 4116 cm2. The triangle has base 98 ÷ 2 = 49 cm and height 42 cm, so its area is 1/2 × 49 × 42 = 1029 cm2."
+            "title": "Find the length and breadth",
+            "text": "We split 140 by 7 : 3, so there are 10 parts of 14 cm. Length = 98 cm. Breadth = 42 cm."
           },
           {
-            "title": "Subtract the unshaded triangle",
-            "text": "Shaded area = 4116 − 1029 = 3087 cm2."
+            "title": "Find the rectangle area",
+            "text": "Area = length × breadth. 98 × 42 = 4116 cm2."
+          },
+          {
+            "title": "Find the unshaded triangle",
+            "text": "The line meets the middle of the bottom, so the base is 98 ÷ 2 = 49 cm. Area = 1/2 × 49 × 42 = 1029 cm2."
+          },
+          {
+            "title": "Find the shaded area",
+            "text": "Shaded = rectangle − triangle. 4116 − 1029 = 3087 cm2."
+          },
+          {
+            "title": "Check",
+            "text": "2 × (98 + 42) = 280, and 98 : 42 = 7 : 3. Also 3087 + 1029 = 4116."
           }
         ],
         "answerCheck": "The checked shaded area is 3087 cm2."
       },
       "zh-Hans": {
-        "strategy": "先用周长和7 : 3求长方形的长、宽，再从长方形面积中减去以中点为顶点的未阴影三角形。",
+        "strategy": "先求长和宽，再从长方形中减去未阴影三角形。",
         "steps": [
           {
+            "title": "求长 + 宽",
+            "text": "周长有2条长和2条宽。所以长 + 宽 = 280 ÷ 2 = 140 cm。"
+          },
+          {
             "title": "求长和宽",
-            "text": "2 × (长 + 宽) = 280，所以长 + 宽 = 140。7 : 3共10份，1份是140 ÷ 10 = 14 cm。长 = 7 × 14 = 98 cm，宽 = 3 × 14 = 42 cm。"
+            "text": "把140按7 : 3分，共10份，每份14 cm。长 = 98 cm，宽 = 42 cm。"
           },
           {
-            "title": "求长方形和三角形面积",
-            "text": "长方形面积 = 98 × 42 = 4116 cm2。三角形的底是98 ÷ 2 = 49 cm，高是42 cm，所以面积是1/2 × 49 × 42 = 1029 cm2。"
+            "title": "求长方形面积",
+            "text": "面积 = 长 × 宽。98 × 42 = 4116 cm2。"
           },
           {
-            "title": "减去未阴影三角形",
-            "text": "阴影面积 = 4116 − 1029 = 3087 cm2。"
+            "title": "求未阴影三角形",
+            "text": "线连到底边的中点，所以底是98 ÷ 2 = 49 cm。面积 = 1/2 × 49 × 42 = 1029 cm2。"
+          },
+          {
+            "title": "求阴影面积",
+            "text": "阴影 = 长方形 − 三角形。4116 − 1029 = 3087 cm2。"
+          },
+          {
+            "title": "检查",
+            "text": "2 × (98 + 42) = 280，98 : 42 = 7 : 3。3087 + 1029 = 4116，正确。"
           }
         ],
         "answerCheck": "答案：阴影部分面积是3087 cm2。"
@@ -550,37 +758,61 @@
     "hint": "Use the fractional relationships to find GF, JG, HF and EC. Work out the areas of the component triangles before combining shaded and unshaded parts.",
     "solution": {
       "en": {
-        "strategy": "Use the fractional length relationships to calculate the component triangles, then subtract the one unshaded triangle from the whole figure.",
+        "strategy": "Find the missing lengths, add the parts of the figure, then take away the unshaded triangle.",
         "steps": [
           {
-            "title": "Find the unknown lengths",
-            "text": "GF = 2/5 × BG = 2/5 × 12 = 4.8 cm. JG = 2/5 × AF = 2/5 × 18 = 7.2 cm. Since GF = 3/5 of HF, HF = 4.8 ÷ 3 × 5 = 8 cm. Also EC = 1/2 × FC = 9 cm and BF = BG + GF = 12 + 4.8 = 16.8 cm."
+            "title": "Find the missing lengths",
+            "text": "GF = 2/5 × 12 = 4.8 cm. JG = 2/5 × 18 = 7.2 cm. HF = 4.8 ÷ 3 × 5 = 8 cm."
           },
           {
-            "title": "Find the component areas",
-            "text": "Area ABF = 1/2 × 18 × 16.8 = 151.2 cm2; area ECD = 1/2 × 9 × 10 = 45 cm2; area HCF = 1/2 × 8 × 18 = 72 cm2; and area BGJ = 1/2 × 12 × 7.2 = 43.2 cm2."
+            "title": "Find more lengths",
+            "text": "FC = AF = 18 cm, so EC = 18 ÷ 2 = 9 cm. BF = 12 + 4.8 = 16.8 cm."
           },
           {
-            "title": "Calculate the shaded total",
-            "text": "Whole figure area = 151.2 + 45 + 72 = 268.2 cm2. The unshaded triangle BGJ is 43.2 cm2, so shaded area = 268.2 − 43.2 = 225 cm2."
+            "title": "Find the triangle areas",
+            "text": "ABF = 1/2 × 18 × 16.8 = 151.2 cm2. ECD = 1/2 × 9 × 10 = 45 cm2. HCF = 1/2 × 8 × 18 = 72 cm2."
+          },
+          {
+            "title": "Find the whole figure",
+            "text": "The figure is made of these 3 triangles. 151.2 + 45 + 72 = 268.2 cm2."
+          },
+          {
+            "title": "Take away the unshaded triangle",
+            "text": "BGJ = 1/2 × 12 × 7.2 = 43.2 cm2. Shaded = 268.2 − 43.2 = 225 cm2."
+          },
+          {
+            "title": "Check",
+            "text": "225 + 43.2 = 268.2, which is the whole figure. So the answer is correct."
           }
         ],
         "answerCheck": "The checked total shaded area is 225 cm2."
       },
       "zh-Hans": {
-        "strategy": "先用分数长度关系求各线段，再计算组成三角形的面积，最后从整个图形中减去未阴影三角形。",
+        "strategy": "先求缺少的长度，把图形各部分相加，再减去未阴影三角形。",
         "steps": [
           {
-            "title": "求未知长度",
-            "text": "GF = 2/5 × BG = 2/5 × 12 = 4.8 cm。JG = 2/5 × AF = 2/5 × 18 = 7.2 cm。GF是HF的3/5，所以HF = 4.8 ÷ 3 × 5 = 8 cm。EC = 1/2 × FC = 9 cm，BF = BG + GF = 12 + 4.8 = 16.8 cm。"
+            "title": "求缺少的长度",
+            "text": "GF = 2/5 × 12 = 4.8 cm。JG = 2/5 × 18 = 7.2 cm。HF = 4.8 ÷ 3 × 5 = 8 cm。"
           },
           {
-            "title": "求各部分面积",
-            "text": "ABF的面积 = 1/2 × 18 × 16.8 = 151.2 cm2；ECD的面积 = 1/2 × 9 × 10 = 45 cm2；HCF的面积 = 1/2 × 8 × 18 = 72 cm2；BGJ的面积 = 1/2 × 12 × 7.2 = 43.2 cm2。"
+            "title": "求更多长度",
+            "text": "FC = AF = 18 cm，所以EC = 18 ÷ 2 = 9 cm。BF = 12 + 4.8 = 16.8 cm。"
           },
           {
-            "title": "计算阴影总面积",
-            "text": "整个图形面积 = 151.2 + 45 + 72 = 268.2 cm2。未阴影三角形BGJ面积为43.2 cm2，所以阴影面积 = 268.2 − 43.2 = 225 cm2。"
+            "title": "求三角形面积",
+            "text": "ABF = 1/2 × 18 × 16.8 = 151.2 cm2。ECD = 1/2 × 9 × 10 = 45 cm2。HCF = 1/2 × 8 × 18 = 72 cm2。"
+          },
+          {
+            "title": "求整个图形",
+            "text": "整个图形由这3个三角形组成。151.2 + 45 + 72 = 268.2 cm2。"
+          },
+          {
+            "title": "减去未阴影三角形",
+            "text": "BGJ = 1/2 × 12 × 7.2 = 43.2 cm2。阴影 = 268.2 − 43.2 = 225 cm2。"
+          },
+          {
+            "title": "检查",
+            "text": "225 + 43.2 = 268.2，等于整个图形，正确。"
           }
         ],
         "answerCheck": "答案：阴影部分总面积是225 cm2。"
@@ -612,37 +844,61 @@
     "hint": "Find the tank's capacity and compare the amount at 3/5 full with the amount that must have been in it before the final 950 cm3 was added.",
     "solution": {
       "en": {
-        "strategy": "Compare the 3/5-full volume with the volume left just before the final 950 cm3 was added, then split the poured amount equally between 2 containers.",
+        "strategy": "Find the water poured into the 2 containers, then split it in half.",
         "steps": [
           {
-            "title": "Find the tank volumes",
-            "text": "Tank capacity = 25 × 18 × 30 = 13500 cm3. At 3/5 full it contains 3/5 × 13500 = 8100 cm3. At 1/2 full it contains 13500 ÷ 2 = 6750 cm3."
+            "title": "Find the tank capacity",
+            "text": "Volume = length × width × height. 25 × 18 × 30 = 13500 cm3."
           },
           {
-            "title": "Find the water transferred",
-            "text": "Before the final 950 cm3 was added, the tank held 6750 − 950 = 5800 cm3. Thus 8100 − 5800 = 2300 cm3 was poured into the 2 containers."
+            "title": "Find the 2 water levels",
+            "text": "3/5 full: 13500 ÷ 5 × 3 = 8100 cm3. 1/2 full: 13500 ÷ 2 = 6750 cm3."
           },
           {
-            "title": "Split between the containers",
-            "text": "Each similar container holds 2300 ÷ 2 = 1150 cm3."
+            "title": "Undo the 950 cm3",
+            "text": "950 cm3 was added to reach 6750. So before that, the tank had 6750 − 950 = 5800 cm3."
+          },
+          {
+            "title": "Find the water poured out",
+            "text": "The tank went from 8100 to 5800. So 8100 − 5800 = 2300 cm3 went into the containers."
+          },
+          {
+            "title": "Find each container",
+            "text": "The 2 containers are the same size. 2300 ÷ 2 = 1150 cm3."
+          },
+          {
+            "title": "Check",
+            "text": "8100 − 2 × 1150 = 5800. 5800 + 950 = 6750, which is 1/2 of 13500."
           }
         ],
         "answerCheck": "The checked capacity of each container is 1150 cm3."
       },
       "zh-Hans": {
-        "strategy": "比较水箱3/5满时的水量与加入最后950 cm3之前的水量，再把倒出的水平均分给2个容器。",
+        "strategy": "先求倒进2个容器的水，再平均分成2份。",
         "steps": [
           {
-            "title": "求水箱中的水量",
-            "text": "水箱容量 = 25 × 18 × 30 = 13500 cm3。3/5满时有3/5 × 13500 = 8100 cm3。1/2满时有13500 ÷ 2 = 6750 cm3。"
+            "title": "求水箱容量",
+            "text": "体积 = 长 × 宽 × 高。25 × 18 × 30 = 13500 cm3。"
           },
           {
-            "title": "求倒出的水量",
-            "text": "加入最后950 cm3之前，水箱有6750 − 950 = 5800 cm3。因此倒入2个容器的水量是8100 − 5800 = 2300 cm3。"
+            "title": "求2个水量",
+            "text": "3/5满：13500 ÷ 5 × 3 = 8100 cm3。1/2满：13500 ÷ 2 = 6750 cm3。"
           },
           {
-            "title": "平均分给2个容器",
-            "text": "每个相同容器的容量是2300 ÷ 2 = 1150 cm3。"
+            "title": "倒推加入的950 cm3",
+            "text": "加入950 cm3后到6750。所以在这之前有6750 − 950 = 5800 cm3。"
+          },
+          {
+            "title": "求倒出的水",
+            "text": "水箱从8100降到5800。所以倒进容器的水是8100 − 5800 = 2300 cm3。"
+          },
+          {
+            "title": "求每个容器",
+            "text": "2个容器一样大。2300 ÷ 2 = 1150 cm3。"
+          },
+          {
+            "title": "检查",
+            "text": "8100 − 2 × 1150 = 5800。5800 + 950 = 6750，是13500的1/2，正确。"
           }
         ],
         "answerCheck": "答案：每个容器的容量是1150 cm3。"
@@ -674,37 +930,53 @@
     "hint": "After the $16 transfer, preserve the original $80 difference while accounting for the $16 lost by Alex and the $16 gained by Josephine.",
     "solution": {
       "en": {
-        "strategy": "Adjust the original $80 difference for the $16 transfer in both directions, then use the final 3:1 ratio.",
+        "strategy": "Find the amounts after the gift, then undo the gift.",
         "steps": [
           {
-            "title": "Find the final difference",
-            "text": "Josephine originally had $80 more. Receiving $16 while Alex gives $16 increases the difference by $16 + $16 = $32, so the final difference is $80 + $32 = $112."
+            "title": "Find the new gap",
+            "text": "Alex loses $16 and Josephine gains $16. So the gap grows by $32 to $80 + $32 = $112."
           },
           {
-            "title": "Use the final ratio",
-            "text": "After the transfer, Josephine : Alex = 3 : 1. The difference of 2 units is $112, so 1 unit is $112 ÷ 2 = $56. Josephine then has 3 × $56 = $168 and Alex has $56."
+            "title": "Find 1 part",
+            "text": "After the gift, Josephine : Alex = 3 : 1. The gap is 2 parts = $112, so 1 part = $56."
           },
           {
-            "title": "Reverse the transfer",
-            "text": "Initially Josephine had $168 − $16 = $152, and Alex had $56 + $16 = $72."
+            "title": "Find the amounts after the gift",
+            "text": "Alex has 1 part = $56. Josephine has 3 × $56 = $168."
+          },
+          {
+            "title": "Undo the gift",
+            "text": "Josephine got $16, so she had $168 − $16 = $152. Alex gave $16, so he had $56 + $16 = $72."
+          },
+          {
+            "title": "Check",
+            "text": "$152 − $72 = $80. After the gift: $168 and $56, and $168 = 3 × $56."
           }
         ],
         "answerCheck": "The checked initial amounts are Josephine: $152; Alex: $72."
       },
       "zh-Hans": {
-        "strategy": "先把原来的$80差额按$16转账的双方变化调整，再用最后的3 : 1关系求解。",
+        "strategy": "先求给钱后的数量，再倒推出原来的钱。",
         "steps": [
           {
-            "title": "求最后的差额",
-            "text": "Josephine原来多$80。她收到$16而Alex付出$16，差额增加$16 + $16 = $32，所以最后差额是$80 + $32 = $112。"
+            "title": "求新的差",
+            "text": "Alex少了$16，Josephine多了$16。所以差多了$32，变成$80 + $32 = $112。"
           },
           {
-            "title": "利用最后的比",
-            "text": "转账后Josephine : Alex = 3 : 1，2份的差额是$112，所以1份是$112 ÷ 2 = $56。Josephine当时有3 × $56 = $168，Alex有$56。"
+            "title": "求1份",
+            "text": "给钱后Josephine : Alex = 3 : 1。差是2份 = $112，所以1份 = $56。"
           },
           {
-            "title": "还原转账前的金额",
-            "text": "最初Josephine有$168 − $16 = $152，Alex有$56 + $16 = $72。"
+            "title": "求给钱后的数量",
+            "text": "Alex有1份 = $56。Josephine有3 × $56 = $168。"
+          },
+          {
+            "title": "倒推原来的钱",
+            "text": "Josephine得到$16，所以原来有$168 − $16 = $152。Alex给出$16，所以原来有$56 + $16 = $72。"
+          },
+          {
+            "title": "检查",
+            "text": "$152 − $72 = $80。给钱后：$168和$56，$168 = 3 × $56，正确。"
           }
         ],
         "answerCheck": "答案：Josephine有$152；Alex有$72。"
@@ -736,29 +1008,53 @@
     "hint": "Remove the 2 bag-to-wallet price differences from the $85 total. The remainder represents 3 wallets.",
     "solution": {
       "en": {
-        "strategy": "Remove the two bag-over-wallet price differences from the first total, then find each price and total 3 of each item.",
+        "strategy": "Find the wallet and bag prices, then find the cost of 3 of each.",
         "steps": [
           {
-            "title": "Find the wallet price",
-            "text": "Two bags contain two extra $24.50 differences, totaling 2 × $24.50 = $49. Removing this from $85 leaves $85 − $49 = $36 for 3 wallets, so 1 wallet costs $36 ÷ 3 = $12."
+            "title": "Take away the extra",
+            "text": "Each bag costs $24.50 more than a wallet. 2 bags have 2 × $24.50 = $49 extra."
           },
           {
-            "title": "Find the bag price and required total",
-            "text": "1 bag costs $12 + $24.50 = $36.50. Thus 3 wallets and 3 bags cost 3 × $12 + 3 × $36.50 = $36 + $109.50 = $145.50."
+            "title": "Find the wallet price",
+            "text": "Without the extra, $85 − $49 = $36 pays for 3 wallets. So 1 wallet = $36 ÷ 3 = $12."
+          },
+          {
+            "title": "Find the bag price",
+            "text": "A bag is $24.50 more than a wallet. $12 + $24.50 = $36.50."
+          },
+          {
+            "title": "Find the total",
+            "text": "1 wallet and 1 bag cost $12 + $36.50 = $48.50. 3 of each cost 3 × $48.50 = $145.50."
+          },
+          {
+            "title": "Check",
+            "text": "2 × $36.50 + $12 = $73 + $12 = $85, which is correct."
           }
         ],
         "answerCheck": "The checked total cost of 3 wallets and 3 bags is $145.50."
       },
       "zh-Hans": {
-        "strategy": "先从总价中减去2个包比钱包多出的价格，再求单价并计算各3个的总价。",
+        "strategy": "先求钱包和包的价格，再求各3个的总价。",
         "steps": [
           {
-            "title": "求钱包价格",
-            "text": "2个包包含2个$24.50的价格差，共2 × $24.50 = $49。从$85减去后，3个钱包共$85 − $49 = $36，所以1个钱包是$36 ÷ 3 = $12。"
+            "title": "去掉多出的钱",
+            "text": "每个包比钱包贵$24.50。2个包多出2 × $24.50 = $49。"
           },
           {
-            "title": "求包的价格和所求总价",
-            "text": "1个包是$12 + $24.50 = $36.50。3个钱包和3个包共3 × $12 + 3 × $36.50 = $36 + $109.50 = $145.50。"
+            "title": "求钱包的价格",
+            "text": "去掉多出的钱，$85 − $49 = $36是3个钱包的价钱。所以1个钱包 = $36 ÷ 3 = $12。"
+          },
+          {
+            "title": "求包的价格",
+            "text": "包比钱包贵$24.50。$12 + $24.50 = $36.50。"
+          },
+          {
+            "title": "求总价",
+            "text": "1个钱包和1个包共$12 + $36.50 = $48.50。各3个共3 × $48.50 = $145.50。"
+          },
+          {
+            "title": "检查",
+            "text": "2 × $36.50 + $12 = $73 + $12 = $85，正确。"
           }
         ],
         "answerCheck": "答案：3个钱包和3个包共$145.50。"
@@ -790,37 +1086,61 @@
     "hint": "Add the 3 purchases to find 25% of the original savings. Find the balance after withdrawal, then the amount deposited from the salary.",
     "solution": {
       "en": {
-        "strategy": "Add the purchases to identify 25% of Clarence's savings, then use the final balance to find the salary deposit.",
+        "strategy": "Find the savings and the deposit, then find the salary.",
         "steps": [
           {
-            "title": "Find the original savings",
-            "text": "The withdrawal was $720 + $163 + $37 = $920, which was 25% of the savings. Therefore original savings = $920 ÷ 25 × 100 = $3680."
+            "title": "Find the money withdrawn",
+            "text": "He spent all the money he took out. $720 + $163 + $37 = $920."
           },
           {
-            "title": "Find the salary deposit",
-            "text": "The balance after withdrawing $920 was $3680 − $920 = $2760. The next-day deposit was $4680 − $2760 = $1920."
+            "title": "Find the savings",
+            "text": "$920 is 25% of the savings, which is 1/4. So the savings were 4 × $920 = $3680."
+          },
+          {
+            "title": "Find the balance after Monday",
+            "text": "He took out $920. So $3680 − $920 = $2760 was left in the bank."
+          },
+          {
+            "title": "Find the deposit",
+            "text": "The balance grew to $4680. So he put in $4680 − $2760 = $1920."
           },
           {
             "title": "Find the salary",
-            "text": "$1920 is 2/5 of the salary. Thus 1/5 is $1920 ÷ 2 = $960, and the salary is 5 × $960 = $4800."
+            "text": "$1920 is 2/5 of his salary. So 1/5 is $960, and the salary is 5 × $960 = $4800."
+          },
+          {
+            "title": "Check",
+            "text": "2/5 of $4800 = $1920. $2760 + $1920 = $4680, which is correct."
           }
         ],
         "answerCheck": "The checked salary is $4800."
       },
       "zh-Hans": {
-        "strategy": "先把购买金额相加，得到Clarence储蓄的25%，再用最后余额求出工资存款额。",
+        "strategy": "先求储蓄和存入的钱，再求工资。",
         "steps": [
           {
-            "title": "求原有储蓄",
-            "text": "取出的金额是$720 + $163 + $37 = $920，这是储蓄的25%。因此原有储蓄 = $920 ÷ 25 × 100 = $3680。"
+            "title": "求取出的钱",
+            "text": "取出的钱全部花掉了。$720 + $163 + $37 = $920。"
           },
           {
-            "title": "求存入的工资",
-            "text": "取出$920后余额是$3680 − $920 = $2760。第2天存入的金额是$4680 − $2760 = $1920。"
+            "title": "求储蓄",
+            "text": "$920是储蓄的25%，也就是1/4。所以储蓄是4 × $920 = $3680。"
+          },
+          {
+            "title": "求星期一后的余额",
+            "text": "他取出了$920。所以银行里剩$3680 − $920 = $2760。"
+          },
+          {
+            "title": "求存入的钱",
+            "text": "余额变成了$4680。所以他存入了$4680 − $2760 = $1920。"
           },
           {
             "title": "求工资",
-            "text": "$1920是工资的2/5。因此1/5是$1920 ÷ 2 = $960，工资是5 × $960 = $4800。"
+            "text": "$1920是工资的2/5。所以1/5是$960，工资是5 × $960 = $4800。"
+          },
+          {
+            "title": "检查",
+            "text": "$4800的2/5 = $1920。$2760 + $1920 = $4680，正确。"
           }
         ],
         "answerCheck": "答案：Clarence的工资是$4800。"
@@ -852,29 +1172,53 @@
     "hint": "Find the father's age last year, then their current combined age. Their combined age increases by 2 each year.",
     "solution": {
       "en": {
-        "strategy": "Find the father's current age from last year's relationship, then use the fact that their combined age rises by 2 each year.",
+        "strategy": "Find their total age now, then find how many years it takes to reach 51.",
         "steps": [
           {
-            "title": "Find the current combined age",
-            "text": "Last year James was 7, so his father was 4 × 7 = 28 years old. This year his father is 28 + 1 = 29, and their combined age is 8 + 29 = 37."
+            "title": "Find the father's age now",
+            "text": "Last year James was 7, so his father was 4 × 7 = 28. Now the father is 29."
           },
           {
-            "title": "Find the elapsed years",
-            "text": "They need 51 − 37 = 14 more combined years. Their combined age increases by 2 each year, so 14 ÷ 2 = 7 years are needed."
+            "title": "Find the total age now",
+            "text": "James is 8 and his father is 29. So the total is 8 + 29 = 37."
+          },
+          {
+            "title": "Find the years still needed",
+            "text": "The total must grow from 37 to 51. 51 − 37 = 14 years."
+          },
+          {
+            "title": "Find the number of years",
+            "text": "Each year, both people get 1 year older. So the total grows by 2. 14 ÷ 2 = 7 years."
+          },
+          {
+            "title": "Check",
+            "text": "In 7 years, James is 15 and his father is 36. 15 + 36 = 51, which is correct."
           }
         ],
         "answerCheck": "Their checked combined age reaches 51 in 7 years' time."
       },
       "zh-Hans": {
-        "strategy": "先根据去年的年龄关系求父亲现在的年龄，再利用James和父亲的年龄和每年增加2。",
+        "strategy": "先求两人现在的年龄和，再求几年后年龄和是51。",
         "steps": [
           {
-            "title": "求现在的年龄和",
-            "text": "去年James是7岁，所以父亲是4 × 7 = 28岁。今年父亲是28 + 1 = 29岁，James和父亲的年龄和是8 + 29 = 37。"
+            "title": "求父亲现在的年龄",
+            "text": "去年James 7岁，所以父亲是4 × 7 = 28岁。现在父亲29岁。"
           },
           {
-            "title": "求经过的年数",
-            "text": "年龄和还需要51 − 37 = 14。James和父亲的年龄和每年增加2，所以需要14 ÷ 2 = 7年。"
+            "title": "求现在的年龄和",
+            "text": "James 8岁，父亲29岁。所以年龄和是8 + 29 = 37岁。"
+          },
+          {
+            "title": "求还差多少",
+            "text": "年龄和要从37变成51。51 − 37 = 14岁。"
+          },
+          {
+            "title": "求年数",
+            "text": "每过1年，两人各长1岁，所以年龄和多2岁。14 ÷ 2 = 7年。"
+          },
+          {
+            "title": "检查",
+            "text": "7年后，James 15岁，父亲36岁。15 + 36 = 51，正确。"
           }
         ],
         "answerCheck": "答案：再过7年，James和父亲的年龄和是51。"
@@ -906,37 +1250,53 @@
     "hint": "Find Joan's total payment. Work backward through the 10% increase to get Anna's sale price, then reverse the 20% discount.",
     "solution": {
       "en": {
-        "strategy": "Find Joan's total payment, reverse the 10% increase to get Anna's sale price, then reverse the 20% discount.",
+        "strategy": "Find Anna's sale price from Joan's total, then undo the 20% discount.",
         "steps": [
           {
             "title": "Find Joan's total",
-            "text": "Joan paid $399 + 12 × $250 = $399 + $3000 = $3399."
+            "text": "Joan paid a down payment and 12 instalments. $399 + 12 × $250 = $3399."
           },
           {
             "title": "Find Anna's sale price",
-            "text": "$3399 is 110% of Anna's sale price. Therefore 1% is $3399 ÷ 110 = $30.90, and Anna's sale price is 100 × $30.90 = $3090."
+            "text": "Joan paid 10% more, so $3399 is 110% of Anna's price. 1% = $30.90, so 100% = $3090."
           },
           {
-            "title": "Reverse the discount",
-            "text": "Anna's sale price was 80% of the original price. Thus 1% is $3090 ÷ 80 = $38.625, and the original price is 100 × $38.625 = $3862.50."
+            "title": "Find what Anna paid as a percent",
+            "text": "Anna got 20% off, so she paid 100% − 20% = 80% of the price."
+          },
+          {
+            "title": "Find the price before the sale",
+            "text": "80% is $3090, so 1% = $38.625. 100% = $3862.50."
+          },
+          {
+            "title": "Check",
+            "text": "80% of $3862.50 = $3090. 110% of $3090 = $3399, which is Joan's total."
           }
         ],
         "answerCheck": "The checked refrigerator price before the sale is $3862.50."
       },
       "zh-Hans": {
-        "strategy": "先求Joan的总付款，倒推10%的增加求Anna的售价，再倒推20%的折扣。",
+        "strategy": "先用Joan付的总额求出Anna的促销价，再倒推20%的折扣。",
         "steps": [
           {
-            "title": "求Joan的总付款",
-            "text": "Joan付款$399 + 12 × $250 = $399 + $3000 = $3399。"
+            "title": "求Joan付的总额",
+            "text": "Joan付了首付和12期月供。$399 + 12 × $250 = $3399。"
           },
           {
-            "title": "求Anna的售价",
-            "text": "$3399是Anna售价的110%。因此1%是$3399 ÷ 110 = $30.90，Anna的售价是100 × $30.90 = $3090。"
+            "title": "求Anna的促销价",
+            "text": "Joan多付10%，所以$3399是Anna价格的110%。1% = $30.90，所以100% = $3090。"
           },
           {
-            "title": "倒推折扣前价格",
-            "text": "Anna的售价是原价的80%。因此1%是$3090 ÷ 80 = $38.625，原价是100 × $38.625 = $3862.50。"
+            "title": "求Anna付了百分之几",
+            "text": "Anna打了20%的折扣，所以她付了100% − 20% = 80%。"
+          },
+          {
+            "title": "求促销前的价格",
+            "text": "80%是$3090，所以1% = $38.625。100% = $3862.50。"
+          },
+          {
+            "title": "检查",
+            "text": "$3862.50的80% = $3090。$3090的110% = $3399，等于Joan付的总额，正确。"
           }
         ],
         "answerCheck": "答案：冰箱的折扣前价格是$3862.50。"
@@ -968,37 +1328,61 @@
     "hint": "First find the cost of the book and toy together. Treat that same cost as 2/3 of Jessica's money and 1/5 of Don's money.",
     "solution": {
       "en": {
-        "strategy": "Find the common cost of the book and toy, then treat it as 2/3 of Jessica's money and 1/5 of Don's money.",
+        "strategy": "Find the cost of the 2 items, then find each person's money at first.",
         "steps": [
           {
-            "title": "Find the cost of both items",
-            "text": "The toy costs $18 − $6 = $12. Together, the book and toy cost $18 + $12 = $30."
+            "title": "Find the toy's price",
+            "text": "The toy costs $6 less than the $18 book. $18 − $6 = $12."
           },
           {
-            "title": "Find each starting amount",
-            "text": "For Jessica, $30 is 2/3 of her money, so she had $30 ÷ 2 × 3 = $45. For Don, $30 is 1/5 of his money, so he had $30 × 5 = $150."
+            "title": "Find the cost of both items",
+            "text": "Both people bought the same 2 items. $18 + $12 = $30."
+          },
+          {
+            "title": "Find Jessica's money",
+            "text": "$30 is 2/3 of Jessica's money. So 1/3 is $15, and she had 3 × $15 = $45."
+          },
+          {
+            "title": "Find Don's money",
+            "text": "$30 is 1/5 of Don's money. So he had 5 × $30 = $150."
           },
           {
             "title": "Find the difference",
-            "text": "Don had $150 − $45 = $105 more than Jessica."
+            "text": "$150 − $45 = $105. So Don had $105 more."
+          },
+          {
+            "title": "Check",
+            "text": "$30 out of $45 is 2/3. $30 out of $150 is 1/5. Both are correct."
           }
         ],
         "answerCheck": "The checked difference in their initial money is $105."
       },
       "zh-Hans": {
-        "strategy": "先求书和玩具的共同价格，再把它分别看作Jessica钱的2/3和Don钱的1/5。",
+        "strategy": "先求2件物品的价钱，再求每人原来的钱。",
         "steps": [
           {
-            "title": "求2件物品的价格",
-            "text": "玩具价格是$18 − $6 = $12。书和玩具共$18 + $12 = $30。"
+            "title": "求玩具的价格",
+            "text": "玩具比$18的书便宜$6。$18 − $6 = $12。"
           },
           {
-            "title": "求原有金额",
-            "text": "对Jessica，$30是她钱的2/3，所以她有$30 ÷ 2 × 3 = $45。对Don，$30是他钱的1/5，所以他有$30 × 5 = $150。"
+            "title": "求2件物品的价钱",
+            "text": "两人买的是同样的2件东西。$18 + $12 = $30。"
           },
           {
-            "title": "求差额",
-            "text": "Don比Jessica多$150 − $45 = $105。"
+            "title": "求Jessica的钱",
+            "text": "$30是Jessica钱数的2/3。所以1/3是$15，她原来有3 × $15 = $45。"
+          },
+          {
+            "title": "求Don的钱",
+            "text": "$30是Don钱数的1/5。所以他原来有5 × $30 = $150。"
+          },
+          {
+            "title": "求相差多少",
+            "text": "$150 − $45 = $105。所以Don多$105。"
+          },
+          {
+            "title": "检查",
+            "text": "$30是$45的2/3。$30是$150的1/5。都正确。"
           }
         ],
         "answerCheck": "答案：Don原来比Jessica多$105。"
@@ -1030,29 +1414,53 @@
     "hint": "Add 3% interest after the 1st year, then calculate 3% of that new balance for the 2nd year. Finally keep 2/3 of the amount.",
     "solution": {
       "en": {
-        "strategy": "Apply 3% interest to each year's balance, then leave 2/3 after the withdrawal.",
+        "strategy": "Find the money after 2 years of interest, then take away 1/3.",
         "steps": [
           {
-            "title": "Calculate 2 years of interest",
-            "text": "After year 1: $1500 × 1.03 = $1545. After year 2: $1545 × 1.03 = $1591.35."
+            "title": "Find the money after year 1",
+            "text": "3% interest adds 3 cents to every dollar. So multiply by 1.03: $1500 × 1.03 = $1545."
           },
           {
-            "title": "Subtract the withdrawal",
-            "text": "Sean withdraws 1/3, so 2/3 remains: $1591.35 × 2/3 = $1060.90."
+            "title": "Find the money after year 2",
+            "text": "Interest in year 2 is on the new amount. $1545 × 1.03 = $1591.35."
+          },
+          {
+            "title": "Find the part left",
+            "text": "He took out 1/3, so 2/3 stays in the bank."
+          },
+          {
+            "title": "Find the money left",
+            "text": "$1591.35 ÷ 3 = $530.45. 2/3 is 2 × $530.45 = $1060.90."
+          },
+          {
+            "title": "Check",
+            "text": "$1591.35 − $530.45 = $1060.90, which is correct."
           }
         ],
         "answerCheck": "The amount left is $1060.90."
       },
       "zh-Hans": {
-        "strategy": "每年按当时余额计算 3% 利息，再留下取款后的 2/3。",
+        "strategy": "先求存2年后的钱，再减去1/3。",
         "steps": [
           {
-            "title": "计算 2 年利息",
-            "text": "第 1 年后：$1500 × 1.03 = $1545。第 2 年后：$1545 × 1.03 = $1591.35。"
+            "title": "求第1年后的钱",
+            "text": "3%的利息就是每$1多3分。所以乘1.03：$1500 × 1.03 = $1545。"
           },
           {
-            "title": "减去取款",
-            "text": "Sean 取出 1/3，留下 2/3：$1591.35 × 2/3 = $1060.90。"
+            "title": "求第2年后的钱",
+            "text": "第2年的利息按新的钱数算。$1545 × 1.03 = $1591.35。"
+          },
+          {
+            "title": "求留下的部分",
+            "text": "他取出1/3，所以银行里留下2/3。"
+          },
+          {
+            "title": "求剩下的钱",
+            "text": "$1591.35 ÷ 3 = $530.45。2/3是2 × $530.45 = $1060.90。"
+          },
+          {
+            "title": "检查",
+            "text": "$1591.35 − $530.45 = $1060.90，正确。"
           }
         ],
         "answerCheck": "银行中剩下 $1060.90。"
@@ -1084,29 +1492,53 @@
     "hint": "The 3 extra days account for the drop from 3/5 to the final amount. Relate those days to equal parts of the original sum.",
     "solution": {
       "en": {
-        "strategy": "Find the fraction spent per day, then use the final $360.",
+        "strategy": "Find the fraction he spends each day, then use the $360 to find the sum.",
         "steps": [
           {
-            "title": "Find daily spending",
-            "text": "In 6 days, Jason spends 1 − 3/5 = 2/5, so each day he spends 2/5 ÷ 6 = 1/15 of the original sum."
+            "title": "Find the spending in 6 days",
+            "text": "After 6 days, 3/5 is left. So he spent 2/5 in 6 days."
           },
           {
-            "title": "Use the next 3 days",
-            "text": "The next 3 days use 3/15 = 1/5, leaving 3/5 − 1/5 = 2/5. Thus 2/5 is $360, and the original sum is $360 × 5/2 = $900."
+            "title": "Find 1 day's spending",
+            "text": "He spends the same each day. 2/5 ÷ 6 = 2/30 = 1/15 of the sum per day."
+          },
+          {
+            "title": "Find what is left after 9 days",
+            "text": "3 more days use 3 × 1/15 = 1/5. So 3/5 − 1/5 = 2/5 is left."
+          },
+          {
+            "title": "Find the sum",
+            "text": "2/5 of the sum is $360. So 1/5 is $180, and the sum is 5 × $180 = $900."
+          },
+          {
+            "title": "Check",
+            "text": "1 day uses $900 ÷ 15 = $60. 9 days use $540. $900 − $540 = $360, which is correct."
           }
         ],
         "answerCheck": "The sum at first was $900."
       },
       "zh-Hans": {
-        "strategy": "先求每天花掉原有金额的分数，再利用最后的 $360。",
+        "strategy": "先求他每天花掉几分之几，再用$360求出原来的钱。",
         "steps": [
           {
-            "title": "求每天花的钱",
-            "text": "6 天花掉 1 − 3/5 = 2/5，所以每天花 2/5 ÷ 6 = 1/15 的原有金额。"
+            "title": "求6天花的钱",
+            "text": "6天后剩3/5。所以6天花了2/5。"
           },
           {
-            "title": "使用接下来的 3 天",
-            "text": "接下来的 3 天花 3/15 = 1/5，剩下 3/5 − 1/5 = 2/5。因此 2/5 是 $360，原有金额是 $360 × 5/2 = $900。"
+            "title": "求1天花的钱",
+            "text": "他每天花一样多。2/5 ÷ 6 = 2/30 = 1/15。"
+          },
+          {
+            "title": "求9天后剩下的部分",
+            "text": "再过3天花3 × 1/15 = 1/5。所以剩3/5 − 1/5 = 2/5。"
+          },
+          {
+            "title": "求原来的钱",
+            "text": "原来钱数的2/5是$360。所以1/5是$180，原来有5 × $180 = $900。"
+          },
+          {
+            "title": "检查",
+            "text": "1天花$900 ÷ 15 = $60。9天花$540。$900 − $540 = $360，正确。"
           }
         ],
         "answerCheck": "起初有 $900。"
@@ -1138,29 +1570,53 @@
     "hint": "Find the water volume in the tank and then 45% of it. That transferred amount is 2/5 of the container's capacity.",
     "solution": {
       "en": {
-        "strategy": "Find the transferred water, use it as 2/5 of the container, then divide by its height.",
+        "strategy": "Find the water poured into the container, then find its base area.",
         "steps": [
           {
-            "title": "Find the transferred volume",
-            "text": "Tank capacity = 15 × 24 × 28 = 10080 cm3. Water in it = 3/4 × 10080 = 7560 cm3. Transferred water = 45% × 7560 = 3402 cm3."
+            "title": "Find the water in the tank",
+            "text": "Tank: 15 × 24 × 28 = 10080 cm3. It is 3/4 full, so it holds 7560 cm3."
+          },
+          {
+            "title": "Find the water poured",
+            "text": "45% of the water is poured. 7560 × 45% = 3402 cm3."
+          },
+          {
+            "title": "Find the container capacity",
+            "text": "3402 cm3 is 2/5 of the container. So 1/5 is 1701, and 5/5 is 8505 cm3."
           },
           {
             "title": "Find the base area",
-            "text": "3402 cm3 is 2/5 of the container, so capacity = 3402 × 5/2 = 8505 cm3. Base area = 8505 ÷ 30 = 283.5 cm2."
+            "text": "Volume = base area × height. So base area = 8505 ÷ 30 = 283.5 cm2."
+          },
+          {
+            "title": "Check",
+            "text": "283.5 × 30 = 8505. 2/5 of 8505 = 3402, which is 45% of 7560."
           }
         ],
         "answerCheck": "The container's base area is 283.5 cm2."
       },
       "zh-Hans": {
-        "strategy": "先求倒出的水量，把它作为容器的 2/5，再除以容器的高。",
+        "strategy": "先求倒进容器的水，再求容器的底面积。",
         "steps": [
           {
-            "title": "求倒出的体积",
-            "text": "水箱容积 = 15 × 24 × 28 = 10080 cm3。水量 = 3/4 × 10080 = 7560 cm3。倒出水量 = 45% × 7560 = 3402 cm3。"
+            "title": "求水箱里的水",
+            "text": "水箱：15 × 24 × 28 = 10080 cm3。装了3/4，所以有7560 cm3。"
+          },
+          {
+            "title": "求倒出的水",
+            "text": "倒出45%的水。7560 × 45% = 3402 cm3。"
+          },
+          {
+            "title": "求容器的容量",
+            "text": "3402 cm3是容器的2/5。所以1/5是1701，整个容器是8505 cm3。"
           },
           {
             "title": "求底面积",
-            "text": "3402 cm3 是容器的 2/5，所以容积 = 3402 × 5/2 = 8505 cm3。底面积 = 8505 ÷ 30 = 283.5 cm2。"
+            "text": "体积 = 底面积 × 高。所以底面积 = 8505 ÷ 30 = 283.5 cm2。"
+          },
+          {
+            "title": "检查",
+            "text": "283.5 × 30 = 8505。8505的2/5 = 3402，是7560的45%，正确。"
           }
         ],
         "answerCheck": "容器的底面积是 283.5 cm2。"
@@ -1192,29 +1648,61 @@
     "hint": "Convert the cost of painting GDH into its area. Use the 6 : 7 : 5 ratio to find all unshaded area, then subtract it from the room.",
     "solution": {
       "en": {
-        "strategy": "Turn the known cost into an area, use the 6 : 7 : 5 ratio, then subtract from the room area.",
+        "strategy": "Find the unshaded area, then find the cost of painting the rest.",
         "steps": [
           {
-            "title": "Find unshaded area",
-            "text": "GDH area = $125 ÷ $10 = 12.5 m2. This is 5 parts, so 1 part = 2.5 m2. AEH = 15 m2 and JCF = 17.5 m2; total unshaded area = 45 m2."
+            "title": "Find the area of GDH",
+            "text": "Paint costs $10 for each m2. $125 ÷ $10 = 12.5 m2."
+          },
+          {
+            "title": "Find 1 part",
+            "text": "GDH is 5 parts of the 6 : 7 : 5 ratio. So 1 part = 12.5 ÷ 5 = 2.5 m2."
+          },
+          {
+            "title": "Find all the unshaded area",
+            "text": "6 + 7 + 5 = 18 parts. 18 × 2.5 = 45 m2."
+          },
+          {
+            "title": "Find the shaded area",
+            "text": "Room: 24 × 13 = 312 m2. Shaded = room − unshaded = 312 − 45 = 267 m2."
           },
           {
             "title": "Find the cost",
-            "text": "Room area = 24 × 13 = 312 m2. Shaded area = 312 − 45 = 267 m2, so painting costs 267 × $10 = $2670."
+            "text": "Each m2 costs $10. 267 × $10 = $2670."
+          },
+          {
+            "title": "Check",
+            "text": "AEH = 15 m2, JCF = 17.5 m2, and GDH = 12.5 m2. 15 + 17.5 + 12.5 + 267 = 312."
           }
         ],
         "answerCheck": "It will cost $2670 to paint the shaded area."
       },
       "zh-Hans": {
-        "strategy": "把已知费用换成面积，利用 6 : 7 : 5，再从房间面积中减去未涂色部分。",
+        "strategy": "先求未阴影部分的面积，再求给其余部分刷漆的费用。",
         "steps": [
           {
-            "title": "求未涂色面积",
-            "text": "GDH 面积 = $125 ÷ $10 = 12.5 m2。这是 5 份，所以 1 份 = 2.5 m2。AEH = 15 m2，JCF = 17.5 m2；未涂色总面积 = 45 m2。"
+            "title": "求GDH的面积",
+            "text": "每平方米刷漆$10。$125 ÷ $10 = 12.5 m2。"
+          },
+          {
+            "title": "求1份",
+            "text": "在6 : 7 : 5中GDH是5份。所以1份 = 12.5 ÷ 5 = 2.5 m2。"
+          },
+          {
+            "title": "求全部未阴影面积",
+            "text": "6 + 7 + 5 = 18份。18 × 2.5 = 45 m2。"
+          },
+          {
+            "title": "求阴影面积",
+            "text": "房间：24 × 13 = 312 m2。阴影 = 房间 − 未阴影 = 312 − 45 = 267 m2。"
           },
           {
             "title": "求费用",
-            "text": "房间面积 = 24 × 13 = 312 m2。阴影面积 = 312 − 45 = 267 m2，所以费用 = 267 × $10 = $2670。"
+            "text": "每平方米$10。267 × $10 = $2670。"
+          },
+          {
+            "title": "检查",
+            "text": "AEH = 15 m2，JCF = 17.5 m2，GDH = 12.5 m2。15 + 17.5 + 12.5 + 267 = 312，正确。"
           }
         ],
         "answerCheck": "涂阴影部分要 $2670。"
@@ -1246,29 +1734,61 @@
     "hint": "Represent the remaining pears and oranges with a 2 : 3 bar. Restore the 1/3 of pears and the 230 oranges that were sold.",
     "solution": {
       "en": {
-        "strategy": "Use the final 2 : 3 ratio to relate the original pear and orange totals.",
+        "strategy": "Find the pears and oranges at first, then write their ratio.",
         "steps": [
           {
-            "title": "Set up the final ratio",
-            "text": "Let the original amounts be P pears and O oranges. Then (2/3P) : (O − 230) = 2 : 3, so 2P = 2(O − 230), or P = O − 230."
+            "title": "Write what is left",
+            "text": "Let there be P pears and O oranges. Left: 2/3 P pears and O − 230 oranges."
+          },
+          {
+            "title": "Use the 2 : 3 ratio",
+            "text": "2/3 P : (O − 230) = 2 : 3. Cross-multiply: 2P = 2 × (O − 230). So P = O − 230."
           },
           {
             "title": "Use the total",
-            "text": "P + O = 980 gives (O − 230) + O = 980. Thus O = 605 and P = 375, so P : O = 375 : 605 = 75 : 121."
+            "text": "P + O = 980. So (O − 230) + O = 980, which gives 2O = 1210 and O = 605."
+          },
+          {
+            "title": "Find the pears",
+            "text": "P = O − 230 = 605 − 230 = 375."
+          },
+          {
+            "title": "Write the ratio",
+            "text": "375 : 605. Divide both by 5 to get 75 : 121."
+          },
+          {
+            "title": "Check",
+            "text": "375 + 605 = 980. Left: 2/3 of 375 = 250 pears and 375 oranges. 250 : 375 = 2 : 3."
           }
         ],
         "answerCheck": "The ratio of pears to oranges at first was 75 : 121."
       },
       "zh-Hans": {
-        "strategy": "用最后的 2 : 3 比关联原来梨和橙子的数量。",
+        "strategy": "先求原来的梨和橙子，再写出它们的比。",
         "steps": [
           {
-            "title": "列出最后的比",
-            "text": "设原来有 P 个梨和 O 个橙子。则 (2/3P) : (O − 230) = 2 : 3，所以 2P = 2(O − 230)，即 P = O − 230。"
+            "title": "写出剩下的数量",
+            "text": "设原来有P个梨和O个橙子。剩下2/3 P个梨和O − 230个橙子。"
           },
           {
-            "title": "使用总数",
-            "text": "P + O = 980，所以 (O − 230) + O = 980。得到 O = 605，P = 375，因此 P : O = 375 : 605 = 75 : 121。"
+            "title": "用2 : 3的比",
+            "text": "2/3 P : (O − 230) = 2 : 3。交叉相乘：2P = 2 × (O − 230)。所以P = O − 230。"
+          },
+          {
+            "title": "用总数",
+            "text": "P + O = 980。所以(O − 230) + O = 980，得2O = 1210，O = 605。"
+          },
+          {
+            "title": "求梨",
+            "text": "P = O − 230 = 605 − 230 = 375。"
+          },
+          {
+            "title": "写出比",
+            "text": "375 : 605。两边同时除以5，得75 : 121。"
+          },
+          {
+            "title": "检查",
+            "text": "375 + 605 = 980。剩下：375的2/3 = 250个梨，375个橙子。250 : 375 = 2 : 3，正确。"
           }
         ],
         "answerCheck": "起初梨和橙子的比是 75 : 121。"
@@ -1300,29 +1820,61 @@
     "hint": "Draw before-and-after bars with the 2 ratios. Compare the change in the gap between their amounts, including both the 12 gained and 24 lost.",
     "solution": {
       "en": {
-        "strategy": "Represent the original 3 : 4 ratio with a common unit and apply the changed ratio.",
+        "strategy": "Use k for 1 ratio part, then use the new ratio to find k.",
         "steps": [
           {
-            "title": "Write both amounts after the changes",
-            "text": "Let the original counts be 3k and 4k. Then (3k + 12) : (4k − 24) = 3 : 2."
+            "title": "Write the first amounts",
+            "text": "Harry : William = 3 : 4. So let Harry have 3k cards and William have 4k."
           },
           {
-            "title": "Solve for the total",
-            "text": "2(3k + 12) = 3(4k − 24), so 6k + 24 = 12k − 72 and k = 16. Original total = 3k + 4k = 7 × 16 = 112 cards."
+            "title": "Write the new amounts",
+            "text": "Harry buys 12, so he has 3k + 12. William loses 24, so he has 4k − 24."
+          },
+          {
+            "title": "Cross-multiply",
+            "text": "(3k + 12) : (4k − 24) = 3 : 2. So 2 × (3k + 12) = 3 × (4k − 24), or 6k + 24 = 12k − 72."
+          },
+          {
+            "title": "Solve for k",
+            "text": "24 + 72 = 12k − 6k. So 6k = 96, and k = 16."
+          },
+          {
+            "title": "Find the total",
+            "text": "Together they had 3k + 4k = 7k. 7 × 16 = 112 cards."
+          },
+          {
+            "title": "Check",
+            "text": "Harry: 48 + 12 = 60. William: 64 − 24 = 40. 60 : 40 = 3 : 2, which is correct."
           }
         ],
         "answerCheck": "They had 112 cards at first."
       },
       "zh-Hans": {
-        "strategy": "把原来的 3 : 4 比表示成同一个单位，再使用变化后的比。",
+        "strategy": "用k表示比中的1份，再用新的比求出k。",
         "steps": [
           {
-            "title": "写出变化后的数量",
-            "text": "设原来的数量是 3k 和 4k。则 (3k + 12) : (4k − 24) = 3 : 2。"
+            "title": "写出原来的数量",
+            "text": "哈里 : 威廉 = 3 : 4。所以设哈里有3k张，威廉有4k张。"
+          },
+          {
+            "title": "写出新的数量",
+            "text": "哈里买了12张，有3k + 12张。威廉丢了24张，有4k − 24张。"
+          },
+          {
+            "title": "交叉相乘",
+            "text": "(3k + 12) : (4k − 24) = 3 : 2。所以2 × (3k + 12) = 3 × (4k − 24)，即6k + 24 = 12k − 72。"
+          },
+          {
+            "title": "求k",
+            "text": "24 + 72 = 12k − 6k。所以6k = 96，k = 16。"
           },
           {
             "title": "求总数",
-            "text": "2(3k + 12) = 3(4k − 24)，所以 6k + 24 = 12k − 72，k = 16。起初总数 = 3k + 4k = 7 × 16 = 112 张卡片。"
+            "text": "两人原来共有3k + 4k = 7k。7 × 16 = 112张。"
+          },
+          {
+            "title": "检查",
+            "text": "哈里：48 + 12 = 60张。威廉：64 − 24 = 40张。60 : 40 = 3 : 2，正确。"
           }
         ],
         "answerCheck": "起初共有 112 张卡片。"
@@ -1354,29 +1906,53 @@
     "hint": "Rewrite the before and after apple-to-orange ratios with the same number of orange units. The missing apple units are the rotten apples.",
     "solution": {
       "en": {
-        "strategy": "Find the original counts from 2 : 3, then use the unchanged orange count in the final 1 : 4 ratio.",
+        "strategy": "Find the apples at first and the apples left, then subtract.",
         "steps": [
           {
-            "title": "Find the original fruit counts",
-            "text": "There are 2 + 3 = 5 parts, so 1 part = 2520 ÷ 5 = 504. Initially there are 1008 apples and 1512 oranges."
+            "title": "Write the first ratio",
+            "text": "There were 2/3 as many apples as oranges. So apples : oranges = 2 : 3."
           },
           {
-            "title": "Find the removed apples",
-            "text": "With apples : oranges = 1 : 4 and 1512 oranges unchanged, apples left = 1512 ÷ 4 = 378. Rotten apples = 1008 − 378 = 630 apples."
+            "title": "Find the fruit at first",
+            "text": "5 parts make 2520, so 1 part = 504. Apples: 2 × 504 = 1008. Oranges: 3 × 504 = 1512."
+          },
+          {
+            "title": "Find the apples left",
+            "text": "The oranges do not change. Apples : oranges = 1 : 4, so apples left = 1512 ÷ 4 = 378."
+          },
+          {
+            "title": "Find the rotten apples",
+            "text": "The rotten apples are the ones that went. 1008 − 378 = 630."
+          },
+          {
+            "title": "Check",
+            "text": "1008 is 2/3 of 1512, and 1008 + 1512 = 2520. After: 378 : 1512 = 1 : 4."
           }
         ],
         "answerCheck": "630 apples were thrown away."
       },
       "zh-Hans": {
-        "strategy": "先由 2 : 3 求原来的数量，再用没有变化的橙子数量和最后的 1 : 4 比。",
+        "strategy": "先求原来的苹果和剩下的苹果，再相减。",
         "steps": [
           {
-            "title": "求原来的水果数量",
-            "text": "总份数是 2 + 3 = 5，每份是 2520 ÷ 5 = 504。原来有 1008 个苹果和 1512 个橙子。"
+            "title": "写出原来的比",
+            "text": "苹果是橙子的2/3。所以苹果 : 橙子 = 2 : 3。"
           },
           {
-            "title": "求丢掉的苹果",
-            "text": "苹果 : 橙子 = 1 : 4，且 1512 个橙子不变，所以剩下的苹果 = 1512 ÷ 4 = 378 个。坏苹果 = 1008 − 378 = 630 个苹果。"
+            "title": "求原来的水果",
+            "text": "5份是2520个，所以1份 = 504个。苹果：2 × 504 = 1008个。橙子：3 × 504 = 1512个。"
+          },
+          {
+            "title": "求剩下的苹果",
+            "text": "橙子的数量不变。苹果 : 橙子 = 1 : 4，所以剩下的苹果 = 1512 ÷ 4 = 378个。"
+          },
+          {
+            "title": "求烂苹果",
+            "text": "扔掉的就是烂苹果。1008 − 378 = 630个。"
+          },
+          {
+            "title": "检查",
+            "text": "1008是1512的2/3，1008 + 1512 = 2520。扔掉后：378 : 1512 = 1 : 4，正确。"
           }
         ],
         "answerCheck": "丢掉了 630 个苹果。"
@@ -1408,29 +1984,61 @@
     "hint": "Use the initial ratio to find each person's number of sweets. Apply both transfers, then simplify Jake's final amount to Ann's final amount.",
     "solution": {
       "en": {
-        "strategy": "Find each starting amount from 4 : 3 : 5, then make the two transfers.",
+        "strategy": "Find each person's sweets after the 2 gifts, then compare Jake and Ann.",
         "steps": [
           {
             "title": "Find the starting amounts",
-            "text": "There are 12 parts, so each part is 360 ÷ 12 = 30 sweets. Jake, Mandy, and Ann start with 120, 90, and 150 sweets."
+            "text": "We split 360 by 4 : 3 : 5, so there are 12 parts of 30. Jake 120, Mandy 90, Ann 150."
           },
           {
-            "title": "Apply both transfers",
-            "text": "Jake gives 1/3 × 120 = 40, then receives 40% × 150 = 60. Jake ends with 120 − 40 + 60 = 140; Ann ends with 150 − 60 = 90. Thus 140 : 90 = 14 : 9."
+            "title": "Do Jake's gift",
+            "text": "Jake gives 1/3 of 120 = 40 sweets to Mandy. Jake has 120 − 40 = 80."
+          },
+          {
+            "title": "Do Ann's gift",
+            "text": "Ann gives 40% of 150 = 60 sweets to Jake. Ann has 150 − 60 = 90."
+          },
+          {
+            "title": "Find Jake's final amount",
+            "text": "Jake gets Ann's 60 sweets. So he has 80 + 60 = 140."
+          },
+          {
+            "title": "Write the ratio",
+            "text": "Jake : Ann = 140 : 90. Divide both by 10 to get 14 : 9."
+          },
+          {
+            "title": "Check",
+            "text": "Mandy has 90 + 40 = 130. 140 + 130 + 90 = 360, so no sweets are lost."
           }
         ],
         "answerCheck": "Jake's final sweets to Ann's final sweets ratio is 14 : 9."
       },
       "zh-Hans": {
-        "strategy": "由 4 : 3 : 5 求起初的数量，再进行 2 次转移。",
+        "strategy": "先求两次送糖后每人的糖果，再比较杰克和安。",
         "steps": [
           {
-            "title": "求起初的数量",
-            "text": "共有 12 份，所以每份是 360 ÷ 12 = 30 颗糖果。Jake、Mandy 和 Ann 起初分别有 120、90 和 150 颗。"
+            "title": "求原来的数量",
+            "text": "把360按4 : 3 : 5分，共12份，每份30颗。杰克120颗，曼迪90颗，安150颗。"
           },
           {
-            "title": "进行 2 次转移",
-            "text": "Jake 给出 1/3 × 120 = 40 颗，再收到 40% × 150 = 60 颗。Jake 最后有 120 − 40 + 60 = 140 颗；Ann 最后有 150 − 60 = 90 颗。因此 140 : 90 = 14 : 9。"
+            "title": "杰克送糖",
+            "text": "杰克把120的1/3 = 40颗给曼迪。杰克剩120 − 40 = 80颗。"
+          },
+          {
+            "title": "安送糖",
+            "text": "安把150的40% = 60颗给杰克。安剩150 − 60 = 90颗。"
+          },
+          {
+            "title": "求杰克最后的数量",
+            "text": "杰克得到安的60颗。所以他有80 + 60 = 140颗。"
+          },
+          {
+            "title": "写出比",
+            "text": "杰克 : 安 = 140 : 90。两边同时除以10，得14 : 9。"
+          },
+          {
+            "title": "检查",
+            "text": "曼迪有90 + 40 = 130颗。140 + 130 + 90 = 360，糖果总数不变，正确。"
           }
         ],
         "answerCheck": "最后 Jake 和 Ann 的糖果比是 14 : 9。"
@@ -1462,29 +2070,61 @@
     "hint": "Find the dimensions of the small rectangle. Use PQ : BC to find the height of each of the 3 similar triangles, then compare their total area with the rectangle.",
     "solution": {
       "en": {
-        "strategy": "Find the small rectangle's area, then use the 5 : 3 similar-triangle relationship in the diagram to obtain the total shaded-triangle area.",
+        "strategy": "Find the small rectangle's area and the shaded area, then compare them.",
         "steps": [
           {
-            "title": "Find the small rectangle",
-            "text": "Its dimensions are 26 − 4 − 4 = 18 m and 19 − 2 − 2 = 15 m, so its area is 18 × 15 = 270 m2."
+            "title": "Find the small rectangle's length",
+            "text": "There is a 4 m gap on each side. So the length is 26 − 4 − 4 = 18 m."
           },
           {
-            "title": "Compare the areas",
-            "text": "Using PQ : BC = 5 : 3 for the similar triangles shown gives a total shaded area of 216 m2. Therefore shaded : small rectangle = 216 : 270 = 4 : 5."
+            "title": "Find the small rectangle's width",
+            "text": "There is a 2 m gap at the top and bottom. So the width is 19 − 2 − 2 = 15 m."
+          },
+          {
+            "title": "Find the small rectangle's area",
+            "text": "Area = length × width. 18 × 15 = 270 m2."
+          },
+          {
+            "title": "Find the shaded area",
+            "text": "The figure uses PQ : BC = 5 : 3 for the similar triangles. From this, the shaded area is 216 m2."
+          },
+          {
+            "title": "Write the ratio",
+            "text": "Shaded : small rectangle = 216 : 270. Divide both by 54 to get 4 : 5."
+          },
+          {
+            "title": "Check",
+            "text": "4 × 54 = 216 and 5 × 54 = 270. So 216 : 270 = 4 : 5 is correct."
           }
         ],
         "answerCheck": "The shaded portion to the small rectangle is 4 : 5."
       },
       "zh-Hans": {
-        "strategy": "先求小长方形面积，再使用图中相似三角形的 5 : 3 关系求阴影三角形总面积。",
+        "strategy": "先求小长方形的面积和阴影面积，再比较两者。",
         "steps": [
           {
-            "title": "求小长方形",
-            "text": "它的尺寸是 26 − 4 − 4 = 18 m 和 19 − 2 − 2 = 15 m，所以面积是 18 × 15 = 270 m2。"
+            "title": "求小长方形的长",
+            "text": "左右两边各空出4 m。所以长是26 − 4 − 4 = 18 m。"
           },
           {
-            "title": "比较面积",
-            "text": "利用图中相似三角形的 PQ : BC = 5 : 3，可得阴影总面积是 216 m2。因此阴影部分 : 小长方形 = 216 : 270 = 4 : 5。"
+            "title": "求小长方形的宽",
+            "text": "上下两边各空出2 m。所以宽是19 − 2 − 2 = 15 m。"
+          },
+          {
+            "title": "求小长方形的面积",
+            "text": "面积 = 长 × 宽。18 × 15 = 270 m2。"
+          },
+          {
+            "title": "求阴影面积",
+            "text": "图中相似三角形的PQ : BC = 5 : 3。由此得出阴影面积是216 m2。"
+          },
+          {
+            "title": "写出比",
+            "text": "阴影 : 小长方形 = 216 : 270。两边同时除以54，得4 : 5。"
+          },
+          {
+            "title": "检查",
+            "text": "4 × 54 = 216，5 × 54 = 270。所以216 : 270 = 4 : 5，正确。"
           }
         ],
         "answerCheck": "阴影部分和小长方形面积的比是 4 : 5。"
@@ -1516,29 +2156,61 @@
     "hint": "Find the green percentage from the red percentage, then split the remaining percentage between white and orange in a 2 : 1 ratio.",
     "solution": {
       "en": {
-        "strategy": "Convert the percentages to counts, then split the remaining marbles in a 2 : 1 ratio.",
+        "strategy": "Find the red and white marbles, then find the difference.",
         "steps": [
           {
-            "title": "Find red and green",
-            "text": "Red = 40% of 350 = 140. Red is 10 percentage points more than green, so green = 30% of 350 = 105."
+            "title": "Find the red marbles",
+            "text": "40% of 350 are red. 350 × 40% = 140."
           },
           {
-            "title": "Find white and compare",
-            "text": "White plus orange = 350 − 140 − 105 = 105. In a 2 : 1 ratio, white = 2/3 × 105 = 70. Red exceeds white by 140 − 70 = 70."
+            "title": "Find the green marbles",
+            "text": "Red is 10 percentage points more than green. So green is 30%: 350 × 30% = 105."
+          },
+          {
+            "title": "Find white and orange together",
+            "text": "The rest are white or orange. 350 − 140 − 105 = 105."
+          },
+          {
+            "title": "Find the white marbles",
+            "text": "White is 2 times orange, so there are 3 parts. 1 part = 35, so white = 2 × 35 = 70."
+          },
+          {
+            "title": "Find the difference",
+            "text": "140 − 70 = 70. So there are 70 more red marbles than white."
+          },
+          {
+            "title": "Check",
+            "text": "Orange = 35, and 70 is 2 times 35. 140 + 105 + 70 + 35 = 350, which is correct."
           }
         ],
         "answerCheck": "There were 70 more red marbles than white marbles."
       },
       "zh-Hans": {
-        "strategy": "把百分数换成数量，再按 2 : 1 分配剩下的弹珠。",
+        "strategy": "先求红色和白色弹珠，再求相差多少。",
         "steps": [
           {
-            "title": "求红色和绿色弹珠",
-            "text": "红色 = 350 的 40% = 140。红色比绿色多 10 个百分点，所以绿色 = 350 的 30% = 105。"
+            "title": "求红色弹珠",
+            "text": "350颗中40%是红色。350 × 40% = 140颗。"
           },
           {
-            "title": "求白色并比较",
-            "text": "白色和橙色共有 350 − 140 − 105 = 105 个。按 2 : 1，白色 = 2/3 × 105 = 70 个。红色比白色多 140 − 70 = 70 个。"
+            "title": "求绿色弹珠",
+            "text": "红色比绿色多10个百分点。所以绿色占30%：350 × 30% = 105颗。"
+          },
+          {
+            "title": "求白色和橙色的总数",
+            "text": "其余是白色或橙色。350 − 140 − 105 = 105颗。"
+          },
+          {
+            "title": "求白色弹珠",
+            "text": "白色是橙色的2倍，共3份。1份 = 35颗，所以白色 = 2 × 35 = 70颗。"
+          },
+          {
+            "title": "求相差多少",
+            "text": "140 − 70 = 70。所以红色比白色多70颗。"
+          },
+          {
+            "title": "检查",
+            "text": "橙色35颗，70是35的2倍。140 + 105 + 70 + 35 = 350，正确。"
           }
         ],
         "answerCheck": "红色弹珠比白色弹珠多 70 个。"
@@ -1570,29 +2242,61 @@
     "hint": "Find the total remaining flour from the 45% given away. Group the bags as 2 bags of 3 kg with 1 bag of 2 kg.",
     "solution": {
       "en": {
-        "strategy": "Use the 45% given away to find the remaining flour, then group bags in the 2 : 1 number ratio.",
+        "strategy": "Find the flour left, then share it into equal groups of bags.",
         "steps": [
           {
-            "title": "Find flour left",
-            "text": "45% is 72 kg, so all flour = 72 ÷ 45% = 160 kg. The remainder is 160 − 72 = 88 kg."
+            "title": "Find the total flour",
+            "text": "Mike and Mary got 20% + 25% = 45%, which is 72 kg. So 1% = 1.6 kg, and 100% = 160 kg."
           },
           {
-            "title": "Make bag groups",
-            "text": "Each group has 2 bags of 3 kg and 1 bag of 2 kg, totalling 8 kg. 88 ÷ 8 = 11 groups, giving 22 3-kg bags and 11 2-kg bags."
+            "title": "Find the flour left",
+            "text": "The flour left is the part not given away. 160 − 72 = 88 kg."
+          },
+          {
+            "title": "Make a group of bags",
+            "text": "There are 2 bags of 3 kg for each 2-kg bag. So 1 group = 3 + 3 + 2 = 8 kg."
+          },
+          {
+            "title": "Find the number of groups",
+            "text": "Each group holds 8 kg. 88 ÷ 8 = 11 groups."
+          },
+          {
+            "title": "Find each type of bag",
+            "text": "11 groups give 11 bags of 2 kg and 2 × 11 = 22 bags of 3 kg."
+          },
+          {
+            "title": "Check",
+            "text": "22 × 3 + 11 × 2 = 66 + 22 = 88 kg. 22 is 2 times 11, which is correct."
           }
         ],
         "answerCheck": "There were 3-kg bags: 22; 2-kg bags: 11."
       },
       "zh-Hans": {
-        "strategy": "利用送出的 45% 求剩余面粉，再按袋数的 2 : 1 比分组。",
+        "strategy": "先求剩下的面粉，再把它分成一样的袋子组。",
         "steps": [
           {
-            "title": "求剩余面粉",
-            "text": "45% 是 72 kg，所以全部面粉 = 72 ÷ 45% = 160 kg。剩下 160 − 72 = 88 kg。"
+            "title": "求面粉总量",
+            "text": "迈克和玛丽得到20% + 25% = 45%，是72 kg。所以1% = 1.6 kg，100% = 160 kg。"
           },
           {
-            "title": "分组装袋",
-            "text": "每组有 2 个 3-kg 袋子和 1 个 2-kg 袋子，共 8 kg。88 ÷ 8 = 11 组，所以有 22 个 3-kg 袋子和 11 个 2-kg 袋子。"
+            "title": "求剩下的面粉",
+            "text": "剩下的就是没送出的部分。160 − 72 = 88 kg。"
+          },
+          {
+            "title": "组成1组袋子",
+            "text": "每1个2-kg袋子配2个3-kg袋子。所以1组 = 3 + 3 + 2 = 8 kg。"
+          },
+          {
+            "title": "求组数",
+            "text": "每组装8 kg。88 ÷ 8 = 11组。"
+          },
+          {
+            "title": "求每种袋子",
+            "text": "11组有11个2-kg袋子和2 × 11 = 22个3-kg袋子。"
+          },
+          {
+            "title": "检查",
+            "text": "22 × 3 + 11 × 2 = 66 + 22 = 88 kg。22是11的2倍，正确。"
           }
         ],
         "answerCheck": "3-kg 袋子有 22 个；2-kg 袋子有 11 个。"
@@ -1624,29 +2328,53 @@
     "hint": "Find Jane's sale payment first. Treat it as 80% of the original price, then add the 5% increase to express the after-sale price.",
     "solution": {
       "en": {
-        "strategy": "Use Jane's payments as the 80% sale price, then calculate the 105% after-sale price.",
+        "strategy": "Find the original price from Jane's payment, then find the price after the sale.",
         "steps": [
           {
-            "title": "Find the original price",
-            "text": "Sale payment = $300 + 16 × $120 = $2220. This is 80% of the original price, so original price = $2220 ÷ 80% = $2775."
+            "title": "Find Jane's payment",
+            "text": "Jane paid $300 down and 16 instalments. $300 + 16 × $120 = $2220."
           },
           {
-            "title": "Apply the after-sale increase",
-            "text": "After the sale the price is 105% of the original: $2775 × 1.05 = $2913.75."
+            "title": "Find the sale percent",
+            "text": "The price fell by 20%, so the sale price was 100% − 20% = 80%."
+          },
+          {
+            "title": "Find the original price",
+            "text": "80% is $2220. So 1% = $27.75, and 100% = $2775."
+          },
+          {
+            "title": "Find the price after the sale",
+            "text": "The text uses 100% + 5% = 105% of the original price. $2775 × 105% = $2913.75."
+          },
+          {
+            "title": "Check",
+            "text": "80% of $2775 = $2220, which is Jane's payment. $2913.75 ÷ $2775 = 1.05."
           }
         ],
         "answerCheck": "The television set after the sale cost $2913.75."
       },
       "zh-Hans": {
-        "strategy": "把 Jane 的付款作为 80% 的售价，再求售后 105% 的价格。",
+        "strategy": "先用简付的钱求出原价，再求促销后的价格。",
         "steps": [
           {
-            "title": "求原价",
-            "text": "售价付款 = $300 + 16 × $120 = $2220。这是原价的 80%，所以原价 = $2220 ÷ 80% = $2775。"
+            "title": "求简付的钱",
+            "text": "简先付$300，再付16期月供。$300 + 16 × $120 = $2220。"
           },
           {
-            "title": "计算售后价格",
-            "text": "售后价格是原价的 105%：$2775 × 1.05 = $2913.75。"
+            "title": "求促销价的百分比",
+            "text": "价格降低了20%，所以促销价是100% − 20% = 80%。"
+          },
+          {
+            "title": "求原价",
+            "text": "80%是$2220。所以1% = $27.75，100% = $2775。"
+          },
+          {
+            "title": "求促销后的价格",
+            "text": "这里按原价的100% + 5% = 105%计算。$2775 × 105% = $2913.75。"
+          },
+          {
+            "title": "检查",
+            "text": "$2775的80% = $2220，等于简付的钱。$2913.75 ÷ $2775 = 1.05，正确。"
           }
         ],
         "answerCheck": "电视机售后价格是 $2913.75。"
@@ -1678,29 +2406,53 @@
     "hint": "If 90% of the Chinese books is 72, find the original Chinese number. Use 4 : 3 for Malay, then use the 20% English share.",
     "solution": {
       "en": {
-        "strategy": "Undo the 10% sale of Chinese books, use the 4 : 3 ratio, then use the 20% English share.",
+        "strategy": "Find the Chinese and Malay books, then use them to find the English books.",
         "steps": [
           {
-            "title": "Find Chinese and Malay books",
-            "text": "72 Chinese books are 90% of the original, so Chinese = 72 ÷ 90% = 80. With Chinese : Malay = 4 : 3, Malay = 80 × 3/4 = 60."
+            "title": "Find the Chinese books",
+            "text": "10% were sold, so 72 is 90% of the Chinese books. 1% = 0.8, so 100% = 80."
           },
           {
-            "title": "Find English books",
-            "text": "Chinese plus Malay is 80 + 60 = 140, which is 80% of all books. Total = 140 ÷ 80% = 175, so English = 20% × 175 = 35."
+            "title": "Find the Malay books",
+            "text": "Chinese : Malay = 4 : 3, so 1 part = 80 ÷ 4 = 20. Malay = 3 × 20 = 60."
+          },
+          {
+            "title": "Find the total",
+            "text": "Chinese and Malay are 100% − 20% = 80% of all books. 80 + 60 = 140, so the total is 140 ÷ 80% = 175."
+          },
+          {
+            "title": "Find the English books",
+            "text": "English books are 20% of 175. 175 × 20% = 35."
+          },
+          {
+            "title": "Check",
+            "text": "35 + 80 + 60 = 175. 80 : 60 = 4 : 3. 90% of 80 = 72, which is correct."
           }
         ],
         "answerCheck": "The original numbers were English: 35; Chinese: 80; Malay: 60."
       },
       "zh-Hans": {
-        "strategy": "先还原卖出 10% 前的华文书数量，使用 4 : 3，再利用英文书占 20%。",
+        "strategy": "先求中文书和马来文书，再用它们求英文书。",
         "steps": [
           {
-            "title": "求华文书和马来文书",
-            "text": "72 本华文书是原来的 90%，所以华文书 = 72 ÷ 90% = 80。本数比为 4 : 3，所以马来文书 = 80 × 3/4 = 60。"
+            "title": "求中文书",
+            "text": "卖出10%，所以72本是中文书的90%。1% = 0.8本，所以100% = 80本。"
+          },
+          {
+            "title": "求马来文书",
+            "text": "中文 : 马来文 = 4 : 3，所以1份 = 80 ÷ 4 = 20本。马来文书 = 3 × 20 = 60本。"
+          },
+          {
+            "title": "求总数",
+            "text": "中文书和马来文书占100% − 20% = 80%。80 + 60 = 140，所以总数是140 ÷ 80% = 175本。"
           },
           {
             "title": "求英文书",
-            "text": "华文书和马来文书共有 80 + 60 = 140 本，这是全部书的 80%。总数 = 140 ÷ 80% = 175，所以英文书 = 20% × 175 = 35 本。"
+            "text": "英文书占175本的20%。175 × 20% = 35本。"
+          },
+          {
+            "title": "检查",
+            "text": "35 + 80 + 60 = 175。80 : 60 = 4 : 3。80的90% = 72，正确。"
           }
         ],
         "answerCheck": "起初英文书有 35 本；华文书有 80 本；马来文书有 60 本。"
@@ -1732,29 +2484,61 @@
     "hint": "Find the Dance Society percentage of the whole class, then the choir percentage. Use their 108-student difference to find the class total.",
     "solution": {
       "en": {
-        "strategy": "Express Art, Dance, and choir as percentages of the whole class, then use the 108-student difference.",
+        "strategy": "Find each group as a percent of the class, then use the 108 to find the class size.",
         "steps": [
           {
-            "title": "Find each remaining percentage",
-            "text": "After 40% join Art, 60% remain. Dance gets 20% of 60%, or 12% of the class. Choir gets 60% − 12% = 48%."
+            "title": "Find the 3 percents",
+            "text": "Art has 40%, so 60% remain. Dance gets 20% of 60% = 12%. Choir gets 60% − 12% = 48%."
           },
           {
-            "title": "Use the difference",
-            "text": "Choir exceeds Dance by 48% − 12% = 36%, and this is 108 students. Class total = 108 ÷ 36% = 300. Art = 40% × 300 = 120; choir = 48% × 300 = 144; difference = 24 students."
+            "title": "Find the percent gap",
+            "text": "Choir has 48% − 12% = 36% more of the class than Dance."
+          },
+          {
+            "title": "Find the class size",
+            "text": "36% is 108 students. So 1% = 3, and 100% = 300."
+          },
+          {
+            "title": "Find Art and Choir",
+            "text": "Art: 40% of 300 = 120. Choir: 48% of 300 = 144."
+          },
+          {
+            "title": "Find the difference",
+            "text": "144 − 120 = 24. So 24 fewer students joined the Art Club."
+          },
+          {
+            "title": "Check",
+            "text": "Dance: 12% of 300 = 36. 144 − 36 = 108, and 120 + 36 + 144 = 300."
           }
         ],
         "answerCheck": "24 students joined the Art Club fewer than the choir."
       },
       "zh-Hans": {
-        "strategy": "把美术、舞蹈和合唱团人数都写成全班的百分数，再利用 108 人的差。",
+        "strategy": "先求每组占全班的百分之几，再用108人求出全班人数。",
         "steps": [
           {
-            "title": "求各部分百分数",
-            "text": "40% 加入美术社后还剩 60%。舞蹈社占剩余人数的 20%，即全班的 12%。合唱团占 60% − 12% = 48%。"
+            "title": "求3个百分比",
+            "text": "美术占40%，剩下60%。舞蹈占60%的20% = 12%。合唱团占60% − 12% = 48%。"
           },
           {
-            "title": "利用人数差",
-            "text": "合唱团比舞蹈社多 48% − 12% = 36%，即 108 人。全班人数 = 108 ÷ 36% = 300。美术社 = 40% × 300 = 120，合唱团 = 48% × 300 = 144，差是 24 人。"
+            "title": "求百分比的差",
+            "text": "合唱团比舞蹈社多48% − 12% = 36%。"
+          },
+          {
+            "title": "求全班人数",
+            "text": "36%是108人。所以1% = 3人，100% = 300人。"
+          },
+          {
+            "title": "求美术和合唱团",
+            "text": "美术：300的40% = 120人。合唱团：300的48% = 144人。"
+          },
+          {
+            "title": "求相差多少",
+            "text": "144 − 120 = 24。所以美术俱乐部比合唱团少24人。"
+          },
+          {
+            "title": "检查",
+            "text": "舞蹈社：300的12% = 36人。144 − 36 = 108，120 + 36 + 144 = 300，正确。"
           }
         ],
         "answerCheck": "加入美术社的人数比合唱团少 24 人。"
@@ -1786,29 +2570,53 @@
     "hint": "Use the 5 : 2 difference to find the 80% remaining after food. Then find 20% of the whole salary.",
     "solution": {
       "en": {
-        "strategy": "Use the 5 : 2 difference to find the 80% remaining salary, then calculate the food share.",
+        "strategy": "Find the money left after food, then find the salary and the food money.",
         "steps": [
           {
-            "title": "Find the amount after food",
-            "text": "Savings exceed the amount given to his mother by 5 − 2 = 3 parts, or $210. Thus 1 part = $70 and the remainder is (5 + 2) × $70 = $490."
+            "title": "Find 1 part",
+            "text": "Savings are 5 parts and the gift is 2 parts. The gap of 3 parts is $210, so 1 part = $70."
           },
           {
-            "title": "Find food spending",
-            "text": "$490 is 80% of Peter's weekly salary, so salary = $490 ÷ 80% = $612.50. Food spending = 20% × $612.50 = $122.50."
+            "title": "Find the money after food",
+            "text": "Savings and gift together are 7 parts. 7 × $70 = $490."
+          },
+          {
+            "title": "Find the salary",
+            "text": "Food took 20%, so $490 is 80% of the salary. 1% = $6.125, so 100% = $612.50."
+          },
+          {
+            "title": "Find the food money",
+            "text": "Food is 20% of $612.50. $612.50 × 20% = $122.50."
+          },
+          {
+            "title": "Check",
+            "text": "$612.50 − $122.50 = $490. Savings $350 − gift $140 = $210, which is correct."
           }
         ],
         "answerCheck": "He spent $122.50 on food each week."
       },
       "zh-Hans": {
-        "strategy": "用 5 : 2 的差求花在食物后剩下的 80%，再求食物开支。",
+        "strategy": "先求买食物后剩下的钱，再求工资和食物的钱。",
         "steps": [
           {
-            "title": "求食物后的金额",
-            "text": "储蓄比给母亲的钱多 5 − 2 = 3 份，即 $210。所以 1 份 = $70，剩余金额 = (5 + 2) × $70 = $490。"
+            "title": "求1份",
+            "text": "储蓄是5份，给母亲的是2份。相差3份是$210，所以1份 = $70。"
           },
           {
-            "title": "求食物开支",
-            "text": "$490 是 Peter 周薪的 80%，所以周薪 = $490 ÷ 80% = $612.50。食物开支 = 20% × $612.50 = $122.50。"
+            "title": "求买食物后剩下的钱",
+            "text": "储蓄和给母亲的钱共7份。7 × $70 = $490。"
+          },
+          {
+            "title": "求工资",
+            "text": "食物用去20%，所以$490是工资的80%。1% = $6.125，所以100% = $612.50。"
+          },
+          {
+            "title": "求食物的钱",
+            "text": "食物占$612.50的20%。$612.50 × 20% = $122.50。"
+          },
+          {
+            "title": "检查",
+            "text": "$612.50 − $122.50 = $490。储蓄$350 − 给母亲$140 = $210，正确。"
           }
         ],
         "answerCheck": "他每周花在食物上的钱是 $122.50。"
@@ -1840,29 +2648,53 @@
     "hint": "The 72 entrants equal 1/3 of the original number of women. Find the original women count, then use the 60% share.",
     "solution": {
       "en": {
-        "strategy": "Use the 72 new women as 1/3 of the original women count, then use the 60% share.",
+        "strategy": "Find the women at first, then find all the people and the men.",
         "steps": [
           {
-            "title": "Find original women",
-            "text": "72 is 1/3 of the original number of women, so original women = 72 × 3 = 216."
+            "title": "Find the women at first",
+            "text": "72 is 1/3 of the women at first. So the women were 3 × 72 = 216."
           },
           {
-            "title": "Find original men",
-            "text": "216 women are 60% of all people, so original total = 216 ÷ 60% = 360. Men = 360 − 216 = 144 men."
+            "title": "Find all the people",
+            "text": "216 women are 60% of the people. 1% = 3.6, so 100% = 360."
+          },
+          {
+            "title": "Find the men",
+            "text": "Everyone who is not a woman is a man. 360 − 216 = 144."
+          },
+          {
+            "title": "Find the men as a percent",
+            "text": "Men are 100% − 60% = 40%. 40% of 360 = 144, which matches."
+          },
+          {
+            "title": "Check",
+            "text": "1/3 of 216 = 72 more women. 216 is 60% of 216 + 144 = 360, which is correct."
           }
         ],
         "answerCheck": "There were 144 men at first."
       },
       "zh-Hans": {
-        "strategy": "把新增的 72 名女性作为原有女性人数的 1/3，再使用 60% 的比例。",
+        "strategy": "先求原来的女性人数，再求总人数和男性人数。",
         "steps": [
           {
-            "title": "求原有女性人数",
-            "text": "72 是原有女性人数的 1/3，所以原有女性人数 = 72 × 3 = 216。"
+            "title": "求原来的女性",
+            "text": "72人是原来女性人数的1/3。所以原来有3 × 72 = 216名女性。"
           },
           {
-            "title": "求原有男性人数",
-            "text": "216 名女性占总人数的 60%，所以原有总人数 = 216 ÷ 60% = 360。男性 = 360 − 216 = 144 名。"
+            "title": "求总人数",
+            "text": "216名女性占全部人数的60%。1% = 3.6人，所以100% = 360人。"
+          },
+          {
+            "title": "求男性",
+            "text": "不是女性的就是男性。360 − 216 = 144人。"
+          },
+          {
+            "title": "用百分比求男性",
+            "text": "男性占100% − 60% = 40%。360的40% = 144人，结果一样。"
+          },
+          {
+            "title": "检查",
+            "text": "216的1/3 = 72，正好是新来的女性。216是216 + 144 = 360的60%，正确。"
           }
         ],
         "answerCheck": "起初有 144 名男性。"
@@ -1894,29 +2726,53 @@
     "hint": "Use the equal sides to identify isosceles triangles and use alternate angles on the parallel lines. Then apply the 180° angle sum in a triangle.",
     "solution": {
       "en": {
-        "strategy": "Use the equal sides to find the isosceles-triangle angles, then use parallel-line angle facts in the trapezium.",
+        "strategy": "Use the equal sides and the parallel lines to find x, y and z.",
         "steps": [
           {
+            "title": "Find the base angles",
+            "text": "AC = CB, so triangle ACB has 2 equal base angles. (180° − 44°) ÷ 2 = 68°."
+          },
+          {
             "title": "Find x and y",
-            "text": "In triangle ACB, AC = CB and angle ACB = 44°, so its base angles are (180° − 44°) ÷ 2 = 68°. Since DA = AC and the parallelogram's parallel sides give angle DAC = 44°, triangle DAC has base angles x = 68° and y = 68°."
+            "text": "Triangle DAC uses the same 68° angles, because DA = AC and DC is parallel to AB. So x = 68° and y = 68°."
+          },
+          {
+            "title": "Find the angle at D",
+            "text": "At D, angle FDC and angle EDF join. 32° + 37° = 69°."
           },
           {
             "title": "Find z",
-            "text": "At D, the angle between DC and DE is angle FDC + angle EDF = 32° + 37° = 69°. Since DC is parallel to EF, the co-interior angle z = 180° − 69° = 111°."
+            "text": "DC is parallel to EF, so z and 69° add up to 180°. z = 180° − 69° = 111°."
+          },
+          {
+            "title": "Check",
+            "text": "68° + 68° + 44° = 180° in triangle ACB. 69° + 111° = 180° for the parallel lines."
           }
         ],
         "answerCheck": "x = 68°; y = 68°; z = 111°."
       },
       "zh-Hans": {
-        "strategy": "用相等边求等腰三角形的角，再在梯形中使用平行线角的关系。",
+        "strategy": "用相等的边和平行线求出x、y和z。",
         "steps": [
           {
-            "title": "求 x 和 y",
-            "text": "在三角形 ACB 中，AC = CB，且角 ACB = 44°，所以底角是 (180° − 44°) ÷ 2 = 68°。由 DA = AC 和平行四边形的平行边可得角 DAC = 44°，所以三角形 DAC 的底角 x = 68°、y = 68°。"
+            "title": "求底角",
+            "text": "AC = CB，所以三角形ACB的2个底角相等。(180° − 44°) ÷ 2 = 68°。"
           },
           {
-            "title": "求 z",
-            "text": "在 D 点，DC 和 DE 之间的角 = 角 FDC + 角 EDF = 32° + 37° = 69°。因为 DC 平行于 EF，同旁内角相加为 180°，所以 z = 180° − 69° = 111°。"
+            "title": "求x和y",
+            "text": "因为DA = AC，且DC与AB平行，三角形DAC也有同样的68°角。所以x = 68°，y = 68°。"
+          },
+          {
+            "title": "求D处的角",
+            "text": "在D处，∠FDC和∠EDF合在一起。32° + 37° = 69°。"
+          },
+          {
+            "title": "求z",
+            "text": "DC与EF平行，所以z和69°加起来是180°。z = 180° − 69° = 111°。"
+          },
+          {
+            "title": "检查",
+            "text": "三角形ACB中68° + 68° + 44° = 180°。平行线中69° + 111° = 180°，正确。"
           }
         ],
         "answerCheck": "x = 68°；y = 68°；z = 111°。"
@@ -1948,37 +2804,53 @@
     "hint": "First find angle ABE in triangle ABE. Use the square's right angle at B to find angle PBC, then find the vertex angle of isosceles triangle BPQ.",
     "solution": {
       "en": {
-        "strategy": "Use the square to chase the angles at B, then use the equal sides BP = BQ to split the remaining angle equally.",
+        "strategy": "Find the top angle of triangle BPQ, then find its equal base angles.",
         "steps": [
           {
             "title": "Find angle ABE",
-            "text": "ABCD is a square, so ∠BAE = 90°. ∠ABE = 180° − 90° − 50° = 40°."
+            "text": "The square's corner A is 90°. Angles in triangle ABE add to 180°. So 180° − 90° − 50° = 40°."
           },
           {
-            "title": "Find the vertex angle of triangle BPQ",
-            "text": "At B, ∠PBC = 90° − 40° − 42° = 8°. Therefore ∠PBQ = 8° + 54° = 62°."
+            "title": "Find angle PBC",
+            "text": "The square's corner B is 90°. So angle PBC = 90° − 40° − 42° = 8°."
           },
           {
-            "title": "Use the isosceles triangle",
-            "text": "BP = BQ, so the 2 base angles are equal. Each is (180° − 62°) ÷ 2."
+            "title": "Find angle PBQ",
+            "text": "Angle PBQ is angle PBC plus angle QBC. 8° + 54° = 62°."
+          },
+          {
+            "title": "Find angle BPQ",
+            "text": "BP = BQ, so the 2 base angles are equal. (180° − 62°) ÷ 2 = 59°."
+          },
+          {
+            "title": "Check",
+            "text": "59° + 59° + 62° = 180°. At B: 40° + 42° + 8° = 90°. Both are correct."
           }
         ],
         "answerCheck": "59°"
       },
       "zh-Hans": {
-        "strategy": "利用正方形求B点的角，再用BP = BQ把等腰三角形剩下的角平均分成2个底角。",
+        "strategy": "先求三角形BPQ的顶角，再求相等的底角。",
         "steps": [
           {
             "title": "求∠ABE",
-            "text": "ABCD是正方形，所以∠BAE = 90°。∠ABE = 180° − 90° − 50° = 40°。"
+            "text": "正方形的角A是90°。三角形ABE的内角和是180°。所以180° − 90° − 50° = 40°。"
           },
           {
-            "title": "求三角形BPQ的顶角",
-            "text": "在B点，∠PBC = 90° − 40° − 42° = 8°。所以∠PBQ = 8° + 54° = 62°。"
+            "title": "求∠PBC",
+            "text": "正方形的角B是90°。所以∠PBC = 90° − 40° − 42° = 8°。"
           },
           {
-            "title": "使用等腰三角形",
-            "text": "BP = BQ，所以2个底角相等。每个底角是(180° − 62°) ÷ 2。"
+            "title": "求∠PBQ",
+            "text": "∠PBQ是∠PBC加∠QBC。8° + 54° = 62°。"
+          },
+          {
+            "title": "求∠BPQ",
+            "text": "BP = BQ，所以2个底角相等。(180° − 62°) ÷ 2 = 59°。"
+          },
+          {
+            "title": "检查",
+            "text": "59° + 59° + 62° = 180°。在B处：40° + 42° + 8° = 90°。都正确。"
           }
         ],
         "answerCheck": "59°"
@@ -2010,37 +2882,61 @@
     "hint": "Find the percentage remaining after the 3 gifts. Of that remainder, the children receive 2/5; use their 66 muffins to find the original total.",
     "solution": {
       "en": {
-        "strategy": "Express the children’s muffins as a fraction of the original batch, then use the sale fraction to find the money collected.",
+        "strategy": "Find the children's share of all the muffins, then find the total and the sales money.",
         "steps": [
           {
-            "title": "Find the share remaining after the gifts",
-            "text": "Mrs Cox kept 15%, gave away 20%, and gave away 10%, so 100% − 15% − 20% − 10% = 55% remained."
+            "title": "Find the part left",
+            "text": "She kept or gave away 15% + 20% + 10% = 45%. So 100% − 45% = 55% is left."
           },
           {
-            "title": "Use the children’s 2/5 share",
-            "text": "After 3/5 of the 55% was sold, the children received 2/5 of 55% = 22% of the original. Since 22% is 66 muffins, the original number was 66 ÷ 22 × 100 = 300 muffins."
+            "title": "Find the children's share",
+            "text": "She sold 3/5 of the rest, so the children got 2/5. 2/5 of 55% = 22% of all muffins."
           },
           {
-            "title": "Find the sale money",
-            "text": "The number sold was 3/5 × 55% × 300 = 99 muffins. At $1.40 each, 99 × $1.40 = $138.60."
+            "title": "Find the total",
+            "text": "22% is 66 muffins. So 1% = 3, and 100% = 300 muffins."
+          },
+          {
+            "title": "Find the muffins sold",
+            "text": "55% of 300 = 165 muffins were left. She sold 3/5 of 165 = 99."
+          },
+          {
+            "title": "Find the money",
+            "text": "Each sold muffin earns $1.40. 99 × $1.40 = $138.60."
+          },
+          {
+            "title": "Check",
+            "text": "99 sold + 66 to the children = 165, which is 55% of 300. 66 is 2/5 of 165."
           }
         ],
         "answerCheck": "(a) 300 muffins; (b) $138.60"
       },
       "zh-Hans": {
-        "strategy": "把孩子得到的松饼表示成原来总数的一个分数，再求卖出部分的收入。",
+        "strategy": "先求孩子们得到的松饼占全部的百分之几，再求总数和卖得的钱。",
         "steps": [
           {
-            "title": "求赠送后剩下的百分比",
-            "text": "Mrs Cox留下15%，捐出20%，送给邻居10%，所以剩下100% − 15% − 20% − 10% = 55%。"
+            "title": "求剩下的部分",
+            "text": "她留下和送出共15% + 20% + 10% = 45%。所以剩下100% − 45% = 55%。"
           },
           {
-            "title": "利用孩子得到的2/5",
-            "text": "卖出55%的3/5后，孩子得到55%的2/5，也就是原来总数的22%。22%是66个松饼，所以原来有66 ÷ 22 × 100 = 300个松饼。"
+            "title": "求孩子们的部分",
+            "text": "剩下的卖出3/5，所以孩子们得到2/5。55%的2/5 = 全部的22%。"
           },
           {
-            "title": "求卖松饼所得的钱",
-            "text": "卖出的松饼数为3/5 × 55% × 300 = 99个。每个$1.40，所以收入99 × $1.40 = $138.60。"
+            "title": "求总数",
+            "text": "22%是66个。所以1% = 3个，100% = 300个。"
+          },
+          {
+            "title": "求卖出的松饼",
+            "text": "300的55% = 165个剩下。她卖出165的3/5 = 99个。"
+          },
+          {
+            "title": "求卖得的钱",
+            "text": "每卖1个得$1.40。99 × $1.40 = $138.60。"
+          },
+          {
+            "title": "检查",
+            "text": "卖出99个 + 给孩子66个 = 165个，是300的55%。66是165的2/5，正确。"
           }
         ],
         "answerCheck": "答案：(a) 300个松饼；(b) $138.60。"

@@ -320,7 +320,7 @@
     "hint": "1st subtract the January readings. Apply the charge to each complete block of 1000 units and then the final partial block; reverse that process for February.",
     "solution": {
       "en": {
-        "strategy": "Find January's units and charge, then find the most units February's bill can pay for.",
+        "strategy": "Charge each started block of 1000 units, then work backwards for February.",
         "steps": [
           {
             "title": "Find January's units",
@@ -328,25 +328,29 @@
           },
           {
             "title": "Find January's charge",
-            "text": "3045 units go past 3000, so they reach the 4th block. $2.20 + $2.50 + $2.80 + $3.00 = $10.50."
+            "text": "3000 units fill 3 blocks: $2.20 + $2.50 + $2.80. The last 45 units start the 4th block, so add $3.00. The total is $10.50."
           },
           {
             "title": "Find February's blocks",
-            "text": "$7.50 = $2.20 + $2.50 + $2.80. This pays for the first 3 blocks only."
+            "text": "$7.50 = $2.20 + $2.50 + $2.80. So Tom paid for the first 3 blocks."
           },
           {
             "title": "Find February's most units",
-            "text": "3 blocks cover at most 3 × 1000 = 3000 units. So the largest reading is 4090 + 3000 = 7090."
+            "text": "Each block is 1000 units or less. So 3 blocks are at most 3 × 1000 = 3000 units."
+          },
+          {
+            "title": "Find the meter reading",
+            "text": "February starts at 4090 units. 4090 + 3000 = 7090 units."
           },
           {
             "title": "Check",
-            "text": "7090 − 4090 = 3000 units, which fits in 3 blocks. 3 blocks cost $7.50, which is correct."
+            "text": "7090 − 4090 = 3000 units, which costs $7.50. 1 more unit starts the 4th block and costs $3.00 more."
           }
         ],
         "answerCheck": "(a) $10.50; (b) 7090 units"
       },
       "zh-Hans": {
-        "strategy": "先求一月的用电和电费，再求二月$7.50最多能付多少单位。",
+        "strategy": "每开始一个1000单位的区间就收一次费，再倒推二月。",
         "steps": [
           {
             "title": "求一月用电",
@@ -354,19 +358,23 @@
           },
           {
             "title": "求一月电费",
-            "text": "3045单位超过3000，所以用到第4段。$2.20 + $2.50 + $2.80 + $3.00 = $10.50。"
+            "text": "3000单位用满3段：$2.20 + $2.50 + $2.80。最后45单位开始第4段，所以加$3.00。合计$10.50。"
           },
           {
             "title": "求二月用到几段",
-            "text": "$7.50 = $2.20 + $2.50 + $2.80。只付了前3段。"
+            "text": "$7.50 = $2.20 + $2.50 + $2.80。所以Tom付了前3段。"
           },
           {
             "title": "求二月最多用电",
-            "text": "3段最多是3 × 1000 = 3000单位。所以最大读数是4090 + 3000 = 7090单位。"
+            "text": "每段是1000单位或以下。所以3段最多是3 × 1000 = 3000单位。"
+          },
+          {
+            "title": "求电表读数",
+            "text": "二月从4090单位开始。4090 + 3000 = 7090单位。"
           },
           {
             "title": "检查",
-            "text": "7090 − 4090 = 3000单位，正好在3段内。3段电费是$7.50，正确。"
+            "text": "7090 − 4090 = 3000单位，电费$7.50。再多1单位就开始第4段，要多付$3.00。"
           }
         ],
         "answerCheck": "答案：(a) $10.50；(b) 7090单位。"

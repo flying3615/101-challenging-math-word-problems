@@ -4218,53 +4218,53 @@ window.QUESTION_BANK = [
     "hint": "Add 3% interest after the 1st year, then calculate 3% of that new balance for the 2nd year. Finally keep 2/3 of the amount.",
     "solution": {
       "en": {
-        "strategy": "Find the money after 2 years of interest, then take away 1/3.",
+        "strategy": "Add 2 years of interest, then take away the 1/3 that Sean took out.",
         "steps": [
           {
             "title": "Find the money after year 1",
-            "text": "3% interest adds 3 cents to every dollar. So multiply by 1.03: $1500 × 1.03 = $1545."
+            "text": "3% means 3/100. 3/100 × $1500 = $45. Add it to the money: $1500 + $45 = $1545."
           },
           {
             "title": "Find the money after year 2",
-            "text": "Interest in year 2 is on the new amount. $1545 × 1.03 = $1591.35."
+            "text": "Year 2 interest is on the new amount. 3/100 × $1545 = $46.35. So $1545 + $46.35 = $1591.35."
           },
           {
-            "title": "Find the part left",
-            "text": "He took out 1/3, so 2/3 stays in the bank."
+            "title": "Find the money taken out",
+            "text": "He took out 1/3 of the money. 1/3 × $1591.35 = $530.45."
           },
           {
             "title": "Find the money left",
-            "text": "$1591.35 ÷ 3 = $530.45. 2/3 is 2 × $530.45 = $1060.90."
+            "text": "Take away the money he took out. $1591.35 − $530.45 = $1060.90."
           },
           {
             "title": "Check",
-            "text": "$1591.35 − $530.45 = $1060.90, which is correct."
+            "text": "He took out 1/3, so 2/3 is left. 2 × $530.45 = $1060.90, which is correct."
           }
         ],
         "answerCheck": "The amount left is $1060.90."
       },
       "zh-Hans": {
-        "strategy": "先求存2年后的钱，再减去1/3。",
+        "strategy": "先加上2年的利息，再减去肖恩取出的1/3。",
         "steps": [
           {
             "title": "求第1年后的钱",
-            "text": "3%的利息就是每$1多3分。所以乘1.03：$1500 × 1.03 = $1545。"
+            "text": "3%就是3/100。3/100 × $1500 = $45。把它加到钱里：$1500 + $45 = $1545。"
           },
           {
             "title": "求第2年后的钱",
-            "text": "第2年的利息按新的钱数算。$1545 × 1.03 = $1591.35。"
+            "text": "第2年的利息按新的钱数算。3/100 × $1545 = $46.35。所以$1545 + $46.35 = $1591.35。"
           },
           {
-            "title": "求留下的部分",
-            "text": "他取出1/3，所以银行里留下2/3。"
+            "title": "求取出的钱",
+            "text": "他取出了钱的1/3。1/3 × $1591.35 = $530.45。"
           },
           {
             "title": "求剩下的钱",
-            "text": "$1591.35 ÷ 3 = $530.45。2/3是2 × $530.45 = $1060.90。"
+            "text": "减去他取出的钱。$1591.35 − $530.45 = $1060.90。"
           },
           {
             "title": "检查",
-            "text": "$1591.35 − $530.45 = $1060.90，正确。"
+            "text": "他取出1/3，所以剩下2/3。2 × $530.45 = $1060.90，正确。"
           }
         ],
         "answerCheck": "银行中剩下 $1060.90。"
@@ -4874,23 +4874,23 @@ window.QUESTION_BANK = [
     "hint": "Find the dimensions of the small rectangle. Use PQ : BC to find the height of each of the 3 similar triangles, then compare their total area with the rectangle.",
     "solution": {
       "en": {
-        "strategy": "Find the small rectangle's area and the shaded area, then compare them.",
+        "strategy": "Find each triangle's size, take the 3 triangles from the small rectangle, then compare.",
         "steps": [
           {
-            "title": "Find the small rectangle's length",
-            "text": "There is a 4 m gap on each side. So the length is 26 − 4 − 4 = 18 m."
+            "title": "Find the small rectangle",
+            "text": "Take away the gaps on each side. Breadth = 19 − 2 − 2 = 15 m. Length = 26 − 4 − 4 = 18 m."
           },
           {
-            "title": "Find the small rectangle's width",
-            "text": "There is a 2 m gap at the top and bottom. So the width is 19 − 2 − 2 = 15 m."
+            "title": "Find each triangle's height",
+            "text": "In the figure, PQ is the small rectangle's breadth, so PQ = 15 m. BC is the part below a triangle. So the triangle's height is 5 − 3 = 2 units. 5 units = 15 m, so 1 unit = 3 m. The height is 2 × 3 = 6 m."
           },
           {
-            "title": "Find the small rectangle's area",
-            "text": "Area = length × width. 18 × 15 = 270 m2."
+            "title": "Find each triangle's base",
+            "text": "The 3 triangles fill the 18 m length. So each base is 18 ÷ 3 = 6 m."
           },
           {
             "title": "Find the shaded area",
-            "text": "The figure uses PQ : BC = 5 : 3 for the similar triangles. From this, the shaded area is 216 m2."
+            "text": "1 triangle = 1/2 × 6 × 6 = 18 m2. 3 triangles = 3 × 18 = 54 m2. The small rectangle is 15 × 18 = 270 m2. The triangles are not shaded, so the shaded area is 270 − 54 = 216 m2."
           },
           {
             "title": "Write the ratio",
@@ -4898,29 +4898,29 @@ window.QUESTION_BANK = [
           },
           {
             "title": "Check",
-            "text": "4 × 54 = 216 and 5 × 54 = 270. So 216 : 270 = 4 : 5 is correct."
+            "text": "216 + 54 = 270, so the parts fill the rectangle. 4 × 54 = 216 and 5 × 54 = 270, which is correct."
           }
         ],
         "answerCheck": "The shaded portion to the small rectangle is 4 : 5."
       },
       "zh-Hans": {
-        "strategy": "先求小长方形的面积和阴影面积，再比较两者。",
+        "strategy": "先求每个三角形的大小，再从小长方形中减去3个三角形，最后比较。",
         "steps": [
           {
-            "title": "求小长方形的长",
-            "text": "左右两边各空出4 m。所以长是26 − 4 − 4 = 18 m。"
+            "title": "求小长方形",
+            "text": "减去每边空出的部分。宽 = 19 − 2 − 2 = 15 m。长 = 26 − 4 − 4 = 18 m。"
           },
           {
-            "title": "求小长方形的宽",
-            "text": "上下两边各空出2 m。所以宽是19 − 2 − 2 = 15 m。"
+            "title": "求每个三角形的高",
+            "text": "图中PQ是小长方形的宽，所以PQ = 15 m。BC是三角形下面的部分。所以三角形的高是5 − 3 = 2份。5份 = 15 m，所以1份 = 3 m。高是2 × 3 = 6 m。"
           },
           {
-            "title": "求小长方形的面积",
-            "text": "面积 = 长 × 宽。18 × 15 = 270 m2。"
+            "title": "求每个三角形的底",
+            "text": "3个三角形排满18 m的长。所以每个底是18 ÷ 3 = 6 m。"
           },
           {
             "title": "求阴影面积",
-            "text": "图中相似三角形的PQ : BC = 5 : 3。由此得出阴影面积是216 m2。"
+            "text": "1个三角形 = 1/2 × 6 × 6 = 18 m2。3个三角形 = 3 × 18 = 54 m2。小长方形是15 × 18 = 270 m2。三角形不是阴影，所以阴影面积是270 − 54 = 216 m2。"
           },
           {
             "title": "写出比",
@@ -4928,7 +4928,7 @@ window.QUESTION_BANK = [
           },
           {
             "title": "检查",
-            "text": "4 × 54 = 216，5 × 54 = 270。所以216 : 270 = 4 : 5，正确。"
+            "text": "216 + 54 = 270，两部分正好组成小长方形。4 × 54 = 216，5 × 54 = 270，正确。"
           }
         ],
         "answerCheck": "阴影部分和小长方形面积的比是 4 : 5。"
@@ -4960,61 +4960,61 @@ window.QUESTION_BANK = [
     "hint": "Find the green percentage from the red percentage, then split the remaining percentage between white and orange in a 2 : 1 ratio.",
     "solution": {
       "en": {
-        "strategy": "Find the red and white marbles, then find the difference.",
+        "strategy": "Find each colour's percent, then change the red–white difference into marbles.",
         "steps": [
           {
-            "title": "Find the red marbles",
-            "text": "40% of 350 are red. 350 × 40% = 140."
+            "title": "Find green's percent",
+            "text": "Red is 40%. Red is 10% more than green. So green is 40% − 10% = 30%."
           },
           {
-            "title": "Find the green marbles",
-            "text": "Red is 10 percentage points more than green. So green is 30%: 350 × 30% = 105."
+            "title": "Find the rest",
+            "text": "White and orange are the rest. 100% − 40% − 30% = 30%."
           },
           {
-            "title": "Find white and orange together",
-            "text": "The rest are white or orange. 350 − 140 − 105 = 105."
+            "title": "Find white's percent",
+            "text": "White is 2 times orange, so 30% makes 3 equal parts of 10%. White is 2 × 10% = 20%."
           },
           {
-            "title": "Find the white marbles",
-            "text": "White is 2 times orange, so there are 3 parts. 1 part = 35, so white = 2 × 35 = 70."
+            "title": "Find the difference in percent",
+            "text": "Red is 40% and white is 20%. 40% − 20% = 20% more."
           },
           {
-            "title": "Find the difference",
-            "text": "140 − 70 = 70. So there are 70 more red marbles than white."
+            "title": "Change the percent to marbles",
+            "text": "100% is 350 marbles. So 1% = 350 ÷ 100 = 3.5. 20% = 20 × 3.5 = 70."
           },
           {
             "title": "Check",
-            "text": "Orange = 35, and 70 is 2 times 35. 140 + 105 + 70 + 35 = 350, which is correct."
+            "text": "Red = 40 × 3.5 = 140. White = 20 × 3.5 = 70. 140 − 70 = 70, which is correct."
           }
         ],
         "answerCheck": "There were 70 more red marbles than white marbles."
       },
       "zh-Hans": {
-        "strategy": "先求红色和白色弹珠，再求相差多少。",
+        "strategy": "先求每种颜色的百分比，再把红色和白色的差换成弹珠数。",
         "steps": [
           {
-            "title": "求红色弹珠",
-            "text": "350颗中40%是红色。350 × 40% = 140颗。"
+            "title": "求绿色的百分比",
+            "text": "红色是40%。红色比绿色多10%。所以绿色是40% − 10% = 30%。"
           },
           {
-            "title": "求绿色弹珠",
-            "text": "红色比绿色多10个百分点。所以绿色占30%：350 × 30% = 105颗。"
+            "title": "求剩下的部分",
+            "text": "白色和橙色是剩下的部分。100% − 40% − 30% = 30%。"
           },
           {
-            "title": "求白色和橙色的总数",
-            "text": "其余是白色或橙色。350 − 140 − 105 = 105颗。"
+            "title": "求白色的百分比",
+            "text": "白色是橙色的2倍，所以30%分成3份，每份10%。白色是2 × 10% = 20%。"
           },
           {
-            "title": "求白色弹珠",
-            "text": "白色是橙色的2倍，共3份。1份 = 35颗，所以白色 = 2 × 35 = 70颗。"
+            "title": "求相差的百分比",
+            "text": "红色是40%，白色是20%。40% − 20% = 20%。"
           },
           {
-            "title": "求相差多少",
-            "text": "140 − 70 = 70。所以红色比白色多70颗。"
+            "title": "把百分比换成弹珠数",
+            "text": "100%是350颗弹珠。所以1% = 350 ÷ 100 = 3.5。20% = 20 × 3.5 = 70。"
           },
           {
             "title": "检查",
-            "text": "橙色35颗，70是35的2倍。140 + 105 + 70 + 35 = 350，正确。"
+            "text": "红色 = 40 × 3.5 = 140。白色 = 20 × 3.5 = 70。140 − 70 = 70，正确。"
           }
         ],
         "answerCheck": "红色弹珠比白色弹珠多 70 个。"
@@ -5132,53 +5132,53 @@ window.QUESTION_BANK = [
     "hint": "Find Jane's sale payment first. Treat it as 80% of the original price, then add the 5% increase to express the after-sale price.",
     "solution": {
       "en": {
-        "strategy": "Find the original price from Jane's payment, then find the price after the sale.",
+        "strategy": "Use Jane's payment to find 1% of the original price, then find 105%.",
         "steps": [
           {
-            "title": "Find Jane's payment",
-            "text": "Jane paid $300 down and 16 instalments. $300 + 16 × $120 = $2220."
+            "title": "Find what Jane paid",
+            "text": "16 × $120 = $1920. Add the down payment: $1920 + $300 = $2220. This is the sale price."
           },
           {
-            "title": "Find the sale percent",
-            "text": "The price fell by 20%, so the sale price was 100% − 20% = 80%."
+            "title": "Find the sale price's percent",
+            "text": "The price fell by 20% of the original. So the sale price is 100% − 20% = 80%."
           },
           {
-            "title": "Find the original price",
-            "text": "80% is $2220. So 1% = $27.75, and 100% = $2775."
+            "title": "Find 1% of the original price",
+            "text": "80% is $2220. So 1% = $2220 ÷ 80 = $27.75."
           },
           {
             "title": "Find the price after the sale",
-            "text": "The text uses 100% + 5% = 105% of the original price. $2775 × 105% = $2913.75."
+            "text": "The price went up by 5% of the original. So it is 100% + 5% = 105%. 105 × $27.75 = $2913.75."
           },
           {
             "title": "Check",
-            "text": "80% of $2775 = $2220, which is Jane's payment. $2913.75 ÷ $2775 = 1.05."
+            "text": "80 × $27.75 = $2220, which is Jane's payment. $2913.75 − $2220 = $693.75 = 25 × $27.75, the 25% rise from 80% to 105%."
           }
         ],
         "answerCheck": "The television set after the sale cost $2913.75."
       },
       "zh-Hans": {
-        "strategy": "先用简付的钱求出原价，再求促销后的价格。",
+        "strategy": "用简付的钱求出原价的1%，再求105%。",
         "steps": [
           {
             "title": "求简付的钱",
-            "text": "简先付$300，再付16期月供。$300 + 16 × $120 = $2220。"
+            "text": "16 × $120 = $1920。加上首付：$1920 + $300 = $2220。这是促销价。"
           },
           {
             "title": "求促销价的百分比",
-            "text": "价格降低了20%，所以促销价是100% − 20% = 80%。"
+            "text": "价格降低了原价的20%。所以促销价是100% − 20% = 80%。"
           },
           {
-            "title": "求原价",
-            "text": "80%是$2220。所以1% = $27.75，100% = $2775。"
+            "title": "求原价的1%",
+            "text": "80%是$2220。所以1% = $2220 ÷ 80 = $27.75。"
           },
           {
             "title": "求促销后的价格",
-            "text": "这里按原价的100% + 5% = 105%计算。$2775 × 105% = $2913.75。"
+            "text": "价格上涨了原价的5%。所以是100% + 5% = 105%。105 × $27.75 = $2913.75。"
           },
           {
             "title": "检查",
-            "text": "$2775的80% = $2220，等于简付的钱。$2913.75 ÷ $2775 = 1.05，正确。"
+            "text": "80 × $27.75 = $2220，等于简付的钱。$2913.75 − $2220 = $693.75 = 25 × $27.75，就是从80%到105%多出的25%。"
           }
         ],
         "answerCheck": "电视机售后价格是 $2913.75。"
@@ -6084,7 +6084,7 @@ window.QUESTION_BANK = [
     "hint": "1st subtract the January readings. Apply the charge to each complete block of 1000 units and then the final partial block; reverse that process for February.",
     "solution": {
       "en": {
-        "strategy": "Find January's units and charge, then find the most units February's bill can pay for.",
+        "strategy": "Charge each started block of 1000 units, then work backwards for February.",
         "steps": [
           {
             "title": "Find January's units",
@@ -6092,25 +6092,29 @@ window.QUESTION_BANK = [
           },
           {
             "title": "Find January's charge",
-            "text": "3045 units go past 3000, so they reach the 4th block. $2.20 + $2.50 + $2.80 + $3.00 = $10.50."
+            "text": "3000 units fill 3 blocks: $2.20 + $2.50 + $2.80. The last 45 units start the 4th block, so add $3.00. The total is $10.50."
           },
           {
             "title": "Find February's blocks",
-            "text": "$7.50 = $2.20 + $2.50 + $2.80. This pays for the first 3 blocks only."
+            "text": "$7.50 = $2.20 + $2.50 + $2.80. So Tom paid for the first 3 blocks."
           },
           {
             "title": "Find February's most units",
-            "text": "3 blocks cover at most 3 × 1000 = 3000 units. So the largest reading is 4090 + 3000 = 7090."
+            "text": "Each block is 1000 units or less. So 3 blocks are at most 3 × 1000 = 3000 units."
+          },
+          {
+            "title": "Find the meter reading",
+            "text": "February starts at 4090 units. 4090 + 3000 = 7090 units."
           },
           {
             "title": "Check",
-            "text": "7090 − 4090 = 3000 units, which fits in 3 blocks. 3 blocks cost $7.50, which is correct."
+            "text": "7090 − 4090 = 3000 units, which costs $7.50. 1 more unit starts the 4th block and costs $3.00 more."
           }
         ],
         "answerCheck": "(a) $10.50; (b) 7090 units"
       },
       "zh-Hans": {
-        "strategy": "先求一月的用电和电费，再求二月$7.50最多能付多少单位。",
+        "strategy": "每开始一个1000单位的区间就收一次费，再倒推二月。",
         "steps": [
           {
             "title": "求一月用电",
@@ -6118,19 +6122,23 @@ window.QUESTION_BANK = [
           },
           {
             "title": "求一月电费",
-            "text": "3045单位超过3000，所以用到第4段。$2.20 + $2.50 + $2.80 + $3.00 = $10.50。"
+            "text": "3000单位用满3段：$2.20 + $2.50 + $2.80。最后45单位开始第4段，所以加$3.00。合计$10.50。"
           },
           {
             "title": "求二月用到几段",
-            "text": "$7.50 = $2.20 + $2.50 + $2.80。只付了前3段。"
+            "text": "$7.50 = $2.20 + $2.50 + $2.80。所以Tom付了前3段。"
           },
           {
             "title": "求二月最多用电",
-            "text": "3段最多是3 × 1000 = 3000单位。所以最大读数是4090 + 3000 = 7090单位。"
+            "text": "每段是1000单位或以下。所以3段最多是3 × 1000 = 3000单位。"
+          },
+          {
+            "title": "求电表读数",
+            "text": "二月从4090单位开始。4090 + 3000 = 7090单位。"
           },
           {
             "title": "检查",
-            "text": "7090 − 4090 = 3000单位，正好在3段内。3段电费是$7.50，正确。"
+            "text": "7090 − 4090 = 3000单位，电费$7.50。再多1单位就开始第4段，要多付$3.00。"
           }
         ],
         "answerCheck": "答案：(a) $10.50；(b) 7090单位。"

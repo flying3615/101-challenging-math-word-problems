@@ -9,37 +9,53 @@
     "sourcePage": 16,
     "solution": {
       "en": {
-        "strategy": "Read the two aligned case bars as equal money units: the change from the first case to the second leaves 3 equal units between $70 and $430.",
+        "strategy": "Use units for Frederick's money, compare Justina's money in the 2 cases, then find each amount.",
         "steps": [
           {
-            "title": "Compare the two case bars",
-            "text": "The top bar shows Frederick:Justina = 1:2 and the lower bar shows 2:1. Matching the fixed end segment of $70 to the $430 comparison leaves 3 equal unit blocks."
+            "title": "Find the spending ratios",
+            "text": "In case 1 they spend $8 and $16 a day. So Frederick : Justina = 1 : 2. In case 2 they spend $16 and $8 a day. So Frederick : Justina = 2 : 1."
           },
           {
-            "title": "Value one unit",
-            "text": "The 3 blocks represent $430 − $70 = $360, so 1 unit is $360 ÷ 3 = $120."
+            "title": "Draw the units",
+            "text": "In both cases Frederick spends all his money. Let his money be 2 units. In case 1 Justina spends 2 × 2 = 4 units and has $70 left. In case 2 Justina spends 1 unit and has $430 left."
           },
           {
-            "title": "Read each amount from the bars",
-            "text": "Frederick has 2 units, or 2 × $120 = $240. Justina has the $430 segment plus 1 unit, or $430 + $120 = $550."
+            "title": "Find 1 unit",
+            "text": "Justina's money is the same in both cases. So 4 units + $70 = 1 unit + $430. Take 1 unit and $70 from both sides. 3 units = $430 − $70 = $360. So 1 unit = $360 ÷ 3 = $120."
+          },
+          {
+            "title": "Find each person's money",
+            "text": "Frederick has 2 units. 2 × $120 = $240. Justina has 1 unit + $430. $120 + $430 = $550."
+          },
+          {
+            "title": "Check",
+            "text": "Case 1: Frederick's money lasts $240 ÷ $8 = 30 days. Justina spends 30 × $16 = $480. $550 − $480 = $70, which is correct. Case 2: his money lasts $240 ÷ $16 = 15 days. Justina spends 15 × $8 = $120. $550 − $120 = $430, which is correct."
           }
         ],
         "answerCheck": "Check: the 3-unit gap is 3 × $120 = $360 = $430 − $70. Answer: Frederick: $240; Justina: $550."
       },
       "zh-Hans": {
-        "strategy": "把两行对齐的情况条看成等额单位：从第1种情况到第2种情况，$70与$430之间相差3个等份。",
+        "strategy": "先用份数表示Frederick的钱，再比较两种情况下Justina的钱，最后求出各人的钱。",
         "steps": [
           {
-            "title": "比较两种情况条",
-            "text": "上条表示 Frederick:Justina = 1:2，下条表示 2:1。把固定的$70末段与$430的比较对齐后，剩下3个相等小格。"
+            "title": "求花钱的比",
+            "text": "第1种情况每天花$8和$16。所以Frederick : Justina = 1 : 2。第2种情况每天花$16和$8。所以Frederick : Justina = 2 : 1。"
           },
           {
-            "title": "求每1份",
-            "text": "3格表示$430 − $70 = $360，所以1份是$360 ÷ 3 = $120。"
+            "title": "画出份数",
+            "text": "两种情况下Frederick都把钱花完。设他的钱是2份。第1种情况Justina花了2 × 2 = 4份，剩$70。第2种情况Justina花了1份，剩$430。"
           },
           {
-            "title": "从条形图读出金额",
-            "text": "Frederick 有2份，即2 × $120 = $240。Justina 有$430加1份，即$430 + $120 = $550。"
+            "title": "求1份",
+            "text": "Justina的钱在两种情况下一样多。所以4份 + $70 = 1份 + $430。两边都去掉1份和$70。3份 = $430 − $70 = $360。所以1份 = $360 ÷ 3 = $120。"
+          },
+          {
+            "title": "求各人的钱",
+            "text": "Frederick有2份。2 × $120 = $240。Justina有1份 + $430。$120 + $430 = $550。"
+          },
+          {
+            "title": "检查",
+            "text": "第1种情况：Frederick的钱够用$240 ÷ $8 = 30天。Justina花30 × $16 = $480。$550 − $480 = $70，正确。第2种情况：他的钱够用$240 ÷ $16 = 15天。Justina花15 × $8 = $120。$550 − $120 = $430，正确。"
           }
         ],
         "answerCheck": "检验：3份是3 × $120 = $360 = $430 − $70。答案：Frederick: $240; Justina: $550。"
@@ -72,37 +88,61 @@
     "sourcePage": 16,
     "solution": {
       "en": {
-        "strategy": "Use the segmented tank bars: A has 6 equal units when full, and its final 2-unit segment is 0.8 L.",
+        "strategy": "Use the 0.8 L to find 1 unit, then find tank B's capacity and the water already in it.",
         "steps": [
           {
-            "title": "Label the equal units in tank A",
-            "text": "The 2 shaded units added to A are 0.8 L, so 1 unit is 0.8 ÷ 2 = 0.4 L. All 6 units in full tank A are 6 × 0.4 = 2.4 L."
+            "title": "Draw the units",
+            "text": "At first A : B = 4 : 3. So A has 4 units and B has 3 units. After adding water, A has 2 times B. So A has 2 × 3 = 6 units."
           },
           {
-            "title": "Scale to tank B",
-            "text": "The capacity bar for B has 4 quarters, with A's 2.4 L as 1 quarter. So B holds 4 × 2.4 = 9.6 L, while its 3 water units are 3 × 0.4 = 1.2 L."
+            "title": "Find 1 unit",
+            "text": "A went from 4 units to 6 units. So the 0.8 L is 6 − 4 = 2 units. 1 unit = 0.8 ÷ 2 = 0.4 L."
           },
           {
-            "title": "Use B's unshaded part",
-            "text": "The unshaded amount needed to fill B is 9.6 − 1.2 = 8.4 L."
+            "title": "Find tank A's capacity",
+            "text": "A is now full with 6 units. So A holds 6 × 0.4 = 2.4 L."
+          },
+          {
+            "title": "Find tank B's capacity",
+            "text": "A's capacity is 1/4 of B's capacity. So B holds 4 × 2.4 = 9.6 L."
+          },
+          {
+            "title": "Find the water needed",
+            "text": "B has 3 units of water. 3 × 0.4 = 1.2 L. To fill B, add 9.6 − 1.2 = 8.4 L."
+          },
+          {
+            "title": "Check",
+            "text": "A had 4 × 0.4 = 1.6 L. 1.6 + 0.8 = 2.4 L, which is 2 × 1.2 L. Also 1.2 + 8.4 = 9.6 L fills B. This is correct."
           }
         ],
         "answerCheck": "Check: B has 1.2 L of its 9.6 L capacity, leaving 8.4 L. Answer: 8.4 L."
       },
       "zh-Hans": {
-        "strategy": "使用分格水箱条：A装满时有6个等份，而A最后增加的2份是0.8 L。",
+        "strategy": "先用0.8 L求出1份，再求B水箱的容量和已有的水。",
         "steps": [
           {
-            "title": "标出A的等份",
-            "text": "A增加的2个阴影格是0.8 L，所以1格是0.8 ÷ 2 = 0.4 L。装满的A有6格，即6 × 0.4 = 2.4 L。"
+            "title": "画出份数",
+            "text": "开始时A : B = 4 : 3。所以A有4份，B有3份。加水后A是B的2倍。所以A有2 × 3 = 6份。"
           },
           {
-            "title": "按比例求B",
-            "text": "B的容量条分成4个四分之一，其中1份等于A的2.4 L。因此B容量为4 × 2.4 = 9.6 L；B已有的3个水量格为3 × 0.4 = 1.2 L。"
+            "title": "求1份",
+            "text": "A从4份变成6份。所以0.8 L是6 − 4 = 2份。1份 = 0.8 ÷ 2 = 0.4 L。"
           },
           {
-            "title": "读出B的留白部分",
-            "text": "填满B所需的留白量是9.6 − 1.2 = 8.4 L。"
+            "title": "求A的容量",
+            "text": "现在A装满了，有6份。所以A能装6 × 0.4 = 2.4 L。"
+          },
+          {
+            "title": "求B的容量",
+            "text": "A的容量是B的1/4。所以B能装4 × 2.4 = 9.6 L。"
+          },
+          {
+            "title": "求还要加的水",
+            "text": "B有3份水。3 × 0.4 = 1.2 L。要装满B，还要加9.6 − 1.2 = 8.4 L。"
+          },
+          {
+            "title": "检查",
+            "text": "A原来有4 × 0.4 = 1.6 L。1.6 + 0.8 = 2.4 L，正好是2 × 1.2 L。而且1.2 + 8.4 = 9.6 L，正好装满B。正确。"
           }
         ],
         "answerCheck": "检验：B已有1.2 L，容量是9.6 L，剩下8.4 L。答案：8.4 L。"
@@ -135,37 +175,53 @@
     "sourcePage": 17,
     "solution": {
       "en": {
-        "strategy": "Follow the equal-part money bars: first remove the three fixed $70 blocks, then value the remaining equal blocks.",
+        "strategy": "Use units for Gilbert's money, find 1 unit, then add their money at the end.",
         "steps": [
           {
-            "title": "Remove the fixed $70 blocks",
-            "text": "The diagram groups three $70 blocks, worth 3 × $70 = $210. Removing them from $300 leaves $300 − $210 = $90 across 5 equal unit blocks."
+            "title": "Draw the units",
+            "text": "Germaine spends $70. Then she has 2 times Gilbert's money. Let Gilbert have 1 unit. Then Germaine has 2 units left. So she had 2 units + $70 at first."
           },
           {
-            "title": "Find one unit",
-            "text": "Each unit block is $90 ÷ 5 = $18."
+            "title": "Write Gilbert's new money",
+            "text": "Gilbert then has 3 times Germaine's first amount. 3 × (2 units + $70) = 6 units + 3 × $70. 3 × $70 = $210. He got this by adding $300 to his 1 unit."
           },
           {
-            "title": "Add the blocks shown for the final total",
-            "text": "The final bar has 8 equal units and the $210 fixed amount, so its total is 8 × $18 + $210 = $354."
+            "title": "Find 1 unit",
+            "text": "So 1 unit + $300 = 6 units + $210. Take 1 unit and $210 from both sides. 5 units = $300 − $210 = $90. 1 unit = $90 ÷ 5 = $18."
+          },
+          {
+            "title": "Find the total at the end",
+            "text": "Gilbert has 6 units + $210. Germaine has 2 units. Together that is 8 units + $210. 8 × $18 = $144. $144 + $210 = $354."
+          },
+          {
+            "title": "Check",
+            "text": "Germaine ends with 2 × $18 = $36. She had $36 + $70 = $106 at first. Gilbert ends with $18 + $300 = $318. 3 × $106 = $318, which is correct. $318 + $36 = $354."
           }
         ],
         "answerCheck": "Check: 8 × $18 + 3 × $70 = $354. Answer: $354."
       },
       "zh-Hans": {
-        "strategy": "按等份金额条进行：先去掉3个固定的$70格，再求余下等格的金额。",
+        "strategy": "先用份数表示Gilbert的钱，求出1份，再把两人最后的钱加起来。",
         "steps": [
           {
-            "title": "去掉固定的$70格",
-            "text": "图中把3个$70格合在一起，金额为3 × $70 = $210。从$300中去掉它们，余下$300 − $210 = $90，对应5个等格。"
+            "title": "画出份数",
+            "text": "Germaine花了$70后，钱是Gilbert的2倍。设Gilbert有1份。那么Germaine剩下2份。所以她原来有2份 + $70。"
           },
           {
-            "title": "求每1格",
-            "text": "每个等格是$90 ÷ 5 = $18。"
+            "title": "写出Gilbert后来的钱",
+            "text": "Gilbert后来的钱是Germaine原来的3倍。3 × (2份 + $70) = 6份 + 3 × $70。3 × $70 = $210。这是他的1份加上$300得到的。"
           },
           {
-            "title": "加上最后条形图的各部分",
-            "text": "最后的条有8个等格和$210固定金额，所以总数是8 × $18 + $210 = $354。"
+            "title": "求1份",
+            "text": "所以1份 + $300 = 6份 + $210。两边都去掉1份和$210。5份 = $300 − $210 = $90。1份 = $90 ÷ 5 = $18。"
+          },
+          {
+            "title": "求最后的总钱数",
+            "text": "Gilbert有6份 + $210。Germaine有2份。合起来是8份 + $210。8 × $18 = $144。$144 + $210 = $354。"
+          },
+          {
+            "title": "检查",
+            "text": "Germaine最后有2 × $18 = $36。她原来有$36 + $70 = $106。Gilbert最后有$18 + $300 = $318。3 × $106 = $318，正确。$318 + $36 = $354。"
           }
         ],
         "answerCheck": "检验：8 × $18 + 3 × $70 = $354。答案：$354。"
@@ -198,37 +254,53 @@
     "sourcePage": 17,
     "solution": {
       "en": {
-        "strategy": "Rearrange the book, magazine, and comic cells exactly as the visual does so that the book-and-comic cells form one matched group.",
+        "strategy": "Add the first 2 lists, take away 3 books and 3 comics, then share the rest among 4 magazines.",
         "steps": [
           {
-            "title": "Make the matched book-and-comic group",
-            "text": "Using the visual model above, The rearranged strips show 3 books plus 3 comics as a group worth $78."
+            "title": "Add the first 2 lists",
+            "text": "3 books + 2 magazines cost $84. 3 comics + 2 magazines cost $54. Together, 3 books + 3 comics + 4 magazines cost $84 + $54 = $138."
           },
           {
-            "title": "Leave only the magazine cells",
-            "text": "After that group is matched, the 4 magazine cells under the $84-and-$54 strips are worth $60."
+            "title": "Find 1 book and 1 comic",
+            "text": "2 comics + 2 books cost $52. That is 2 equal sets of 1 comic + 1 book. So 1 set costs $52 ÷ 2 = $26."
           },
           {
-            "title": "Share the magazine total equally",
-            "text": "Each of the 4 identical magazine cells costs $60 ÷ 4 = $15."
+            "title": "Find 3 books and 3 comics",
+            "text": "3 books + 3 comics is 1 set plus 2 sets. $26 + $52 = $78."
+          },
+          {
+            "title": "Find 1 magazine",
+            "text": "Take the books and comics away. 4 magazines cost $138 − $78 = $60. So 1 magazine costs $60 ÷ 4 = $15."
+          },
+          {
+            "title": "Check",
+            "text": "2 magazines cost 2 × $15 = $30. So 1 book is ($84 − $30) ÷ 3 = $18. 1 comic is ($54 − $30) ÷ 3 = $8. 2 × $8 + 2 × $18 = $52, which is correct."
           }
         ],
         "answerCheck": "Check: 4 magazine cells at $15 make $60. Answer: $15."
       },
       "zh-Hans": {
-        "strategy": "按图把书、杂志和漫画的格子重新排列，使书格和漫画格组成一个可配对的整体。",
+        "strategy": "先把前两条加起来，减去3本书和3本漫画，再把剩下的钱分给4本杂志。",
         "steps": [
           {
-            "title": "组成书和漫画的配对组",
-            "text": "重排后的条形图显示3本书加3本漫画书是一组，价值$78。"
+            "title": "把前两条加起来",
+            "text": "3本书 + 2本杂志 = $84。3本漫画 + 2本杂志 = $54。合起来，3本书 + 3本漫画 + 4本杂志 = $84 + $54 = $138。"
           },
           {
-            "title": "留下杂志格",
-            "text": "配对该组后，$84和$54条中余下的4个杂志格共值$60。"
+            "title": "求1本书和1本漫画",
+            "text": "2本漫画 + 2本书 = $52。这是2组相同的“1本漫画 + 1本书”。所以1组是$52 ÷ 2 = $26。"
           },
           {
-            "title": "平均分杂志总价",
-            "text": "4个相同杂志格的单价是$60 ÷ 4 = $15。"
+            "title": "求3本书和3本漫画",
+            "text": "3本书 + 3本漫画是1组加2组。$26 + $52 = $78。"
+          },
+          {
+            "title": "求1本杂志",
+            "text": "去掉书和漫画。4本杂志 = $138 − $78 = $60。所以1本杂志 = $60 ÷ 4 = $15。"
+          },
+          {
+            "title": "检查",
+            "text": "2本杂志是2 × $15 = $30。所以1本书是($84 − $30) ÷ 3 = $18。1本漫画是($54 − $30) ÷ 3 = $8。2 × $8 + 2 × $18 = $52，正确。"
           }
         ],
         "answerCheck": "检验：4个杂志格每个$15，共为$60。答案：$15。"
@@ -261,37 +333,61 @@
     "sourcePage": 17,
     "solution": {
       "en": {
-        "strategy": "Use the concentric-circle partition to find the 2 shaded area units first, then scale the 7 unshaded units.",
+        "strategy": "Find the shaded ring's area, use it as 2 units, then find the 7 unshaded units.",
         "steps": [
           {
-            "title": "Find the ring shown as shaded",
-            "text": "Large-circle area = 22/7 × 21 × 21 = 1386 cm² and small-circle area = 22/7 × 7 × 7 = 154 cm². The shaded ring is 1386 − 154 = 1232 cm²."
+            "title": "Find the large circle",
+            "text": "Area = π × r × r. 22/7 × 21 × 21 = 1386 cm²."
           },
           {
-            "title": "Value the ratio strip",
-            "text": "The ring is 2 equal area units in the 2:7 strip, so 1 unit is 1232 ÷ 2 = 616 cm²."
+            "title": "Find the small circle",
+            "text": "Use the same formula with r = 7. 22/7 × 7 × 7 = 154 cm²."
           },
           {
-            "title": "Read the 7 unshaded units",
-            "text": "The unshaded portion is 7 × 616 = 4312 cm²."
+            "title": "Find the shaded ring",
+            "text": "The ring is the large circle without the small circle. 1386 − 154 = 1232 cm²."
+          },
+          {
+            "title": "Find 1 unit",
+            "text": "Shaded : unshaded = 2 : 7. So 2 units = 1232 cm². 1 unit = 1232 ÷ 2 = 616 cm²."
+          },
+          {
+            "title": "Find the unshaded part",
+            "text": "The unshaded part is 7 units. 7 × 616 = 4312 cm²."
+          },
+          {
+            "title": "Check",
+            "text": "1232 ÷ 616 = 2 and 4312 ÷ 616 = 7. So shaded : unshaded = 2 : 7, which is correct."
           }
         ],
         "answerCheck": "Check: 1232:4312 = 2:7 after dividing both terms by 616. Answer: 4312 cm²."
       },
       "zh-Hans": {
-        "strategy": "先用同心圆分区求2个阴影面积单位，再放大到7个非阴影单位。",
+        "strategy": "先求阴影圆环的面积，把它看成2份，再求7份非阴影部分。",
         "steps": [
           {
-            "title": "求图中的阴影圆环",
-            "text": "大圆面积 = 22/7 × 21 × 21 = 1386 cm²，小圆面积 = 22/7 × 7 × 7 = 154 cm²。阴影圆环为1386 − 154 = 1232 cm²。"
+            "title": "求大圆面积",
+            "text": "面积 = π × r × r。22/7 × 21 × 21 = 1386 cm²。"
           },
           {
-            "title": "确定比条的每1份",
-            "text": "圆环对应2:7面积比条中的2份，所以1份是1232 ÷ 2 = 616 cm²。"
+            "title": "求小圆面积",
+            "text": "用同样的公式，r = 7。22/7 × 7 × 7 = 154 cm²。"
           },
           {
-            "title": "读出7个非阴影份",
-            "text": "非阴影部分是7 × 616 = 4312 cm²。"
+            "title": "求阴影圆环",
+            "text": "圆环是大圆去掉小圆。1386 − 154 = 1232 cm²。"
+          },
+          {
+            "title": "求1份",
+            "text": "阴影 : 非阴影 = 2 : 7。所以2份 = 1232 cm²。1份 = 1232 ÷ 2 = 616 cm²。"
+          },
+          {
+            "title": "求非阴影部分",
+            "text": "非阴影部分是7份。7 × 616 = 4312 cm²。"
+          },
+          {
+            "title": "检查",
+            "text": "1232 ÷ 616 = 2，4312 ÷ 616 = 7。所以阴影 : 非阴影 = 2 : 7，正确。"
           }
         ],
         "answerCheck": "检验：1232:4312 同除以616后为2:7。答案：4312 cm²。"
@@ -324,37 +420,53 @@
     "sourcePage": 18,
     "solution": {
       "en": {
-        "strategy": "Read the prism and 80% tub bar in sequence: the final third of the container is the transferred 80% of the tub water.",
+        "strategy": "Find the water poured from the tub, then the tub's water at first, then its height.",
         "steps": [
           {
-            "title": "Find the shaded third of the prism",
-            "text": "Using the visual model above, The container capacity is 12 × 15 × 30 = 5400 cm³. Its 1 of 3 equal volume slices is 5400 ÷ 3 = 1800 cm³."
+            "title": "Find the container's capacity",
+            "text": "Volume = length × breadth × height. 12 × 15 × 30 = 5400 cm³."
           },
           {
-            "title": "Complete the 80% capacity bar",
-            "text": "The 1800 cm³ slice is 80% of the tub's original water, so the full tub-water amount is 1800 ÷ 80 × 100 = 2250 cm³."
+            "title": "Find the water poured in",
+            "text": "The container was 2/3 full, so 1/3 was empty. The tub's water filled this 1/3. 1/3 × 5400 = 1800 cm³."
           },
           {
-            "title": "Convert volume to height",
-            "text": "The tub base is 24 × 15 = 360 cm². Its original water height is 2250 ÷ 360 = 6.25 cm."
+            "title": "Find the tub's water at first",
+            "text": "20% was left in the tub. So 100% − 20% = 80% was poured out. 80% is 1800 cm³. So 100% = 1800 ÷ 80 × 100 = 2250 cm³."
+          },
+          {
+            "title": "Find the water level",
+            "text": "The tub's base is 24 × 15 = 360 cm². Height = volume ÷ base area. 2250 ÷ 360 = 6.25 cm."
+          },
+          {
+            "title": "Check",
+            "text": "360 × 6.25 = 2250 cm³. 80% of 2250 is 1800 cm³. 2/3 × 5400 = 3600 cm³. 3600 + 1800 = 5400 cm³, so the container is full. This is correct."
           }
         ],
         "answerCheck": "Check: 80% of 2250 cm³ is 1800 cm³. Answer: 6.25 cm."
       },
       "zh-Hans": {
-        "strategy": "依次读长方体和80%水槽条：容器最后的1/3正是水槽原有水量的80%。",
+        "strategy": "先求从水槽倒出的水，再求水槽原来的水，最后求水深。",
         "steps": [
           {
-            "title": "求长方体的1/3",
-            "text": "结合上面的图示模型，容器容量为12 × 15 × 30 = 5400 cm³。3个等体积块中的1块为5400 ÷ 3 = 1800 cm³。"
+            "title": "求容器的容量",
+            "text": "体积 = 长 × 宽 × 高。12 × 15 × 30 = 5400 cm³。"
           },
           {
-            "title": "补全80%容量条",
-            "text": "1800 cm³是水槽原有水量的80%，所以原有水量为1800 ÷ 80 × 100 = 2250 cm³。"
+            "title": "求倒进去的水",
+            "text": "容器已装2/3，所以空着1/3。水槽的水装满了这1/3。1/3 × 5400 = 1800 cm³。"
           },
           {
-            "title": "把体积换成水深",
-            "text": "水槽底面积是24 × 15 = 360 cm²。原来水深为2250 ÷ 360 = 6.25 cm。"
+            "title": "求水槽原来的水",
+            "text": "水槽剩下20%。所以倒出了100% − 20% = 80%。80%是1800 cm³。所以100% = 1800 ÷ 80 × 100 = 2250 cm³。"
+          },
+          {
+            "title": "求水深",
+            "text": "水槽底面积是24 × 15 = 360 cm²。高 = 体积 ÷ 底面积。2250 ÷ 360 = 6.25 cm。"
+          },
+          {
+            "title": "检查",
+            "text": "360 × 6.25 = 2250 cm³。2250的80%是1800 cm³。2/3 × 5400 = 3600 cm³。3600 + 1800 = 5400 cm³，容器正好装满。正确。"
           }
         ],
         "answerCheck": "检验：2250 cm³的80%是1800 cm³。答案：6.25 cm。"
@@ -387,37 +499,61 @@
     "sourcePage": 18,
     "solution": {
       "en": {
-        "strategy": "Use the six equal rectangles to label the 6 cm and 24 cm modules, then follow every exposed edge of the stepped outline.",
+        "strategy": "Find each rectangle's length and breadth from figure A, then add the sides around figure B.",
         "steps": [
           {
-            "title": "Find the rectangle module",
-            "text": "Six equal rectangles make 864 cm², so each has area 864 ÷ 6 = 144 cm². The top rectangle is 4 equal squares, so each square is 144 ÷ 4 = 36 cm² and has side 6 cm; its length is 4 × 6 = 24 cm."
+            "title": "Find 1 rectangle's area",
+            "text": "6 equal rectangles make 864 cm². So 1 rectangle is 864 ÷ 6 = 144 cm²."
           },
           {
-            "title": "Transfer the labels to figure B",
-            "text": "Mark every strip thickness as 6 cm, the short step as 12 cm, and the long edges as 24 cm, exactly as on the stepped diagram."
+            "title": "Find the breadth",
+            "text": "In figure A, the top rectangle is as long as 4 upright rectangles side by side. So it splits into 4 equal squares. Each square is 144 ÷ 4 = 36 cm². 6 × 6 = 36, so the breadth is 6 cm."
           },
           {
-            "title": "Trace the outside only",
-            "text": "Follow the directional perimeter trace around every exposed edge of figure B. The labelled outside-edge sum shown by the trace is 156 cm."
+            "title": "Find the length",
+            "text": "The length is 4 breadths. 4 × 6 = 24 cm."
+          },
+          {
+            "title": "Find the 12 cm side",
+            "text": "The last upright rectangle's top is 2 flat rectangles high. That is 2 × 6 = 12 cm. So it sticks out 24 − 12 = 12 cm below the others."
+          },
+          {
+            "title": "Add the sides of figure B",
+            "text": "Go around figure B. 4 sides are 24 cm: 4 × 24 = 96 cm. 8 sides are 6 cm: 8 × 6 = 48 cm. 1 side is 12 cm. 96 + 48 + 12 = 156 cm."
+          },
+          {
+            "title": "Check",
+            "text": "Each rectangle is 24 × 6 = 144 cm². 6 × 144 = 864 cm², which matches figure A. Now trace figure B in order. 24 + 6 + 6 + 24 + 6 + 12 = 78 cm. Then 24 + 6 + 6 + 24 + 6 + 6 + 6 = 78 cm. 78 + 78 = 156 cm, which is correct."
           }
         ],
         "answerCheck": "Check: each module rectangle is 24 cm × 6 cm = 144 cm², and 6 such rectangles make 864 cm². Answer: 156 cm."
       },
       "zh-Hans": {
-        "strategy": "先用6个全等长方形标出6 cm和24 cm的模块，再沿阶梯图的全部外露边追踪。",
+        "strategy": "先从图A求出每个长方形的长和宽，再把图B四周的边加起来。",
         "steps": [
           {
-            "title": "求长方形模块",
-            "text": "6个全等长方形面积共864 cm²，所以每个面积为864 ÷ 6 = 144 cm²。最上方长方形分成4个相等正方形，每个面积144 ÷ 4 = 36 cm²，边长为6 cm；长为4 × 6 = 24 cm。"
+            "title": "求1个长方形的面积",
+            "text": "6个相同的长方形共864 cm²。所以1个长方形是864 ÷ 6 = 144 cm²。"
           },
           {
-            "title": "把标注移到图形B",
-            "text": "按阶梯图把所有条带厚度标为6 cm，短台阶标为12 cm，长边标为24 cm。"
+            "title": "求宽",
+            "text": "图A中，上面的长方形和4个并排竖放的长方形一样长。所以它可以分成4个相同的正方形。每个正方形是144 ÷ 4 = 36 cm²。6 × 6 = 36，所以宽是6 cm。"
           },
           {
-            "title": "只沿外边界追踪",
-            "text": "沿图形B的每一段外露边按箭头追踪。图上标出的外周长加和为156 cm。"
+            "title": "求长",
+            "text": "长是4个宽。4 × 6 = 24 cm。"
+          },
+          {
+            "title": "求12 cm的边",
+            "text": "最后那个竖放的长方形，顶部和2个横放的长方形一样高。就是2 × 6 = 12 cm。所以它在下面伸出24 − 12 = 12 cm。"
+          },
+          {
+            "title": "把图B的边加起来",
+            "text": "沿图B走一圈。有4条边是24 cm：4 × 24 = 96 cm。有8条边是6 cm：8 × 6 = 48 cm。有1条边是12 cm。96 + 48 + 12 = 156 cm。"
+          },
+          {
+            "title": "检查",
+            "text": "每个长方形是24 × 6 = 144 cm²。6 × 144 = 864 cm²，和图A一致。再按顺序沿图B走一圈。24 + 6 + 6 + 24 + 6 + 12 = 78 cm。接着24 + 6 + 6 + 24 + 6 + 6 + 6 = 78 cm。78 + 78 = 156 cm，正确。"
           }
         ],
         "answerCheck": "检验：每个模块长方形为24 cm × 6 cm = 144 cm²，6个共864 cm²。答案：156 cm。"
@@ -450,37 +586,61 @@
     "sourcePage": 18,
     "solution": {
       "en": {
-        "strategy": "Use the 100%, 110%, and 130% offset bars to obtain fruit counts, then read the matching unit-price table.",
+        "strategy": "Use the 130% for apples to find 1%, then count each fruit and the money it brings.",
         "steps": [
           {
-            "title": "Value the percentage bar",
-            "text": "The apple bar is 130% and is labelled 104, so 1% = 104 ÷ 130 = 0.8. Thus oranges at 100% are 80 and pears at 110% are 88."
+            "title": "Write each fruit as a percent",
+            "text": "Oranges are 100%. Pears are 10% more, so 110%. Apples are 30% more, so 130%."
           },
           {
-            "title": "Use each table row",
-            "text": "Apples: 104 ÷ 4 bags × $6 = $156; oranges: 80 ÷ 2 bags × $3 = $120; pears: 88 ÷ 8 bags × $10 = $110."
+            "title": "Find 1%",
+            "text": "130% is 104 apples. 1% = 104 ÷ 130 = 0.8."
           },
           {
-            "title": "Add the three receipts",
-            "text": "$156 + $120 + $110 = $386."
+            "title": "Find the oranges and pears",
+            "text": "Oranges: 100 × 0.8 = 80. Pears: 110 × 0.8 = 88."
+          },
+          {
+            "title": "Find the money for each fruit",
+            "text": "Apples: 104 ÷ 4 = 26 bags. 26 × $6 = $156. Oranges: 80 ÷ 2 = 40 bags. 40 × $3 = $120. Pears: 88 ÷ 8 = 11 bags. 11 × $10 = $110."
+          },
+          {
+            "title": "Add the money",
+            "text": "The fruiterer collected money for all 3 fruits. $156 + $120 + $110 = $386."
+          },
+          {
+            "title": "Check",
+            "text": "30% of 80 is 24. 80 + 24 = 104 apples, which is correct. 10% of 80 is 8. 80 + 8 = 88 pears, which is correct."
           }
         ],
         "answerCheck": "Check: 104 is 130% of 80, and the three receipt rows total $386. Answer: $386."
       },
       "zh-Hans": {
-        "strategy": "用100%、110%和130%的错位百分比条求水果数量，再读对应的单价表。",
+        "strategy": "先用苹果的130%求出1%，再求每种水果的数量和卖得的钱。",
         "steps": [
           {
-            "title": "确定百分比条的每1%",
-            "text": "苹果条是130%，标为104，所以1% = 104 ÷ 130 = 0.8。因此100%的oranges有80个，110%的pears有88个。"
+            "title": "把每种水果写成百分比",
+            "text": "橙子是100%。梨多10%，是110%。苹果多30%，是130%。"
           },
           {
-            "title": "计算表中每一行",
-            "text": "apples：104 ÷ 4袋 × $6 = $156；oranges：80 ÷ 2袋 × $3 = $120；pears：88 ÷ 8袋 × $10 = $110。"
+            "title": "求1%",
+            "text": "130%是104个苹果。1% = 104 ÷ 130 = 0.8。"
           },
           {
-            "title": "相加3张收据",
-            "text": "$156 + $120 + $110 = $386。"
+            "title": "求橙子和梨",
+            "text": "橙子：100 × 0.8 = 80个。梨：110 × 0.8 = 88个。"
+          },
+          {
+            "title": "求每种水果卖得的钱",
+            "text": "苹果：104 ÷ 4 = 26袋。26 × $6 = $156。橙子：80 ÷ 2 = 40袋。40 × $3 = $120。梨：88 ÷ 8 = 11袋。11 × $10 = $110。"
+          },
+          {
+            "title": "把钱加起来",
+            "text": "水果商收的是3种水果的钱。$156 + $120 + $110 = $386。"
+          },
+          {
+            "title": "检查",
+            "text": "80的30%是24。80 + 24 = 104个苹果，正确。80的10%是8。80 + 8 = 88个梨，正确。"
           }
         ],
         "answerCheck": "检验：104是80的130%，3行收据合计$386。答案：$386。"
@@ -513,37 +673,61 @@
     "sourcePage": 19,
     "solution": {
       "en": {
-        "strategy": "Follow the ruled elimination table: scale rows until matching fruit columns can be subtracted.",
+        "strategy": "Match and take away rows to find 1 apple first, then find the orange and the papaya.",
         "steps": [
           {
-            "title": "Create the first reduced row",
-            "text": "Using the visual model above, Multiply 4O + 3A + 2P = $15.50 by 3: 12O + 9A + 6P = $46.50. Subtract 2O + 6P = $28.60 to obtain 10O + 9A = $17.90."
+            "title": "Match the papayas",
+            "text": "Multiply the first list by 3. 12 oranges + 9 apples + 6 papayas = 3 × $15.50 = $46.50. The second list also has 6 papayas: 2 oranges + 6 papayas = $28.60."
           },
           {
-            "title": "Isolate apples in the table",
-            "text": "Multiply the reduced row by 3 to get 30O + 27A = $53.70. Multiply 3O + 4A = $6.80 by 10 to get 30O + 40A = $68. Subtract to get 13A = $14.30, so A = $1.10."
+            "title": "Take away the papayas",
+            "text": "Take the second list from the new list. 10 oranges + 9 apples = $46.50 − $28.60 = $17.90."
           },
           {
-            "title": "Back-substitute down the rows",
-            "text": "From 3O + 4A = $6.80, O = $0.80. From 2O + 6P = $28.60, P = $4.50."
+            "title": "Match the oranges",
+            "text": "Multiply by 3: 30 oranges + 27 apples = 3 × $17.90 = $53.70. Multiply the third list by 10: 30 oranges + 40 apples = 10 × $6.80 = $68."
+          },
+          {
+            "title": "Find 1 apple",
+            "text": "The oranges match, so the difference is only apples. 13 apples = $68 − $53.70 = $14.30. 1 apple = $14.30 ÷ 13 = $1.10."
+          },
+          {
+            "title": "Find 1 orange and 1 papaya",
+            "text": "4 apples = 4 × $1.10 = $4.40. 3 oranges = $6.80 − $4.40 = $2.40, so 1 orange = $0.80. 6 papayas = $28.60 − 2 × $0.80 = $27. So 1 papaya = $27 ÷ 6 = $4.50."
+          },
+          {
+            "title": "Check",
+            "text": "Put the prices into the first list. 4 × $0.80 + 3 × $1.10 + 2 × $4.50 = $3.20 + $3.30 + $9 = $15.50. This is correct."
           }
         ],
         "answerCheck": "Check: 4 × $0.80 + 3 × $1.10 + 2 × $4.50 = $15.50. Answer: Apple: $1.10; Orange: $0.80; Papaya: $4.50."
       },
       "zh-Hans": {
-        "strategy": "按有横线的消元表操作：把各行倍乘到水果列可配对相减。",
+        "strategy": "把各行配好再相减，先求1个苹果，再求橙子和木瓜。",
         "steps": [
           {
-            "title": "得到第1条消元行",
-            "text": "结合上面的图示模型，把4O + 3A + 2P = $15.50乘3，得12O + 9A + 6P = $46.50。减去2O + 6P = $28.60，得到10O + 9A = $17.90。"
+            "title": "配平木瓜",
+            "text": "把第1条乘3。12个橙子 + 9个苹果 + 6个木瓜 = 3 × $15.50 = $46.50。第2条也有6个木瓜：2个橙子 + 6个木瓜 = $28.60。"
           },
           {
-            "title": "在表中消去橙子求苹果",
-            "text": "把消元行乘3，得30O + 27A = $53.70。把3O + 4A = $6.80乘10，得30O + 40A = $68。相减得13A = $14.30，所以A = $1.10。"
+            "title": "去掉木瓜",
+            "text": "用新的一条减去第2条。10个橙子 + 9个苹果 = $46.50 − $28.60 = $17.90。"
           },
           {
-            "title": "沿各行回代",
-            "text": "由3O + 4A = $6.80，得O = $0.80。由2O + 6P = $28.60，得P = $4.50。"
+            "title": "配平橙子",
+            "text": "乘3：30个橙子 + 27个苹果 = 3 × $17.90 = $53.70。把第3条乘10：30个橙子 + 40个苹果 = 10 × $6.80 = $68。"
+          },
+          {
+            "title": "求1个苹果",
+            "text": "橙子一样多，所以差只是苹果。13个苹果 = $68 − $53.70 = $14.30。1个苹果 = $14.30 ÷ 13 = $1.10。"
+          },
+          {
+            "title": "求1个橙子和1个木瓜",
+            "text": "4个苹果 = 4 × $1.10 = $4.40。3个橙子 = $6.80 − $4.40 = $2.40，所以1个橙子 = $0.80。6个木瓜 = $28.60 − 2 × $0.80 = $27。所以1个木瓜 = $27 ÷ 6 = $4.50。"
+          },
+          {
+            "title": "检查",
+            "text": "把价钱代入第1条。4 × $0.80 + 3 × $1.10 + 2 × $4.50 = $3.20 + $3.30 + $9 = $15.50。正确。"
           }
         ],
         "answerCheck": "检验：4 × $0.80 + 3 × $1.10 + 2 × $4.50 = $15.50。答案：Apple: $1.10; Orange: $0.80; Papaya: $4.50。"
@@ -576,37 +760,53 @@
     "sourcePage": 19,
     "solution": {
       "en": {
-        "strategy": "Read the rate card first, then apply its net rate to the labelled 150-minute timeline and the 10 L mini-ratio.",
+        "strategy": "Find how much water stays in the pail each minute, then use the time.",
         "steps": [
           {
-            "title": "Find the net rate",
-            "text": "The rate card gives 3 L/min − 0.5 L/min = 2.5 L/min."
+            "title": "Find the water kept each minute",
+            "text": "The tap adds 3 L each minute. The hole drains 0.5 L each minute. So 3 − 0.5 = 2.5 L stays each minute."
           },
           {
-            "title": "Use the timeline",
-            "text": "From 7:00 am to 9:30 am is 2 h 30 min = 150 min. The timeline volume is 2.5 × 150 = 375 L."
+            "title": "Find the time",
+            "text": "7:00 am to 9:30 am is 2 h 30 min. 2 h = 120 min, so this is 120 + 30 = 150 min."
           },
           {
-            "title": "Use the 10 L ratio",
-            "text": "At 2.5 L each minute, 10 L takes 10 ÷ 2.5 = 4 minutes."
+            "title": "(a) Find the water at 9:30 am",
+            "text": "2.5 L stays each minute for 150 min. 2.5 × 150 = 375 L."
+          },
+          {
+            "title": "(b) Find the time for 10 L",
+            "text": "Each minute adds 2.5 L. 10 ÷ 2.5 = 4 minutes."
+          },
+          {
+            "title": "Check",
+            "text": "In 4 minutes the tap adds 4 × 3 = 12 L. The hole drains 4 × 0.5 = 2 L. 12 − 2 = 10 L, which is correct. Also 375 ÷ 2.5 = 150 min, which is correct."
           }
         ],
         "answerCheck": "Check: 2.5 × 150 = 375 L and 2.5 × 4 = 10 L. Answer: (a) 375 L; (b) 4 minutes."
       },
       "zh-Hans": {
-        "strategy": "先读净流量卡，再把该速率用在标有150 min的时间线和10 L小比例上。",
+        "strategy": "先求每分钟桶里留下多少水，再用时间来算。",
         "steps": [
           {
-            "title": "求净流量",
-            "text": "流量卡给出3 L/min − 0.5 L/min = 2.5 L/min。"
+            "title": "求每分钟留下的水",
+            "text": "水龙头每分钟加3 L。破洞每分钟漏0.5 L。所以每分钟留下3 − 0.5 = 2.5 L。"
           },
           {
-            "title": "使用时间线",
-            "text": "从7:00 am到9:30 am是2 h 30 min = 150 min。时间线对应水量为2.5 × 150 = 375 L。"
+            "title": "求时间",
+            "text": "7:00 am到9:30 am是2 h 30 min。2 h = 120 min，所以是120 + 30 = 150 min。"
           },
           {
-            "title": "使用10 L比例",
-            "text": "每分钟增加2.5 L，达到10 L需10 ÷ 2.5 = 4 minutes。"
+            "title": "(a) 求9:30 am时的水",
+            "text": "每分钟留下2.5 L，共150 min。2.5 × 150 = 375 L。"
+          },
+          {
+            "title": "(b) 求装10 L的时间",
+            "text": "每分钟增加2.5 L。10 ÷ 2.5 = 4分钟。"
+          },
+          {
+            "title": "检查",
+            "text": "4分钟里水龙头加4 × 3 = 12 L。破洞漏4 × 0.5 = 2 L。12 − 2 = 10 L，正确。另外375 ÷ 2.5 = 150 min，正确。"
           }
         ],
         "answerCheck": "检验：2.5 × 150 = 375 L，且2.5 × 4 = 10 L。答案：(a) 375 L; (b) 4 minutes。"
@@ -639,37 +839,61 @@
     "sourcePage": 19,
     "solution": {
       "en": {
-        "strategy": "Read the transfer bars from A's two-unit difference, then use the labelled B and C transfer segments to rebuild the starting volumes.",
+        "strategy": "Find A's amount with units first, then work backwards to find B and C.",
         "steps": [
           {
-            "title": "Value A's unit",
-            "text": "The two-unit difference on A is 210 ml − 150 ml = 60 ml. Therefore 1 unit, A's starting amount, is 60 ÷ 2 = 30 ml."
+            "title": "Draw A as units",
+            "text": "Let A's first amount be 1 unit. At the end A has 3 units. A got 210 ml and lost 150 ml."
           },
           {
-            "title": "Build B from three A-units",
-            "text": "B has 3 times final A, shown as 3 × 90 ml = 270 ml, plus the 20 ml sent to C. Thus B initially had 270 + 20 = 290 ml."
+            "title": "Find 1 unit",
+            "text": "So A gained 210 − 150 = 60 ml. This gain is 3 − 1 = 2 units. 1 unit = 60 ÷ 2 = 30 ml. So A had 30 ml at first."
           },
           {
-            "title": "Undo C's displayed transfers",
-            "text": "C starts with the 270 ml from B, the 210 ml transfer to A, and the 20 ml adjustment: 270 + 210 − 20 = 460 ml. Total initial juice is 30 + 290 + 460 = 780 ml."
+            "title": "Find B at first",
+            "text": "A ends with 3 × 30 = 90 ml. B ends with 3 times this. 3 × 90 = 270 ml. B gave 20 ml to C. So B had 270 + 20 = 290 ml."
+          },
+          {
+            "title": "Find C at first",
+            "text": "C also ends with 270 ml. Add back the 210 ml it gave: 270 + 210 = 480 ml. Take away the 20 ml it got: 480 − 20 = 460 ml."
+          },
+          {
+            "title": "Find the carton",
+            "text": "All the juice came from the carton. 30 + 290 + 460 = 780 ml."
+          },
+          {
+            "title": "Check",
+            "text": "A: 30 + 210 − 150 = 90 ml, which is 3 × 30. B: 290 − 20 = 270 ml. C: 460 + 20 − 210 = 270 ml. B and C are equal, and 3 × 90 = 270. This is correct."
           }
         ],
         "answerCheck": "Check: 30 + 210 − 150 = 90 ml, while 290 − 20 = 460 + 20 − 210 = 270 ml. Answer: A: 30 ml; B: 290 ml; C: 460 ml; total: 780 ml."
       },
       "zh-Hans": {
-        "strategy": "先从A的2份差读出单位量，再利用B和C条上的转移段还原最初体积。",
+        "strategy": "先用份数求出A的量，再倒推求B和C。",
         "steps": [
           {
-            "title": "求A的每1份",
-            "text": "A上的2份差为210 ml − 150 ml = 60 ml。因此1份，即A最初的量，是60 ÷ 2 = 30 ml。"
+            "title": "用份数表示A",
+            "text": "设A原来有1份。最后A有3份。A倒进了210 ml，又倒出了150 ml。"
           },
           {
-            "title": "用3个A单位组成B",
-            "text": "B是最后A的3倍，图上为3 × 90 ml = 270 ml，再加上移到C的20 ml。因此B最初有270 + 20 = 290 ml。"
+            "title": "求1份",
+            "text": "所以A多了210 − 150 = 60 ml。多出的是3 − 1 = 2份。1份 = 60 ÷ 2 = 30 ml。所以A原来有30 ml。"
           },
           {
-            "title": "倒推C的转移段",
-            "text": "C的最初量由来自B的270 ml、转给A的210 ml和20 ml调整段组成：270 + 210 − 20 = 460 ml。最初总量为30 + 290 + 460 = 780 ml。"
+            "title": "求B原来的量",
+            "text": "A最后有3 × 30 = 90 ml。B最后是它的3倍。3 × 90 = 270 ml。B倒了20 ml给C。所以B原来有270 + 20 = 290 ml。"
+          },
+          {
+            "title": "求C原来的量",
+            "text": "C最后也有270 ml。加回它倒出的210 ml：270 + 210 = 480 ml。减去它倒进的20 ml：480 − 20 = 460 ml。"
+          },
+          {
+            "title": "求纸盒里的果汁",
+            "text": "所有果汁都来自纸盒。30 + 290 + 460 = 780 ml。"
+          },
+          {
+            "title": "检查",
+            "text": "A：30 + 210 − 150 = 90 ml，是3 × 30。B：290 − 20 = 270 ml。C：460 + 20 − 210 = 270 ml。B和C一样多，而且3 × 90 = 270。正确。"
           }
         ],
         "answerCheck": "检验：30 + 210 − 150 = 90 ml，290 − 20 = 460 + 20 − 210 = 270 ml。答案：A: 30 ml; B: 290 ml; C: 460 ml; total: 780 ml。"
@@ -702,37 +926,61 @@
     "sourcePage": 20,
     "solution": {
       "en": {
-        "strategy": "Count the categorised equal cells in the two money bars, using the bracketed $180 as one unit.",
+        "strategy": "Draw both people's money in equal units, find 1 unit from the $180 gift, then count units.",
         "steps": [
           {
-            "title": "Read the two starting bars",
-            "text": "Joanne's bar contains 8 equal $180 cells, so she starts with 8 × $180 = $1440. Alex's bar contains 6 equal $180 cells, so he starts with 6 × $180 = $1080."
+            "title": "Draw Joanne's money",
+            "text": "Joanne gives 1/4 to her mother. Use 8 units, so the mother gets 2 units and 6 units are left. Save : spend = 1 : 2. So she saves 2 units and spends 4 units."
           },
           {
-            "title": "Count the spent cells",
-            "text": "The cells marked spent across the two bars total 7 equal units."
+            "title": "Draw Alex's money",
+            "text": "The mother's 2 units equal Alex's book money. Books are 1/3 of Alex's money. So Alex has 3 × 2 = 6 units. Clothes are 1/6 of 6 units, which is 1 unit. Alex saves 6 − 2 − 1 = 3 units."
           },
           {
-            "title": "Convert the spent units to money",
-            "text": "Their total spending is 7 × $180 = $1260."
+            "title": "Use the gift",
+            "text": "Their savings are 2 + 3 = 5 units. The $180 gift does not change this total. After the gift Joanne : Alex = 1 : 4. That is 5 parts for 5 units. So Joanne has 1 unit and Alex has 4 units."
+          },
+          {
+            "title": "Find 1 unit",
+            "text": "Joanne's savings went from 2 units to 1 unit. So she gave 1 unit. 1 unit = $180."
+          },
+          {
+            "title": "Find the answers",
+            "text": "(a) Joanne had 8 × $180 = $1440. Alex had 6 × $180 = $1080. (b) Joanne spent 4 units and Alex spent 2 + 1 = 3 units. 7 × $180 = $1260."
+          },
+          {
+            "title": "Check",
+            "text": "Joanne gives $1440 ÷ 4 = $360 to her mother. Alex spends $1080 ÷ 3 = $360 on books. These match. Joanne saves $360 and Alex saves $540. After the gift they have $180 and $720. $180 is 1/4 of $720, which is correct."
           }
         ],
         "answerCheck": "Check: 8 units give $1440, 6 units give $1080, and 7 spent units give $1260. Answer: (a) Joanne: $1440; Alex: $1080; (b) $1260."
       },
       "zh-Hans": {
-        "strategy": "数两条金额条中分类的等格，并把括号标出的$180作为1份。",
+        "strategy": "把两人的钱画成相同的份数，用$180求出1份，再数份数。",
         "steps": [
           {
-            "title": "读出两条起始金额条",
-            "text": "Joanne 的条有8个每格$180的等格，所以起初有8 × $180 = $1440。Alex 的条有6个等格，所以起初有6 × $180 = $1080。"
+            "title": "画出Joanne的钱",
+            "text": "Joanne把1/4给妈妈。用8份表示，妈妈得到2份，剩下6份。存 : 花 = 1 : 2。所以她存2份，花4份。"
           },
           {
-            "title": "数花费格",
-            "text": "两条中标为spent的格合计7个等份。"
+            "title": "画出Alex的钱",
+            "text": "给妈妈的2份等于Alex买书的钱。买书用了Alex的1/3。所以Alex有3 × 2 = 6份。买衣服用了6份的1/6，就是1份。Alex存了6 − 2 − 1 = 3份。"
           },
           {
-            "title": "把花费份数换成金额",
-            "text": "总花费为7 × $180 = $1260。"
+            "title": "利用给的钱",
+            "text": "两人的存款共2 + 3 = 5份。给$180不会改变这个总数。给钱后Joanne : Alex = 1 : 4。5份正好分成这5部分。所以Joanne有1份，Alex有4份。"
+          },
+          {
+            "title": "求1份",
+            "text": "Joanne的存款从2份变成1份。所以她给了1份。1份 = $180。"
+          },
+          {
+            "title": "求答案",
+            "text": "(a) Joanne原来有8 × $180 = $1440。Alex原来有6 × $180 = $1080。(b) Joanne花了4份，Alex花了2 + 1 = 3份。7 × $180 = $1260。"
+          },
+          {
+            "title": "检查",
+            "text": "Joanne给妈妈$1440 ÷ 4 = $360。Alex买书用$1080 ÷ 3 = $360。两者相等。Joanne存$360，Alex存$540。给钱后他们有$180和$720。$180是$720的1/4，正确。"
           }
         ],
         "answerCheck": "检验：8份为$1440，6份为$1080，7个花费格为$1260。答案：(a) Joanne: $1440; Alex: $1080; (b) $1260。"
@@ -765,37 +1013,53 @@
     "sourcePage": 20,
     "solution": {
       "en": {
-        "strategy": "Use the inflow/outflow rate table, then read 100 L as the 4 shaded blocks of the 10-block capacity bar.",
+        "strategy": "Find the water added each minute, then use the 40% to find the capacity and the time left.",
         "steps": [
           {
-            "title": "Complete the rate table",
-            "text": "Using the visual model above, Entering water is 2 × 6 = 12 L/min. Leaving water is 8 ÷ 4 = 2 L/min. The net row is 12 − 2 = 10 L/min."
+            "title": "Find the water in and out",
+            "text": "2 taps add 2 × 6 = 12 L each minute. The hole drains 8 L in 4 minutes. So it drains 8 ÷ 4 = 2 L each minute."
           },
           {
-            "title": "Value the 40% tank bar",
-            "text": "In 10 minutes the tank gains 10 × 10 = 100 L. The 4 shaded blocks are 40%, so the 10-block full capacity is 100 ÷ 40 × 100 = 250 L."
+            "title": "Find the water after 10 minutes",
+            "text": "12 − 2 = 10 L stays each minute. In 10 minutes, 10 × 10 = 100 L."
           },
           {
-            "title": "Fill the 6 unshaded blocks",
-            "text": "The remaining 6 blocks are 250 − 100 = 150 L, which takes 150 ÷ 10 = 15 minutes."
+            "title": "(a) Find the capacity",
+            "text": "100 L is 40% of the tank. So 100% = 100 ÷ 40 × 100 = 250 L."
+          },
+          {
+            "title": "(b) Find the time left",
+            "text": "The tank still needs 250 − 100 = 150 L. At 10 L each minute, 150 ÷ 10 = 15 minutes."
+          },
+          {
+            "title": "Check",
+            "text": "In 10 + 15 = 25 minutes, the tank gets 25 × 10 = 250 L. This fills it. Also 40 × 250 ÷ 100 = 100 L, so 100 L is 40%. This is correct."
           }
         ],
         "answerCheck": "Check: 100 L is 40% of 250 L, and 150 L at 10 L/min takes 15 minutes. Answer: (a) 250 L; (b) 15 minutes."
       },
       "zh-Hans": {
-        "strategy": "先使用进水/出水流量表，再把100 L读成10格容量条中的4个阴影格。",
+        "strategy": "先求每分钟增加的水，再用40%求容量和还要的时间。",
         "steps": [
           {
-            "title": "完成流量表",
-            "text": "结合上面的图示模型，进水量为2 × 6 = 12 L/min。出水量为8 ÷ 4 = 2 L/min。净流量一行是12 − 2 = 10 L/min。"
+            "title": "求进水和出水",
+            "text": "2个水龙头每分钟加2 × 6 = 12 L。破洞4分钟漏8 L。所以每分钟漏8 ÷ 4 = 2 L。"
           },
           {
-            "title": "确定40%水箱条的总量",
-            "text": "10 min后水箱增加10 × 10 = 100 L。4个阴影格是40%，所以10格满箱为100 ÷ 40 × 100 = 250 L。"
+            "title": "求10分钟后的水",
+            "text": "每分钟留下12 − 2 = 10 L。10分钟共10 × 10 = 100 L。"
           },
           {
-            "title": "填满6个留白格",
-            "text": "余下6格为250 − 100 = 150 L，按10 L/min需150 ÷ 10 = 15 minutes。"
+            "title": "(a) 求容量",
+            "text": "100 L是水箱的40%。所以100% = 100 ÷ 40 × 100 = 250 L。"
+          },
+          {
+            "title": "(b) 求还要的时间",
+            "text": "水箱还要250 − 100 = 150 L。每分钟10 L，150 ÷ 10 = 15分钟。"
+          },
+          {
+            "title": "检查",
+            "text": "10 + 15 = 25分钟，水箱得到25 × 10 = 250 L，正好装满。另外40 × 250 ÷ 100 = 100 L，所以100 L是40%。正确。"
           }
         ],
         "answerCheck": "检验：100 L是250 L的40%，150 L按10 L/min需15 minutes。答案：(a) 250 L; (b) 15 minutes。"
@@ -828,37 +1092,61 @@
     "sourcePage": 20,
     "solution": {
       "en": {
-        "strategy": "Use the two aligned money bars: Mary's 2 units and Tom's 3 units differ by one unit, the original $80 gap.",
+        "strategy": "Use the fixed $80 difference as 1 unit, then find Mary's money and what she received.",
         "steps": [
           {
-            "title": "Value the extra unit",
-            "text": "Tom's starting amount exceeds Mary's by $130 − $50 = $80. The extra third block in Tom's bar is therefore $80."
+            "title": "Find the difference",
+            "text": "Both get the same money each day. So Tom always has $130 − $50 = $80 more than Mary."
           },
           {
-            "title": "Read Mary's two blocks",
-            "text": "Mary's final bar has 2 equal blocks, so it is 2 × $80 = $160. The two-day amount she received is $160 − $50 = $110."
+            "title": "Find 1 unit",
+            "text": "After 2 days Mary has 2/3 as much as Tom. So Mary has 2 units and Tom has 3 units. The difference is 3 − 2 = 1 unit. So 1 unit = $80."
           },
           {
-            "title": "Split the two-day amount",
-            "text": "Both received the same $110 over 2 days, so the mother gave $110 + $110 = $220 in total and Mary received $110 ÷ 2 = $55 each day."
+            "title": "Find Mary's money",
+            "text": "Mary has 2 × $80 = $160 at the end. She received $160 − $50 = $110 in 2 days."
+          },
+          {
+            "title": "(a) Find the total given",
+            "text": "Tom received the same $110. Together the mother gave $110 + $110 = $220."
+          },
+          {
+            "title": "(b) Find Mary's money each day",
+            "text": "Mary got $110 over 2 days. $110 ÷ 2 = $55 each day."
+          },
+          {
+            "title": "Check",
+            "text": "Mary has $50 + $110 = $160. Tom has $130 + $110 = $240. 2/3 × $240 = $160, which is correct."
           }
         ],
         "answerCheck": "Check: Mary receives $110 and Tom receives $110, for $220; $110 over 2 days is $55 per day. Answer: (a) $220; (b) $55."
       },
       "zh-Hans": {
-        "strategy": "使用两条对齐金额条：Mary有2份，Tom有3份，多出的1份就是起初的$80差额。",
+        "strategy": "把不变的$80差额看成1份，再求Mary的钱和她收到的钱。",
         "steps": [
           {
-            "title": "确定多出的1份",
-            "text": "Tom起初比Mary多$130 − $50 = $80，因此Tom条上多出的第3格是$80。"
+            "title": "求差额",
+            "text": "两人每天得到一样多的钱。所以Tom总是比Mary多$130 − $50 = $80。"
           },
           {
-            "title": "读出Mary的2格",
-            "text": "Mary最后的条有2个等格，所以是2 × $80 = $160。她2天收到的钱是$160 − $50 = $110。"
+            "title": "求1份",
+            "text": "2天后，Mary的钱是Tom的2/3。所以Mary有2份，Tom有3份。相差3 − 2 = 1份。所以1份 = $80。"
           },
           {
-            "title": "把2天金额平分",
-            "text": "两人2天各收到相同的$110，因此母亲共给$110 + $110 = $220，Mary每天收到$110 ÷ 2 = $55。"
+            "title": "求Mary的钱",
+            "text": "Mary最后有2 × $80 = $160。她2天收到$160 − $50 = $110。"
+          },
+          {
+            "title": "(a) 求一共给的钱",
+            "text": "Tom也收到$110。妈妈一共给了$110 + $110 = $220。"
+          },
+          {
+            "title": "(b) 求每天给Mary的钱",
+            "text": "Mary 2天收到$110。$110 ÷ 2 = 每天$55。"
+          },
+          {
+            "title": "检查",
+            "text": "Mary有$50 + $110 = $160。Tom有$130 + $110 = $240。2/3 × $240 = $160，正确。"
           }
         ],
         "answerCheck": "检验：Mary收到$110，Tom收到$110，共$220；$110分2天是每天$55。答案：(a) $220; (b) $55。"
@@ -891,37 +1179,61 @@
     "sourcePage": 21,
     "solution": {
       "en": {
-        "strategy": "Use the two perimeter-ratio strips to label both squares and their shared shaded rectangle before subtracting the shaded area.",
+        "strategy": "Find the sides of both squares, then the shaded rectangle, then the unshaded areas.",
         "steps": [
           {
-            "title": "Find the square sides from the first ratio strip",
-            "text": "A:B = 3:5, so 8 units = 192 cm and 1 unit = 24 cm. The square perimeters are 72 cm and 120 cm, giving sides 18 cm and 30 cm."
+            "title": "Find the perimeters",
+            "text": "A : B = 3 : 5, so 8 units = 192 cm. 1 unit = 192 ÷ 8 = 24 cm. A is 3 × 24 = 72 cm. B is 5 × 24 = 120 cm."
           },
           {
-            "title": "Find the common rectangle",
-            "text": "The rectangle:A perimeter ratio is 2:6, so its perimeter is 2/6 × 72 = 24 cm. Its length is 18 ÷ 2 = 9 cm and breadth is (24 − 9 − 9) ÷ 2 = 3 cm, so its area is 27 cm²."
+            "title": "Find the sides",
+            "text": "A square has 4 equal sides. A's side is 72 ÷ 4 = 18 cm. B's side is 120 ÷ 4 = 30 cm."
           },
           {
-            "title": "Subtract the shared shaded piece",
-            "text": "For B, 30 × 30 − 27 = 873 cm². For both squares, 18 × 18 + 30 × 30 − 2 × 27 = 1170 cm²."
+            "title": "Find the rectangle's perimeter",
+            "text": "Rectangle : A = 2 : 6. So 6 units = 72 cm and 1 unit = 72 ÷ 6 = 12 cm. The rectangle's perimeter is 2 × 12 = 24 cm."
+          },
+          {
+            "title": "(a) Find the rectangle's area",
+            "text": "B's side meets A's bottom at its midpoint. So the length is 18 ÷ 2 = 9 cm. Take 2 lengths from the perimeter and share the rest between 2 breadths. Breadth = (24 − 9 − 9) ÷ 2 = 3 cm. Area = 9 × 3 = 27 cm²."
+          },
+          {
+            "title": "(b) and (c) Find the unshaded parts",
+            "text": "B is 30 × 30 = 900 cm². Its unshaded part is 900 − 27 = 873 cm². A is 18 × 18 = 324 cm². Its unshaded part is 324 − 27 = 297 cm². Together: 873 + 297 = 1170 cm²."
+          },
+          {
+            "title": "Check",
+            "text": "72 + 120 = 192 cm, and 72 : 120 = 3 : 5. The rectangle's perimeter is 2 × (9 + 3) = 24 cm, and 24 : 72 = 2 : 6. This is correct."
           }
         ],
         "answerCheck": "Check: the common rectangle is 9 cm × 3 cm = 27 cm². Answer: (a) 27 cm²; (b) 873 cm²; (c) 1170 cm²."
       },
       "zh-Hans": {
-        "strategy": "先用2条周长比条标出两个正方形和共同的阴影长方形，再减去阴影面积。",
+        "strategy": "先求两个正方形的边长，再求阴影长方形，最后求非阴影面积。",
         "steps": [
           {
-            "title": "由第1条比条求正方形边长",
-            "text": "结合上面的图示模型，A:B = 3:5，所以8份 = 192 cm，1份 = 24 cm。两个正方形周长为72 cm和120 cm，边长为18 cm和30 cm。"
+            "title": "求周长",
+            "text": "A : B = 3 : 5，所以8份 = 192 cm。1份 = 192 ÷ 8 = 24 cm。A是3 × 24 = 72 cm。B是5 × 24 = 120 cm。"
           },
           {
-            "title": "求共同长方形",
-            "text": "长方形:A周长比为2:6，所以长方形周长是2/6 × 72 = 24 cm。长为18 ÷ 2 = 9 cm，宽为(24 − 9 − 9) ÷ 2 = 3 cm，面积为27 cm²。"
+            "title": "求边长",
+            "text": "正方形有4条相等的边。A的边长是72 ÷ 4 = 18 cm。B的边长是120 ÷ 4 = 30 cm。"
           },
           {
-            "title": "减去共同阴影部分",
-            "text": "对B，30 × 30 − 27 = 873 cm²。对两个正方形，18 × 18 + 30 × 30 − 2 × 27 = 1170 cm²。"
+            "title": "求长方形的周长",
+            "text": "长方形 : A = 2 : 6。所以6份 = 72 cm，1份 = 72 ÷ 6 = 12 cm。长方形的周长是2 × 12 = 24 cm。"
+          },
+          {
+            "title": "(a) 求长方形的面积",
+            "text": "B的左边落在A底边的中点。所以长是18 ÷ 2 = 9 cm。从周长中去掉2条长，剩下的平分给2条宽。宽 = (24 − 9 − 9) ÷ 2 = 3 cm。面积 = 9 × 3 = 27 cm²。"
+          },
+          {
+            "title": "(b)和(c) 求非阴影部分",
+            "text": "B是30 × 30 = 900 cm²。它的非阴影部分是900 − 27 = 873 cm²。A是18 × 18 = 324 cm²。它的非阴影部分是324 − 27 = 297 cm²。合起来：873 + 297 = 1170 cm²。"
+          },
+          {
+            "title": "检查",
+            "text": "72 + 120 = 192 cm，而且72 : 120 = 3 : 5。长方形的周长是2 × (9 + 3) = 24 cm，而且24 : 72 = 2 : 6。正确。"
           }
         ],
         "answerCheck": "检验：共同长方形为9 cm × 3 cm = 27 cm²。答案：(a) 27 cm²; (b) 873 cm²; (c) 1170 cm²。"
@@ -954,37 +1266,61 @@
     "sourcePage": 21,
     "solution": {
       "en": {
-        "strategy": "Read the composite diagram as one large quadrant with the small quadrant and rectangle removed.",
+        "strategy": "Show that A − B is the big quadrant minus the small quadrant and the rectangle, then find these areas.",
         "steps": [
           {
-            "title": "Calculate the two quadrant areas",
-            "text": "Using the visual model above, Small quadrant = 1/4 × 3.14 × 12 × 12 = 113.04 cm². Large quadrant = 1/4 × 3.14 × 24 × 24 = 452.16 cm²."
+            "title": "See how the shapes fit",
+            "text": "Add B to the big quadrant. Then it covers the small quadrant, A and the whole rectangle. So big quadrant + B = small quadrant + A + rectangle."
           },
           {
-            "title": "Calculate the rectangle area",
-            "text": "The labelled rectangle is 12 × 24 = 288 cm²."
+            "title": "Write the difference",
+            "text": "Move B and the other shapes across. So A − B = big quadrant − small quadrant − rectangle."
           },
           {
-            "title": "Use the area ledger",
-            "text": "The residual shaded area is 452.16 − 113.04 − 288 = 51.12 cm²."
+            "title": "Find the quadrants",
+            "text": "A quadrant is 1/4 of a circle. Small: 1/4 × 3.14 × 12 × 12 = 113.04 cm². Big: 1/4 × 3.14 × 24 × 24 = 452.16 cm²."
+          },
+          {
+            "title": "Find the rectangle",
+            "text": "The rectangle is 12 cm by 24 cm. 12 × 24 = 288 cm²."
+          },
+          {
+            "title": "Find the difference",
+            "text": "452.16 − 113.04 = 339.12 cm². 339.12 − 288 = 51.12 cm². So A is 51.12 cm² more than B."
+          },
+          {
+            "title": "Check",
+            "text": "113.04 + 288 + 51.12 = 452.16 cm². This is the big quadrant, which is correct."
           }
         ],
         "answerCheck": "Check: 452.16 − 113.04 − 288 = 51.12 cm². Answer: 51.12 cm²."
       },
       "zh-Hans": {
-        "strategy": "把组合图看成一个大四分之一圆，扣除小四分之一圆和长方形。",
+        "strategy": "先说明A − B等于大四分之一圆减去小四分之一圆和长方形，再求这些面积。",
         "steps": [
           {
-            "title": "计算2个四分之一圆面积",
-            "text": "结合上面的图示模型，小四分之一圆 = 1/4 × 3.14 × 12 × 12 = 113.04 cm²。大四分之一圆 = 1/4 × 3.14 × 24 × 24 = 452.16 cm²。"
+            "title": "看图形怎样拼",
+            "text": "把B加到大四分之一圆上。它就盖住了小四分之一圆、A和整个长方形。所以大四分之一圆 + B = 小四分之一圆 + A + 长方形。"
           },
           {
-            "title": "计算长方形面积",
-            "text": "标出的长方形为12 × 24 = 288 cm²。"
+            "title": "写出差",
+            "text": "把B和其他图形移到另一边。所以A − B = 大四分之一圆 − 小四分之一圆 − 长方形。"
           },
           {
-            "title": "使用面积账",
-            "text": "剩余阴影面积为452.16 − 113.04 − 288 = 51.12 cm²。"
+            "title": "求两个四分之一圆",
+            "text": "四分之一圆是圆的1/4。小的：1/4 × 3.14 × 12 × 12 = 113.04 cm²。大的：1/4 × 3.14 × 24 × 24 = 452.16 cm²。"
+          },
+          {
+            "title": "求长方形",
+            "text": "长方形宽12 cm，高24 cm。12 × 24 = 288 cm²。"
+          },
+          {
+            "title": "求差",
+            "text": "452.16 − 113.04 = 339.12 cm²。339.12 − 288 = 51.12 cm²。所以A比B大51.12 cm²。"
+          },
+          {
+            "title": "检查",
+            "text": "113.04 + 288 + 51.12 = 452.16 cm²。这正是大四分之一圆，正确。"
           }
         ],
         "answerCheck": "检验：452.16 − 113.04 − 288 = 51.12 cm²。答案：51.12 cm²。"
@@ -1017,37 +1353,61 @@
     "sourcePage": 21,
     "solution": {
       "en": {
-        "strategy": "Use the aligned mass bars to find the empty-basin mass, then read basin C as 4 shaded cells of a 10-cell fill bar.",
+        "strategy": "Find the mass of 1/10 of the water, then the empty basin, then the fraction for C.",
         "steps": [
           {
-            "title": "Value one water-mass unit",
-            "text": "Using the visual model above, A exceeds B by 3 equal cells, while 3.1 kg − 2.2 kg = 0.9 kg. Thus 1 cell represents 0.9 ÷ 3 = 0.3 kg."
+            "title": "Write the fractions over 10",
+            "text": "1/2 = 5/10 and 1/5 = 2/10. Let a full basin hold 10 units of water. A has 5 units and B has 2 units."
           },
           {
-            "title": "Remove the common basin mass",
-            "text": "B's 2 water cells weigh 2 × 0.3 = 0.6 kg, so the empty basin weighs 2.2 − 0.6 = 1.6 kg. C's water weighs 2.8 − 1.6 = 1.2 kg = 4 cells."
+            "title": "Find 1 unit",
+            "text": "The basins are the same, so only the water makes A heavier. 5 − 2 = 3 units weigh 3.1 − 2.2 = 0.9 kg. 1 unit = 0.9 ÷ 3 = 0.3 kg."
           },
           {
-            "title": "Read the fill bar",
-            "text": "The visual shades 4 of 10 equal fill cells, so its displayed fraction is 4/10 = 2/5."
+            "title": "Find the empty basin",
+            "text": "B's 2 units of water weigh 2 × 0.3 = 0.6 kg. The basin weighs 2.2 − 0.6 = 1.6 kg."
+          },
+          {
+            "title": "Find C's water",
+            "text": "C's water weighs 2.8 − 1.6 = 1.2 kg. 1.2 ÷ 0.3 = 4 units."
+          },
+          {
+            "title": "Write the fraction",
+            "text": "4 of the 10 units are filled. 4/10 = 2/5."
+          },
+          {
+            "title": "Check",
+            "text": "A: 1.6 + 5 × 0.3 = 3.1 kg, which is correct. C: 1.6 + 4 × 0.3 = 2.8 kg, which is correct."
           }
         ],
         "answerCheck": "Check: 4 of 10 equal fill units is 4/10 = 2/5. Answer: 2/5."
       },
       "zh-Hans": {
-        "strategy": "用对齐质量条求空盆质量，再把C读成10格装水条中的4个阴影格。",
+        "strategy": "先求1/10的水有多重，再求空盆，最后求C的分数。",
         "steps": [
           {
-            "title": "确定每个水量格的质量",
-            "text": "A比B多3个等格，而3.1 kg − 2.2 kg = 0.9 kg。因此1格代表0.9 ÷ 3 = 0.3 kg。"
+            "title": "把分数写成分母是10",
+            "text": "1/2 = 5/10，1/5 = 2/10。设满盆水是10份。A有5份，B有2份。"
           },
           {
-            "title": "去掉共同的盆体质量",
-            "text": "B中2个水格重2 × 0.3 = 0.6 kg，所以空盆重2.2 − 0.6 = 1.6 kg。C中的水重2.8 − 1.6 = 1.2 kg = 4格。"
+            "title": "求1份",
+            "text": "盆都一样，所以A重是因为水多。5 − 2 = 3份重3.1 − 2.2 = 0.9 kg。1份 = 0.9 ÷ 3 = 0.3 kg。"
           },
           {
-            "title": "读出装水条",
-            "text": "图中10个等格有4格阴影，所以图示分数为4/10 = 2/5。"
+            "title": "求空盆",
+            "text": "B的2份水重2 × 0.3 = 0.6 kg。盆重2.2 − 0.6 = 1.6 kg。"
+          },
+          {
+            "title": "求C的水",
+            "text": "C的水重2.8 − 1.6 = 1.2 kg。1.2 ÷ 0.3 = 4份。"
+          },
+          {
+            "title": "写出分数",
+            "text": "10份中装了4份。4/10 = 2/5。"
+          },
+          {
+            "title": "检查",
+            "text": "A：1.6 + 5 × 0.3 = 3.1 kg，正确。C：1.6 + 4 × 0.3 = 2.8 kg，正确。"
           }
         ],
         "answerCheck": "检验：10个相等单位中的4个是4/10 = 2/5。答案：2/5。"
@@ -1080,37 +1440,53 @@
     "sourcePage": 22,
     "solution": {
       "en": {
-        "strategy": "Read the 10 equal water units and the capacity box together.",
+        "strategy": "Find the water at first and the tank's capacity, then compare the empty part with the whole tank.",
         "steps": [
           {
-            "title": "Value the 10-unit water strip",
-            "text": "The highlighted 1/10 unit is 12 cm³. Therefore all 10 equal units show 10 × 12 = 120 cm³ of water at first."
+            "title": "Find the water at first",
+            "text": "1/10 of the water is 12 cm³. All the water is 10 × 1/10. So it is 10 × 12 = 120 cm³."
           },
           {
-            "title": "Read the tank-capacity box",
-            "text": "The rectangular prism is 20 cm × 12 cm × 15 cm, so its capacity is 20 × 12 × 15 = 3600 cm³."
+            "title": "Find the capacity",
+            "text": "Volume = length × breadth × height. 20 × 12 × 15 = 3600 cm³."
           },
           {
-            "title": "Compare the two volumes",
-            "text": "The unfilled volume is 3600 − 120 = 3480 cm³. The diagram’s remainder is 3480/3600 = 29/30 of the tank."
+            "title": "Find the empty part",
+            "text": "The empty part is the capacity minus the water. 3600 − 120 = 3480 cm³."
+          },
+          {
+            "title": "Write the fraction",
+            "text": "Empty part : whole tank = 3480/3600. Divide both by 10: 348/360. Divide both by 12: 29/30."
+          },
+          {
+            "title": "Check",
+            "text": "The water is 120/3600 = 1/30 of the tank. 1/30 + 29/30 = 1 whole tank, which is correct."
           }
         ],
         "answerCheck": "The unfilled fraction is 29/30."
       },
       "zh-Hans": {
-        "strategy": "把10等份水量条和水箱容量图连起来读。",
+        "strategy": "先求原来的水和水箱的容量，再把空的部分和整个水箱比较。",
         "steps": [
           {
-            "title": "确定10格水量条的数值",
-            "text": "突出的一格是1/10，等于12 cm³。因此10个等格表示起初有10 × 12 = 120 cm³的水。"
+            "title": "求原来的水",
+            "text": "水的1/10是12 cm³。全部的水是10个1/10。所以是10 × 12 = 120 cm³。"
           },
           {
-            "title": "计算水箱容量",
-            "text": "长方体的尺寸是20 cm × 12 cm × 15 cm，所以容量为20 × 12 × 15 = 3600 cm³。"
+            "title": "求容量",
+            "text": "体积 = 长 × 宽 × 高。20 × 12 × 15 = 3600 cm³。"
           },
           {
-            "title": "比较已装和未装的体积",
-            "text": "未装的体积为3600 − 120 = 3480 cm³。图中的剩余部分是3480/3600 = 29/30。"
+            "title": "求空的部分",
+            "text": "空的部分是容量减去水。3600 − 120 = 3480 cm³。"
+          },
+          {
+            "title": "写出分数",
+            "text": "空的部分占3480/3600。上下同时除以10：348/360。再同时除以12：29/30。"
+          },
+          {
+            "title": "检查",
+            "text": "水占水箱的120/3600 = 1/30。1/30 + 29/30 = 1，正好是整个水箱，正确。"
           }
         ],
         "answerCheck": "未装满的部分占29/30。"
@@ -1143,37 +1519,61 @@
     "sourcePage": 22,
     "solution": {
       "en": {
-        "strategy": "Use the 12-cell chronological bar to turn every day into equal units.",
+        "strategy": "Write each day's sales as a fraction over 12, then use the 15 pens to find 1 unit.",
         "steps": [
           {
-            "title": "Label the three parts of the bar",
-            "text": "The bar shows first day as 1/4 = 3/12, second day as 1/3 + 1/4 = 7/12, and the third day as 12/12 − 3/12 − 7/12 = 2/12."
+            "title": "Write day 1",
+            "text": "He sold 1/4 of the pens. 1/4 = 3/12."
           },
           {
-            "title": "Use the bracketed difference",
-            "text": "The second-day section has 7 units and the third-day section has 2 units, so their difference is 5 units. The bracket says these 5 units are 15 pens."
+            "title": "Write day 2",
+            "text": "Day 2 is 1/3 of the pens more than day 1. 1/3 + 1/4 = 4/12 + 3/12 = 7/12."
           },
           {
-            "title": "Scale the full bar",
-            "text": "One unit is 15 ÷ 5 = 3 pens. All 12 units are 12 × 3 = 36 pens."
+            "title": "Write day 3",
+            "text": "Day 3 is the rest. 12/12 − 3/12 − 7/12 = 2/12."
+          },
+          {
+            "title": "Find 1 unit",
+            "text": "Day 2 is 7 units and day 3 is 2 units. 7 − 2 = 5 units, which is 15 pens. 1 unit = 15 ÷ 5 = 3 pens."
+          },
+          {
+            "title": "Find the pens at first",
+            "text": "All the pens are 12 units. 12 × 3 = 36 pens."
+          },
+          {
+            "title": "Check",
+            "text": "Day 1: 36 ÷ 4 = 9. Day 2: 9 + 36 ÷ 3 = 9 + 12 = 21. Day 3: 36 − 9 − 21 = 6. 21 − 6 = 15, which is correct."
           }
         ],
         "answerCheck": "The original number was 36 pens."
       },
       "zh-Hans": {
-        "strategy": "用按天排列的12格条，把每天的数量化成相同单位。",
+        "strategy": "先把每天卖的写成分母是12的分数，再用15支笔求出1份。",
         "steps": [
           {
-            "title": "标出长条的3部分",
-            "text": "图中第一天是1/4 = 3/12；第二天是1/3 + 1/4 = 7/12；第三天是12/12 − 3/12 − 7/12 = 2/12。"
+            "title": "写出第1天",
+            "text": "他卖了笔的1/4。1/4 = 3/12。"
           },
           {
-            "title": "利用括号标出的差",
-            "text": "第二天有7格，第三天有2格，相差5格。括号说明这5格等于15支笔。"
+            "title": "写出第2天",
+            "text": "第2天比第1天多卖全部笔的1/3。1/3 + 1/4 = 4/12 + 3/12 = 7/12。"
           },
           {
-            "title": "还原整条",
-            "text": "1格是15 ÷ 5 = 3支笔。12格一共是12 × 3 = 36支笔。"
+            "title": "写出第3天",
+            "text": "第3天卖了剩下的。12/12 − 3/12 − 7/12 = 2/12。"
+          },
+          {
+            "title": "求1份",
+            "text": "第2天是7份，第3天是2份。7 − 2 = 5份，就是15支笔。1份 = 15 ÷ 5 = 3支。"
+          },
+          {
+            "title": "求原来的笔",
+            "text": "全部的笔是12份。12 × 3 = 36支。"
+          },
+          {
+            "title": "检查",
+            "text": "第1天：36 ÷ 4 = 9。第2天：9 + 36 ÷ 3 = 9 + 12 = 21。第3天：36 − 9 − 21 = 6。21 − 6 = 15，正确。"
           }
         ],
         "answerCheck": "原来有36支笔。"
@@ -1206,37 +1606,61 @@
     "sourcePage": 22,
     "solution": {
       "en": {
-        "strategy": "Use the 15-unit purchase bar, then convert each coloured section from dollars to packs.",
+        "strategy": "Write the fractions over 15, share the $180 by these units, then change money into packs.",
         "steps": [
           {
-            "title": "Build the 15-unit bar",
-            "text": "Small packs are 1/3 = 5/15. Medium packs are 1/5 + 5/15 = 8/15, leaving 15 − 5 − 8 = 2 units for large packs."
+            "title": "Write the small and medium fractions",
+            "text": "Small: 1/3 = 5/15. Medium is 1/5 more than small. 1/5 + 5/15 = 3/15 + 5/15 = 8/15."
           },
           {
-            "title": "Value one bar unit",
-            "text": "The complete 15-unit bar costs $180, so 1 unit costs $180 ÷ 15 = $12."
+            "title": "Write the large fraction",
+            "text": "Large is the rest. 15/15 − 5/15 − 8/15 = 2/15."
           },
           {
-            "title": "Turn each section into packs",
-            "text": "Small: 5 × $12 = $60 and $60 ÷ $4 = 15. Medium: 8 × $12 = $96 and $96 ÷ $6 = 16. Large: 2 × $12 = $24 and $24 ÷ $8 = 3."
+            "title": "Find 1 unit",
+            "text": "Draw the $180 as these 15 equal units. 1 unit = $180 ÷ 15 = $12."
+          },
+          {
+            "title": "Find the money for each size",
+            "text": "Small: 5 × $12 = $60. Medium: 8 × $12 = $96. Large: 2 × $12 = $24."
+          },
+          {
+            "title": "Find the packs",
+            "text": "Divide by the price of 1 pack. Small: $60 ÷ $4 = 15. Medium: $96 ÷ $6 = 16. Large: $24 ÷ $8 = 3."
+          },
+          {
+            "title": "Check",
+            "text": "15 × $4 + 16 × $6 + 3 × $8 = $60 + $96 + $24 = $180. This matches the money he spent."
           }
         ],
         "answerCheck": "Small: 15; Medium: 16; Large: 3."
       },
       "zh-Hans": {
-        "strategy": "用15格购买组成条，再把每种颜色的金额换成包数。",
+        "strategy": "先把分数写成分母是15的分数，再按这些份数分$180，最后把钱换成包数。",
         "steps": [
           {
-            "title": "组成15格长条",
-            "text": "小包装占1/3 = 5/15。中包装占1/5 + 5/15 = 8/15，所以大包装占15 − 5 − 8 = 2格。"
+            "title": "写出小包和中包的分数",
+            "text": "小包：1/3 = 5/15。中包比小包多1/5。1/5 + 5/15 = 3/15 + 5/15 = 8/15。"
           },
           {
-            "title": "确定每格金额",
-            "text": "完整的15格长条价值$180，所以1格价值$180 ÷ 15 = $12。"
+            "title": "写出大包的分数",
+            "text": "大包是剩下的。15/15 − 5/15 − 8/15 = 2/15。"
           },
           {
-            "title": "把每段换成包数",
-            "text": "小包装：5 × $12 = $60，$60 ÷ $4 = 15。中包装：8 × $12 = $96，$96 ÷ $6 = 16。大包装：2 × $12 = $24，$24 ÷ $8 = 3。"
+            "title": "求1份",
+            "text": "把$180画成这15个相等的份。1份 = $180 ÷ 15 = $12。"
+          },
+          {
+            "title": "求每种包装的钱",
+            "text": "小包：5 × $12 = $60。中包：8 × $12 = $96。大包：2 × $12 = $24。"
+          },
+          {
+            "title": "求包数",
+            "text": "除以1包的价钱。小包：$60 ÷ $4 = 15。中包：$96 ÷ $6 = 16。大包：$24 ÷ $8 = 3。"
+          },
+          {
+            "title": "检查",
+            "text": "15 × $4 + 16 × $6 + 3 × $8 = $60 + $96 + $24 = $180。这和他花的钱一样。"
           }
         ],
         "answerCheck": "小包装15包；中包装16包；大包装3包。"
@@ -1269,37 +1693,61 @@
     "sourcePage": 23,
     "solution": {
       "en": {
-        "strategy": "Work backward with the two transfer bars, starting from the equal final shares.",
+        "strategy": "Start from the equal amounts at the end and work backwards through each gift.",
         "steps": [
           {
-            "title": "Read the equal final share",
-            "text": "The statement above both bars gives 144 ÷ 2 = 72 sweets each at the end."
+            "title": "Find the end amounts",
+            "text": "The total stays 144. They end with equal amounts. So each has 144 ÷ 2 = 72."
           },
           {
-            "title": "Value the upper transfer bar",
-            "text": "Tom’s upper bar has 3 units bracketed as 72 after giving to Ben. Thus 1 unit is 72 ÷ 3 = 24, and the 4 shown units total 4 × 24 = 96."
+            "title": "Find Tom before he gave",
+            "text": "Tom gave away 1/4 and kept 3/4. So 3 units = 72. 1 unit = 72 ÷ 3 = 24. Tom had 4 × 24 = 96 before giving."
           },
           {
-            "title": "Use the lower transfer bar",
-            "text": "The remaining amount shown for Ben is 144 − 96 = 48. Ben’s lower bar has 4 units equal to 48, so 1 unit is 48 ÷ 4 = 12 and 5 units are 5 × 12 = 60. The total then gives Tom 144 − 60 = 84."
+            "title": "Find Ben after his gift",
+            "text": "At that time Ben had the rest. 144 − 96 = 48."
+          },
+          {
+            "title": "Find Ben at first",
+            "text": "Ben gave away 1/5 and kept 4/5. So 4 units = 48. 1 unit = 48 ÷ 4 = 12. Ben had 5 × 12 = 60 at first."
+          },
+          {
+            "title": "Find Tom at first",
+            "text": "The total is 144. So Tom had 144 − 60 = 84."
+          },
+          {
+            "title": "Check",
+            "text": "Ben gives 60 ÷ 5 = 12. Ben has 48 and Tom has 84 + 12 = 96. Tom gives 96 ÷ 4 = 24. Ben has 48 + 24 = 72 and Tom has 96 − 24 = 72. They are equal, which is correct."
           }
         ],
         "answerCheck": "Ben: 60; Tom: 84."
       },
       "zh-Hans": {
-        "strategy": "从最后相等的数量出发，用两条转移条倒推。",
+        "strategy": "从最后相等的数量出发，一步一步倒推。",
         "steps": [
           {
-            "title": "读出最后相等的份数",
-            "text": "两条长条上方给出最后各有144 ÷ 2 = 72颗糖。"
+            "title": "求最后的数量",
+            "text": "总数一直是144。最后两人一样多。所以每人有144 ÷ 2 = 72颗。"
           },
           {
-            "title": "确定上方转移条每格的数值",
-            "text": "Tom上方的条中，括起来的3格是给Ben后剩下的72。因此1格是72 ÷ 3 = 24，图中4格合共是4 × 24 = 96。"
+            "title": "求Tom给之前的数量",
+            "text": "Tom给出1/4，留下3/4。所以3份 = 72。1份 = 72 ÷ 3 = 24。Tom给之前有4 × 24 = 96颗。"
           },
           {
-            "title": "使用下方转移条",
-            "text": "Ben图中剩下的数量为144 − 96 = 48。Ben下方的4格等于48，所以1格是48 ÷ 4 = 12，5格是5 × 12 = 60。总数为144，所以Tom有144 − 60 = 84。"
+            "title": "求Ben给完后的数量",
+            "text": "那时Ben有剩下的。144 − 96 = 48颗。"
+          },
+          {
+            "title": "求Ben原来的数量",
+            "text": "Ben给出1/5，留下4/5。所以4份 = 48。1份 = 48 ÷ 4 = 12。Ben原来有5 × 12 = 60颗。"
+          },
+          {
+            "title": "求Tom原来的数量",
+            "text": "总数是144。所以Tom原来有144 − 60 = 84颗。"
+          },
+          {
+            "title": "检查",
+            "text": "Ben给出60 ÷ 5 = 12颗。Ben有48颗，Tom有84 + 12 = 96颗。Tom给出96 ÷ 4 = 24颗。Ben有48 + 24 = 72颗，Tom有96 − 24 = 72颗。两人一样多，正确。"
           }
         ],
         "answerCheck": "Ben有60颗；Tom有84颗。"
@@ -1332,37 +1780,61 @@
     "sourcePage": 23,
     "solution": {
       "en": {
-        "strategy": "Use the publisher’s two aligned transfer rows as one 20-unit total.",
+        "strategy": "Use 12 units for Claudia, find Agnes's units from the equal ending, then use the 240 total.",
         "steps": [
           {
-            "title": "Read the aligned rows",
-            "text": "Claudia’s row has 12 equal units and Agnes’s row has 8 equal units. Together the model has 20 units for 240 curry puffs; the transfer marks show 1/4 = 3/12."
+            "title": "Draw Claudia's units",
+            "text": "Claudia gives 1/4 of hers, and 1/4 = 3/12. Let her have 12 units. She gives 3 units and keeps 9 units."
           },
           {
-            "title": "Find one unit",
-            "text": "Each equal unit is 240 ÷ 20 = 12 curry puffs."
+            "title": "Split Agnes's puffs",
+            "text": "Agnes then splits her puffs into 11 equal parts. She gives 1 part and keeps 10 parts."
           },
           {
-            "title": "Scale each original row",
-            "text": "Claudia’s 12 units are 12 × 12 = 144 curry puffs. Agnes’s 8 units are 8 × 12 = 96 curry puffs."
+            "title": "Compare the end amounts",
+            "text": "Claudia ends with 9 units + 1 part. Agnes ends with 10 parts. These are equal. So 9 units = 9 parts, and 1 part is 1 unit."
+          },
+          {
+            "title": "Find Agnes's units",
+            "text": "Agnes had 11 units before she gave. 3 of them came from Claudia. So Agnes had 11 − 3 = 8 units at first."
+          },
+          {
+            "title": "Find each girl's puffs",
+            "text": "Together they have 12 + 8 = 20 units = 240. 1 unit = 240 ÷ 20 = 12. Claudia: 12 × 12 = 144. Agnes: 8 × 12 = 96."
+          },
+          {
+            "title": "Check",
+            "text": "Claudia gives 144 ÷ 4 = 36. She has 108 and Agnes has 96 + 36 = 132. Agnes gives 132 ÷ 11 = 12. Both now have 120, which is correct."
           }
         ],
         "answerCheck": "Claudia: 144; Agnes: 96."
       },
       "zh-Hans": {
-        "strategy": "把原解答中两条对齐的转移条看成合共20格。",
+        "strategy": "先用12份表示Claudia的咖喱角，再从最后相等求出Agnes的份数，最后用总数240来算。",
         "steps": [
           {
-            "title": "读出两条对齐长条",
-            "text": "Claudia的条有12个等格，Agnes的条有8个等格。模型一共有20格，对应240个咖喱角；转移标记说明1/4 = 3/12。"
+            "title": "画出Claudia的份数",
+            "text": "Claudia给出她的1/4，而1/4 = 3/12。设她有12份。她给出3份，留下9份。"
           },
           {
-            "title": "求每格数量",
-            "text": "每个等格是240 ÷ 20 = 12个咖喱角。"
+            "title": "分Agnes的咖喱角",
+            "text": "Agnes接着把她的咖喱角分成11等份。她给出1等份，留下10等份。"
           },
           {
-            "title": "计算两人的原有数量",
-            "text": "Claudia的12格是12 × 12 = 144个。Agnes的8格是8 × 12 = 96个。"
+            "title": "比较最后的数量",
+            "text": "Claudia最后有9份 + 1等份。Agnes最后有10等份。两者相等。所以9份 = 9等份，1等份就是1份。"
+          },
+          {
+            "title": "求Agnes的份数",
+            "text": "给之前，Agnes有11份。其中3份来自Claudia。所以Agnes原来有11 − 3 = 8份。"
+          },
+          {
+            "title": "求每人的咖喱角",
+            "text": "两人共12 + 8 = 20份 = 240个。1份 = 240 ÷ 20 = 12个。Claudia：12 × 12 = 144个。Agnes：8 × 12 = 96个。"
+          },
+          {
+            "title": "检查",
+            "text": "Claudia给出144 ÷ 4 = 36个。她剩108个，Agnes有96 + 36 = 132个。Agnes给出132 ÷ 11 = 12个。两人都有120个，正确。"
           }
         ],
         "answerCheck": "Claudia有144个；Agnes有96个。"
@@ -1395,37 +1867,61 @@
     "sourcePage": 23,
     "solution": {
       "en": {
-        "strategy": "Follow the 15-part roses bar, then the 5-part orchids remainder bar.",
+        "strategy": "Find the roses from the 14 roses, then the orchids left, then the orchids at first.",
         "steps": [
           {
-            "title": "Value the roses bar",
-            "text": "In the 15-part bar, 1/3 = 5/15 were sold yesterday, 7 units are the later 14 roses sold, and 1/5 = 3/15 are left. Thus 1 unit is 14 ÷ 7 = 2 roses and the full bar is 15 × 2 = 30 roses."
+            "title": "Draw the roses",
+            "text": "1/3 = 5/15 and 1/5 = 3/15. Let the roses be 15 units. 5 units were sold yesterday. 3 units were left in the end."
           },
           {
-            "title": "Find the flowers left after the first sale",
-            "text": "The roses remaining then are 10 units, or 10 × 2 = 20. Of the 60 flowers left, the orchids remaining are 60 − 20 = 40."
+            "title": "Find 1 rose unit",
+            "text": "The 14 roses are the rest. 15 − 5 − 3 = 7 units. 1 unit = 14 ÷ 7 = 2 roses. So there were 15 × 2 = 30 roses."
           },
           {
-            "title": "Use the orchids bar",
-            "text": "The orchids bar has 4 left units after 1/5 was sold. Therefore 1 unit is 40 ÷ 4 = 10 and all 5 units are 5 × 10 = 50 orchids. The original total is 50 + 30 = 80."
+            "title": "Find the roses left yesterday",
+            "text": "After yesterday, 15 − 5 = 10 units were left. 10 × 2 = 20 roses."
+          },
+          {
+            "title": "Find the orchids left",
+            "text": "60 flowers were left. So 60 − 20 = 40 orchids were left. She sold 1/5 of the orchids, so 40 is 4/5."
+          },
+          {
+            "title": "Find the orchids at first",
+            "text": "4 orchid units = 40, so 1 unit = 40 ÷ 4 = 10. 5 units = 5 × 10 = 50 orchids. The total is 50 + 30 = 80."
+          },
+          {
+            "title": "Check",
+            "text": "Orchids left: 50 − 10 = 40. Roses left: 30 − 10 = 20. 40 + 20 = 60, which is correct. Then 20 − 14 = 6 roses, and 6 is 1/5 of 30. This is correct."
           }
         ],
         "answerCheck": "There were 80 orchids and roses."
       },
       "zh-Hans": {
-        "strategy": "先读15格玫瑰条，再读5格兰花剩余条。",
+        "strategy": "先用14朵玫瑰求出玫瑰的数量，再求剩下的兰花，最后求原来的兰花。",
         "steps": [
           {
-            "title": "确定玫瑰条每格的数值",
-            "text": "15格条中，昨天卖出1/3 = 5/15；后来卖出的14朵占7格；剩下1/5 = 3/15。因此1格是14 ÷ 7 = 2朵，15格共有15 × 2 = 30朵玫瑰。"
+            "title": "画出玫瑰",
+            "text": "1/3 = 5/15，1/5 = 3/15。设玫瑰是15份。昨天卖了5份。最后剩下3份。"
           },
           {
-            "title": "求第一次卖出后剩下的花",
-            "text": "当时剩下的玫瑰有10格，即10 × 2 = 20朵。总共剩60朵，所以剩下的兰花有60 − 20 = 40朵。"
+            "title": "求玫瑰的1份",
+            "text": "14朵玫瑰是其余的部分。15 − 5 − 3 = 7份。1份 = 14 ÷ 7 = 2朵。所以原来有15 × 2 = 30朵玫瑰。"
           },
           {
-            "title": "使用兰花条",
-            "text": "兰花条中卖出1/5后还剩4格。因此1格是40 ÷ 4 = 10朵，5格共有5 × 10 = 50朵兰花。原有总数为50 + 30 = 80。"
+            "title": "求昨天剩下的玫瑰",
+            "text": "昨天卖完后，剩下15 − 5 = 10份。10 × 2 = 20朵。"
+          },
+          {
+            "title": "求剩下的兰花",
+            "text": "剩下60朵花。所以剩下60 − 20 = 40朵兰花。她卖了兰花的1/5，所以40朵是4/5。"
+          },
+          {
+            "title": "求原来的兰花",
+            "text": "兰花4份 = 40朵，所以1份 = 40 ÷ 4 = 10朵。5份 = 5 × 10 = 50朵兰花。总数是50 + 30 = 80朵。"
+          },
+          {
+            "title": "检查",
+            "text": "剩下的兰花：50 − 10 = 40朵。剩下的玫瑰：30 − 10 = 20朵。40 + 20 = 60，正确。然后20 − 14 = 6朵，6是30的1/5。正确。"
           }
         ],
         "answerCheck": "兰花和玫瑰原来共有80朵。"
@@ -1458,37 +1954,61 @@
     "sourcePage": 24,
     "solution": {
       "en": {
-        "strategy": "Partition the whole into the 20 equal book parts shown by the bar.",
+        "strategy": "Write each type as a fraction of all the books over 20, then use the 63 to find 1 unit.",
         "steps": [
           {
-            "title": "Label the three sections",
-            "text": "Using the visual model above, Chinese books are 1/4 = 5/20. English books are 1/5 of the remaining 3/4, so they are 1/5 × 3/4 = 3/20. The remaining Malay section is 20 − 5 − 3 = 12 parts."
+            "title": "Find the English fraction",
+            "text": "After the Chinese books, 1 − 1/4 = 3/4 is left. English books are 1/5 of this. 1/5 × 3/4 = 3/20."
           },
           {
-            "title": "Use the bracketed difference",
-            "text": "Malay has 12 parts and English has 3 parts, so the marked difference is 9 parts = 63 books."
+            "title": "Find the Chinese fraction",
+            "text": "Use 20 as the bottom so all the parts can be compared. 1/4 = 5/20."
           },
           {
-            "title": "Scale every section",
-            "text": "One part is 63 ÷ 9 = 7 books. Chinese: 5 × 7 = 35; English: 3 × 7 = 21; Malay: 12 × 7 = 84."
+            "title": "Find the Malay fraction",
+            "text": "Malay books are the rest. 1 − (3/20 + 5/20) = 1 − 8/20 = 12/20."
+          },
+          {
+            "title": "Find 1 unit",
+            "text": "Malay is 12 units and English is 3 units. 12 − 3 = 9 units, which is 63 books. 1 unit = 63 ÷ 9 = 7."
+          },
+          {
+            "title": "Find each type",
+            "text": "Chinese: 5 × 7 = 35. English: 3 × 7 = 21. Malay: 12 × 7 = 84."
+          },
+          {
+            "title": "Check",
+            "text": "The total is 35 + 21 + 84 = 140. 140 ÷ 4 = 35 Chinese books. The rest is 140 − 35 = 105. 105 ÷ 5 = 21 English books. 84 − 21 = 63, which is correct."
           }
         ],
         "answerCheck": "Chinese: 35; English: 21; Malay: 84."
       },
       "zh-Hans": {
-        "strategy": "把图书总数按长条分成20个等份。",
+        "strategy": "先把每种书写成全部书的几/20，再用63求出1份。",
         "steps": [
           {
-            "title": "标出3个部分",
-            "text": "结合上面的图示模型，中文书占1/4 = 5/20。英文书占余下3/4的1/5，即1/5 × 3/4 = 3/20。马来文书是剩下的20 − 5 − 3 = 12格。"
+            "title": "求英文书的分数",
+            "text": "去掉中文书后，剩下1 − 1/4 = 3/4。英文书是这部分的1/5。1/5 × 3/4 = 3/20。"
           },
           {
-            "title": "利用括号标出的差",
-            "text": "马来文书有12格，英文书有3格，标出的差是9格 = 63本。"
+            "title": "求中文书的分数",
+            "text": "用20做分母，各部分才能比较。1/4 = 5/20。"
           },
           {
-            "title": "计算每一部分",
-            "text": "1格是63 ÷ 9 = 7本。中文书：5 × 7 = 35本；英文书：3 × 7 = 21本；马来文书：12 × 7 = 84本。"
+            "title": "求马来文书的分数",
+            "text": "马来文书是剩下的。1 − (3/20 + 5/20) = 1 − 8/20 = 12/20。"
+          },
+          {
+            "title": "求1份",
+            "text": "马来文书是12份，英文书是3份。12 − 3 = 9份，就是63本。1份 = 63 ÷ 9 = 7本。"
+          },
+          {
+            "title": "求每种书",
+            "text": "中文书：5 × 7 = 35本。英文书：3 × 7 = 21本。马来文书：12 × 7 = 84本。"
+          },
+          {
+            "title": "检查",
+            "text": "总数是35 + 21 + 84 = 140本。140 ÷ 4 = 35本中文书。剩下140 − 35 = 105本。105 ÷ 5 = 21本英文书。84 − 21 = 63，正确。"
           }
         ],
         "answerCheck": "中文书35本；英文书21本；马来文书84本。"
@@ -1521,37 +2041,61 @@
     "sourcePage": 24,
     "solution": {
       "en": {
-        "strategy": "Link the 7-part pears bar to the 6-part apples bar.",
+        "strategy": "Find the pears from the 7 sold, then use the pears left to find the apples.",
         "steps": [
           {
-            "title": "Read the pears bar",
-            "text": "The pears bar has 1 sold unit labelled 7 and 6 not-sold units. Thus the not-sold pears are 6 × 7 = 42 and all 7 units give 7 × 7 = 49 pears."
+            "title": "Draw the pears",
+            "text": "Pears sold are 1/6 of the pears not sold. So sold is 1 unit and not sold is 6 units."
           },
           {
-            "title": "Link the two remainders",
-            "text": "The diagram states that the 42 pears left are 1/4 of the apples left. Hence the apples-left section is 4 × 42 = 168."
+            "title": "Find the pears",
+            "text": "The 7 pears sold are 1 unit. Not sold: 6 × 7 = 42 pears. At first: 7 units = 7 × 7 = 49 pears."
           },
           {
-            "title": "Complete the apples bar",
-            "text": "The apples bar represents 1/3 sold as 2 of 6 units and 4 units not sold. Each unit is 42, so all 6 units are 6 × 42 = 252 apples."
+            "title": "Draw the apples",
+            "text": "She sold 1/3 = 2/6 of the apples. So the apples are 6 parts. 2 parts were sold and 4 parts were left."
+          },
+          {
+            "title": "Find 1 apple part",
+            "text": "The 42 pears left are 1/4 of the apples left. So each of the 4 parts left is 42 apples."
+          },
+          {
+            "title": "Find the apples",
+            "text": "All the apples are 6 parts. 6 × 42 = 252 apples."
+          },
+          {
+            "title": "Check",
+            "text": "Apples left: 252 − 252 ÷ 3 = 252 − 84 = 168. Pears left: 49 − 7 = 42. 4 × 42 = 168, which is correct. Also 7 is 1/6 of 42, which is correct."
           }
         ],
         "answerCheck": "Apples: 252; Pears: 49."
       },
       "zh-Hans": {
-        "strategy": "把7格梨条与6格苹果条的剩余部分连起来。",
+        "strategy": "先用卖出的7个梨求出梨的数量，再用剩下的梨求苹果。",
         "steps": [
           {
-            "title": "读出梨条",
-            "text": "梨条中卖出的1格标为7，未卖出的有6格。因此剩下的梨是6 × 7 = 42个，7格总数是7 × 7 = 49个。"
+            "title": "画出梨",
+            "text": "卖出的梨是没卖的梨的1/6。所以卖出是1份，没卖是6份。"
           },
           {
-            "title": "连接两个剩余部分",
-            "text": "图中说明剩下的42个梨是剩下苹果的1/4。因此剩下的苹果部分是4 × 42 = 168个。"
+            "title": "求梨",
+            "text": "卖出的7个梨是1份。没卖的：6 × 7 = 42个。原来：7份 = 7 × 7 = 49个梨。"
           },
           {
-            "title": "完成苹果条",
-            "text": "苹果条把卖出的1/3表示为6格中的2格，未卖出的是4格。每格是42个，所以6格共有6 × 42 = 252个苹果。"
+            "title": "画出苹果",
+            "text": "她卖了苹果的1/3 = 2/6。所以苹果是6份。卖了2份，剩下4份。"
+          },
+          {
+            "title": "求苹果的1份",
+            "text": "剩下的42个梨是剩下苹果的1/4。所以剩下的4份中每份是42个苹果。"
+          },
+          {
+            "title": "求苹果",
+            "text": "全部苹果是6份。6 × 42 = 252个苹果。"
+          },
+          {
+            "title": "检查",
+            "text": "剩下的苹果：252 − 252 ÷ 3 = 252 − 84 = 168个。剩下的梨：49 − 7 = 42个。4 × 42 = 168，正确。而且7是42的1/6，正确。"
           }
         ],
         "answerCheck": "苹果252个；梨49个。"
@@ -1584,37 +2128,61 @@
     "sourcePage": 24,
     "solution": {
       "en": {
-        "strategy": "Use the repeating 10-note denomination strip as one complete set.",
+        "strategy": "Make 1 set of 10 notes, find its value, then count how many sets make $295.",
         "steps": [
           {
-            "title": "Read one note set",
-            "text": "The strip contains two $2 notes, three $10 notes, and five $5 notes: 10 notes in one set."
+            "title": "Find the $2 notes",
+            "text": "1/5 = 2/10. So in every 10 notes, 2 are $2 notes and 8 are left."
           },
           {
-            "title": "Find the value and number of sets",
-            "text": "One set is (2 × $2) + (3 × $10) + (5 × $5) = $59. Therefore $295 ÷ $59 = 5 identical sets."
+            "title": "Find the $10 and $5 notes",
+            "text": "3/8 of the 8 notes left are $10 notes. That is 3 notes. The other 8 − 3 = 5 notes are $5 notes."
           },
           {
-            "title": "Count the highlighted notes",
-            "text": "Each set has 3 ten-dollar notes, so 5 sets have 5 × 3 = 15 ten-dollar notes."
+            "title": "Find 1 set's value",
+            "text": "Add the value of each kind of note in the set. (2 × $2) + (3 × $10) + (5 × $5) = $4 + $30 + $25 = $59."
+          },
+          {
+            "title": "Count the sets",
+            "text": "Every set is worth $59. $295 ÷ $59 = 5 sets."
+          },
+          {
+            "title": "Count the $10 notes",
+            "text": "Each set has 3 notes of $10. 5 × 3 = 15 notes of $10."
+          },
+          {
+            "title": "Check",
+            "text": "5 sets have 10 notes of $2, 15 notes of $10 and 25 notes of $5. $20 + $150 + $125 = $295. 10 of the 50 notes is 1/5, and 15 of the other 40 is 3/8. This is correct."
           }
         ],
         "answerCheck": "There are 15 ten-dollar notes."
       },
       "zh-Hans": {
-        "strategy": "把重复的10格钞票条看成1个完整组合。",
+        "strategy": "先把10张钞票看成1组，求出1组的钱，再数$295里有几组。",
         "steps": [
           {
-            "title": "读出1组钞票",
-            "text": "这条中有2张$2、3张$10和5张$5纸币，合共10张。"
+            "title": "求$2钞票",
+            "text": "1/5 = 2/10。所以每10张中，有2张$2，剩下8张。"
           },
           {
-            "title": "求每组金额和组数",
-            "text": "1组的金额是(2 × $2) + (3 × $10) + (5 × $5) = $59。因此$295 ÷ $59 = 5组相同的钞票。"
+            "title": "求$10和$5钞票",
+            "text": "剩下8张的3/8是$10钞票。就是3张。其余8 − 3 = 5张是$5钞票。"
           },
           {
-            "title": "数出突出显示的纸币",
-            "text": "每组有3张$10纸币，所以5组有5 × 3 = 15张$10纸币。"
+            "title": "求1组的钱",
+            "text": "把这组里每种钞票的钱加起来。(2 × $2) + (3 × $10) + (5 × $5) = $4 + $30 + $25 = $59。"
+          },
+          {
+            "title": "数组数",
+            "text": "每组值$59。$295 ÷ $59 = 5组。"
+          },
+          {
+            "title": "数$10钞票",
+            "text": "每组有3张$10。5 × 3 = 15张$10钞票。"
+          },
+          {
+            "title": "检查",
+            "text": "5组有10张$2、15张$10和25张$5。$20 + $150 + $125 = $295。50张中的10张是1/5，其余40张中的15张是3/8。正确。"
           }
         ],
         "answerCheck": "有15张$10纸币。"
@@ -1647,37 +2215,53 @@
     "sourcePage": 25,
     "solution": {
       "en": {
-        "strategy": "Compare the before-and-after marble bars to value one equal unit.",
+        "strategy": "Find Jim's and Alice's units, then use the 30 marbles Jim gave to find 1 unit.",
         "steps": [
           {
-            "title": "Read the two states",
-            "text": "Before the transfer, the aligned bars show Jim : Alice = 4 : 3. After the transfer, Jim has 5 units and Alice has 6 original units plus 3 transferred units, or 9 units; the gap is 4 units = 40."
+            "title": "Find the ratio",
+            "text": "1/2 of Jim's equals 2/3 of Alice's. 1/2 = 2/4, so 2/4 of Jim's = 2/3 of Alice's. So 1/4 of Jim's = 1/3 of Alice's. Jim : Alice = 4 : 3."
           },
           {
-            "title": "Value one unit",
-            "text": "The transfer bracket marks 3 units = 30 marbles, so 1 unit = 30 ÷ 3 = 10 marbles."
+            "title": "Use Jim's 5/8",
+            "text": "Jim had 5/8 left, so he gave away 3/8. Write it with 8 for Jim: Jim : Alice = 4 : 3 = 8 : 6. Jim has 8 units and Alice has 6 units."
           },
           {
-            "title": "Return to the original bars",
-            "text": "Jim’s original bar is 8 units, so 8 × 10 = 80 marbles. Alice’s original bar is 6 units, so 6 × 10 = 60 marbles."
+            "title": "Find 1 unit",
+            "text": "Jim gave 3 units, which is 30 marbles. 1 unit = 30 ÷ 3 = 10."
+          },
+          {
+            "title": "Find their marbles",
+            "text": "Jim: 8 × 10 = 80. Alice: 6 × 10 = 60."
+          },
+          {
+            "title": "Check",
+            "text": "1/2 × 80 = 40 and 2/3 × 60 = 40. These are equal. After the gift Jim has 50 and Alice has 90. 90 − 50 = 40, which is correct."
           }
         ],
         "answerCheck": "Jim: 80; Alice: 60."
       },
       "zh-Hans": {
-        "strategy": "比较转移前和转移后的弹珠条，确定每个等格的数值。",
+        "strategy": "先求Jim和Alice的份数，再用Jim给出的30颗弹珠求出1份。",
         "steps": [
           {
-            "title": "读出两个状态",
-            "text": "转移前，对齐长条表示Jim : Alice = 4 : 3。转移后，Jim有5格；Alice有6格原有部分加3格转入部分，共9格；相差4格 = 40。"
+            "title": "求比",
+            "text": "Jim的1/2等于Alice的2/3。1/2 = 2/4，所以Jim的2/4 = Alice的2/3。所以Jim的1/4 = Alice的1/3。Jim : Alice = 4 : 3。"
           },
           {
-            "title": "确定每格数量",
-            "text": "转移括号标出3格 = 30个弹珠，所以1格 = 30 ÷ 3 = 10个。"
+            "title": "利用Jim的5/8",
+            "text": "Jim剩下5/8，所以给出3/8。让Jim有8份：Jim : Alice = 4 : 3 = 8 : 6。Jim有8份，Alice有6份。"
           },
           {
-            "title": "回到原有的长条",
-            "text": "Jim原有的条是8格，所以有8 × 10 = 80个弹珠。Alice原有的条是6格，所以有6 × 10 = 60个弹珠。"
+            "title": "求1份",
+            "text": "Jim给出3份，就是30颗弹珠。1份 = 30 ÷ 3 = 10颗。"
+          },
+          {
+            "title": "求他们的弹珠",
+            "text": "Jim：8 × 10 = 80颗。Alice：6 × 10 = 60颗。"
+          },
+          {
+            "title": "检查",
+            "text": "1/2 × 80 = 40，2/3 × 60 = 40。两者相等。给完后Jim有50颗，Alice有90颗。90 − 50 = 40，正确。"
           }
         ],
         "answerCheck": "Jim有80个；Alice有60个。"
@@ -1710,37 +2294,53 @@
     "sourcePage": 25,
     "solution": {
       "en": {
-        "strategy": "Use the count-ratio bar to restrict the coin counts, then follow the two-row check table.",
+        "strategy": "Use the 2 : 1 coin count and even numbers to guess, then check the total.",
         "steps": [
           {
-            "title": "Read the count relationship",
-            "text": "The five-part count bar shows the twenty-cent count is twice the five-cent count. Since $3.60 is 360¢, the five-cent count must be even."
+            "title": "Find the coin ratio",
+            "text": "2/3 of the coins are 20¢ coins, so 1/3 are 5¢ coins. There are 2 times as many 20¢ coins as 5¢ coins."
           },
           {
-            "title": "Test the first table row",
-            "text": "For 12 twenty-cent coins and 6 five-cent coins, (12 × 20¢) + (6 × 5¢) = $2.70, so this row is not the $3.60 total."
+            "title": "Think about even numbers",
+            "text": "$3.60 = 360¢. The 20¢ coins always make a multiple of 10¢. So the 5¢ coins must make a multiple of 10¢ too. So the number of 5¢ coins is even."
           },
           {
-            "title": "Use the checked row",
-            "text": "For 16 twenty-cent coins and 8 five-cent coins, (16 × 20¢) + (8 × 5¢) = $3.60. This is the row with the check mark."
+            "title": "Try 6 coins of 5¢",
+            "text": "Then there are 2 × 6 = 12 coins of 20¢. (12 × 20¢) + (6 × 5¢) = $2.70. This is too little."
+          },
+          {
+            "title": "Try 8 coins of 5¢",
+            "text": "Then there are 2 × 8 = 16 coins of 20¢. (16 × 20¢) + (8 × 5¢) = $3.60. This matches."
+          },
+          {
+            "title": "Check",
+            "text": "16 + 8 = 24 coins. 16/24 = 2/3 of them are 20¢ coins. 320¢ + 40¢ = 360¢ = $3.60. This is correct."
           }
         ],
         "answerCheck": "Twenty-cent: 16; five-cent: 8."
       },
       "zh-Hans": {
-        "strategy": "先用数量比例条限制硬币数量，再按两行检验表检查。",
+        "strategy": "用20¢和5¢硬币2 : 1的数量和偶数来猜，再检查总钱数。",
         "steps": [
           {
-            "title": "读出数量关系",
-            "text": "5分段数量条表示20¢硬币的数量是5¢硬币的2倍。因为$3.60 = 360¢，5¢硬币的数量必须是偶数。"
+            "title": "求硬币的比",
+            "text": "2/3的硬币是20¢，所以1/3是5¢。20¢硬币的数量是5¢硬币的2倍。"
           },
           {
-            "title": "检验表格的第一行",
-            "text": "12枚20¢硬币和6枚5¢硬币的金额是(12 × 20¢) + (6 × 5¢) = $2.70，不是$3.60。"
+            "title": "想一想偶数",
+            "text": "$3.60 = 360¢。20¢硬币的钱总是10¢的倍数。所以5¢硬币的钱也必须是10¢的倍数。所以5¢硬币的数量是偶数。"
           },
           {
-            "title": "使用打勾的一行",
-            "text": "16枚20¢硬币和8枚5¢硬币的金额是(16 × 20¢) + (8 × 5¢) = $3.60。这一行通过检验。"
+            "title": "试6枚5¢",
+            "text": "那么20¢硬币有2 × 6 = 12枚。(12 × 20¢) + (6 × 5¢) = $2.70。太少了。"
+          },
+          {
+            "title": "试8枚5¢",
+            "text": "那么20¢硬币有2 × 8 = 16枚。(16 × 20¢) + (8 × 5¢) = $3.60。正好。"
+          },
+          {
+            "title": "检查",
+            "text": "16 + 8 = 24枚硬币。16/24 = 2/3是20¢硬币。320¢ + 40¢ = 360¢ = $3.60。正确。"
           }
         ],
         "answerCheck": "20¢硬币16枚；5¢硬币8枚。"
@@ -1773,37 +2373,61 @@
     "sourcePage": 25,
     "solution": {
       "en": {
-        "strategy": "Use the shared 3-hour route interval to find Q’s speed, then extend Q’s timeline by 0.5 hour.",
+        "strategy": "Find P's distance before it met Q, then Q's speed, then Q's distance in 30 minutes.",
         "steps": [
           {
-            "title": "Read the first time band",
-            "text": "From 8:30 am to 11:30 am is 3 hours. On the route line, P covers 60 × 3 = 180 km of the 300 km separation."
+            "title": "Find the time",
+            "text": "8:30 am to 11:30 am is 3 hours."
           },
           {
-            "title": "Find Q’s speed",
-            "text": "The remaining route segment to the same meeting point is 300 − 180 = 120 km for Q. Thus Q’s speed is 120 ÷ 3 = 40 km/h."
+            "title": "Find P's distance",
+            "text": "Distance = speed × time. P went 60 × 3 = 180 km."
           },
           {
-            "title": "Extend to Q–R’s meeting",
-            "text": "The timeline adds 0.5 hour before Q meets R. Q travels 40 × 0.5 = 20 km in that interval."
+            "title": "Find Q's distance",
+            "text": "P and Q drove towards each other and met. Together they covered the 300 km. So Q went 300 − 180 = 120 km."
+          },
+          {
+            "title": "Find Q's speed",
+            "text": "Speed = distance ÷ time. 120 ÷ 3 = 40 km/h."
+          },
+          {
+            "title": "Find the extra distance",
+            "text": "Q met R 30 minutes later. 30 minutes = 0.5 hour. 40 × 0.5 = 20 km."
+          },
+          {
+            "title": "Check",
+            "text": "In 3 hours P and Q cover 60 × 3 + 40 × 3 = 300 km. This is the gap at 8:30 am. Also 20 ÷ 40 = 0.5 hour, which is 30 minutes. This is correct."
           }
         ],
         "answerCheck": "Q travelled 20 km between the meetings."
       },
       "zh-Hans": {
-        "strategy": "利用共同的3小时路线区间求Q的速度，再把Q的时间线延长0.5小时。",
+        "strategy": "先求P遇到Q前走的路程，再求Q的速度，最后求Q在30分钟内走的路程。",
         "steps": [
           {
-            "title": "读出第1段时间带",
-            "text": "从8:30 am到11:30 am是3小时。路线图中P走了60 × 3 = 180 km，占相距300 km中的一段。"
+            "title": "求时间",
+            "text": "8:30 am到11:30 am是3小时。"
+          },
+          {
+            "title": "求P的路程",
+            "text": "路程 = 速度 × 时间。P走了60 × 3 = 180 km。"
+          },
+          {
+            "title": "求Q的路程",
+            "text": "P和Q相向而行并相遇。两车合起来走完300 km。所以Q走了300 − 180 = 120 km。"
           },
           {
             "title": "求Q的速度",
-            "text": "到同一相遇点，Q要走的另一段是300 − 180 = 120 km。因此Q的速度是120 ÷ 3 = 40 km/h。"
+            "text": "速度 = 路程 ÷ 时间。120 ÷ 3 = 40 km/h。"
           },
           {
-            "title": "延长到Q与R相遇",
-            "text": "时间线在Q与R相遇前再延长0.5小时。Q在这段时间走了40 × 0.5 = 20 km。"
+            "title": "求多走的路程",
+            "text": "Q过了30分钟遇到R。30分钟 = 0.5小时。40 × 0.5 = 20 km。"
+          },
+          {
+            "title": "检查",
+            "text": "3小时里P和Q共走60 × 3 + 40 × 3 = 300 km。这正是8:30 am时的距离。另外20 ÷ 40 = 0.5小时，就是30分钟。正确。"
           }
         ],
         "answerCheck": "两次相遇之间，Q行驶了20 km。"
@@ -1836,37 +2460,53 @@
     "sourcePage": 26,
     "solution": {
       "en": {
-        "strategy": "Let the common 4-hour timeline drive both parallel travel rows.",
+        "strategy": "Find Linda's speed, add 15 km/h for Terence, then use his 4 hours.",
         "steps": [
           {
-            "title": "Use Linda’s row",
-            "text": "The common timeline from 12 noon to 4 pm is 4 hours. Linda’s row gives 224 km in 4 hours, so her speed is 224 ÷ 4 = 56 km/h."
+            "title": "Find the time",
+            "text": "12 noon to 4 pm is 4 hours."
           },
           {
-            "title": "Build Terence’s speed row",
-            "text": "Terence’s row is 15 km/h faster, so his speed is 56 + 15 = 71 km/h."
+            "title": "Find Linda's speed",
+            "text": "Speed = distance ÷ time. 224 ÷ 4 = 56 km/h."
           },
           {
-            "title": "Apply the same time window",
-            "text": "Terence reaches B in the same 4 hours, so the A–B route is 71 × 4 = 284 km."
+            "title": "Find Terence's speed",
+            "text": "Terence was 15 km/h faster. 56 + 15 = 71 km/h."
+          },
+          {
+            "title": "Find the distance",
+            "text": "Terence reached B in 4 hours. Distance = speed × time. 71 × 4 = 284 km."
+          },
+          {
+            "title": "Check",
+            "text": "Each hour Terence goes 15 km more than Linda. In 4 hours that is 4 × 15 = 60 km more. 224 + 60 = 284 km, which is correct."
           }
         ],
         "answerCheck": "The A–B distance is 284 km."
       },
       "zh-Hans": {
-        "strategy": "让共同的4小时时间线带动两条平行的行程计算。",
+        "strategy": "先求Linda的速度，加上15 km/h得到Terence的速度，再用他的4小时来算。",
         "steps": [
           {
-            "title": "使用Linda的行程",
-            "text": "从中午12点到下午4点的共同时间线是4小时。Linda在4小时走224 km，所以速度是224 ÷ 4 = 56 km/h。"
+            "title": "求时间",
+            "text": "中午12点到下午4点是4小时。"
           },
           {
-            "title": "组成Terence的速度行",
-            "text": "Terence比Linda快15 km/h，所以速度是56 + 15 = 71 km/h。"
+            "title": "求Linda的速度",
+            "text": "速度 = 路程 ÷ 时间。224 ÷ 4 = 56 km/h。"
           },
           {
-            "title": "使用相同的时间段",
-            "text": "Terence也在相同的4小时内到达B，所以A到B的距离是71 × 4 = 284 km。"
+            "title": "求Terence的速度",
+            "text": "Terence快15 km/h。56 + 15 = 71 km/h。"
+          },
+          {
+            "title": "求距离",
+            "text": "Terence用4小时到达B。路程 = 速度 × 时间。71 × 4 = 284 km。"
+          },
+          {
+            "title": "检查",
+            "text": "Terence每小时比Linda多走15 km。4小时多走4 × 15 = 60 km。224 + 60 = 284 km，正确。"
           }
         ],
         "answerCheck": "A到B的距离是284 km。"
@@ -1899,37 +2539,61 @@
     "sourcePage": 26,
     "solution": {
       "en": {
-        "strategy": "Split the 480-km route into two equal halves and use the expected-time strip.",
+        "strategy": "Find the distance and the time he should take, then share that time between the 2 parts of the journey.",
         "steps": [
           {
-            "title": "Build the route and expected-time strips",
-            "text": "The actual trip from 5:30 to 11:30 is 6 hours at 80 km/h, so the route is 80 × 6 = 480 km. Being 1 h 36 min late means the expected duration is 6 − 1.6 = 4.4 hours."
+            "title": "Find the time taken",
+            "text": "5:30 to 11:30 is 6 hours."
           },
           {
-            "title": "Time the first 240 km",
-            "text": "Each half of the route is 480 ÷ 2 = 240 km. The first half at 100 km/h takes 240 ÷ 100 = 2.4 hours."
+            "title": "Find the distance",
+            "text": "Distance = speed × time. 80 × 6 = 480 km."
           },
           {
-            "title": "Use the remaining time strip",
-            "text": "The expected-time strip has 4.4 − 2.4 = 2 hours left for the second 240 km. Its needed speed is 240 ÷ 2 = 120 km/h."
+            "title": "Find the time he should take",
+            "text": "36 min = 36/60 h = 6/10 h. So 1 h 36 min = 1.6 h. He was 1.6 h late. So he should take 6 − 1.6 = 4.4 h."
+          },
+          {
+            "title": "Time the first 1/2",
+            "text": "1/2 of 480 km is 480 ÷ 2 = 240 km. At 100 km/h it takes 240 ÷ 100 = 2.4 h."
+          },
+          {
+            "title": "Find the speed for the second 1/2",
+            "text": "Time left: 4.4 − 2.4 = 2 h. Speed = distance ÷ time. 240 ÷ 2 = 120 km/h."
+          },
+          {
+            "title": "Check",
+            "text": "The second 1/2 takes 240 ÷ 120 = 2 h. 2.4 + 2 = 4.4 h. This is 1.6 h less than 6 h, so he arrives on time."
           }
         ],
         "answerCheck": "The needed later-part speed is 120 km/h."
       },
       "zh-Hans": {
-        "strategy": "把480 km路线分成两个相等的半程，并使用预期时间条。",
+        "strategy": "先求路程和应该用的时间，再把时间分给前后两段路程。",
         "steps": [
           {
-            "title": "画出路线和预期时间条",
-            "text": "实际行程从5:30到11:30，共6小时，以80 km/h行驶，所以路线为80 × 6 = 480 km。迟到1 h 36 min，表示预期用时是6 − 1.6 = 4.4小时。"
+            "title": "求用了的时间",
+            "text": "5:30到11:30是6小时。"
           },
           {
-            "title": "计算前240 km的用时",
-            "text": "路线的每一半是480 ÷ 2 = 240 km。前半程以100 km/h行驶，需要240 ÷ 100 = 2.4小时。"
+            "title": "求路程",
+            "text": "路程 = 速度 × 时间。80 × 6 = 480 km。"
           },
           {
-            "title": "使用时间条中剩下的时间",
-            "text": "预期时间条还剩4.4 − 2.4 = 2小时给后240 km。因此所需速度是240 ÷ 2 = 120 km/h。"
+            "title": "求应该用的时间",
+            "text": "36 min = 36/60 h = 6/10 h。所以1 h 36 min = 1.6 h。他迟到了1.6 h。所以应该用6 − 1.6 = 4.4 h。"
+          },
+          {
+            "title": "求前1/2的时间",
+            "text": "480 km的1/2是480 ÷ 2 = 240 km。以100 km/h行驶，要240 ÷ 100 = 2.4 h。"
+          },
+          {
+            "title": "求后1/2的速度",
+            "text": "剩下的时间：4.4 − 2.4 = 2 h。速度 = 路程 ÷ 时间。240 ÷ 2 = 120 km/h。"
+          },
+          {
+            "title": "检查",
+            "text": "后1/2要240 ÷ 120 = 2 h。2.4 + 2 = 4.4 h。比6 h少1.6 h，所以他准时到达。"
           }
         ],
         "answerCheck": "后半程所需速度是120 km/h。"
@@ -1962,37 +2626,61 @@
     "sourcePage": 26,
     "solution": {
       "en": {
-        "strategy": "Synchronize both drivers at 10:30, then compare their route distances.",
+        "strategy": "Find the distance from A to B with Tony's trip, then take away Jasper's distance.",
         "steps": [
           {
-            "title": "Read Tony’s timeline",
-            "text": "The clock line places Tony’s start at 6:30 am and his arrival at 10:30 am: 4 hours. His speed is 90 − 10 = 80 km/h, so A–B is 80 × 4 = 320 km."
+            "title": "Find Tony's time",
+            "text": "Tony left 2 hours before 8:30 am, so at 6:30 am. He arrived at 10:30 am. That is 4 hours."
           },
           {
-            "title": "Read Jasper’s shorter timeline",
-            "text": "Jasper starts at 8:30 am, so by 10:30 am he has driven 2 hours at 90 km/h. His shaded route section is 90 × 2 = 180 km."
+            "title": "Find Tony's speed",
+            "text": "Tony was 10 km/h slower than Jasper. 90 − 10 = 80 km/h."
           },
           {
-            "title": "Find the unshaded route remainder",
-            "text": "The remaining distance to B is 320 − 180 = 140 km."
+            "title": "Find A to B",
+            "text": "Distance = speed × time. 80 × 4 = 320 km."
+          },
+          {
+            "title": "Find Jasper's distance",
+            "text": "From 8:30 am to 10:30 am is 2 hours. 90 × 2 = 180 km."
+          },
+          {
+            "title": "Find the distance left",
+            "text": "Jasper still had the rest of the way. 320 − 180 = 140 km."
+          },
+          {
+            "title": "Check",
+            "text": "180 + 140 = 320 km, which is A to B. Tony takes 320 ÷ 80 = 4 hours, from 6:30 am to 10:30 am. This is correct."
           }
         ],
         "answerCheck": "Jasper was 140 km from B."
       },
       "zh-Hans": {
-        "strategy": "把两人的时间线同步到10:30，再比较路线距离。",
+        "strategy": "先用Tony的行程求A到B的距离，再减去Jasper走的路程。",
         "steps": [
           {
-            "title": "读出Tony的时间线",
-            "text": "时钟线显示Tony在6:30 am出发，10:30 am到达，共4小时。他的速度是90 − 10 = 80 km/h，所以A到B是80 × 4 = 320 km。"
+            "title": "求Tony的时间",
+            "text": "Tony比8:30 am早2小时出发，就是6:30 am。他在10:30 am到达。共4小时。"
           },
           {
-            "title": "读出Jasper较短的时间线",
-            "text": "Jasper在8:30 am出发，到10:30 am已行驶2小时，速度为90 km/h。他在路线条上涂出的距离是90 × 2 = 180 km。"
+            "title": "求Tony的速度",
+            "text": "Tony比Jasper慢10 km/h。90 − 10 = 80 km/h。"
           },
           {
-            "title": "求未涂出的路线余段",
-            "text": "到B的剩余距离是320 − 180 = 140 km。"
+            "title": "求A到B",
+            "text": "路程 = 速度 × 时间。80 × 4 = 320 km。"
+          },
+          {
+            "title": "求Jasper的路程",
+            "text": "8:30 am到10:30 am是2小时。90 × 2 = 180 km。"
+          },
+          {
+            "title": "求剩下的距离",
+            "text": "Jasper还要走剩下的路。320 − 180 = 140 km。"
+          },
+          {
+            "title": "检查",
+            "text": "180 + 140 = 320 km，正是A到B。Tony用320 ÷ 80 = 4小时，从6:30 am到10:30 am。正确。"
           }
         ],
         "answerCheck": "Jasper离B还有140 km。"
@@ -2025,37 +2713,61 @@
     "sourcePage": 27,
     "solution": {
       "en": {
-        "strategy": "Use the staggered-start timeline to compare distances at 5:45, then extend Caleb’s row.",
+        "strategy": "Find George's distance at 5:45, add 2 km for Caleb, then use Caleb's speed for 1.5 hours.",
         "steps": [
           {
-            "title": "Read George’s full interval",
-            "text": "George’s timeline runs from 4:15 to 5:45, or 1.5 hours. His distance bar is 9 × 1.5 = 13.5 km."
+            "title": "Find George's time",
+            "text": "4:15 to 5:45 is 1 h 30 min. That is 1.5 h."
           },
           {
-            "title": "Find Caleb’s one-hour speed",
-            "text": "Caleb’s row runs only from 4:45 to 5:45, or 1 hour. At 5:45 he is 2 km farther, so his distance is 13.5 + 2 = 15.5 km and his speed is 15.5 km/h."
+            "title": "Find George's distance",
+            "text": "Distance = speed × time. 9 × 1.5 = 13.5 km."
           },
           {
-            "title": "Extend Caleb to the full interval",
-            "text": "If Caleb started at 4:15, his row would also be 1.5 hours long. He would cover 15.5 × 1.5 = 23.25 km."
+            "title": "Find Caleb's distance",
+            "text": "Caleb was 2 km ahead of George. 13.5 + 2 = 15.5 km."
+          },
+          {
+            "title": "Find Caleb's speed",
+            "text": "Caleb ran from 4:45 to 5:45, which is 1 hour. So his speed is 15.5 ÷ 1 = 15.5 km/h."
+          },
+          {
+            "title": "Find the new distance",
+            "text": "From 4:15 to 5:45 he would run 1.5 hours. 15.5 × 1.5 = 23.25 km."
+          },
+          {
+            "title": "Check",
+            "text": "23.25 ÷ 1.5 = 15.5 km/h, which is Caleb's speed. In 1 hour he runs 15.5 km, which is 13.5 + 2. This is correct."
           }
         ],
         "answerCheck": "Caleb would cover 23.25 km."
       },
       "zh-Hans": {
-        "strategy": "用错开起跑时间的时间线比较5:45时的距离，再延长Caleb的行程条。",
+        "strategy": "先求George到5:45跑的路程，加2 km得到Caleb的路程，再用Caleb的速度跑1.5小时。",
         "steps": [
           {
-            "title": "读出George的完整时间段",
-            "text": "George的时间线从4:15到5:45，共1.5小时。他的距离条为9 × 1.5 = 13.5 km。"
+            "title": "求George的时间",
+            "text": "4:15到5:45是1 h 30 min。就是1.5 h。"
           },
           {
-            "title": "求Caleb的1小时速度",
-            "text": "Caleb的条只从4:45到5:45，共1小时。5:45时他多跑2 km，所以距离为13.5 + 2 = 15.5 km，速度为15.5 km/h。"
+            "title": "求George的路程",
+            "text": "路程 = 速度 × 时间。9 × 1.5 = 13.5 km。"
           },
           {
-            "title": "把Caleb延长到完整时间段",
-            "text": "如果Caleb在4:15开始，他的条也有1.5小时。他会跑15.5 × 1.5 = 23.25 km。"
+            "title": "求Caleb的路程",
+            "text": "Caleb比George多跑2 km。13.5 + 2 = 15.5 km。"
+          },
+          {
+            "title": "求Caleb的速度",
+            "text": "Caleb从4:45跑到5:45，是1小时。所以他的速度是15.5 ÷ 1 = 15.5 km/h。"
+          },
+          {
+            "title": "求新的路程",
+            "text": "从4:15到5:45他会跑1.5小时。15.5 × 1.5 = 23.25 km。"
+          },
+          {
+            "title": "检查",
+            "text": "23.25 ÷ 1.5 = 15.5 km/h，正是Caleb的速度。他1小时跑15.5 km，就是13.5 + 2。正确。"
           }
         ],
         "answerCheck": "Caleb会跑23.25 km。"
@@ -2088,37 +2800,61 @@
     "sourcePage": 27,
     "solution": {
       "en": {
-        "strategy": "Use the five-part 450-km route bar and the shortened total-time strip.",
+        "strategy": "Find the distance and the bus's speed, then the time left for the last 2/5 of the way.",
         "steps": [
           {
-            "title": "Set the route and original speed",
-            "text": "The car’s route is 90 × 5 = 450 km. The bus originally takes 9 hours, so its original speed is 450 ÷ 9 = 50 km/h."
+            "title": "Find the distance",
+            "text": "The car takes 5 h at 90 km/h. Distance = speed × time. 90 × 5 = 450 km."
           },
           {
-            "title": "Read the first 3/5 route section",
-            "text": "The shaded first 3 of 5 equal parts are 3/5 × 450 = 270 km. At 50 km/h, this section takes 270 ÷ 50 = 5.4 hours."
+            "title": "Find the bus's speed",
+            "text": "The bus takes 9 h. 450 ÷ 9 = 50 km/h."
           },
           {
-            "title": "Use the revised time for the final 2/5",
-            "text": "Arriving 1 h 36 min early changes 9 hours to 9 − 1.6 = 7.4 hours. After 5.4 hours, 2 hours remain for 2/5 × 450 = 180 km, so the new speed is 180 ÷ 2 = 90 km/h. The increase is 90 − 50 = 40 km/h."
+            "title": "Time the first 3/5",
+            "text": "3/5 × 450 = 270 km. At 50 km/h it takes 270 ÷ 50 = 5.4 h."
+          },
+          {
+            "title": "Find the time left",
+            "text": "1 h 36 min = 1.6 h. To arrive early, the bus must take 9 − 1.6 = 7.4 h. So 7.4 − 5.4 = 2 h are left."
+          },
+          {
+            "title": "Find how much faster",
+            "text": "The last 2/5 is 2/5 × 450 = 180 km. 180 ÷ 2 = 90 km/h. So the bus must go 90 − 50 = 40 km/h faster."
+          },
+          {
+            "title": "Check",
+            "text": "The last part takes 180 ÷ 90 = 2 h. 5.4 + 2 = 7.4 h. 9 − 7.4 = 1.6 h, which is 1 h 36 min early. This is correct."
           }
         ],
         "answerCheck": "The bus must travel 40 km/h faster."
       },
       "zh-Hans": {
-        "strategy": "使用分成5份的450 km路线条和缩短后的总时间条。",
+        "strategy": "先求路程和巴士的速度，再求最后2/5路程剩下的时间。",
         "steps": [
           {
-            "title": "确定路线和原来的速度",
-            "text": "汽车的路线为90 × 5 = 450 km。巴士原来用9小时，所以原速度为450 ÷ 9 = 50 km/h。"
+            "title": "求路程",
+            "text": "汽车以90 km/h行驶5 h。路程 = 速度 × 时间。90 × 5 = 450 km。"
           },
           {
-            "title": "读出前3/5路线段",
-            "text": "涂出的前5等份中的3份是3/5 × 450 = 270 km。以50 km/h行驶，这一段需要270 ÷ 50 = 5.4小时。"
+            "title": "求巴士的速度",
+            "text": "巴士要9 h。450 ÷ 9 = 50 km/h。"
           },
           {
-            "title": "用修订时间计算最后2/5",
-            "text": "提前1 h 36 min到达，使9小时变成9 − 1.6 = 7.4小时。已用5.4小时后，剩2小时行驶2/5 × 450 = 180 km，所以新速度是180 ÷ 2 = 90 km/h。提高了90 − 50 = 40 km/h。"
+            "title": "求前3/5的时间",
+            "text": "3/5 × 450 = 270 km。以50 km/h行驶，要270 ÷ 50 = 5.4 h。"
+          },
+          {
+            "title": "求剩下的时间",
+            "text": "1 h 36 min = 1.6 h。要提前到达，巴士只能用9 − 1.6 = 7.4 h。所以还剩7.4 − 5.4 = 2 h。"
+          },
+          {
+            "title": "求要快多少",
+            "text": "最后2/5是2/5 × 450 = 180 km。180 ÷ 2 = 90 km/h。所以巴士要快90 − 50 = 40 km/h。"
+          },
+          {
+            "title": "检查",
+            "text": "最后一段要180 ÷ 90 = 2 h。5.4 + 2 = 7.4 h。9 − 7.4 = 1.6 h，就是提前1 h 36 min。正确。"
           }
         ],
         "answerCheck": "巴士必须快40 km/h。"
@@ -2151,37 +2887,61 @@
     "sourcePage": 27,
     "solution": {
       "en": {
-        "strategy": "Follow the position track: use the 2-minute catch-up strip for Aaron, the 5-minute strip for Collin, then close the fixed 150 m gap.",
+        "strategy": "Find Aaron's speed, then Collin's speed, then how long Bryan takes to close the 150 m gap.",
         "steps": [
           {
-            "title": "Read the 2-minute catch-up strip",
-            "text": "Bryan covers 2 × 120 = 240 m. Aaron starts 50 m behind Bryan, so his aligned strip is 50 + 240 = 290 m in 2 min. Therefore Aaron runs at 290 ÷ 2 = 145 m/min."
+            "title": "Find Bryan's distance",
+            "text": "In 2 min Bryan runs 2 × 120 = 240 m."
           },
           {
-            "title": "Read the 5-minute position strip",
-            "text": "In 5 min, Aaron covers 5 × 145 = 725 m. On the track, remove Collin’s 150 m head start and Aaron’s 50 m starting deficit: 725 − 150 − 50 = 525 m. Thus Collin runs at 525 ÷ 5 = 105 m/min."
+            "title": "Find Aaron's speed",
+            "text": "Aaron started 50 m behind Bryan. Aaron ran 50 + 240 = 290 m in 2 min to pass him. 290 ÷ 2 = 145 m/min."
           },
           {
-            "title": "Close the last gap",
-            "text": "Bryan gains 120 − 105 = 15 m/min on Collin. The fixed gap is 150 m, so 150 ÷ 15 = 10 min after 8:00, which is 8:10 am."
+            "title": "Find Aaron's run to Collin",
+            "text": "He passed Collin 3 min later, at 2 + 3 = 5 min. 145 × 5 = 725 m."
+          },
+          {
+            "title": "Find Collin's speed",
+            "text": "Collin started 150 m ahead of Bryan and 50 m more ahead of Aaron. So Collin ran 725 − 150 − 50 = 525 m. 525 ÷ 5 = 105 m/min."
+          },
+          {
+            "title": "Find when Bryan passes Collin",
+            "text": "Bryan gains 120 − 105 = 15 m each minute. The gap is 150 m. 150 ÷ 15 = 10 min. 10 min after 8:00 am is 8:10 am."
+          },
+          {
+            "title": "Check",
+            "text": "In 10 min Bryan runs 10 × 120 = 1200 m. Collin runs 10 × 105 = 1050 m. 1050 + 150 = 1200 m, so they are level. This is correct."
           }
         ],
         "answerCheck": "Checked answer: 8:10 am."
       },
       "zh-Hans": {
-        "strategy": "按位置线来算：先读出 Aaron 的 2 min 追及路程，再用 5 min 路程条求 Collin 的速度，最后追完固定的 150 m 间距。",
+        "strategy": "先求Aaron的速度，再求Collin的速度，最后求Bryan追上150 m要多久。",
         "steps": [
           {
-            "title": "读出 2 min 追及路程条",
-            "text": "结合上面的图示模型，Bryan 在 2 min 内跑 2 × 120 = 240 m。Aaron 起点在 Bryan 后 50 m，所以对齐后的路程是 50 + 240 = 290 m，用时 2 min。Aaron 的速度是 290 ÷ 2 = 145 m/min。"
+            "title": "求Bryan的路程",
+            "text": "Bryan 2 min跑2 × 120 = 240 m。"
           },
           {
-            "title": "读出 5 min 位置路程条",
-            "text": "5 min 内 Aaron 跑 5 × 145 = 725 m。按位置线扣除 Collin 的 150 m 领先距离和 Aaron 的 50 m 起点落后距离：725 − 150 − 50 = 525 m。因此 Collin 的速度是 525 ÷ 5 = 105 m/min。"
+            "title": "求Aaron的速度",
+            "text": "Aaron在Bryan后面50 m起跑。追上他，Aaron 2 min跑了50 + 240 = 290 m。290 ÷ 2 = 145 m/min。"
           },
           {
-            "title": "追完最后的间距",
-            "text": "Bryan 每分钟追近 120 − 105 = 15 m。固定间距是 150 m，所以 150 ÷ 15 = 10 min；8:00 后 10 min 是 8:10 am。"
+            "title": "求Aaron追到Collin的路程",
+            "text": "他再过3 min追上Collin，就是2 + 3 = 5 min。145 × 5 = 725 m。"
+          },
+          {
+            "title": "求Collin的速度",
+            "text": "Collin在Bryan前面150 m，又比Bryan多领先Aaron 50 m。所以Collin跑了725 − 150 − 50 = 525 m。525 ÷ 5 = 105 m/min。"
+          },
+          {
+            "title": "求Bryan追上Collin的时间",
+            "text": "Bryan每分钟追近120 − 105 = 15 m。相距150 m。150 ÷ 15 = 10 min。8:00 am后10 min是8:10 am。"
+          },
+          {
+            "title": "检查",
+            "text": "10 min里Bryan跑10 × 120 = 1200 m。Collin跑10 × 105 = 1050 m。1050 + 150 = 1200 m，两人正好并排。正确。"
           }
         ],
         "answerCheck": "答案：8:10 am。"
@@ -2214,37 +2974,61 @@
     "sourcePage": 28,
     "solution": {
       "en": {
-        "strategy": "Use the two aligned journey lanes to find the common 720 km route, then mark the 5-hour point where the lanes are 150 km apart.",
+        "strategy": "Find the distance and Mary's speed, then the time when they are 150 km apart.",
         "steps": [
           {
-            "title": "Label the complete lanes",
-            "text": "Sean’s lane runs from 5:30 am to 1:30 pm, or 8 h, at 90 km/h. The common route is 90 × 8 = 720 km. Mary’s 6-hour lane therefore has speed 720 ÷ 6 = 120 km/h."
+            "title": "Find Sean's time",
+            "text": "5:30 am to 1:30 pm is 8 hours."
           },
           {
-            "title": "Locate the 150 km separation",
-            "text": "The aligned lanes separate at 120 − 90 = 30 km/h. A 150 km separation occurs after 150 ÷ 30 = 5 h."
+            "title": "Find the distance",
+            "text": "Distance = speed × time. 90 × 8 = 720 km."
           },
           {
-            "title": "Shade Sean’s final segment",
-            "text": "At the 5-hour mark, Sean has 8 − 5 = 3 h left. His shaded final segment is 90 × 3 = 270 km."
+            "title": "Find Mary's speed",
+            "text": "Mary drove 720 km in 6 hours. 720 ÷ 6 = 120 km/h."
+          },
+          {
+            "title": "Find when they are 150 km apart",
+            "text": "They start together. Mary gets 120 − 90 = 30 km further ahead each hour. 150 ÷ 30 = 5 hours."
+          },
+          {
+            "title": "Find Sean's distance left",
+            "text": "Sean still has 8 − 5 = 3 hours to drive. 90 × 3 = 270 km."
+          },
+          {
+            "title": "Check",
+            "text": "Sean has gone 90 × 5 = 450 km after 5 hours. Mary has gone 120 × 5 = 600 km. 600 − 450 = 150 km apart. 720 − 450 = 270 km, which is correct."
           }
         ],
         "answerCheck": "Checked answer: 270 km."
       },
       "zh-Hans": {
-        "strategy": "用两条对齐的行程线求共同的 720 km 全程，再在 5 h 处标出两条线相距 150 km 的位置。",
+        "strategy": "先求路程和Mary的速度，再求两人相距150 km的时间。",
         "steps": [
           {
-            "title": "标出两条完整行程线",
-            "text": "Sean 的行程线从 5:30 am 到 1:30 pm，共 8 h，速度为 90 km/h。共同全程是 90 × 8 = 720 km。Mary 用 6 h 走完全程，速度为 720 ÷ 6 = 120 km/h。"
+            "title": "求Sean的时间",
+            "text": "5:30 am到1:30 pm是8小时。"
           },
           {
-            "title": "找到相距 150 km 的时刻",
-            "text": "两条对齐行程线每小时拉开 120 − 90 = 30 km。相距 150 km 需要 150 ÷ 30 = 5 h。"
+            "title": "求路程",
+            "text": "路程 = 速度 × 时间。90 × 8 = 720 km。"
           },
           {
-            "title": "读出 Sean 的最后一段",
-            "text": "在 5 h 的标记处，Sean 还剩 8 − 5 = 3 h。他到终点的阴影段是 90 × 3 = 270 km。"
+            "title": "求Mary的速度",
+            "text": "Mary 6小时开了720 km。720 ÷ 6 = 120 km/h。"
+          },
+          {
+            "title": "求相距150 km的时间",
+            "text": "两人同时出发。Mary每小时多拉开120 − 90 = 30 km。150 ÷ 30 = 5小时。"
+          },
+          {
+            "title": "求Sean剩下的路程",
+            "text": "Sean还要开8 − 5 = 3小时。90 × 3 = 270 km。"
+          },
+          {
+            "title": "检查",
+            "text": "5小时后Sean开了90 × 5 = 450 km。Mary开了120 × 5 = 600 km。600 − 450 = 150 km。720 − 450 = 270 km，正确。"
           }
         ],
         "answerCheck": "答案：270 km。"

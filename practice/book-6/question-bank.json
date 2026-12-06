@@ -4,7 +4,7 @@
     {
       "id": 1,
       "topic": "The Four Operations of Whole Numbers",
-      "question": "Peter answered 15 quiz questions for 29 points. A correct answer earns 3 points and a wrong answer loses 1 point. How many were correct?",
+      "question": "Peter answered 15 questions on a quiz and obtained 29 points. If 3 points were given for each correct answer and 1 point deducted for each wrong answer, how many questions did Peter answer correctly?",
       "answer": "11 questions",
       "model": "unit-bar",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
@@ -63,7 +63,7 @@
           "answerCheck": "答对11题。"
         }
       },
-      "questionZh": "彼得答了15道测验题，共得29分。答对1题得3分，答错1题扣1分。彼得答对了多少题？",
+      "questionZh": "彼得在1次测验中答了15道题，得了29分。如果每答对1题得3分，每答错1题扣1分，彼得答对了多少道题？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 50,
@@ -83,7 +83,7 @@
     {
       "id": 2,
       "topic": "The Four Operations of Whole Numbers",
-      "question": "A box had 480 yellow, orange, and black beads. After 18 yellow beads were added, 33 orange beads were removed, and black beads were doubled, the 3 colours were equal. Find each original count.",
+      "question": "A box contained 480 beads of 3 different colours. When 18 yellow beads were added in, 33 orange beads were taken out and the number of black beads was doubled, there was then an equal number of beads of each colour. How many beads of each colour were there at first?",
       "answer": "Yellow: 168; orange: 219; black: 93",
       "model": "unit-bar",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
@@ -142,7 +142,7 @@
           "answerCheck": "黄珠168颗；橙珠219颗；黑珠93颗。"
         }
       },
-      "questionZh": "一个盒子里有480颗黄色、橙色和黑色珠子。加入18颗黄色珠子、取走33颗橙色珠子，并把黑色珠子的数量增加到原来的2倍后，3种颜色的珠子数量相等。求每种珠子原来的数量。",
+      "questionZh": "1个盒子里有480颗3种不同颜色的珠子。放入18颗黄色珠子、取出33颗橙色珠子，并把黑色珠子的数量增加到原来的2倍后，每种颜色的珠子数量相等。起初每种颜色的珠子各有多少颗？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 50,
@@ -249,7 +249,7 @@
     {
       "id": 4,
       "topic": "The Four Operations of Whole Numbers",
-      "question": "There were 820 orange buttons, 160 fewer than yellow buttons and 210 more than green buttons. Blue buttons were 1/3 of the total. How many buttons were there altogether?",
+      "question": "There were 820 orange buttons in a container. The number of orange buttons was 160 fewer than the number of yellow buttons and 210 more than the number of green buttons. 1/3 of the total number of buttons in the container were blue buttons. How many buttons were there altogether?",
       "answer": "3615 buttons",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
@@ -308,7 +308,7 @@
           "answerCheck": "3615个纽扣。"
         }
       },
-      "questionZh": "有820个橙色纽扣，比黄色纽扣少160个，比绿色纽扣多210个。蓝色纽扣占总数的1/3。纽扣一共有多少个？",
+      "questionZh": "1个容器里有820个橙色纽扣。橙色纽扣的数量比黄色纽扣少160个，比绿色纽扣多210个。容器里纽扣总数的1/3是蓝色纽扣。容器里一共有多少个纽扣？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 50,
@@ -328,7 +328,7 @@
     {
       "id": 5,
       "topic": "The Four Operations of Whole Numbers",
-      "question": "Benjamin sold apples and oranges. He sold 2 more apples; oranges cost $3, apples $2, and he received $1 for every 10 fruit. The sale total after payment was $62. Find each count.",
+      "question": "Benjamin helped Mr Carter to sell some fruit. He sold 2 more apples than oranges. Each orange cost $3 and each apple cost $2. For every 10 fruit he sold, Mr Carter gave him $1 from the sale. After giving Benjamin his money, Mr Carter collected a total of $62 from the sale of his fruit. How many fruit of each type did Benjamin sell?",
       "answer": "12 oranges; 14 apples",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
@@ -365,7 +365,7 @@
           "steps": [
             {
               "title": "列表",
-              "text": "苹果 = 橙子 + 2。每个橙子卖$3，每个苹果卖$2。每满10个水果，Benjamin得$1。要从销售额中减去这些钱。"
+              "text": "苹果 = 橙子 + 2。每个橙子卖$3，每个苹果卖$2。每满10个水果，本杰明得$1。要从销售额中减去这些钱。"
             },
             {
               "title": "试18个橙子",
@@ -381,13 +381,13 @@
             },
             {
               "title": "检查",
-              "text": "14个苹果比12个橙子多2个。销售额是$36 + $28 = $64。26个水果要给Benjamin$2。$64 − $2 = $62，正确。"
+              "text": "14个苹果比12个橙子多2个。销售额是$36 + $28 = $64。26个水果要给本杰明$2。$64 − $2 = $62，正确。"
             }
           ],
           "answerCheck": "橙子12个；苹果14个。"
         }
       },
-      "questionZh": "本杰明卖苹果和橙子。他卖的苹果比橙子多2个；橙子每个$3，苹果每个$2，并且每卖出10个水果可获得$1。收款后总销售额为$62。求苹果和橙子各卖了多少个。",
+      "questionZh": "本杰明帮卡特先生卖水果。他卖出的苹果比橙子多2个。每个橙子$3，每个苹果$2。本杰明每卖出10个水果，卡特先生就从销售款中给他$1。付给本杰明报酬后，卡特先生从卖水果中共收到$62。本杰明每种水果各卖了多少个？",
       "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 51,
@@ -407,7 +407,7 @@
     {
       "id": 6,
       "topic": "The Four Operations of Whole Numbers",
-      "question": "160 paperclips were in 4 boxes A, B, C, and D. 12 paperclips were moved from A to B, 1/3 of the paperclips in B were moved to C, and 17 paperclips were moved from D to C. The boxes then contained equal numbers of paperclips. Find the original number in each box.",
+      "question": "There were 160 paperclips in 4 boxes, A, B, C and D. 12 paperclips were transferred from box A to box B. 1/3 of the paperclips in box B were then transferred to box C and 17 paperclips from box D were also transferred to box C. Each of the boxes then had an equal number of paperclips. How many paperclips were there in each of the boxes at first?",
       "answer": "A: 52; B: 48; C: 3; D: 57",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
@@ -474,7 +474,7 @@
           "answerCheck": "A：52个；B：48个；C：3个；D：57个。"
         }
       },
-      "questionZh": "160个回形针放在A、B、C、D四个盒子里。将12个回形针从A移到B，把B中回形针的1/3移到C，再将17个回形针从D移到C后，4个盒子里的回形针数量相等。求各盒原来的数量。",
+      "questionZh": "A、B、C、D 4个盒子里共有160个回形针。先把12个回形针从盒子A移到盒子B，然后把盒子B中1/3的回形针移到盒子C，再把盒子D中的17个回形针也移到盒子C。这时每个盒子里的回形针数量相等。起初每个盒子里各有多少个回形针？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 51,
@@ -531,31 +531,31 @@
           "answerCheck": "Michael: $1080; Alvin: $600; Vanessa: $360"
         },
         "zh-Hans": {
-          "strategy": "把Alvin的钱看作100%，求出给Vanessa的百分比，再用$144求出1%。",
+          "strategy": "把阿尔文的钱看作100%，求出给瓦妮莎的百分比，再用$144求出1%。",
           "steps": [
             {
               "title": "把每人的钱写成百分比",
-              "text": "设Alvin的钱是100%。Michael多80%：100% + 80% = 180%。Vanessa少40%：100% − 40% = 60%。"
+              "text": "设阿尔文的钱是100%。迈克尔多80%：100% + 80% = 180%。瓦妮莎少40%：100% − 40% = 60%。"
             },
             {
-              "title": "求Vanessa得到的百分比",
-              "text": "Vanessa最后的钱是原来的2倍。60% × 2 = 120%。所以她得到120% − 60% = 60%。"
+              "title": "求瓦妮莎得到的百分比",
+              "text": "瓦妮莎最后的钱是原来的2倍。60% × 2 = 120%。所以她得到120% − 60% = 60%。"
             },
             {
               "title": "按3 : 2分开",
-              "text": "Michael和Alvin共给3 + 2 = 5份。5份 = 60%，所以1份 = 60% ÷ 5 = 12%。Michael给3 × 12% = 36%。Alvin给2 × 12% = 24%。"
+              "text": "迈克尔和阿尔文共给3 + 2 = 5份。5份 = 60%，所以1份 = 60% ÷ 5 = 12%。迈克尔给3 × 12% = 36%。阿尔文给2 × 12% = 24%。"
             },
             {
               "title": "求1%",
-              "text": "Michael最后有180% − 36%。Vanessa最后有120%。所以Michael多180% − 36% − 120% = 24%。这是$144，所以1% = $144 ÷ 24 = $6。"
+              "text": "迈克尔最后有180% − 36%。瓦妮莎最后有120%。所以迈克尔多180% − 36% − 120% = 24%。这是$144，所以1% = $144 ÷ 24 = $6。"
             },
             {
               "title": "求每人原来的钱",
-              "text": "每人的钱 = 百分数 × $6。Michael原来有180 × $6 = $1080。Alvin原来有100 × $6 = $600。Vanessa原来有60 × $6 = $360。"
+              "text": "每人的钱 = 百分数 × $6。迈克尔原来有180 × $6 = $1080。阿尔文原来有100 × $6 = $600。瓦妮莎原来有60 × $6 = $360。"
             },
             {
               "title": "检查",
-              "text": "Michael给了36 × $6 = $216，Alvin给了24 × $6 = $144。$216 : $144 = 3 : 2。Vanessa最后有$360 + $216 + $144 = $720 = 2 × $360。Michael最后有$1080 − $216 = $864，比$720多$144。"
+              "text": "迈克尔给了36 × $6 = $216，阿尔文给了24 × $6 = $144。$216 : $144 = 3 : 2。瓦妮莎最后有$360 + $216 + $144 = $720 = 2 × $360。迈克尔最后有$1080 − $216 = $864，比$720多$144。"
             }
           ],
           "answerCheck": "Michael：$1080；Alvin：$600；Vanessa：$360。"
@@ -581,7 +581,7 @@
     {
       "id": 8,
       "topic": "The Four Operations of Whole Numbers",
-      "question": "2/5 of Tom’s toy cars were red. The number of green cars was 35 more than the number of red cars, and the remaining 15 cars were yellow. The cars were packed 5 to a box, with a single colour in each box. How many more red-and-green boxes than yellow boxes were there?",
+      "question": "Tom has some toy cars. 2/5 of them are red. He has 35 more green cars than red cars. The remaining 15 toy cars are yellow. Tom decides to pack 5 toy cars of the same colour in a box. How many more boxes of red and green toy cars are there than boxes of yellow toy cars?",
       "answer": "44 boxes",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
@@ -648,7 +648,7 @@
           "answerCheck": "44箱。"
         }
       },
-      "questionZh": "汤姆的玩具车中有2/5是红色的。绿色玩具车比红色玩具车多35辆，其余15辆是黄色的。每盒装5辆同色玩具车。红色和绿色玩具车的盒数合计比黄色玩具车的盒数多多少？",
+      "questionZh": "汤姆有一些玩具车，其中2/5是红色的。他的绿色玩具车比红色玩具车多35辆。其余15辆玩具车是黄色的。汤姆决定把5辆同色的玩具车装成1盒。红色和绿色玩具车的盒数比黄色玩具车的盒数多多少？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 52,
@@ -668,7 +668,7 @@
     {
       "id": 9,
       "topic": "The Four Operations of Whole Numbers",
-      "question": "David had 3/7 as many cards as Kristy. David gave away 9 cards and Kristy bought 18 cards. Their final numbers of cards were in the ratio 2:9. How many cards did they have altogether in the end?",
+      "question": "David and Kristy had some cards. David had 3/7 as many cards as Kristy. David gave away 9 cards and Kristy bought another 18 cards. In the end, the ratio of David's cards to Kristy's cards was 2 : 9. How many cards did they have altogether in the end?",
       "answer": "99 cards",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
@@ -709,19 +709,19 @@
           "steps": [
             {
               "title": "改写最后的比",
-              "text": "把最后的比2 : 9的每一项都乘3，得6 : 27。所以David最后有6个单位，Kristy最后有27个单位。用6个单位，是为了让David的卡片能分成3等份。"
+              "text": "把最后的比2 : 9的每一项都乘3，得6 : 27。所以大卫最后有6个单位，克里斯蒂最后有27个单位。用6个单位，是为了让大卫的卡片能分成3等份。"
             },
             {
-              "title": "求David原来的卡片",
-              "text": "David送出9张，所以原来有6个单位 + 9张。David的卡片是Kristy的3/7，所以是3等份。每份是2个单位 + 3张。"
+              "title": "求大卫原来的卡片",
+              "text": "大卫送出9张，所以原来有6个单位 + 9张。大卫的卡片是克里斯蒂的3/7，所以是3等份。每份是2个单位 + 3张。"
             },
             {
-              "title": "求Kristy的卡片",
-              "text": "Kristy原来有7份。7 × 2 = 14个单位，7 × 3 = 21张。她又买了18张。所以最后有14个单位 + 21 + 18 = 14个单位 + 39张。"
+              "title": "求克里斯蒂的卡片",
+              "text": "克里斯蒂原来有7份。7 × 2 = 14个单位，7 × 3 = 21张。她又买了18张。所以最后有14个单位 + 21 + 18 = 14个单位 + 39张。"
             },
             {
               "title": "求1个单位",
-              "text": "Kristy最后也是27个单位。所以27 − 14 = 13个单位 = 39张。1个单位 = 39 ÷ 13 = 3。"
+              "text": "克里斯蒂最后也是27个单位。所以27 − 14 = 13个单位 = 39张。1个单位 = 39 ÷ 13 = 3。"
             },
             {
               "title": "求最后的总数",
@@ -729,13 +729,13 @@
             },
             {
               "title": "检查",
-              "text": "David最后有6 × 3 = 18张，Kristy有27 × 3 = 81张。18 : 81 = 2 : 9。原来David有18 + 9 = 27张，Kristy有81 − 18 = 63张。27 : 63 = 3 : 7，正确。"
+              "text": "大卫最后有6 × 3 = 18张，克里斯蒂有27 × 3 = 81张。18 : 81 = 2 : 9。原来大卫有18 + 9 = 27张，克里斯蒂有81 − 18 = 63张。27 : 63 = 3 : 7，正确。"
             }
           ],
           "answerCheck": "99张卡片。"
         }
       },
-      "questionZh": "大卫的卡片数量是克里斯蒂的3/7。大卫送出9张卡片，克里斯蒂买了18张卡片后，两人的卡片数量之比为2:9。最后两人一共有多少张卡片？",
+      "questionZh": "大卫和克里斯蒂有一些卡片。大卫的卡片数量是克里斯蒂的3/7。大卫送出9张卡片，克里斯蒂又买了18张卡片。最后，大卫与克里斯蒂的卡片数量之比为2:9。最后2人一共有多少张卡片？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 53,
@@ -755,7 +755,7 @@
     {
       "id": 10,
       "topic": "The Four Operations of Whole Numbers",
-      "question": "2/3 of 42 students passed English. Of those who passed, 9/14 were girls. There were 4 more boys than girls among the students who failed. How many girls were in the class?",
+      "question": "2/3 of the students in a class passed their English test. 9/14 of those who passed their English test were girls. 4 more boys than girls did not pass the test. If there were 42 students in the class, how many girls were there in the class?",
       "answer": "23 girls",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
@@ -822,7 +822,7 @@
           "answerCheck": "23名女生。"
         }
       },
-      "questionZh": "42名学生中有2/3通过了英语考试。通过考试的学生中有9/14是女生。未通过考试的男生比女生多4人。班上有多少名女生？",
+      "questionZh": "1个班级中有2/3的学生通过了英语考试。通过英语考试的学生中有9/14是女生。未通过考试的男生比女生多4人。如果班上有42名学生，班上有多少名女生？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 53,
@@ -842,7 +842,7 @@
     {
       "id": 11,
       "topic": "The Four Operations of Whole Numbers",
-      "question": "Mrs Drew sold 120 butter and chocolate-chip cookies. Butter cost $2, chocolate-chip cost $4, and sales were $310. How many more butter cookies were sold?",
+      "question": "Mrs Drew sold a total of 120 butter and chocolate chip cookies at a charity fair. Each butter cookie cost $2 and each chocolate chip cookie cost $4. She collected a total of $310. How many more butter cookies than chocolate chip cookies did she sell?",
       "answer": "50 more butter cookies",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
@@ -909,7 +909,7 @@
           "answerCheck": "黄油饼干多50块。"
         }
       },
-      "questionZh": "德鲁太太卖出120块黄油饼干和巧克力碎片饼干。黄油饼干每块$2，巧克力碎片饼干每块$4，总销售额为$310。黄油饼干比巧克力碎片饼干多卖出多少块？",
+      "questionZh": "德鲁太太在慈善义卖会上共卖出120块黄油饼干和巧克力碎片饼干。每块黄油饼干$2，每块巧克力碎片饼干$4。她共收到$310。她卖出的黄油饼干比巧克力碎片饼干多多少块？",
       "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 53,
@@ -929,7 +929,7 @@
     {
       "id": 12,
       "topic": "The Four Operations of Whole Numbers",
-      "question": "Jane and John had 180 marbles. After Jane gave John marbles, John had 3 times his original count and Jane had 1/2 of John’s count. Find original counts.",
+      "question": "Jane and John had some marbles. After Jane gave John some marbles, he had 3 times as many marbles as he had at first. Jane then had 1/2 the number of marbles that John had. If they had a total of 180 marbles, how many marbles did each of them have at first?",
       "answer": "Jane: 140; John: 40",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
@@ -966,11 +966,11 @@
           "steps": [
             {
               "title": "选择单位",
-              "text": "设John原来有2个单位。他最后是原来的3倍。3 × 2 = 6个单位。"
+              "text": "设约翰原来有2个单位。他最后是原来的3倍。3 × 2 = 6个单位。"
             },
             {
-              "title": "求Jane最后的单位",
-              "text": "Jane最后是John的1/2。6 ÷ 2 = 3个单位。总数不变，所以总数是6 + 3 = 9个单位。"
+              "title": "求简最后的单位",
+              "text": "简最后是约翰的1/2。6 ÷ 2 = 3个单位。总数不变，所以总数是6 + 3 = 9个单位。"
             },
             {
               "title": "求1个单位",
@@ -978,17 +978,17 @@
             },
             {
               "title": "求2人原来的数量",
-              "text": "John原来有2个单位：2 × 20 = 40。Jane给了John 6 − 2 = 4个单位。所以Jane原来有3 + 4 = 7个单位：7 × 20 = 140。"
+              "text": "约翰原来有2个单位：2 × 20 = 40。简给了约翰6 − 2 = 4个单位。所以简原来有3 + 4 = 7个单位：7 × 20 = 140。"
             },
             {
               "title": "检查",
-              "text": "140 + 40 = 180。Jane给了4 × 20 = 80颗。John有40 + 80 = 120颗，是40的3倍。Jane有140 − 80 = 60颗，是120的1/2，正确。"
+              "text": "140 + 40 = 180。简给了4 × 20 = 80颗。约翰有40 + 80 = 120颗，是40的3倍。简有140 − 80 = 60颗，是120的1/2，正确。"
             }
           ],
           "answerCheck": "Jane：140颗；John：40颗。"
         }
       },
-      "questionZh": "简和约翰共有180颗弹珠。简给约翰一些弹珠后，约翰的弹珠数量变为原来的3倍，简的弹珠数量是约翰的1/2。求两人原来各有多少颗弹珠。",
+      "questionZh": "简和约翰有一些弹珠。简给了约翰一些弹珠后，约翰的弹珠数量是他原来的3倍。这时简的弹珠数量是约翰的1/2。如果2人共有180颗弹珠，起初2人各有多少颗弹珠？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 54,
@@ -1095,7 +1095,7 @@
     {
       "id": 14,
       "topic": "The Four Operations of Whole Numbers",
-      "question": "105 students were in 3 groups. 1/3 of group 1 moved to group 2, and 20% of group 3 moved to group 2. Then 15 students moved from group 1 to group 3. The 3 groups then had equal numbers of students. Find the original number in each group.",
+      "question": "Some students were divided into 3 groups. 1/3 of the students from group 1 moved to group 2. 20% of the students in group 3 moved to group 2. Finally, 15 students moved from group 1 to group 3. There was now an equal number of students in each group. If there were 105 students, how many students were there in each group at first?",
       "answer": "Group 1: 75; Group 2: 5; Group 3: 25",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
@@ -1162,7 +1162,7 @@
           "answerCheck": "第1组：75人；第2组：5人；第3组：25人。"
         }
       },
-      "questionZh": "105名学生分成3组。第1组的1/3调到第2组，第3组的20%调到第2组；随后15名学生从第1组调到第3组。此时3组人数相等。求各组原来的人数。",
+      "questionZh": "一些学生被分成3组。第1组中1/3的学生调到第2组。第3组中20%的学生调到第2组。最后，15名学生从第1组调到第3组。这时每组人数相等。如果共有105名学生，起初每组各有多少名学生？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 54,
@@ -1182,7 +1182,7 @@
     {
       "id": 15,
       "topic": "The Four Operations of Whole Numbers",
-      "question": "In 1998, Tom was 4 times Jack’s age and Peter was 2 times Jack’s age. Tom was 36. Find Peter’s age in 2000 and their total age in 2003.",
+      "question": "In 1998, Tom was 4 times as old as Jack. Peter was 2 times Jack's age. If Tom was 36 years old in 1998, (a) how old would Peter be in year 2000? (b) What would their total age be in year 2003?",
       "answer": "(a) 20 years; (b) 78 years",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
@@ -1215,19 +1215,19 @@
           "answerCheck": "(a) 20 years; (b) 78 years"
         },
         "zh-Hans": {
-          "strategy": "先用Tom的年龄求出1998年的年龄，再把每人的年龄往后推。",
+          "strategy": "先用汤姆的年龄求出1998年的年龄，再把每人的年龄往后推。",
           "steps": [
             {
-              "title": "求Peter在1998年的年龄",
-              "text": "Tom是Jack的4倍，Peter是Jack的2倍。所以Tom是Peter的2倍。Peter = 36 ÷ 2 = 18岁。"
+              "title": "求彼得在1998年的年龄",
+              "text": "汤姆是杰克的4倍，彼得是杰克的2倍。所以汤姆是彼得的2倍。彼得= 36 ÷ 2 = 18岁。"
             },
             {
-              "title": "求Peter在2000年的年龄",
+              "title": "求彼得在2000年的年龄",
               "text": "2000年比1998年晚2年。18 + 2 = 20岁。这是(a)的答案。"
             },
             {
               "title": "求2000年的年龄",
-              "text": "Jack是Peter的1/2，所以1998年Jack = 18 ÷ 2 = 9岁。2000年Jack是9 + 2 = 11岁。Tom是36 + 2 = 38岁。"
+              "text": "杰克是彼得的1/2，所以1998年杰克= 18 ÷ 2 = 9岁。2000年杰克是9 + 2 = 11岁。汤姆是36 + 2 = 38岁。"
             },
             {
               "title": "求2003年的年龄和",
@@ -1241,7 +1241,7 @@
           "answerCheck": "(a) 20岁；(b) 78岁。"
         }
       },
-      "questionZh": "1998年，汤姆的年龄是杰克的4倍，彼得的年龄是杰克的2倍。汤姆当时36岁。求彼得在2000年的年龄，以及3人在2003年的年龄总和。",
+      "questionZh": "1998年，汤姆的年龄是杰克的4倍，彼得的年龄是杰克的2倍。如果汤姆在1998年是36岁，(a)彼得在2000年是多少岁？(b)3人在2003年的年龄总和是多少？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 55,
@@ -1261,7 +1261,7 @@
     {
       "id": 16,
       "topic": "The Four Operations of Whole Numbers",
-      "question": "Thomas and Zack were each given the same number of toy cars. Zack then had 2 times as many toy cars as he had at first. 2/3 of Zack’s number then equalled 1/2 of Thomas’s number then. Thomas had 36 more toy cars than Zack then. Find (a) the total number of toy cars given and (b) Thomas’s initial number of toy cars.",
+      "question": "Thomas and Zack had some toy cars. They were then given an equal number of toy cars and Zack now had 2 times the number of toy cars as what he had at first. 2/3 of Zack's toy cars were now 1/2 of Thomas' toy cars. If Thomas had 36 more toy cars than Zack now, (a) how many toy cars were given to them altogether? (b) how many toy cars did Thomas have at first?",
       "answer": "(a) 108 cars; (b) 90 cars",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
@@ -1301,16 +1301,16 @@
           "strategy": "先用单位表示2人的车，用相差的36辆求出1个单位，再回答每一问。",
           "steps": [
             {
-              "title": "求Zack的单位",
-              "text": "Zack的车变成2倍，所以他得到的车和原来一样多。设这2部分各是3个单位，这样2/3是整数个单位。Zack最后有3 + 3 = 6个单位。"
+              "title": "求扎克的单位",
+              "text": "扎克的车变成2倍，所以他得到的车和原来一样多。设这2部分各是3个单位，这样2/3是整数个单位。扎克最后有3 + 3 = 6个单位。"
             },
             {
-              "title": "求Thomas的单位",
-              "text": "6个单位的2/3 = 4个单位。这等于Thomas的车的1/2。所以Thomas最后有2 × 4 = 8个单位。"
+              "title": "求托马斯的单位",
+              "text": "6个单位的2/3 = 4个单位。这等于托马斯的车的1/2。所以托马斯最后有2 × 4 = 8个单位。"
             },
             {
               "title": "求1个单位",
-              "text": "Thomas比Zack多8 − 6 = 2个单位。2个单位 = 36，所以1个单位 = 36 ÷ 2 = 18。"
+              "text": "托马斯比扎克多8 − 6 = 2个单位。2个单位 = 36，所以1个单位 = 36 ÷ 2 = 18。"
             },
             {
               "title": "回答(a)",
@@ -1318,17 +1318,17 @@
             },
             {
               "title": "回答(b)",
-              "text": "Thomas的8个单位中有3个是得到的。所以他原来有8 − 3 = 5个单位。5 × 18 = 90辆。"
+              "text": "托马斯的8个单位中有3个是得到的。所以他原来有8 − 3 = 5个单位。5 × 18 = 90辆。"
             },
             {
               "title": "检查",
-              "text": "每人得到3 × 18 = 54辆。Zack最后有54 + 54 = 108辆，Thomas有90 + 54 = 144辆。2/3 × 108 = 72，1/2 × 144 = 72。144 − 108 = 36，正确。"
+              "text": "每人得到3 × 18 = 54辆。扎克最后有54 + 54 = 108辆，托马斯有90 + 54 = 144辆。2/3 × 108 = 72，1/2 × 144 = 72。144 − 108 = 36，正确。"
             }
           ],
           "answerCheck": "(a) 108辆；(b) 90辆。"
         }
       },
-      "questionZh": "托马斯和扎克各自得到相同数量的玩具车。扎克后来拥有的玩具车数是他原来数量的2倍。此时扎克玩具车数的2/3等于托马斯玩具车数的1/2，且托马斯比扎克多36辆。求(a)共送出多少辆玩具车，(b)托马斯原来有多少辆玩具车。",
+      "questionZh": "托马斯和扎克有一些玩具车。后来2人得到了同样数量的玩具车，这时扎克的玩具车数量是他原来的2倍。现在扎克玩具车数量的2/3等于托马斯玩具车数量的1/2。如果现在托马斯比扎克多36辆玩具车，(a)2人一共得到了多少辆玩具车？(b)托马斯起初有多少辆玩具车？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 55,
@@ -1348,7 +1348,7 @@
     {
       "id": 17,
       "topic": "The Four Operations of Whole Numbers",
-      "question": "Joanne sold cookies, cakes, and muffins. There were 140 more cookies than cakes. 1/5 of the cookies and 2/3 of the cakes were chocolate. The number of chocolate cookies equalled the number of chocolate cakes. The number of butter cakes equalled the number of butter muffins. The number of cakes was 3/4 of the number of muffins. (a) How many more butter items than chocolate items were there? (b) If a cookie cost $0.50, a cake cost $1.50, and a muffin cost $2, what were the total sales?",
+      "question": "Joanne sold cookies, cakes and muffins at a fair in chocolate or butter flavour. She sold 140 more cookies than cakes at the fair. 1/5 of the cookies and 2/3 of the cakes that she sold were chocolate-flavoured. She sold an equal number of chocolate-flavoured cookies and cakes. She also sold an equal number of butter-flavoured cakes and muffins. The number of cakes sold was 3/4 the number of muffins sold. (a) How many more butter-flavoured than chocolate-flavoured cookies, cakes and muffins were sold? (b) If each cookie cost 50¢, each cake cost $1.50 and each muffin cost $2, how much did Joanne collect altogether?",
       "answer": "(a) 60 more; (b) $350",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
@@ -1375,7 +1375,7 @@
             },
             {
               "title": "Answer (b)",
-              "text": "Sales = number × price. Cookies: 10 × 20 = 200, so 200 × $0.50 = $100. Cakes: 3 × 20 = 60, so 60 × $1.50 = $90. Muffins: 4 × 20 = 80, so 80 × $2 = $160. $100 + $90 + $160 = $350."
+              "text": "Sales = number × price. Cookies: 10 × 20 = 200, so 50¢ = $0.50, so 200 × $0.50 = $100. Cakes: 3 × 20 = 60, so 60 × $1.50 = $90. Muffins: 4 × 20 = 80, so 80 × $2 = $160. $100 + $90 + $160 = $350."
             },
             {
               "title": "Check",
@@ -1405,7 +1405,7 @@
             },
             {
               "title": "回答(b)",
-              "text": "销售额 = 数量 × 单价。饼干：10 × 20 = 200，200 × $0.50 = $100。蛋糕：3 × 20 = 60，60 × $1.50 = $90。松饼：4 × 20 = 80，80 × $2 = $160。$100 + $90 + $160 = $350。"
+              "text": "销售额 = 数量 × 单价。饼干：10 × 20 = 200，50¢ = $0.50，200 × $0.50 = $100。蛋糕：3 × 20 = 60，60 × $1.50 = $90。松饼：4 × 20 = 80，80 × $2 = $160。$100 + $90 + $160 = $350。"
             },
             {
               "title": "检查",
@@ -1415,7 +1415,7 @@
           "answerCheck": "(a) 多60个；(b) $350。"
         }
       },
-      "questionZh": "乔安妮卖饼干、蛋糕和松饼。饼干比蛋糕多140个。饼干的1/5和蛋糕的2/3是巧克力味。巧克力饼干数等于巧克力蛋糕数，黄油蛋糕数等于黄油松饼数，蛋糕数是松饼数的3/4。(a)黄油味食品比巧克力味食品多多少个？(b)若每个饼干$0.50、每个蛋糕$1.50、每个松饼$2，总销售额是多少？",
+      "questionZh": "乔安妮在1次集市上卖饼干、蛋糕和松饼，口味有巧克力味和黄油味。她卖出的饼干比蛋糕多140个。她卖出的饼干中有1/5、蛋糕中有2/3是巧克力味的。她卖出的巧克力味饼干和巧克力味蛋糕数量相等，黄油味蛋糕和黄油味松饼数量也相等。卖出的蛋糕数量是松饼数量的3/4。(a)卖出的黄油味饼干、蛋糕和松饼比巧克力味的多多少个？(b)如果每个饼干50¢，每个蛋糕$1.50，每个松饼$2，乔安妮一共收到多少钱？",
       "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 55,
@@ -1439,7 +1439,7 @@
       "answer": "16 more women",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 10,
+      "sourcePage": 11,
       "solution": {
         "en": {
           "strategy": "Show the men and women in units, take away the extra 120s, then find 1 unit.",
@@ -1522,7 +1522,7 @@
     {
       "id": 19,
       "topic": "The Four Operations of Whole Numbers",
-      "question": "1/3 of 120 oranges were ripe and the rest overripe. After 40 were removed, overripe oranges were 3/4 of the remainder. Find removed ripe, removed overripe, and final difference.",
+      "question": "2/3 of the oranges in a basket were overripe and the rest were ripe. When 40 oranges were taken out from the basket, the number of overripe oranges was 3/4 of the total number of oranges in the basket. If there were 120 oranges in the basket at first, (a) how many overripe oranges were taken out from the basket? (b) how many ripe oranges were taken out from the basket? (c) how many more overripe than ripe oranges were left?",
       "answer": "(a) 20 overripe; (b) 20 ripe; (c) 40 more overripe",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
@@ -1533,7 +1533,7 @@
           "steps": [
             {
               "title": "Find each kind at first",
-              "text": "1/3 were ripe: 1/3 × 120 = 40. The rest were overripe: 2/3 × 120 = 80."
+              "text": "2/3 were overripe: 2/3 × 120 = 80. The rest were ripe: 120 − 80 = 40."
             },
             {
               "title": "Find the oranges left",
@@ -1563,7 +1563,7 @@
           "steps": [
             {
               "title": "求原来每种的数量",
-              "text": "1/3是成熟的：1/3 × 120 = 40个。其余是过熟的：2/3 × 120 = 80个。"
+              "text": "2/3是过熟的：2/3 × 120 = 80个。其余是成熟的：120 − 80 = 40个。"
             },
             {
               "title": "求剩下的橙子",
@@ -1589,7 +1589,7 @@
           "answerCheck": "验算：(a) 20 个过熟橙子；(b) 20 个成熟橙子；(c) 过熟橙子多 40 个。"
         }
       },
-      "questionZh": "120个橙子中有1/3成熟，其余过熟。取走40个橙子后，过熟橙子占剩余橙子的3/4。求取走的成熟橙子数、取走的过熟橙子数，以及最后两者数量之差。",
+      "questionZh": "1个篮子里的橙子有2/3过熟，其余是成熟的。从篮子里取出40个橙子后，过熟橙子的数量是篮子里橙子总数的3/4。如果篮子里起初有120个橙子，(a)取出了多少个过熟橙子？(b)取出了多少个成熟橙子？(c)剩下的过熟橙子比成熟橙子多多少个？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 56,
@@ -1613,7 +1613,7 @@
       "answer": "$3975",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 11,
+      "sourcePage": 12,
       "solution": {
         "en": {
           "strategy": "Split the salary into 20 units, use the $265 gap to find 1 unit, then find 6 months of education.",
@@ -1700,7 +1700,7 @@
       "answer": "3.4 L",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 11,
+      "sourcePage": 12,
       "solution": {
         "en": {
           "strategy": "Find tank A's capacity and the water poured, use it to find tank B's capacity, then add.",
@@ -1775,7 +1775,7 @@
     {
       "id": 22,
       "topic": "Measurement",
-      "question": "Mrs Bowles bought 2.5 kg fish and 1.5 kg more prawns. Change from $50 was $5.50; prawns cost $3/kg more. How much did she spend on prawns?",
+      "question": "Mrs Bowles bought some prawns and fish at a market. She bought 2.5 kg of fish and 1.5 kg more prawns than fish. She received $5.50 in change from a $50 note. If 1 kg of prawns cost $3 more than 1 kg of fish, how much did she spend on prawns?",
       "answer": "$32",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
@@ -1842,7 +1842,7 @@
           "answerCheck": "验算：$20 + $12 = $32，所以买虾花了 $32。"
         }
       },
-      "questionZh": "鲍尔斯太太买了2.5 kg鱼和比鱼多1.5 kg的虾。从$50找回$5.50；虾每kg比鱼贵$3。她买虾花了多少钱？",
+      "questionZh": "鲍尔斯太太在市场买了一些虾和鱼。她买了2.5 kg鱼，买的虾比鱼多1.5 kg。她付了1张$50的钞票，找回$5.50。如果每1 kg虾比每1 kg鱼贵$3，她买虾花了多少钱？",
       "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 57,
@@ -1866,7 +1866,7 @@
       "answer": "100 cm",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 12,
+      "sourcePage": 13,
       "solution": {
         "en": {
           "strategy": "Find the water left in the container, share it 1 : 3 between the basin and tank, then find the tank height.",
@@ -1953,7 +1953,7 @@
       "answer": "6020.16 cm²",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 12,
+      "sourcePage": 13,
       "solution": {
         "en": {
           "strategy": "Find the rectangle, take away the 2 squares, then add back the 2 leaf shapes inside them.",
@@ -2036,11 +2036,11 @@
     {
       "id": 25,
       "topic": "Measurement",
-      "question": "Joanne bought 3 pens and 2 rulers for $10.80; Alice bought 5 pens and 4 rulers for $19.20. Nick spent $13.20 on 2 rulers and pens. How many pens did Nick buy?",
+      "question": "Joanne, Alice and Nick bought some pens and rulers. Joanne bought 3 pens and 2 rulers for $10.80. Alice bought 5 pens and 4 rulers for $19.20. Nick bought 2 rulers and some pens. He gave the cashier $20 and received $6.80 in change. How many pens did Nick buy?",
       "answer": "4 pens",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 13,
+      "sourcePage": 14,
       "solution": {
         "en": {
           "strategy": "Multiply Joanne's buy by 2 to match Alice's 4 rulers, find the cost of 1 pen, then find Nick's pens.",
@@ -2058,6 +2058,10 @@
               "text": "Joanne's 3 pens cost 3 × $2.40 = $7.20. So 2 rulers = $10.80 − $7.20 = $3.60."
             },
             {
+              "title": "Find what Nick spent",
+              "text": "Nick gave $20 and got $6.80 change. So he spent $20 − $6.80 = $13.20."
+            },
+            {
               "title": "Find Nick's pens",
               "text": "Nick paid $3.60 for 2 rulers. So $13.20 − $3.60 = $9.60 was for pens. $9.60 ÷ $2.40 = 4 pens."
             },
@@ -2069,33 +2073,37 @@
           "answerCheck": "Check: 2 rulers cost $3.60 and 4 pens cost 4 × $2.40 = $9.60; together they cost $13.20. Nick bought 4 pens."
         },
         "zh-Hans": {
-          "strategy": "先把Joanne买的东西乘2，使尺子和Alice一样是4把，求出1支笔的价钱，再求Nick买的笔。",
+          "strategy": "先把乔安妮买的东西乘2，使尺子和爱丽丝一样是4把，求出1支笔的价钱，再求尼克买的笔。",
           "steps": [
             {
-              "title": "把Joanne买的乘2",
-              "text": "Joanne买3支笔 + 2把尺付$10.80。乘2：6支笔 + 4把尺 = 2 × $10.80 = $21.60。"
+              "title": "把乔安妮买的乘2",
+              "text": "乔安妮买3支笔 + 2把尺付$10.80。乘2：6支笔 + 4把尺 = 2 × $10.80 = $21.60。"
             },
             {
               "title": "求1支笔的价钱",
-              "text": "Alice买5支笔 + 4把尺付$19.20。Joanne乘2后和Alice都有4把尺，所以只差1支笔。$21.60 − $19.20 = $2.40。"
+              "text": "爱丽丝买5支笔 + 4把尺付$19.20。乔安妮乘2后和爱丽丝都有4把尺，所以只差1支笔。$21.60 − $19.20 = $2.40。"
             },
             {
               "title": "求2把尺的价钱",
-              "text": "Joanne的3支笔是3 × $2.40 = $7.20。所以2把尺 = $10.80 − $7.20 = $3.60。"
+              "text": "乔安妮的3支笔是3 × $2.40 = $7.20。所以2把尺 = $10.80 − $7.20 = $3.60。"
             },
             {
-              "title": "求Nick买的笔",
-              "text": "Nick买2把尺付$3.60。所以买笔的钱是$13.20 − $3.60 = $9.60。$9.60 ÷ $2.40 = 4支笔。"
+              "title": "求尼克花的钱",
+              "text": "尼克付了$20，找回$6.80。所以他花了$20 − $6.80 = $13.20。"
+            },
+            {
+              "title": "求尼克买的笔",
+              "text": "尼克买2把尺付$3.60。所以买笔的钱是$13.20 − $3.60 = $9.60。$9.60 ÷ $2.40 = 4支笔。"
             },
             {
               "title": "检查",
-              "text": "4支笔是4 × $2.40 = $9.60。$9.60 + $3.60 = $13.20。Alice：5 × $2.40 + 2 × $3.60 = $12 + $7.20 = $19.20，正确。"
+              "text": "4支笔是4 × $2.40 = $9.60。$9.60 + $3.60 = $13.20。爱丽丝：5 × $2.40 + 2 × $3.60 = $12 + $7.20 = $19.20，正确。"
             }
           ],
           "answerCheck": "验算：2 把尺是 $3.60，4 支笔是 4 × $2.40 = $9.60，合共 $13.20。Nick 买了 4 支笔。"
         }
       },
-      "questionZh": "乔安妮买3支笔和2把尺共花$10.80；爱丽丝买5支笔和4把尺共花$19.20。尼克买2把尺和若干支笔共花$13.20。尼克买了多少支笔？",
+      "questionZh": "乔安妮、爱丽丝和尼克买了一些笔和尺。乔安妮买3支笔和2把尺共花$10.80。爱丽丝买5支笔和4把尺共花$19.20。尼克买了2把尺和一些笔。他付给收银员$20，找回$6.80。尼克买了多少支笔？",
       "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 58,
@@ -2119,7 +2127,7 @@
       "answer": "$25",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 13,
+      "sourcePage": 14,
       "solution": {
         "en": {
           "strategy": "Show the 3 amounts in units, find 1 unit, then find Frankie's and Jeremy's money in the end.",
@@ -2152,27 +2160,27 @@
           "answerCheck": "Check: Jeremy has $80 and Frankie has $55, so Jeremy had $25 more."
         },
         "zh-Hans": {
-          "strategy": "先用单位表示3人的钱，求出1个单位，再求Frankie和Jeremy最后的钱。",
+          "strategy": "先用单位表示3人的钱，求出1个单位，再求弗兰基和杰里米最后的钱。",
           "steps": [
             {
               "title": "画出单位",
-              "text": "设Jeremy的钱是1个单位。Jeremy的钱是Frankie的1/2，所以Frankie是2个单位。Martin的钱是Jeremy的3倍，所以Martin是3个单位。"
+              "text": "设杰里米的钱是1个单位。杰里米的钱是弗兰基的1/2，所以弗兰基是2个单位。马丁的钱是杰里米的3倍，所以马丁是3个单位。"
             },
             {
               "title": "求1个单位",
               "text": "3人共2 + 3 + 1 = 6个单位 = $120。1个单位 = $120 ÷ 6 = $20。"
             },
             {
-              "title": "求Martin给出的钱",
-              "text": "Martin有3 × $20 = $60。他把1/4给了Frankie。$60 ÷ 4 = $15。"
+              "title": "求马丁给出的钱",
+              "text": "马丁有3 × $20 = $60。他把1/4给了弗兰基。$60 ÷ 4 = $15。"
             },
             {
-              "title": "求Frankie最后的钱",
-              "text": "Frankie有2 × $20 = $40，又从Martin那里得到$15。$40 + $15 = $55。"
+              "title": "求弗兰基最后的钱",
+              "text": "弗兰基有2 × $20 = $40，又从马丁那里得到$15。$40 + $15 = $55。"
             },
             {
-              "title": "求Jeremy最后的钱",
-              "text": "Jeremy的钱变成原来的4倍。4 × $20 = $80。$80 − $55 = $25，比Frankie多$25。"
+              "title": "求杰里米最后的钱",
+              "text": "杰里米的钱变成原来的4倍。4 × $20 = $80。$80 − $55 = $25，比弗兰基多$25。"
             },
             {
               "title": "检查",
@@ -2202,11 +2210,11 @@
     {
       "id": 27,
       "topic": "Measurement",
-      "question": "A 90 cm × 10 cm tank was filled by taps at 4 L/min and 10 L per 2 min. After 1.5 min it was 1/4 full. Find tank height.",
+      "question": "A rectangular tank, measuring 90 cm long and 10 cm wide, was filled with water from 2 taps simultaneously. Water from tap A flowed at a rate of 4 litres per minute and water from tap B flowed at a rate of 10 litres every 2 minutes. After 1.5 minutes, only 1/4 of the tank was filled. What was the height of the tank?",
       "answer": "60 cm",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 13,
+      "sourcePage": 14,
       "solution": {
         "en": {
           "strategy": "Find how much both taps fill each minute, find 1/4 of the tank, then use the base to find the height.",
@@ -2269,7 +2277,7 @@
           "answerCheck": "验算：900 cm² × 60 cm = 54000 cm³，所以水箱高是 60 cm。"
         }
       },
-      "questionZh": "一个底面为90 cm × 10 cm的水箱由两个水龙头注水，流量分别为4 L/min和每2 min 10 L。注水1.5 min后，水箱装了1/4满。求水箱的高度。",
+      "questionZh": "1个长90 cm、宽10 cm的长方体水箱由2个水龙头同时注水。水龙头A的流量是每分钟4升，水龙头B的流量是每2分钟10升。1.5分钟后，水箱只装了1/4满。水箱的高是多少？",
       "hintZh": "标出已知的度量。画出示意图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 59,
@@ -2289,11 +2297,11 @@
     {
       "id": 28,
       "topic": "Measurement",
-      "question": "PQRS is a rectangle. When the length and breadth of the rectangle increase, the rectangle is enlarged to VWRT and the area of the rectangle is increased by 226 cm². The length and the breadth each increase by 4 cm, and R is a corner of both rectangles. If the length of rectangle PQRS is 2 times its breadth, find the perimeter of rectangle PQRS.",
+      "question": "PQRS is a rectangle. When the length and breadth of the rectangle increase, the rectangle is enlarged to VWRT and the area of the rectangle is increased by 226 cm². If the length of rectangle PQRS is 2 times its breadth, find the perimeter of rectangle PQRS. (In the figure, R is the bottom-right corner of both rectangles. V and W are the top corners and T and R the bottom corners of VWRT. Q lies on WR and S lies on TR. Dotted lines extend QP to Y on VT and SP to Z on VW. VZ = 4 cm and WQ = 4 cm.)",
       "answer": "105 cm",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 14,
+      "sourcePage": 15,
       "solution": {
         "en": {
           "strategy": "Take the corner square from the added area, then use PQ = 2 × PS to find the sides.",
@@ -2356,7 +2364,7 @@
           "answerCheck": "验算：4 × 17.5 + 4 × 35 + 16 = 226，周长为 105 cm。"
         }
       },
-      "questionZh": "PQRS是一个长方形。当长方形的长和宽增大时，长方形放大成VWRT，面积增加了226 cm²。长和宽各增加4 cm，R是这2个长方形的公共顶点。如果长方形PQRS的长是宽的2倍，求长方形PQRS的周长。",
+      "questionZh": "PQRS是1个长方形。当长方形的长和宽增大时，长方形放大成VWRT，面积增加了226 cm²。如果长方形PQRS的长是宽的2倍，求长方形PQRS的周长。（图中R是2个长方形共同的右下角。V、W是VWRT的上方2个顶点，T、R是下方2个顶点。Q在WR上，S在TR上。虚线把QP延长到VT上的Y点，把SP延长到VW上的Z点。VZ = 4 cm，WQ = 4 cm。）",
       "hintZh": "标出已知的度量。画出示意图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 59,
@@ -2376,11 +2384,11 @@
     {
       "id": 29,
       "topic": "Measurement",
-      "question": "Tank A was 30% full. 2/5 of its water filled 1/2 of empty tank B, sized 15 cm × 12 cm × 25 cm. How much water is now needed to fill A?",
+      "question": "There are 2 tanks, A and B. 30% of tank A is filled with water. 2/5 of the water in tank A is then poured into the empty tank B, filling 1/2 of it. If tank B measures 15 cm by 12 cm by 25 cm, how much water is needed now to fill tank A completely?",
       "answer": "15375 cm³",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 14,
+      "sourcePage": 15,
       "solution": {
         "en": {
           "strategy": "Find the water poured into tank B, use it to find tank A's water, then find 100% and the water needed.",
@@ -2443,7 +2451,7 @@
           "answerCheck": "验算：18750 cm³ 的 30% 是 5625 cm³；倒出 2250 cm³ 后，装满 A 还需 15375 cm³。"
         }
       },
-      "questionZh": "水箱A原来装有30%满的水。其中2/5的水装满了空水箱B的1/2。水箱B的尺寸为15 cm × 12 cm × 25 cm。现在还需要多少水才能装满A？",
+      "questionZh": "有A、B 2个水箱。水箱A装了30%满的水。然后把水箱A中2/5的水倒入空的水箱B，装满了水箱B的1/2。如果水箱B的尺寸是15 cm × 12 cm × 25 cm，现在还需要多少水才能把水箱A装满？",
       "hintZh": "标出已知的度量。画出示意图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 60,
@@ -2467,7 +2475,7 @@
       "answer": "$314",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 14,
+      "sourcePage": 16,
       "solution": {
         "en": {
           "strategy": "Show the 3 amounts in units, take out the $125, find 1 unit, then add Patrick's and Angela's money.",
@@ -2496,27 +2504,27 @@
           "answerCheck": "Check: 9 × $21 + $125 = $314."
         },
         "zh-Hans": {
-          "strategy": "先用单位表示3人的钱，去掉$125，求出1个单位，再把Patrick和Angela的钱相加。",
+          "strategy": "先用单位表示3人的钱，去掉$125，求出1个单位，再把帕特里克和安吉拉的钱相加。",
           "steps": [
             {
               "title": "选择单位",
-              "text": "Angela的钱是Jemima的3/8。设Jemima有8个单位，所以Angela有3个单位。"
+              "text": "安吉拉的钱是杰米玛的3/8。设杰米玛有8个单位，所以安吉拉有3个单位。"
             },
             {
-              "title": "求Patrick用钱后的钱",
-              "text": "Patrick用钱后比Jemima少1/4。8个单位的1/4是2个单位。所以Patrick有8 − 2 = 6个单位。"
+              "title": "求帕特里克用钱后的钱",
+              "text": "帕特里克用钱后比杰米玛少1/4。8个单位的1/4是2个单位。所以帕特里克有8 − 2 = 6个单位。"
             },
             {
               "title": "求1个单位",
-              "text": "Patrick原来有6个单位 + $125。3人共6 + 8 + 3 = 17个单位 + $125。17个单位 = $482 − $125 = $357。1个单位 = $357 ÷ 17 = $21。"
+              "text": "帕特里克原来有6个单位 + $125。3人共6 + 8 + 3 = 17个单位 + $125。17个单位 = $482 − $125 = $357。1个单位 = $357 ÷ 17 = $21。"
             },
             {
-              "title": "求Patrick和Angela原来的钱",
+              "title": "求帕特里克和安吉拉原来的钱",
               "text": "2人共6 + 3 = 9个单位，再加$125。9 × $21 = $189。$189 + $125 = $314。"
             },
             {
               "title": "检查",
-              "text": "Jemima有8 × $21 = $168。Patrick用钱后有6 × $21 = $126。$168的1/4是$42，$168 − $42 = $126。$314 + $168 = $482，正确。"
+              "text": "杰米玛有8 × $21 = $168。帕特里克用钱后有6 × $21 = $126。$168的1/4是$42，$168 − $42 = $126。$314 + $168 = $482，正确。"
             }
           ],
           "answerCheck": "验算：9 × $21 + $125 = $314。"
@@ -2542,11 +2550,11 @@
     {
       "id": 31,
       "topic": "Measurement",
-      "question": "Red:yellow beads were 10:9. After 30 yellow beads were used, the ratio was 5:2. Red cost $0.90 each; yellow cost $0.20 more. Find original cost.",
+      "question": "Margaret had some red and yellow beads in the ratio 10 : 9. When she used 30 yellow beads, the ratio of red beads to yellow beads was 5 : 2. If each red bead cost 90¢ and each yellow bead cost 20¢ more, how much did Margaret pay for the total number of beads she had at first?",
       "answer": "$113.40",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 15,
+      "sourcePage": 16,
       "solution": {
         "en": {
           "strategy": "Make the red units the same in both ratios, use the 30 yellow beads to find 1 unit, then find the cost.",
@@ -2565,7 +2573,7 @@
             },
             {
               "title": "Find the price of each",
-              "text": "Red costs $0.90 each. Yellow costs $0.20 more. $0.90 + $0.20 = $1.10 each."
+              "text": "90¢ = $0.90 and 20¢ = $0.20. Red costs $0.90 each. Yellow costs $0.20 more. $0.90 + $0.20 = $1.10 each."
             },
             {
               "title": "Find the cost",
@@ -2595,7 +2603,7 @@
             },
             {
               "title": "求每颗的价钱",
-              "text": "红珠每颗$0.90。黄珠每颗贵$0.20。$0.90 + $0.20 = $1.10。"
+              "text": "90¢ = $0.90，20¢ = $0.20。红珠每颗$0.90。黄珠每颗贵$0.20。$0.90 + $0.20 = $1.10。"
             },
             {
               "title": "求价钱",
@@ -2609,7 +2617,7 @@
           "answerCheck": "验算：$54 + $59.40 = $113.40。"
         }
       },
-      "questionZh": "红色珠子与黄色珠子的数量之比为10:9。用掉30颗黄色珠子后，数量之比变为5:2。红色珠子每颗$0.90；黄色珠子每颗贵$0.20。求这些珠子原来的总价。",
+      "questionZh": "玛格丽特有一些红色和黄色的珠子，数量之比为10:9。她用掉30颗黄色珠子后，红色珠子与黄色珠子的数量之比为5:2。如果每颗红色珠子90¢，每颗黄色珠子贵20¢，玛格丽特起初所有的珠子共花了多少钱？",
       "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 60,
@@ -2629,11 +2637,11 @@
     {
       "id": 32,
       "topic": "Measurement",
-      "question": "The figure (not drawn to scale) shows a semicircle and a small triangle inside triangle PQR. PQ is the diameter of the semicircle. PQ is 12 cm and R is 36 cm below PQ. The small triangle has its apex at R and a base of 8 cm, and its base is 5 cm below the lowest point of the semicircle. Find the area of the unshaded portion. (Take π = 3.14)",
+      "question": "The figure (not drawn to scale) shows a semicircle and a small triangle inside triangle PQR. PQ is the diameter of the semicircle. Find the area of the unshaded portion. (Take π = 3.14) (In the figure, PQ = 12 cm and R is 36 cm below PQ. The small triangle has its apex at R and a base of 8 cm, and its base is 5 cm below the lowest point of the semicircle. The semicircle and the small triangle are shaded.)",
       "answer": "59.48 cm²",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 15,
+      "sourcePage": 17,
       "solution": {
         "en": {
           "strategy": "Find the big triangle, then take away the semicircle and the small triangle.",
@@ -2696,7 +2704,7 @@
           "answerCheck": "验算：216 − 56.52 − 100 = 59.48 cm²。"
         }
       },
-      "questionZh": "下图（未按比例绘制）显示三角形PQR内有一个半圆和一个小三角形。PQ是半圆的直径。PQ长12 cm，R在PQ下方36 cm处。小三角形以R为顶点，底边长8 cm，底边在半圆最低点下方5 cm处。求非阴影部分的面积。（取π = 3.14）",
+      "questionZh": "下图（未按比例绘制）显示三角形PQR内有1个半圆和1个小三角形。PQ是半圆的直径。求非阴影部分的面积。（取π = 3.14）（图中PQ = 12 cm，R在PQ下方36 cm处。小三角形以R为顶点，底边长8 cm，底边在半圆最低点下方5 cm处。半圆和小三角形是阴影部分。）",
       "hintZh": "标出已知的度量。画出示意图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 61,
@@ -2720,7 +2728,7 @@
       "answer": "73500 cm³ or 73.5 L",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 15,
+      "sourcePage": 17,
       "solution": {
         "en": {
           "strategy": "Find the water from the taps, then find the water still needed by the tub and by the tank.",
@@ -2807,7 +2815,7 @@
       "answer": "5 times",
       "model": "unit-bar",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 16,
+      "sourcePage": 18,
       "solution": {
         "en": {
           "strategy": "List when each clock chimes in the next 60 minutes, then count the times all 3 match.",
@@ -2886,7 +2894,7 @@
       "answer": "Frederick: $240; Justina: $550",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 16,
+      "sourcePage": 18,
       "solution": {
         "en": {
           "strategy": "Use units for Frederick's money, compare Justina's money in the 2 cases, then find each amount.",
@@ -2915,27 +2923,27 @@
           "answerCheck": "Check: the 3-unit gap is 3 × $120 = $360 = $430 − $70. Answer: Frederick: $240; Justina: $550."
         },
         "zh-Hans": {
-          "strategy": "先用份数表示Frederick的钱，再比较两种情况下Justina的钱，最后求出各人的钱。",
+          "strategy": "先用份数表示弗雷德里克的钱，再比较两种情况下朱斯蒂娜的钱，最后求出各人的钱。",
           "steps": [
             {
               "title": "求花钱的比",
-              "text": "第1种情况每天花$8和$16。所以Frederick : Justina = 1 : 2。第2种情况每天花$16和$8。所以Frederick : Justina = 2 : 1。"
+              "text": "第1种情况每天花$8和$16。所以弗雷德里克:朱斯蒂娜= 1 : 2。第2种情况每天花$16和$8。所以弗雷德里克:朱斯蒂娜= 2 : 1。"
             },
             {
               "title": "画出份数",
-              "text": "两种情况下Frederick都把钱花完。设他的钱是2份。第1种情况Justina花了2 × 2 = 4份，剩$70。第2种情况Justina花了1份，剩$430。"
+              "text": "两种情况下弗雷德里克都把钱花完。设他的钱是2份。第1种情况朱斯蒂娜花了2 × 2 = 4份，剩$70。第2种情况朱斯蒂娜花了1份，剩$430。"
             },
             {
               "title": "求1份",
-              "text": "Justina的钱在两种情况下一样多。所以4份 + $70 = 1份 + $430。两边都去掉1份和$70。3份 = $430 − $70 = $360。所以1份 = $360 ÷ 3 = $120。"
+              "text": "朱斯蒂娜的钱在两种情况下一样多。所以4份 + $70 = 1份 + $430。两边都去掉1份和$70。3份 = $430 − $70 = $360。所以1份 = $360 ÷ 3 = $120。"
             },
             {
               "title": "求各人的钱",
-              "text": "Frederick有2份。2 × $120 = $240。Justina有1份 + $430。$120 + $430 = $550。"
+              "text": "弗雷德里克有2份。2 × $120 = $240。朱斯蒂娜有1份 + $430。$120 + $430 = $550。"
             },
             {
               "title": "检查",
-              "text": "第1种情况：Frederick的钱够用$240 ÷ $8 = 30天。Justina花30 × $16 = $480。$550 − $480 = $70，正确。第2种情况：他的钱够用$240 ÷ $16 = 15天。Justina花15 × $8 = $120。$550 − $120 = $430，正确。"
+              "text": "第1种情况：弗雷德里克的钱够用$240 ÷ $8 = 30天。朱斯蒂娜花30 × $16 = $480。$550 − $480 = $70，正确。第2种情况：他的钱够用$240 ÷ $16 = 15天。朱斯蒂娜花15 × $8 = $120。$550 − $120 = $430，正确。"
             }
           ],
           "answerCheck": "检验：3份是3 × $120 = $360 = $430 − $70。答案：Frederick: $240; Justina: $550。"
@@ -2961,11 +2969,11 @@
     {
       "id": 36,
       "topic": "Measurement",
-      "question": "Tank A:B water was 4:3. Adding 0.8 L filled A, making A 2 times B. A capacity was 1/4 of B capacity. How much more water fills B?",
+      "question": "There is some water in 2 tanks, tank A and tank B. The ratio of the volume of water in tank A to tank B is 4 : 3. 0.8 L of water is added and fills tank A completely. There is now 2 times as much water in tank A as in tank B. The total volume of tank A is 1/4 the total volume of tank B when it is completely filled to the brim. How much more water is needed to fill tank B to its brim?",
       "answer": "8.4 L",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 16,
+      "sourcePage": 19,
       "solution": {
         "en": {
           "strategy": "Use the 0.8 L to find 1 unit, then find tank B's capacity and the water already in it.",
@@ -3028,7 +3036,7 @@
           "answerCheck": "检验：B已有1.2 L，容量是9.6 L，剩下8.4 L。答案：8.4 L。"
         }
       },
-      "questionZh": "水箱A与B中的水量之比为4:3。向A加入0.8 L水后，A中的水量变为B中的2倍。A的容量是B容量的1/4。要把B装满，还要加多少水？",
+      "questionZh": "有2个水箱：水箱A和水箱B，里面都有一些水。水箱A与水箱B中水的体积之比是4:3。加入0.8 L水后，水箱A刚好装满。这时水箱A中的水是水箱B中的2倍。水箱A装满时的总容积是水箱B装满时总容积的1/4。还需要多少水才能把水箱B装满到边缘？",
       "hintZh": "标出已知的度量。画出示意图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 62,
@@ -3048,11 +3056,11 @@
     {
       "id": 37,
       "topic": "Measurement",
-      "question": "Germaine spent $70 and had 2 times Gilbert. Gilbert received $300 and had 3 times Germaine’s original amount. Find their final total.",
+      "question": "Gilbert and Germaine shared a sum of money. After Germaine spent $70, she had 2 times as much money as Gilbert. Gilbert then received some money and he now had 3 times the amount of money Germaine had at first. If Gilbert received $300, what was the total amount of money both of them had in the end?",
       "answer": "$354",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 17,
+      "sourcePage": 19,
       "solution": {
         "en": {
           "strategy": "Use units for Gilbert's money, find 1 unit, then add their money at the end.",
@@ -3081,15 +3089,15 @@
           "answerCheck": "Check: 8 × $18 + 3 × $70 = $354. Answer: $354."
         },
         "zh-Hans": {
-          "strategy": "先用份数表示Gilbert的钱，求出1份，再把两人最后的钱加起来。",
+          "strategy": "先用份数表示吉尔伯特的钱，求出1份，再把两人最后的钱加起来。",
           "steps": [
             {
               "title": "画出份数",
-              "text": "Germaine花了$70后，钱是Gilbert的2倍。设Gilbert有1份。那么Germaine剩下2份。所以她原来有2份 + $70。"
+              "text": "杰曼花了$70后，钱是吉尔伯特的2倍。设吉尔伯特有1份。那么杰曼剩下2份。所以她原来有2份 + $70。"
             },
             {
-              "title": "写出Gilbert后来的钱",
-              "text": "Gilbert后来的钱是Germaine原来的3倍。3 × (2份 + $70) = 6份 + 3 × $70。3 × $70 = $210。这是他的1份加上$300得到的。"
+              "title": "写出吉尔伯特后来的钱",
+              "text": "吉尔伯特后来的钱是杰曼原来的3倍。3 × (2份 + $70) = 6份 + 3 × $70。3 × $70 = $210。这是他的1份加上$300得到的。"
             },
             {
               "title": "求1份",
@@ -3097,17 +3105,17 @@
             },
             {
               "title": "求最后的总钱数",
-              "text": "Gilbert有6份 + $210。Germaine有2份。合起来是8份 + $210。8 × $18 = $144。$144 + $210 = $354。"
+              "text": "吉尔伯特有6份 + $210。杰曼有2份。合起来是8份 + $210。8 × $18 = $144。$144 + $210 = $354。"
             },
             {
               "title": "检查",
-              "text": "Germaine最后有2 × $18 = $36。她原来有$36 + $70 = $106。Gilbert最后有$18 + $300 = $318。3 × $106 = $318，正确。$318 + $36 = $354。"
+              "text": "杰曼最后有2 × $18 = $36。她原来有$36 + $70 = $106。吉尔伯特最后有$18 + $300 = $318。3 × $106 = $318，正确。$318 + $36 = $354。"
             }
           ],
           "answerCheck": "检验：8 × $18 + 3 × $70 = $354。答案：$354。"
         }
       },
-      "questionZh": "杰曼花掉$70后，剩下的钱是吉尔伯特的2倍。吉尔伯特得到$300后，钱数是杰曼原有钱数的3倍。求两人最后的钱数总和。",
+      "questionZh": "吉尔伯特和杰曼分了一笔钱。杰曼花掉$70后，她的钱是吉尔伯特的2倍。接着吉尔伯特得到了一些钱，这时他的钱是杰曼原有钱数的3倍。如果吉尔伯特得到了$300，最后他们2人一共有多少钱？",
       "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 62,
@@ -3127,11 +3135,11 @@
     {
       "id": 38,
       "topic": "Measurement",
-      "question": "3 books + 2 magazines cost $84; 3 comics + 2 magazines cost $54; 2 comics + 2 books cost $52. Find 1 magazine cost.",
+      "question": "3 books and 2 magazines cost $84. 3 comics and 2 magazines cost $54. The total cost of 2 comics and 2 books is $52. What is the cost of 1 magazine?",
       "answer": "$15",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 17,
+      "sourcePage": 20,
       "solution": {
         "en": {
           "strategy": "Add the first 2 lists, take away 3 books and 3 comics, then share the rest among 4 magazines.",
@@ -3186,7 +3194,7 @@
           "answerCheck": "检验：4个杂志格每个$15，共为$60。答案：$15。"
         }
       },
-      "questionZh": "3本书和2本杂志共$84；3本漫画书和2本杂志共$54；2本漫画书和2本书共$52。求1本杂志的价格。",
+      "questionZh": "3本书和2本杂志共$84。3本漫画书和2本杂志共$54。2本漫画书和2本书的总价是$52。1本杂志多少钱？",
       "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 63,
@@ -3210,7 +3218,7 @@
       "answer": "4312 cm²",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 17,
+      "sourcePage": 20,
       "solution": {
         "en": {
           "strategy": "Find the shaded ring's area, use it as 2 units, then find the 7 unshaded units.",
@@ -3293,11 +3301,11 @@
     {
       "id": 40,
       "topic": "Measurement",
-      "question": "A 12 cm × 15 cm × 30 cm container became 2/3 full; added tub water left 20% of tub’s original volume. Tub base was 24 cm × 15 cm. Find original water level.",
+      "question": "A container measures 12 cm by 15 cm by 30 cm. Some water is poured into it until it is 2/3 full. More water is then poured from a tub into the container until the container is full. The remaining water in the tub is only 20% of its original volume. If the base of the tub measures 24 cm by 15 cm, what was the water level in the tub at first?",
       "answer": "6.25 cm",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 18,
+      "sourcePage": 21,
       "solution": {
         "en": {
           "strategy": "Find the water poured from the tub, then the tub's water at first, then its height.",
@@ -3352,7 +3360,7 @@
           "answerCheck": "检验：2250 cm³的80%是1800 cm³。答案：6.25 cm。"
         }
       },
-      "questionZh": "一个12 cm × 15 cm × 30 cm的容器装到2/3满；倒入其中的浴盆水后，浴盆剩下原来体积的20%。浴盆底面为24 cm × 15 cm。求浴盆原来的水深。",
+      "questionZh": "某容器长12 cm、宽15 cm、高30 cm。往容器里倒水，直到装满2/3。接着从浴盆里把水倒进容器，直到容器装满。这时浴盆里剩下的水只有原来水量的20%。如果浴盆的底面是24 cm × 15 cm，浴盆里原来的水深是多少？",
       "hintZh": "标出已知的度量。画出示意图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 63,
@@ -3376,7 +3384,7 @@
       "answer": "156 cm",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 18,
+      "sourcePage": 21,
       "solution": {
         "en": {
           "strategy": "Find each rectangle's length and breadth from figure A, then add the sides around figure B.",
@@ -3459,11 +3467,11 @@
     {
       "id": 42,
       "topic": "Measurement",
-      "question": "A fruiterer sold 30% more apples than oranges and 10% more pears; 104 apples. Bags and prices were 4/$6, 8/$10, 2/$3. Find total sales.",
+      "question": "A fruiterer sold 30% more apples than oranges and 10% more pears than oranges. He sold 104 apples. If apples were sold in bags of 4 for $6, pears were sold in bags of 8 for $10 and oranges were sold in bags of 2 for $3, how much did the fruiterer collect?",
       "answer": "$386",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 18,
+      "sourcePage": 22,
       "solution": {
         "en": {
           "strategy": "Use the 130% for apples to find 1%, then count each fruit and the money it brings.",
@@ -3526,7 +3534,7 @@
           "answerCheck": "检验：104是80的130%，3行收据合计$386。答案：$386。"
         }
       },
-      "questionZh": "一名水果商卖出的苹果比橙子多30%，比梨多10%；卖出了104个苹果。水果按每袋4个$6、每袋8个$10、每袋2个$3出售。求总销售额。",
+      "questionZh": "某水果商卖出的苹果比橙子多30%，卖出的梨比橙子多10%。他卖出了104个苹果。如果苹果每袋4个卖$6，梨每袋8个卖$10，橙子每袋2个卖$3，这名水果商一共收了多少钱？",
       "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 64,
@@ -3546,11 +3554,11 @@
     {
       "id": 43,
       "topic": "Measurement",
-      "question": "4 oranges, 3 apples, 2 papayas cost $15.50; 2 oranges, 6 papayas $28.60; 3 oranges, 4 apples $6.80. Find each price.",
+      "question": "4 oranges, 3 apples and 2 papayas cost $15.50. 2 oranges and 6 papayas cost $28.60. 3 oranges and 4 apples cost $6.80. How much does each type of fruit cost?",
       "answer": "Apple: $1.10; Orange: $0.80; Papaya: $4.50",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 19,
+      "sourcePage": 22,
       "solution": {
         "en": {
           "strategy": "Match and take away rows to find 1 apple first, then find the orange and the papaya.",
@@ -3613,7 +3621,7 @@
           "answerCheck": "检验：4 × $0.80 + 3 × $1.10 + 2 × $4.50 = $15.50。答案：Apple: $1.10; Orange: $0.80; Papaya: $4.50。"
         }
       },
-      "questionZh": "4个橙子、3个苹果和2个木瓜共$15.50；2个橙子和6个木瓜共$28.60；3个橙子和4个苹果共$6.80。求每种水果的单价。",
+      "questionZh": "4个橙子、3个苹果和2个木瓜共$15.50。2个橙子和6个木瓜共$28.60。3个橙子和4个苹果共$6.80。每种水果各多少钱？",
       "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 65,
@@ -3633,11 +3641,11 @@
     {
       "id": 44,
       "topic": "Measurement",
-      "question": "A tap fills at 3 L/min and a hole drains 0.5 L/min. Starting 7:00 am, find pail water at 9:30 am and time to reach 10 L.",
+      "question": "An empty pail was filled with water from a tap at a rate of 3 L per minute. A hole in the pail caused the water to be drained at a rate of 0.5 L per minute. If the tap was turned on at 7 am, (a) how much water would there be in the pail at 9.30 am? (b) how long would it take to fill the pail with 10 L of water?",
       "answer": "(a) 375 L; (b) 4 minutes",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 19,
+      "sourcePage": 22,
       "solution": {
         "en": {
           "strategy": "Find how much water stays in the pail each minute, then use the time.",
@@ -3692,7 +3700,7 @@
           "answerCheck": "检验：2.5 × 150 = 375 L，且2.5 × 4 = 10 L。答案：(a) 375 L; (b) 4 minutes。"
         }
       },
-      "questionZh": "一个水龙头以3 L/min注水，一个洞以0.5 L/min漏水。从上午7:00开始，求上午9:30桶中的水量，以及桶中水达到10 L的时间。",
+      "questionZh": "用水龙头往空桶里注水，每分钟注入3 L。桶上有个洞，水以每分钟0.5 L的速度漏出。如果水龙头在上午7:00打开，(a) 上午9:30时桶里有多少水？(b) 桶里装满10 L水需要多长时间？",
       "hintZh": "标出已知的度量。画出示意图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 65,
@@ -3712,11 +3720,11 @@
     {
       "id": 45,
       "topic": "Measurement",
-      "question": "Orange juice was split A/B/C. 20 ml moved B→C, 210 ml C→A, 150 ml removed A. Final A was 3 times initial A; B=C=3 times final A. Find initial amounts and carton total.",
+      "question": "All the orange juice in a carton was poured into 3 containers, A, B and C. 20 ml was poured from B to C and 210 ml was then poured from C to A. 150 ml of orange was then poured out from A. As a result, the amount of orange juice in A in the end was 3 times the amount it had at first. B and C had the same amount of orange juice left. This was 3 times the amount A had in the end. (a) How much orange juice was in each container at first? (b) How much orange juice was in the carton at first?",
       "answer": "A: 30 ml; B: 290 ml; C: 460 ml; total: 780 ml",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 19,
+      "sourcePage": 23,
       "solution": {
         "en": {
           "strategy": "Find A's amount with units first, then work backwards to find B and C.",
@@ -3779,7 +3787,7 @@
           "answerCheck": "检验：30 + 210 − 150 = 90 ml，290 − 20 = 460 + 20 − 210 = 270 ml。答案：A: 30 ml; B: 290 ml; C: 460 ml; total: 780 ml。"
         }
       },
-      "questionZh": "橙汁分装在A、B、C 3个容器中。将20 ml从B移到C，将210 ml从C移到A，再从A取走150 ml。最后A中的橙汁是原来A中的3倍；B和C中的橙汁都等于最后A中的3倍。求各容器原来的橙汁量和纸盒中的橙汁总量。",
+      "questionZh": "把纸盒里的橙汁全部倒入A、B、C 3个容器中。先从B倒20 ml到C，再从C倒210 ml到A。接着从A倒出150 ml橙汁。结果，A最后的橙汁是它原来的3倍。B和C剩下的橙汁一样多，都是A最后橙汁的3倍。(a) 每个容器原来各有多少橙汁？(b) 纸盒里原来有多少橙汁？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 66,
@@ -3803,7 +3811,7 @@
       "answer": "(a) Joanne: $1440; Alex: $1080; (b) $1260",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 20,
+      "sourcePage": 23,
       "solution": {
         "en": {
           "strategy": "Draw both people's money in equal units, find 1 unit from the $180 gift, then count units.",
@@ -3839,28 +3847,28 @@
           "strategy": "把两人的钱画成相同的份数，用$180求出1份，再数份数。",
           "steps": [
             {
-              "title": "画出Joanne的钱",
-              "text": "Joanne把1/4给妈妈。用8份表示，妈妈得到2份，剩下6份。存 : 花 = 1 : 2。所以她存2份，花4份。"
+              "title": "画出乔安妮的钱",
+              "text": "乔安妮把1/4给妈妈。用8份表示，妈妈得到2份，剩下6份。存 : 花 = 1 : 2。所以她存2份，花4份。"
             },
             {
-              "title": "画出Alex的钱",
-              "text": "给妈妈的2份等于Alex买书的钱。买书用了Alex的1/3。所以Alex有3 × 2 = 6份。买衣服用了6份的1/6，就是1份。Alex存了6 − 2 − 1 = 3份。"
+              "title": "画出亚历克斯的钱",
+              "text": "给妈妈的2份等于亚历克斯买书的钱。买书用了亚历克斯的1/3。所以亚历克斯有3 × 2 = 6份。买衣服用了6份的1/6，就是1份。亚历克斯存了6 − 2 − 1 = 3份。"
             },
             {
               "title": "利用给的钱",
-              "text": "两人的存款共2 + 3 = 5份。给$180不会改变这个总数。给钱后Joanne : Alex = 1 : 4。5份正好分成这5部分。所以Joanne有1份，Alex有4份。"
+              "text": "两人的存款共2 + 3 = 5份。给$180不会改变这个总数。给钱后乔安妮:亚历克斯= 1 : 4。5份正好分成这5部分。所以乔安妮有1份，亚历克斯有4份。"
             },
             {
               "title": "求1份",
-              "text": "Joanne的存款从2份变成1份。所以她给了1份。1份 = $180。"
+              "text": "乔安妮的存款从2份变成1份。所以她给了1份。1份 = $180。"
             },
             {
               "title": "求答案",
-              "text": "(a) Joanne原来有8 × $180 = $1440。Alex原来有6 × $180 = $1080。(b) Joanne花了4份，Alex花了2 + 1 = 3份。7 × $180 = $1260。"
+              "text": "(a)乔安妮原来有8 × $180 = $1440。亚历克斯原来有6 × $180 = $1080。(b)乔安妮花了4份，亚历克斯花了2 + 1 = 3份。7 × $180 = $1260。"
             },
             {
               "title": "检查",
-              "text": "Joanne给妈妈$1440 ÷ 4 = $360。Alex买书用$1080 ÷ 3 = $360。两者相等。Joanne存$360，Alex存$540。给钱后他们有$180和$720。$180是$720的1/4，正确。"
+              "text": "乔安妮给妈妈$1440 ÷ 4 = $360。亚历克斯买书用$1080 ÷ 3 = $360。两者相等。乔安妮存$360，亚历克斯存$540。给钱后他们有$180和$720。$180是$720的1/4，正确。"
             }
           ],
           "answerCheck": "检验：8份为$1440，6份为$1080，7个花费格为$1260。答案：(a) Joanne: $1440; Alex: $1080; (b) $1260。"
@@ -3886,11 +3894,11 @@
     {
       "id": 47,
       "topic": "Measurement",
-      "question": "2 taps add 6 L/min each while a hole drains 8 L per 4 min. A tank is 40% full after 10 min. Find capacity and extra fill time.",
+      "question": "A tank was being filled with water from 2 taps simultaneously at a rate of 6 L a minute from each tap. At the same time, the water was being drained out from a hole at the bottom of the tank at a rate of 8 L every 4 minutes. If the tank was only 40% filled with water after 10 minutes, (a) what was the capacity of the tank? (b) how long more before the tank is completely filled with water?",
       "answer": "(a) 250 L; (b) 15 minutes",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 20,
+      "sourcePage": 24,
       "solution": {
         "en": {
           "strategy": "Find the water added each minute, then use the 40% to find the capacity and the time left.",
@@ -3945,7 +3953,7 @@
           "answerCheck": "检验：100 L是250 L的40%，150 L按10 L/min需15 minutes。答案：(a) 250 L; (b) 15 minutes。"
         }
       },
-      "questionZh": "2个水龙头各以6 L/min注水，同时一个洞每4 min漏8 L水。10 min后水箱装了40%满。求水箱容量，以及再过多久能装满。",
+      "questionZh": "用2个水龙头同时往水箱里注水，每个水龙头每分钟注入6 L。同时，水箱底部有个洞，每4分钟漏出8 L水。如果10分钟后水箱只装了40%的水，(a) 水箱的容量是多少？(b) 还要多久水箱才能完全装满？",
       "hintZh": "标出已知的度量。画出示意图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 67,
@@ -3969,7 +3977,7 @@
       "answer": "(a) $220; (b) $55",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 20,
+      "sourcePage": 24,
       "solution": {
         "en": {
           "strategy": "Use the fixed $80 difference as 1 unit, then find Mary's money and what she received.",
@@ -4002,31 +4010,31 @@
           "answerCheck": "Check: Mary receives $110 and Tom receives $110, for $220; $110 over 2 days is $55 per day. Answer: (a) $220; (b) $55."
         },
         "zh-Hans": {
-          "strategy": "把不变的$80差额看成1份，再求Mary的钱和她收到的钱。",
+          "strategy": "把不变的$80差额看成1份，再求玛丽的钱和她收到的钱。",
           "steps": [
             {
               "title": "求差额",
-              "text": "两人每天得到一样多的钱。所以Tom总是比Mary多$130 − $50 = $80。"
+              "text": "两人每天得到一样多的钱。所以汤姆总是比玛丽多$130 − $50 = $80。"
             },
             {
               "title": "求1份",
-              "text": "2天后，Mary的钱是Tom的2/3。所以Mary有2份，Tom有3份。相差3 − 2 = 1份。所以1份 = $80。"
+              "text": "2天后，玛丽的钱是汤姆的2/3。所以玛丽有2份，汤姆有3份。相差3 − 2 = 1份。所以1份 = $80。"
             },
             {
-              "title": "求Mary的钱",
-              "text": "Mary最后有2 × $80 = $160。她2天收到$160 − $50 = $110。"
+              "title": "求玛丽的钱",
+              "text": "玛丽最后有2 × $80 = $160。她2天收到$160 − $50 = $110。"
             },
             {
               "title": "(a) 求一共给的钱",
-              "text": "Tom也收到$110。妈妈一共给了$110 + $110 = $220。"
+              "text": "汤姆也收到$110。妈妈一共给了$110 + $110 = $220。"
             },
             {
-              "title": "(b) 求每天给Mary的钱",
-              "text": "Mary 2天收到$110。$110 ÷ 2 = 每天$55。"
+              "title": "(b) 求每天给玛丽的钱",
+              "text": "玛丽2天收到$110。$110 ÷ 2 = 每天$55。"
             },
             {
               "title": "检查",
-              "text": "Mary有$50 + $110 = $160。Tom有$130 + $110 = $240。2/3 × $240 = $160，正确。"
+              "text": "玛丽有$50 + $110 = $160。汤姆有$130 + $110 = $240。2/3 × $240 = $160，正确。"
             }
           ],
           "answerCheck": "检验：Mary收到$110，Tom收到$110，共$220；$110分2天是每天$55。答案：(a) $220; (b) $55。"
@@ -4056,7 +4064,7 @@
       "answer": "(a) 27 cm²; (b) 873 cm²; (c) 1170 cm²",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 21,
+      "sourcePage": 25,
       "solution": {
         "en": {
           "strategy": "Find the sides of both squares, then the shaded rectangle, then the unshaded areas.",
@@ -4143,7 +4151,7 @@
       "answer": "51.12 cm²",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 21,
+      "sourcePage": 26,
       "solution": {
         "en": {
           "strategy": "Show that A − B is the big quadrant minus the small quadrant and the rectangle, then find these areas.",
@@ -4226,11 +4234,11 @@
     {
       "id": 51,
       "topic": "Fractions",
-      "question": "Basins A, B, C are identical. A has mass 3.1 kg at 1/2 full and B 2.2 kg at 1/5 full. Find C’s filled fraction when it has mass 2.8 kg.",
+      "question": "3 identical basins, A, B and C were filled with water. Basin A had a mass of 3.1 kg when it was 1/2 full. Basin B had a mass of 2.2 kg when it was 1/5 full. What fraction of basin C was filled with water if it had a mass of 2.8 kg?",
       "answer": "2/5",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 21,
+      "sourcePage": 26,
       "solution": {
         "en": {
           "strategy": "Find the mass of 1/10 of the water, then the empty basin, then the fraction for C.",
@@ -4293,7 +4301,7 @@
           "answerCheck": "检验：10个相等单位中的4个是4/10 = 2/5。答案：2/5。"
         }
       },
-      "questionZh": "A、B、C是相同的盆。A装1/2满时质量为3.1 kg，B装1/5满时质量为2.2 kg。C的质量为2.8 kg时，装了几分之几满？",
+      "questionZh": "A、B、C 3个相同的盆里装了水。盆A装了1/2满时，质量是3.1 kg。盆B装了1/5满时，质量是2.2 kg。如果盆C的质量是2.8 kg，盆C装了几分之几的水？",
       "hintZh": "标出已知的度量。画出示意图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 69,
@@ -4313,11 +4321,11 @@
     {
       "id": 52,
       "topic": "Fractions",
-      "question": "A 20 cm × 12 cm × 15 cm tank had water. After 1/10 was poured into a tub, tub volume increased 12 cm³. What fraction of tank capacity was unfilled at first?",
+      "question": "A tank measuring 20 cm by 12 cm by 15 cm was filled with some water. When 1/10 of the water in the tank was poured into a tub, the volume of water in the tub increased by 12 cm³. What fraction of the tank was not filled with water at first?",
       "answer": "29/30",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 22,
+      "sourcePage": 27,
       "solution": {
         "en": {
           "strategy": "Find the water at first and the tank's capacity, then compare the empty part with the whole tank.",
@@ -4372,7 +4380,7 @@
           "answerCheck": "未装满的部分占29/30。"
         }
       },
-      "questionZh": "一个20 cm × 12 cm × 15 cm的水箱中有水。倒出其中的1/10到一个盆里后，盆里的水量增加12 cm³。起初水箱未装满的部分占水箱容量的几分之几？",
+      "questionZh": "某水箱长20 cm、宽12 cm、高15 cm，里面装了一些水。把水箱里1/10的水倒进盆里后，盆里的水增加了12 cm³。起初水箱有几分之几没有装水？",
       "hintZh": "标出已知的度量。画出示意图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 69,
@@ -4396,7 +4404,7 @@
       "answer": "36 pens",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 22,
+      "sourcePage": 27,
       "solution": {
         "en": {
           "strategy": "Write each day's sales as a fraction over 12, then use the 15 pens to find 1 unit.",
@@ -4483,7 +4491,7 @@
       "answer": "Small: 15; Medium: 16; Large: 3",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 22,
+      "sourcePage": 27,
       "solution": {
         "en": {
           "strategy": "Write the fractions over 15, share the $180 by these units, then change money into packs.",
@@ -4570,7 +4578,7 @@
       "answer": "Ben: 60; Tom: 84",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 23,
+      "sourcePage": 28,
       "solution": {
         "en": {
           "strategy": "Start from the equal amounts at the end and work backwards through each gift.",
@@ -4610,24 +4618,24 @@
               "text": "总数一直是144。最后两人一样多。所以每人有144 ÷ 2 = 72颗。"
             },
             {
-              "title": "求Tom给之前的数量",
-              "text": "Tom给出1/4，留下3/4。所以3份 = 72。1份 = 72 ÷ 3 = 24。Tom给之前有4 × 24 = 96颗。"
+              "title": "求汤姆给之前的数量",
+              "text": "汤姆给出1/4，留下3/4。所以3份 = 72。1份 = 72 ÷ 3 = 24。汤姆给之前有4 × 24 = 96颗。"
             },
             {
-              "title": "求Ben给完后的数量",
-              "text": "那时Ben有剩下的。144 − 96 = 48颗。"
+              "title": "求本给完后的数量",
+              "text": "那时本有剩下的。144 − 96 = 48颗。"
             },
             {
-              "title": "求Ben原来的数量",
-              "text": "Ben给出1/5，留下4/5。所以4份 = 48。1份 = 48 ÷ 4 = 12。Ben原来有5 × 12 = 60颗。"
+              "title": "求本原来的数量",
+              "text": "本给出1/5，留下4/5。所以4份 = 48。1份 = 48 ÷ 4 = 12。本原来有5 × 12 = 60颗。"
             },
             {
-              "title": "求Tom原来的数量",
-              "text": "总数是144。所以Tom原来有144 − 60 = 84颗。"
+              "title": "求汤姆原来的数量",
+              "text": "总数是144。所以汤姆原来有144 − 60 = 84颗。"
             },
             {
               "title": "检查",
-              "text": "Ben给出60 ÷ 5 = 12颗。Ben有48颗，Tom有84 + 12 = 96颗。Tom给出96 ÷ 4 = 24颗。Ben有48 + 24 = 72颗，Tom有96 − 24 = 72颗。两人一样多，正确。"
+              "text": "本给出60 ÷ 5 = 12颗。本有48颗，汤姆有84 + 12 = 96颗。汤姆给出96 ÷ 4 = 24颗。本有48 + 24 = 72颗，汤姆有96 − 24 = 72颗。两人一样多，正确。"
             }
           ],
           "answerCheck": "Ben有60颗；Tom有84颗。"
@@ -4657,7 +4665,7 @@
       "answer": "Claudia: 144; Agnes: 96",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 23,
+      "sourcePage": 28,
       "solution": {
         "en": {
           "strategy": "Use 12 units for Claudia, find Agnes's units from the equal ending, then use the 240 total.",
@@ -4690,31 +4698,31 @@
           "answerCheck": "Claudia: 144; Agnes: 96."
         },
         "zh-Hans": {
-          "strategy": "先用12份表示Claudia的咖喱角，再从最后相等求出Agnes的份数，最后用总数240来算。",
+          "strategy": "先用12份表示克劳迪娅的咖喱角，再从最后相等求出阿格尼丝的份数，最后用总数240来算。",
           "steps": [
             {
-              "title": "画出Claudia的份数",
-              "text": "Claudia给出她的1/4，而1/4 = 3/12。设她有12份。她给出3份，留下9份。"
+              "title": "画出克劳迪娅的份数",
+              "text": "克劳迪娅给出她的1/4，而1/4 = 3/12。设她有12份。她给出3份，留下9份。"
             },
             {
-              "title": "分Agnes的咖喱角",
-              "text": "Agnes接着把她的咖喱角分成11等份。她给出1等份，留下10等份。"
+              "title": "分阿格尼丝的咖喱角",
+              "text": "阿格尼丝接着把她的咖喱角分成11等份。她给出1等份，留下10等份。"
             },
             {
               "title": "比较最后的数量",
-              "text": "Claudia最后有9份 + 1等份。Agnes最后有10等份。两者相等。所以9份 = 9等份，1等份就是1份。"
+              "text": "克劳迪娅最后有9份 + 1等份。阿格尼丝最后有10等份。两者相等。所以9份 = 9等份，1等份就是1份。"
             },
             {
-              "title": "求Agnes的份数",
-              "text": "给之前，Agnes有11份。其中3份来自Claudia。所以Agnes原来有11 − 3 = 8份。"
+              "title": "求阿格尼丝的份数",
+              "text": "给之前，阿格尼丝有11份。其中3份来自克劳迪娅。所以阿格尼丝原来有11 − 3 = 8份。"
             },
             {
               "title": "求每人的咖喱角",
-              "text": "两人共12 + 8 = 20份 = 240个。1份 = 240 ÷ 20 = 12个。Claudia：12 × 12 = 144个。Agnes：8 × 12 = 96个。"
+              "text": "两人共12 + 8 = 20份 = 240个。1份 = 240 ÷ 20 = 12个。克劳迪娅：12 × 12 = 144个。阿格尼丝：8 × 12 = 96个。"
             },
             {
               "title": "检查",
-              "text": "Claudia给出144 ÷ 4 = 36个。她剩108个，Agnes有96 + 36 = 132个。Agnes给出132 ÷ 11 = 12个。两人都有120个，正确。"
+              "text": "克劳迪娅给出144 ÷ 4 = 36个。她剩108个，阿格尼丝有96 + 36 = 132个。阿格尼丝给出132 ÷ 11 = 12个。两人都有120个，正确。"
             }
           ],
           "answerCheck": "Claudia有144个；Agnes有96个。"
@@ -4744,7 +4752,7 @@
       "answer": "80 orchids and roses",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 23,
+      "sourcePage": 28,
       "solution": {
         "en": {
           "strategy": "Find the roses from the 14 roses, then the orchids left, then the orchids at first.",
@@ -4831,7 +4839,7 @@
       "answer": "Chinese: 35; English: 21; Malay: 84",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 24,
+      "sourcePage": 29,
       "solution": {
         "en": {
           "strategy": "Write each type as a fraction of all the books over 20, then use the 63 to find 1 unit.",
@@ -4918,7 +4926,7 @@
       "answer": "Apples: 252; Pears: 49",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 24,
+      "sourcePage": 29,
       "solution": {
         "en": {
           "strategy": "Find the pears from the 7 sold, then use the pears left to find the apples.",
@@ -5005,7 +5013,7 @@
       "answer": "15 ten-dollar notes",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 24,
+      "sourcePage": 29,
       "solution": {
         "en": {
           "strategy": "Make 1 set of 10 notes, find its value, then count how many sets make $295.",
@@ -5092,7 +5100,7 @@
       "answer": "Jim: 80; Alice: 60",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 25,
+      "sourcePage": 30,
       "solution": {
         "en": {
           "strategy": "Find Jim's and Alice's units, then use the 30 marbles Jim gave to find 1 unit.",
@@ -5121,27 +5129,27 @@
           "answerCheck": "Jim: 80; Alice: 60."
         },
         "zh-Hans": {
-          "strategy": "先求Jim和Alice的份数，再用Jim给出的30颗弹珠求出1份。",
+          "strategy": "先求吉姆和爱丽丝的份数，再用吉姆给出的30颗弹珠求出1份。",
           "steps": [
             {
               "title": "求比",
-              "text": "Jim的1/2等于Alice的2/3。1/2 = 2/4，所以Jim的2/4 = Alice的2/3。所以Jim的1/4 = Alice的1/3。Jim : Alice = 4 : 3。"
+              "text": "吉姆的1/2等于爱丽丝的2/3。1/2 = 2/4，所以吉姆的2/4 =爱丽丝的2/3。所以吉姆的1/4 =爱丽丝的1/3。吉姆:爱丽丝= 4 : 3。"
             },
             {
-              "title": "利用Jim的5/8",
-              "text": "Jim剩下5/8，所以给出3/8。让Jim有8份：Jim : Alice = 4 : 3 = 8 : 6。Jim有8份，Alice有6份。"
+              "title": "利用吉姆的5/8",
+              "text": "吉姆剩下5/8，所以给出3/8。让吉姆有8份：吉姆:爱丽丝= 4 : 3 = 8 : 6。吉姆有8份，爱丽丝有6份。"
             },
             {
               "title": "求1份",
-              "text": "Jim给出3份，就是30颗弹珠。1份 = 30 ÷ 3 = 10颗。"
+              "text": "吉姆给出3份，就是30颗弹珠。1份 = 30 ÷ 3 = 10颗。"
             },
             {
               "title": "求他们的弹珠",
-              "text": "Jim：8 × 10 = 80颗。Alice：6 × 10 = 60颗。"
+              "text": "吉姆：8 × 10 = 80颗。爱丽丝：6 × 10 = 60颗。"
             },
             {
               "title": "检查",
-              "text": "1/2 × 80 = 40，2/3 × 60 = 40。两者相等。给完后Jim有50颗，Alice有90颗。90 − 50 = 40，正确。"
+              "text": "1/2 × 80 = 40，2/3 × 60 = 40。两者相等。给完后吉姆有50颗，爱丽丝有90颗。90 − 50 = 40，正确。"
             }
           ],
           "answerCheck": "Jim有80个；Alice有60个。"
@@ -5171,7 +5179,7 @@
       "answer": "Twenty-cent: 16; five-cent: 8",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 25,
+      "sourcePage": 30,
       "solution": {
         "en": {
           "strategy": "Use the 2 : 1 coin count and even numbers to guess, then check the total.",
@@ -5250,7 +5258,7 @@
       "answer": "20 km",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 25,
+      "sourcePage": 30,
       "solution": {
         "en": {
           "strategy": "Find P's distance before it met Q, then Q's speed, then Q's distance in 30 minutes.",
@@ -5333,11 +5341,11 @@
     {
       "id": 64,
       "topic": "Distance, Speed and Time",
-      "question": "Terence and Linda drove A→B at noon. Terence averaged 15 km/h faster; at 4 pm he arrived while Linda covered 224 km. Find A–B distance.",
+      "question": "At noon, Terence and Linda drove from town A to town B. Terence's average speed for the whole journey was 15 km/h faster than Linda's. When Terence reached town B at 4 pm, Linda had only covered 224 km. What was the distance between town A and town B?",
       "answer": "284 km",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 26,
+      "sourcePage": 31,
       "solution": {
         "en": {
           "strategy": "Find Linda's speed, add 15 km/h for Terence, then use his 4 hours.",
@@ -5366,33 +5374,33 @@
           "answerCheck": "The A–B distance is 284 km."
         },
         "zh-Hans": {
-          "strategy": "先求Linda的速度，加上15 km/h得到Terence的速度，再用他的4小时来算。",
+          "strategy": "先求琳达的速度，加上15 km/h得到特伦斯的速度，再用他的4小时来算。",
           "steps": [
             {
               "title": "求时间",
               "text": "中午12点到下午4点是4小时。"
             },
             {
-              "title": "求Linda的速度",
+              "title": "求琳达的速度",
               "text": "速度 = 路程 ÷ 时间。224 ÷ 4 = 56 km/h。"
             },
             {
-              "title": "求Terence的速度",
-              "text": "Terence快15 km/h。56 + 15 = 71 km/h。"
+              "title": "求特伦斯的速度",
+              "text": "特伦斯快15 km/h。56 + 15 = 71 km/h。"
             },
             {
               "title": "求距离",
-              "text": "Terence用4小时到达B。路程 = 速度 × 时间。71 × 4 = 284 km。"
+              "text": "特伦斯用4小时到达B。路程 = 速度 × 时间。71 × 4 = 284 km。"
             },
             {
               "title": "检查",
-              "text": "Terence每小时比Linda多走15 km。4小时多走4 × 15 = 60 km。224 + 60 = 284 km，正确。"
+              "text": "特伦斯每小时比琳达多走15 km。4小时多走4 × 15 = 60 km。224 + 60 = 284 km，正确。"
             }
           ],
           "answerCheck": "A到B的距离是284 km。"
         }
       },
-      "questionZh": "特伦斯和琳达中午从A开往B。特伦斯的平均车速比琳达快15 km/h；下午4:00特伦斯到达B时，琳达已行驶224 km。求A到B的距离。",
+      "questionZh": "中午12:00，特伦斯和琳达从A镇开车去B镇。特伦斯全程的平均速度比琳达快15 km/h。下午4:00特伦斯到达B镇时，琳达只行驶了224 km。A镇和B镇之间的距离是多少？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 74,
@@ -5412,11 +5420,11 @@
     {
       "id": 65,
       "topic": "Distance, Speed and Time",
-      "question": "Aaron drove 80 km/h from 5:30 to 11:30, 1 h 36 min late. If he travelled the initial 1/2 at 100 km/h, find needed later-part speed.",
+      "question": "Aaron travelled from his home to Town P. He left his home at 5.30 am, travelling at a uniform speed of 80 km/h. He arrived at Town P at 11.30 am, which was 1 hour and 36 minutes later than the expected arrival time. If he had travelled at 100 km/h for 1/2 of his journey, what should his speed be for the other 1/2 of his journey in order to be on time?",
       "answer": "120 km/h",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 26,
+      "sourcePage": 31,
       "solution": {
         "en": {
           "strategy": "Find the distance and the time he should take, then share that time between the 2 parts of the journey.",
@@ -5479,7 +5487,7 @@
           "answerCheck": "后半程所需速度是120 km/h。"
         }
       },
-      "questionZh": "亚伦从5:30到11:30以80 km/h行驶，仍晚了1 h 36 min。若他在全程最初的1/2以100 km/h行驶，求后半程所需的速度。",
+      "questionZh": "亚伦从家去P镇。他上午5:30从家出发，以80 km/h的匀速行驶。他上午11:30到达P镇，比预计到达时间晚了1小时36分钟。如果他前1/2路程以100 km/h行驶，后1/2路程的速度应是多少才能准时到达？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 74,
@@ -5499,11 +5507,11 @@
     {
       "id": 66,
       "topic": "Distance, Speed and Time",
-      "question": "Jasper left A at 8:30 at 90 km/h. Tony left 2 h earlier, 10 km/h slower, and arrived B at 10:30. How far was Jasper from B then?",
+      "question": "Jasper left point A at 8.30 am and drove to point B at a uniform speed of 90 km/h. Tony left point A 2 hours earlier than Jasper and reached point B at 10.30 am. He travelled 10 km/h slower than Jasper. How far was Jasper from point B when Tony reached point B?",
       "answer": "140 km",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 26,
+      "sourcePage": 31,
       "solution": {
         "en": {
           "strategy": "Find the distance from A to B with Tony's trip, then take away Jasper's distance.",
@@ -5536,37 +5544,37 @@
           "answerCheck": "Jasper was 140 km from B."
         },
         "zh-Hans": {
-          "strategy": "先用Tony的行程求A到B的距离，再减去Jasper走的路程。",
+          "strategy": "先用托尼的行程求A到B的距离，再减去贾斯珀走的路程。",
           "steps": [
             {
-              "title": "求Tony的时间",
-              "text": "Tony比8:30 am早2小时出发，就是6:30 am。他在10:30 am到达。共4小时。"
+              "title": "求托尼的时间",
+              "text": "托尼比8:30 am早2小时出发，就是6:30 am。他在10:30 am到达。共4小时。"
             },
             {
-              "title": "求Tony的速度",
-              "text": "Tony比Jasper慢10 km/h。90 − 10 = 80 km/h。"
+              "title": "求托尼的速度",
+              "text": "托尼比贾斯珀慢10 km/h。90 − 10 = 80 km/h。"
             },
             {
               "title": "求A到B",
               "text": "路程 = 速度 × 时间。80 × 4 = 320 km。"
             },
             {
-              "title": "求Jasper的路程",
+              "title": "求贾斯珀的路程",
               "text": "8:30 am到10:30 am是2小时。90 × 2 = 180 km。"
             },
             {
               "title": "求剩下的距离",
-              "text": "Jasper还要走剩下的路。320 − 180 = 140 km。"
+              "text": "贾斯珀还要走剩下的路。320 − 180 = 140 km。"
             },
             {
               "title": "检查",
-              "text": "180 + 140 = 320 km，正是A到B。Tony用320 ÷ 80 = 4小时，从6:30 am到10:30 am。正确。"
+              "text": "180 + 140 = 320 km，正是A到B。托尼用320 ÷ 80 = 4小时，从6:30 am到10:30 am。正确。"
             }
           ],
           "answerCheck": "Jasper离B还有140 km。"
         }
       },
-      "questionZh": "贾斯珀上午8:30从A出发，车速90 km/h。托尼比他早2 h出发，速度慢10 km/h，并在上午10:30到达B。此时贾斯珀离B还有多远？",
+      "questionZh": "贾斯珀上午8:30离开A点，以90 km/h的匀速开车去B点。托尼比贾斯珀早2小时离开A点，并在上午10:30到达B点。他的速度比贾斯珀慢10 km/h。托尼到达B点时，贾斯珀离B点还有多远？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 75,
@@ -5586,11 +5594,11 @@
     {
       "id": 67,
       "topic": "Distance, Speed and Time",
-      "question": "George jogged 9 km/h from 4:15. Caleb began 4:45 and at 5:45 was 2 km ahead. If Caleb had begun at 4:15, how far would he cover?",
+      "question": "George started jogging at 4.15 pm and jogged along a path at a speed of 9 km/h. At 4.45 pm, Caleb began jogging along the same path. At 5.45 pm, Caleb had already run 2 km further than George. If Caleb jogged at a constant speed, what would be the distance that Caleb covered if he started jogging at the same time as George?",
       "answer": "23.25 km",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 27,
+      "sourcePage": 32,
       "solution": {
         "en": {
           "strategy": "Find George's distance at 5:45, add 2 km for Caleb, then use Caleb's speed for 1.5 hours.",
@@ -5623,23 +5631,23 @@
           "answerCheck": "Caleb would cover 23.25 km."
         },
         "zh-Hans": {
-          "strategy": "先求George到5:45跑的路程，加2 km得到Caleb的路程，再用Caleb的速度跑1.5小时。",
+          "strategy": "先求乔治到5:45跑的路程，加2 km得到凯莱布的路程，再用凯莱布的速度跑1.5小时。",
           "steps": [
             {
-              "title": "求George的时间",
+              "title": "求乔治的时间",
               "text": "4:15到5:45是1 h 30 min。就是1.5 h。"
             },
             {
-              "title": "求George的路程",
+              "title": "求乔治的路程",
               "text": "路程 = 速度 × 时间。9 × 1.5 = 13.5 km。"
             },
             {
-              "title": "求Caleb的路程",
-              "text": "Caleb比George多跑2 km。13.5 + 2 = 15.5 km。"
+              "title": "求凯莱布的路程",
+              "text": "凯莱布比乔治多跑2 km。13.5 + 2 = 15.5 km。"
             },
             {
-              "title": "求Caleb的速度",
-              "text": "Caleb从4:45跑到5:45，是1小时。所以他的速度是15.5 ÷ 1 = 15.5 km/h。"
+              "title": "求凯莱布的速度",
+              "text": "凯莱布从4:45跑到5:45，是1小时。所以他的速度是15.5 ÷ 1 = 15.5 km/h。"
             },
             {
               "title": "求新的路程",
@@ -5647,13 +5655,13 @@
             },
             {
               "title": "检查",
-              "text": "23.25 ÷ 1.5 = 15.5 km/h，正是Caleb的速度。他1小时跑15.5 km，就是13.5 + 2。正确。"
+              "text": "23.25 ÷ 1.5 = 15.5 km/h，正是凯莱布的速度。他1小时跑15.5 km，就是13.5 + 2。正确。"
             }
           ],
           "answerCheck": "Caleb会跑23.25 km。"
         }
       },
-      "questionZh": "乔治从4:15开始以9 km/h慢跑。凯莱布4:45开始，5:45时他在乔治前面2 km。若凯莱布从4:15开始，他会跑多远？",
+      "questionZh": "乔治下午4:15开始沿着一条小路慢跑，速度是9 km/h。下午4:45，凯莱布开始沿着同一条小路慢跑。到下午5:45，凯莱布已经比乔治多跑了2 km。如果凯莱布以不变的速度慢跑，假如他和乔治同时开始慢跑，他跑的距离会是多少？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 75,
@@ -5673,11 +5681,11 @@
     {
       "id": 68,
       "topic": "Distance, Speed and Time",
-      "question": "A car takes 5 h and bus 9 h for A→B; car speed is 90 km/h. After 3/5 journey, how much faster must bus travel to arrive 1 h 36 min early?",
+      "question": "A car took 5 hours to travel from town A to town B. A bus took 9 hours to travel the same route. Both the car and the bus started at the same time. If the speed of the car was 90 km/h, how much faster did the bus need to travel in order to reach town B 1 hour and 36 minutes earlier than the expected arrival time, if it could only increase its speed after 3/5 of the journey?",
       "answer": "40 km/h",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 27,
+      "sourcePage": 32,
       "solution": {
         "en": {
           "strategy": "Find the distance and the bus's speed, then the time left for the last 2/5 of the way.",
@@ -5740,7 +5748,7 @@
           "answerCheck": "巴士必须快40 km/h。"
         }
       },
-      "questionZh": "一辆汽车和一辆巴士从A到B分别需5 h和9 h；汽车的速度为90 km/h。巴士走完3/5路程后，速度必须提高多少，才能提前1 h 36 min到达？",
+      "questionZh": "某汽车从A镇到B镇用了5小时。某巴士走同一条路线用了9小时。汽车和巴士同时出发。如果汽车的速度是90 km/h，巴士只能在走完3/5路程后才提速，要比预计到达时间早1小时36分钟到达B镇，巴士需要快多少？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 76,
@@ -5760,11 +5768,11 @@
     {
       "id": 69,
       "topic": "Distance, Speed and Time",
-      "question": "Collin was 150 m ahead of Bryan; Aaron was 50 m behind Bryan. At 8:00, Aaron passed Bryan in 2 min and Collin 3 min later. Bryan ran 120 m/min. When did Bryan pass Collin?",
+      "question": "Aaron, Bryan and Collin were waiting to start a race. Collin was 150 m ahead of Bryan and Aaron was 50 m behind Bryan. At 8 am, they started the race. Aaron overtook Bryan in 2 minutes. In another 3 minutes Aaron overtook Collin. If Bryan's speed was 120 m/min, at what time did Bryan overtake Collin? (Assume that the 3 boys ran at constant speed throughout the race.)",
       "answer": "8:10 am",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 27,
+      "sourcePage": 32,
       "solution": {
         "en": {
           "strategy": "Find Aaron's speed, then Collin's speed, then how long Bryan takes to close the 150 m gap.",
@@ -5797,37 +5805,37 @@
           "answerCheck": "Checked answer: 8:10 am."
         },
         "zh-Hans": {
-          "strategy": "先求Aaron的速度，再求Collin的速度，最后求Bryan追上150 m要多久。",
+          "strategy": "先求亚伦的速度，再求科林的速度，最后求布莱恩追上150 m要多久。",
           "steps": [
             {
-              "title": "求Bryan的路程",
-              "text": "Bryan 2 min跑2 × 120 = 240 m。"
+              "title": "求布莱恩的路程",
+              "text": "布莱恩2 min跑2 × 120 = 240 m。"
             },
             {
-              "title": "求Aaron的速度",
-              "text": "Aaron在Bryan后面50 m起跑。追上他，Aaron 2 min跑了50 + 240 = 290 m。290 ÷ 2 = 145 m/min。"
+              "title": "求亚伦的速度",
+              "text": "亚伦在布莱恩后面50 m起跑。追上他，亚伦2 min跑了50 + 240 = 290 m。290 ÷ 2 = 145 m/min。"
             },
             {
-              "title": "求Aaron追到Collin的路程",
-              "text": "他再过3 min追上Collin，就是2 + 3 = 5 min。145 × 5 = 725 m。"
+              "title": "求亚伦追到科林的路程",
+              "text": "他再过3 min追上科林，就是2 + 3 = 5 min。145 × 5 = 725 m。"
             },
             {
-              "title": "求Collin的速度",
-              "text": "Collin在Bryan前面150 m，又比Bryan多领先Aaron 50 m。所以Collin跑了725 − 150 − 50 = 525 m。525 ÷ 5 = 105 m/min。"
+              "title": "求科林的速度",
+              "text": "科林在布莱恩前面150 m，又比布莱恩多领先亚伦50 m。所以科林跑了725 − 150 − 50 = 525 m。525 ÷ 5 = 105 m/min。"
             },
             {
-              "title": "求Bryan追上Collin的时间",
-              "text": "Bryan每分钟追近120 − 105 = 15 m。相距150 m。150 ÷ 15 = 10 min。8:00 am后10 min是8:10 am。"
+              "title": "求布莱恩追上科林的时间",
+              "text": "布莱恩每分钟追近120 − 105 = 15 m。相距150 m。150 ÷ 15 = 10 min。8:00 am后10 min是8:10 am。"
             },
             {
               "title": "检查",
-              "text": "10 min里Bryan跑10 × 120 = 1200 m。Collin跑10 × 105 = 1050 m。1050 + 150 = 1200 m，两人正好并排。正确。"
+              "text": "10 min里布莱恩跑10 × 120 = 1200 m。科林跑10 × 105 = 1050 m。1050 + 150 = 1200 m，两人正好并排。正确。"
             }
           ],
           "answerCheck": "答案：8:10 am。"
         }
       },
-      "questionZh": "科林在布莱恩前方150 m；亚伦在布莱恩后方50 m。上午8:00开始，亚伦2 min后超过布莱恩，3 min后又超过科林。布莱恩的跑速为120 m/min。布莱恩何时超过科林？",
+      "questionZh": "亚伦、布莱恩和科林在等待开始赛跑。科林在布莱恩前面150 m，亚伦在布莱恩后面50 m。上午8:00，他们开始赛跑。亚伦用2分钟追上了布莱恩。又过了3分钟，亚伦追上了科林。如果布莱恩的速度是120 m/min，布莱恩在什么时候追上科林？（假设3个男孩在整个比赛中都以不变的速度跑。）",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 76,
@@ -5851,7 +5859,7 @@
       "answer": "270 km",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 28,
+      "sourcePage": 33,
       "solution": {
         "en": {
           "strategy": "Find the distance and Mary's speed, then the time when they are 150 km apart.",
@@ -5884,10 +5892,10 @@
           "answerCheck": "Checked answer: 270 km."
         },
         "zh-Hans": {
-          "strategy": "先求路程和Mary的速度，再求两人相距150 km的时间。",
+          "strategy": "先求路程和玛丽的速度，再求两人相距150 km的时间。",
           "steps": [
             {
-              "title": "求Sean的时间",
+              "title": "求肖恩的时间",
               "text": "5:30 am到1:30 pm是8小时。"
             },
             {
@@ -5895,20 +5903,20 @@
               "text": "路程 = 速度 × 时间。90 × 8 = 720 km。"
             },
             {
-              "title": "求Mary的速度",
-              "text": "Mary 6小时开了720 km。720 ÷ 6 = 120 km/h。"
+              "title": "求玛丽的速度",
+              "text": "玛丽6小时开了720 km。720 ÷ 6 = 120 km/h。"
             },
             {
               "title": "求相距150 km的时间",
-              "text": "两人同时出发。Mary每小时多拉开120 − 90 = 30 km。150 ÷ 30 = 5小时。"
+              "text": "两人同时出发。玛丽每小时多拉开120 − 90 = 30 km。150 ÷ 30 = 5小时。"
             },
             {
-              "title": "求Sean剩下的路程",
-              "text": "Sean还要开8 − 5 = 3小时。90 × 3 = 270 km。"
+              "title": "求肖恩剩下的路程",
+              "text": "肖恩还要开8 − 5 = 3小时。90 × 3 = 270 km。"
             },
             {
               "title": "检查",
-              "text": "5小时后Sean开了90 × 5 = 450 km。Mary开了120 × 5 = 600 km。600 − 450 = 150 km。720 − 450 = 270 km，正确。"
+              "text": "5小时后肖恩开了90 × 5 = 450 km。玛丽开了120 × 5 = 600 km。600 − 450 = 150 km。720 − 450 = 270 km，正确。"
             }
           ],
           "answerCheck": "答案：270 km。"
@@ -5938,7 +5946,7 @@
       "answer": "(a) 360 km; (b) 144 km/h",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 28,
+      "sourcePage": 33,
       "solution": {
         "en": {
           "strategy": "Find the whole distance from Jane's trip, then find the distance left after they meet and Mark's new speed.",
@@ -5971,11 +5979,11 @@
           "answerCheck": "Checked answers: (a) 360 km; (b) 144 km/h."
         },
         "zh-Hans": {
-          "strategy": "先由Jane的行程求全程，再求相遇后剩下的路程和Mark的新速度。",
+          "strategy": "先由简的行程求全程，再求相遇后剩下的路程和马克的新速度。",
           "steps": [
             {
-              "title": "求Jane行驶的时间",
-              "text": "Jane比Mark晚1小时出发，所以她11 am出发。从11 am到4 pm是5 h。"
+              "title": "求简行驶的时间",
+              "text": "简比马克晚1小时出发，所以她11 am出发。从11 am到4 pm是5 h。"
             },
             {
               "title": "求全程",
@@ -5983,19 +5991,19 @@
             },
             {
               "title": "求剩下的路程",
-              "text": "Jane走了全程的2/5，所以还剩1 − 2/5 = 3/5。600 km的1/5是600 ÷ 5 = 120 km。所以3/5是3 × 120 = 360 km。"
+              "text": "简走了全程的2/5，所以还剩1 − 2/5 = 3/5。600 km的1/5是600 ÷ 5 = 120 km。所以3/5是3 × 120 = 360 km。"
             },
             {
               "title": "求相遇的时刻",
-              "text": "Jane走了2 × 120 = 240 km。以120 km/h行驶，要240 ÷ 120 = 2 h。所以他们在1 pm相遇。"
+              "text": "简走了2 × 120 = 240 km。以120 km/h行驶，要240 ÷ 120 = 2 h。所以他们在1 pm相遇。"
             },
             {
-              "title": "求Mark的新速度",
-              "text": "Mark还剩360 km。从1 pm到3:30 pm是2.5 h。速度 = 路程 ÷ 时间。360 ÷ 2.5 = 144 km/h。"
+              "title": "求马克的新速度",
+              "text": "马克还剩360 km。从1 pm到3:30 pm是2.5 h。速度 = 路程 ÷ 时间。360 ÷ 2.5 = 144 km/h。"
             },
             {
               "title": "检查",
-              "text": "以144 km/h行驶2.5 h，Mark走144 × 2.5 = 360 km。正好是剩下的路程，所以他3:30 pm到Q。而且240 + 360 = 600 km，是全程。"
+              "text": "以144 km/h行驶2.5 h，马克走144 × 2.5 = 360 km。正好是剩下的路程，所以他3:30 pm到Q。而且240 + 360 = 600 km，是全程。"
             }
           ],
           "answerCheck": "答案：(a) 360 km；(b) 144 km/h。"
@@ -6021,11 +6029,11 @@
     {
       "id": 72,
       "topic": "Distance, Speed and Time",
-      "question": "A 15 cm × 20 cm × 30 cm container was 1/5 full. Taps at 120 and 180 ml/min fill it. How much faster is filling if each tap flows 200 ml/min?",
+      "question": "A container measured 15 cm by 20 cm by 30 cm. It was already 1/5 filled with water. It was then filled with more water from 2 taps simultaneously. Water flowed from the first tap at a rate of 120 ml/min and from the second tap at a rate of 180 ml/min. How much faster would it take to fill the container completely if the water flowed from each tap at a rate of 200 ml/min?",
       "answer": "6 minutes",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 28,
+      "sourcePage": 34,
       "solution": {
         "en": {
           "strategy": "Find the volume still to fill, then find the time at each flow rate and compare.",
@@ -6088,7 +6096,7 @@
           "answerCheck": "答案：6 minutes。"
         }
       },
-      "questionZh": "一个15 cm × 20 cm × 30 cm的容器装有1/5满的水。两个水龙头的流量分别为120 ml/min和180 ml/min。若每个水龙头的流量均为200 ml/min，注满速度会快多少？",
+      "questionZh": "有1个容器，长15 cm、宽20 cm、高30 cm，里面已经装了1/5的水。接着用2个水龙头同时往里注水。第1个水龙头的流量是每分钟120 ml，第2个水龙头的流量是每分钟180 ml。如果每个水龙头的流量都是每分钟200 ml，把容器注满可以快多少时间？",
       "hintZh": "标出已知的度量。画出示意图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 78,
@@ -6108,11 +6116,11 @@
     {
       "id": 73,
       "topic": "Distance, Speed and Time",
-      "question": "A car left P at 9:00 at 90 km/h, reached Q 1:00. A lorry left Q at 10:00 and met it after 1/4 distance. Find car distance at meeting and lorry travel time.",
+      "question": "A car began travelling from point P to point Q at 9 am. It travelled at a uniform speed of 90 km/h and reached point Q at 1 pm. A lorry began travelling from point Q to point P an hour after the car had started its journey. After travelling for 1/4 of the distance, the lorry met the car. (a) What was the distance travelled by the car when it passed the lorry? (b) What was the total time taken by the lorry to travel from point Q to point P?",
       "answer": "(a) 270 km; (b) 8 h",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 29,
+      "sourcePage": 34,
       "solution": {
         "en": {
           "strategy": "Find the whole distance and the car's part at the meeting, then find the lorry's speed and time.",
@@ -6175,7 +6183,7 @@
           "answerCheck": "答案：(a) 270 km；(b) 8 h。"
         }
       },
-      "questionZh": "一辆汽车上午9:00从P出发，车速90 km/h，下午1:00到达Q。一辆卡车上午10:00从Q出发，在全程的1/4处与汽车相遇。求相遇时汽车行驶的距离和卡车行驶的时间。",
+      "questionZh": "一辆汽车上午9点从P点出发开往Q点，以90 km/h的匀速行驶，下午1点到达Q点。汽车出发1小时后，一辆卡车从Q点出发开往P点。卡车行驶了全程的1/4时与汽车相遇。(a) 汽车与卡车相遇时，汽车行驶了多少千米？(b) 卡车从Q点到P点一共用了多长时间？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 78,
@@ -6199,7 +6207,7 @@
       "answer": "(a) 34.5 minutes; (b) 120 km/h",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 29,
+      "sourcePage": 35,
       "solution": {
         "en": {
           "strategy": "Use the last 24 km to find the first part, then add the 2 times and find the second speed.",
@@ -6282,11 +6290,11 @@
     {
       "id": 75,
       "topic": "Distance, Speed and Time",
-      "question": "Tom started from A for B at 5:45 am. Jane started along the same route 2 hours later at 100 km/h. She overtook Tom after completing 3/5 of her journey and reached B 4 hours later. Find (a) the distance Tom was from B when Jane overtook him, (b) Tom’s speed, and (c) the time Tom reached B.",
+      "question": "Tom drove from point A to point B at 5.45 am. Jane began the same journey 2 hours later, travelling at a uniform speed of 100 km/h. Jane overtook Tom after completing 3/5 of her journey and reached point B 4 hours later. (a) How far was Tom from point B when Jane overtook him? (b) What was Tom's average speed? (c) At what time would Tom reach point B?",
       "answer": "(a) 400 km; (b) 75 km/h; (c) 7:05 pm",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 29,
+      "sourcePage": 35,
       "solution": {
         "en": {
           "strategy": "Use Jane's last 4 hours to find her time and distance, then find Tom's speed and arrival time.",
@@ -6319,37 +6327,37 @@
           "answerCheck": "Checked answers: (a) 400 km; (b) 75 km/h; (c) 7:05 pm."
         },
         "zh-Hans": {
-          "strategy": "用Jane最后的4小时求出她的时间和路程，再求Tom的速度和到达时刻。",
+          "strategy": "用简最后的4小时求出她的时间和路程，再求汤姆的速度和到达时刻。",
           "steps": [
             {
-              "title": "求Jane走1/5的时间",
-              "text": "超过Tom后，Jane还剩1 − 3/5 = 2/5。这段用了4 h。所以1/5要4 ÷ 2 = 2 h。"
+              "title": "求简走1/5的时间",
+              "text": "超过汤姆后，简还剩1 − 3/5 = 2/5。这段用了4 h。所以1/5要4 ÷ 2 = 2 h。"
             },
             {
-              "title": "求Jane走的路程",
+              "title": "求简走的路程",
               "text": "3/5要3 × 2 = 6 h。路程 = 速度 × 时间。100 × 6 = 600 km。"
             },
             {
               "title": "求全程",
-              "text": "3/5是600 km，所以1/5是600 ÷ 3 = 200 km。全程是5 × 200 = 1000 km。Tom在同一点，所以他还剩1000 − 600 = 400 km。"
+              "text": "3/5是600 km，所以1/5是600 ÷ 3 = 200 km。全程是5 × 200 = 1000 km。汤姆在同一点，所以他还剩1000 − 600 = 400 km。"
             },
             {
-              "title": "求Tom的速度",
-              "text": "Tom比Jane早出发2 h。所以他用6 + 2 = 8 h走了600 km。600 ÷ 8 = 75 km/h。"
+              "title": "求汤姆的速度",
+              "text": "汤姆比简早出发2 h。所以他用6 + 2 = 8 h走了600 km。600 ÷ 8 = 75 km/h。"
             },
             {
-              "title": "求Tom到达的时刻",
+              "title": "求汤姆到达的时刻",
               "text": "全程：1000 ÷ 75 = 13 1/3 h = 13 h 20 min。5:45 am + 13 h 20 min = 7:05 pm。"
             },
             {
               "title": "检查",
-              "text": "Jane在5:45 am + 2 h + 6 h = 1:45 pm超过Tom。Tom最后的400 km要400 ÷ 75 = 5 h 20 min。1:45 pm + 5 h 20 min = 7:05 pm，相符。"
+              "text": "简在5:45 am + 2 h + 6 h = 1:45 pm超过汤姆。汤姆最后的400 km要400 ÷ 75 = 5 h 20 min。1:45 pm + 5 h 20 min = 7:05 pm，相符。"
             }
           ],
           "answerCheck": "答案：(a) 400 km；(b) 75 km/h；(c) 7:05 pm。"
         }
       },
-      "questionZh": "汤姆上午5:45从A出发前往B。简在2小时后沿同一路线以100 km/h出发。她走完全程的3/5时超过汤姆，并在4小时后到达B。求(a)简超过汤姆时，汤姆距离B多远，(b)汤姆的速度，(c)汤姆到达B的时间。",
+      "questionZh": "汤姆上午5:45从A点开车前往B点。2小时后，简沿同一路线出发，以100 km/h的匀速行驶。简走完全程的3/5时超过了汤姆，再过4小时到达B点。(a) 简超过汤姆时，汤姆离B点多远？(b) 汤姆的平均速度是多少？(c) 汤姆会在什么时间到达B点？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 79,
@@ -6369,11 +6377,11 @@
     {
       "id": 76,
       "topic": "Distance, Speed and Time",
-      "question": "Motorist A left P 9:30 at 80 km/h and arrived Q 3:30. B left 2 h later at 100 km/h. Find B arrival and speed needed to arrive 3:30.",
+      "question": "Motorist A left town P for town Q at 9.30 am, travelling at a speed of 80 km/h. He arrived at town Q at 3.30 pm. Motorist B left town P for town Q 2 hours after motorist A, travelling at a speed of 100 km/h. (a) What time did motorist B arrive at town Q? (b) How fast would motorist B have to travel if he wanted to reach town Q at the same time as motorist A?",
       "answer": "(a) 4:18 pm; (b) 120 km/h",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 30,
+      "sourcePage": 36,
       "solution": {
         "en": {
           "strategy": "Find the distance from motorist A, then find B's travel time and the speed B needs.",
@@ -6436,7 +6444,7 @@
           "answerCheck": "答案：(a) 4:18 pm；(b) 120 km/h。"
         }
       },
-      "questionZh": "驾车人A上午9:30从P出发，车速80 km/h，下午3:30到达Q。B在2 h后以100 km/h从P出发。求B到达时间，以及B若在下午3:30到达所需的速度。",
+      "questionZh": "驾车人A上午9:30从P镇出发前往Q镇，车速为80 km/h，下午3:30到达Q镇。驾车人B比A晚2小时从P镇出发前往Q镇，车速为100 km/h。(a) 驾车人B什么时间到达Q镇？(b) 如果驾车人B想和A同时到达Q镇，他的速度应该是多少？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 80,
@@ -6456,11 +6464,11 @@
     {
       "id": 77,
       "topic": "Distance, Speed and Time",
-      "question": "Train A ran X→Z at 160 km/h. Train B took 6 h; both passed Y 2:00 and B reached Z 4:00; Y–Z was 400 km. Find A departure and arrival.",
+      "question": "Train A travelled from town X to town Z at 160 km/h. Train B took 6 hours to travel the same distance. Both the trains passed town Y at 2 pm and train B arrived at town Z at 4 pm. If town Y was 400 km away from town Z, (a) what time did train A leave town X? (b) what time did train A reach town Z?",
       "answer": "(a) 9:00 am; (b) 4:30 pm",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 30,
+      "sourcePage": 36,
       "solution": {
         "en": {
           "strategy": "Find train B's speed and the X–Y distance, then work out train A's times.",
@@ -6523,7 +6531,7 @@
           "answerCheck": "答案：(a) 9:00 am；(b) 4:30 pm。"
         }
       },
-      "questionZh": "火车A以160 km/h从X开往Z。火车B用了6 h；两车都在2:00经过Y，B在4:00到达Z；Y到Z为400 km。求A的出发和到达时间。",
+      "questionZh": "火车A以160 km/h的速度从X镇开往Z镇。火车B走同样的路程用了6小时。2列火车都在下午2点经过Y镇，火车B在下午4点到达Z镇。如果Y镇到Z镇的距离是400 km，(a) 火车A什么时间从X镇出发？(b) 火车A什么时间到达Z镇？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 80,
@@ -6547,7 +6555,7 @@
       "answer": "3200 red and white towels",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 30,
+      "sourcePage": 37,
       "solution": {
         "en": {
           "strategy": "Draw the blue and red towels in units, find the towels sold, then double them.",
@@ -6622,11 +6630,11 @@
     {
       "id": 79,
       "topic": "Ratio",
-      "question": "Jar A:B beads were 2:3 and B:C were 2:1. Equal transfers B→A/C make A=B and C=297. Find total beads.",
+      "question": "Paul puts some beads in 3 jars, A, B and C. The ratio of the number of beads in jar A to jar B is 2 : 3. The ratio of the number of beads in jar B to jar C is 2 : 1. If Paul transfers an equal number of beads from jar B to jars A and C, he will have an equal number of beads in jars A and B and the total number of beads in jar C will increase to 297. Find the total number of beads in the 3 jars.",
       "answer": "1053 beads",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 31,
+      "sourcePage": 37,
       "solution": {
         "en": {
           "strategy": "Make 1 ratio for jars A, B and C, move the beads in units, then use the 297 beads in C.",
@@ -6689,7 +6697,7 @@
           "answerCheck": "答案：1053 beads。"
         }
       },
-      "questionZh": "罐子A和B中的珠子数量之比为2:3，B和C中的珠子数量之比为2:1。从B向A和C分别转移相同数量的珠子后，A与B数量相等，C中有297颗。求珠子总数。",
+      "questionZh": "保罗把一些珠子放进A、B、C 3个罐子里。A罐与B罐的珠子数之比是2 : 3，B罐与C罐的珠子数之比是2 : 1。如果保罗从B罐分别往A罐和C罐转移相同数量的珠子，那么A罐和B罐的珠子数会相等，而C罐的珠子数会增加到297颗。求3个罐子里珠子的总数。",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 81,
@@ -6709,11 +6717,11 @@
     {
       "id": 80,
       "topic": "Ratio",
-      "question": "1/3 of party people were men. After 1/2 men and 8 women left, women exceeded men by 96 before the women left. Find final men:women ratio.",
+      "question": "1/3 of the people at a party are men. When 1/2 of the number of men leave the party, there are 96 more women than men. If 8 women leave the party, find the ratio of the number of men to the number of women who remain at the party.",
       "answer": "4:15",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 31,
+      "sourcePage": 38,
       "solution": {
         "en": {
           "strategy": "Draw the men and women in units, use the 96 difference, then take away the 8 women.",
@@ -6776,7 +6784,7 @@
           "answerCheck": "答案：4:15。"
         }
       },
-      "questionZh": "聚会上有1/3是男士。1/2的男士和8名女士离开后，在女士离开前，女士比男士多96人。求最后男士与女士人数之比。",
+      "questionZh": "聚会上1/3的人是男士。当1/2的男士离开聚会后，女士比男士多96人。如果再有8名女士离开聚会，求留在聚会上的男士人数与女士人数之比。",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 81,
@@ -6796,11 +6804,11 @@
     {
       "id": 81,
       "topic": "Ratio",
-      "question": "Cindy:Mark marbles were 3:2 of total 80. After Cindy gave away some, she had 1/4 as many as Mark. How many did Cindy give away?",
+      "question": "Cindy and Mark had a total of 80 marbles in the ratio 3 : 2. After giving away some of her marbles, Cindy had 1/4 as many marbles as Mark. How many marbles did Cindy give away?",
       "answer": "40 marbles",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 31,
+      "sourcePage": 38,
       "solution": {
         "en": {
           "strategy": "Find each person's marbles, then use Mark's marbles to find how many Cindy had left.",
@@ -6833,23 +6841,23 @@
           "answerCheck": "Checked answer: 40 marbles."
         },
         "zh-Hans": {
-          "strategy": "先求每人的弹珠，再用Mark的弹珠求Cindy剩下多少。",
+          "strategy": "先求每人的弹珠，再用马克的弹珠求辛迪剩下多少。",
           "steps": [
             {
               "title": "求1个单位",
-              "text": "Cindy : Mark = 3 : 2，所以共有3 + 2 = 5个单位。5个单位 = 80。1个单位 = 80 ÷ 5 = 16。"
+              "text": "辛迪:马克= 3 : 2，所以共有3 + 2 = 5个单位。5个单位 = 80。1个单位 = 80 ÷ 5 = 16。"
             },
             {
               "title": "求每人的弹珠",
-              "text": "Cindy有3个单位，所以3 × 16 = 48。Mark有2个单位，所以2 × 16 = 32。"
+              "text": "辛迪有3个单位，所以3 × 16 = 48。马克有2个单位，所以2 × 16 = 32。"
             },
             {
-              "title": "把Mark的弹珠分开",
-              "text": "Mark没有送出弹珠，所以他还有32颗。Cindy最后是Mark的1/4。所以把Mark的32颗分成4等份。"
+              "title": "把马克的弹珠分开",
+              "text": "马克没有送出弹珠，所以他还有32颗。辛迪最后是马克的1/4。所以把马克的32颗分成4等份。"
             },
             {
-              "title": "求Cindy剩下的弹珠",
-              "text": "1份 = 32 ÷ 4 = 8。Cindy有1份，所以她剩8颗。"
+              "title": "求辛迪剩下的弹珠",
+              "text": "1份 = 32 ÷ 4 = 8。辛迪有1份，所以她剩8颗。"
             },
             {
               "title": "求送出的弹珠",
@@ -6857,13 +6865,13 @@
             },
             {
               "title": "检查",
-              "text": "48 − 40 = 8颗。4 × 8 = 32，所以Cindy是Mark的1/4。"
+              "text": "48 − 40 = 8颗。4 × 8 = 32，所以辛迪是马克的1/4。"
             }
           ],
           "answerCheck": "答案：40 marbles。"
         }
       },
-      "questionZh": "辛迪与马克的弹珠数之比为3:2，共80颗。辛迪送出一些弹珠后，她的弹珠数是马克的1/4。辛迪送出了多少颗？",
+      "questionZh": "辛迪和马克共有80颗弹珠，数量之比是3 : 2。辛迪送出一些弹珠后，她的弹珠数是马克的1/4。辛迪送出了多少颗弹珠？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 82,
@@ -6887,7 +6895,7 @@
       "answer": "120 people",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 32,
+      "sourcePage": 39,
       "solution": {
         "en": {
           "strategy": "Show the men and women in units, find who left and who stayed, then use the 24 difference.",
@@ -6970,11 +6978,11 @@
     {
       "id": 83,
       "topic": "Ratio",
-      "question": "Mandy:Jack sweets were 5:7; after Mandy gave Jack sweets, ratio became 3:21. Jack initially had 168. How many must Jack return to equalise?",
+      "question": "Mandy and Jack had some sweets in the ratio 5 : 7. After Mandy gave Jack some sweets, the ratio of the number of sweets that Mandy had to the number of sweets Jack had was 3 : 21. If Jack had 168 sweets at first, how many sweets should Jack return to Mandy so that both of them would then have an equal number of sweets?",
       "answer": "108 sweets",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 32,
+      "sourcePage": 39,
       "solution": {
         "en": {
           "strategy": "Make both ratios have the same total, find 1 unit from Jack's 168 sweets, then share equally.",
@@ -7007,23 +7015,23 @@
           "answerCheck": "Checked answer: 108 sweets."
         },
         "zh-Hans": {
-          "strategy": "先让两个比的总数相同，用Jack的168颗糖求1个单位，再平分。",
+          "strategy": "先让两个比的总数相同，用杰克的168颗糖求1个单位，再平分。",
           "steps": [
             {
               "title": "让总数相同",
-              "text": "Mandy只是把糖给Jack，所以总数不变。5 : 7共12个单位，3 : 21共24个单位。把第1个比乘2：10 : 14。"
+              "text": "曼迪只是把糖给杰克，所以总数不变。5 : 7共12个单位，3 : 21共24个单位。把第1个比乘2：10 : 14。"
             },
             {
               "title": "求1个单位",
-              "text": "Jack原来有14个单位。14个单位 = 168。1个单位 = 168 ÷ 14 = 12颗糖。"
+              "text": "杰克原来有14个单位。14个单位 = 168。1个单位 = 168 ÷ 14 = 12颗糖。"
             },
             {
               "title": "求平分后每人的单位",
               "text": "总数是24个单位。平分后每人24 ÷ 2 = 12个单位。"
             },
             {
-              "title": "求Jack要还的单位",
-              "text": "Jack现在有21个单位。他要减到12个单位。21 − 12 = 9个单位。"
+              "title": "求杰克要还的单位",
+              "text": "杰克现在有21个单位。他要减到12个单位。21 − 12 = 9个单位。"
             },
             {
               "title": "求糖果数",
@@ -7031,13 +7039,13 @@
             },
             {
               "title": "检查",
-              "text": "现在Mandy有3 × 12 = 36颗，Jack有21 × 12 = 252颗。还了108颗后，36 + 108 = 144，252 − 108 = 144。"
+              "text": "现在曼迪有3 × 12 = 36颗，杰克有21 × 12 = 252颗。还了108颗后，36 + 108 = 144，252 − 108 = 144。"
             }
           ],
           "answerCheck": "答案：108 sweets。"
         }
       },
-      "questionZh": "曼迪与杰克的糖果数之比为5:7；曼迪给杰克一些糖果后，数量之比变为3:21。杰克起初有168颗糖果。为使两人的糖果数相等，杰克必须还给曼迪多少颗？",
+      "questionZh": "曼迪和杰克的糖果数之比是5 : 7。曼迪给了杰克一些糖果后，曼迪的糖果数与杰克的糖果数之比变为3 : 21。如果杰克起初有168颗糖果，杰克应该还给曼迪多少颗糖果，才能使2人的糖果数相等？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 82,
@@ -7057,11 +7065,11 @@
     {
       "id": 84,
       "topic": "Ratio",
-      "question": "The ratio of A’s sweets to B’s sweets was 7:4, and the ratio of B’s sweets to C’s sweets was 3:2. After 36 sweets were removed from A, C had 2/3 as many sweets as A. Find the total number of sweets left.",
+      "question": "Some sweets were placed in 3 containers, A, B and C. The ratio of the sweets in A to B was 7 : 4 and the ratio of the sweets in B to C was 3 : 2. After 36 sweets were taken from A, the number of sweets in C was 2/3 the number of sweets in A. What was the total number of sweets left in the 3 containers?",
       "answer": "128 sweets",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 32,
+      "sourcePage": 40,
       "solution": {
         "en": {
           "strategy": "Make 1 ratio for A, B and C, find the units taken from A, then count what is left.",
@@ -7124,7 +7132,7 @@
           "answerCheck": "答案：128 sweets。"
         }
       },
-      "questionZh": "A与B的糖果数之比为7:4，B与C的糖果数之比为3:2。从A取走36颗糖果后，C的糖果数是A的2/3。求剩下糖果的总数。",
+      "questionZh": "一些糖果放在A、B、C 3个容器里。A与B中糖果数之比是7 : 4，B与C中糖果数之比是3 : 2。从A中取走36颗糖果后，C中的糖果数是A中糖果数的2/3。3个容器里剩下的糖果一共有多少颗？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 83,
@@ -7144,11 +7152,11 @@
     {
       "id": 85,
       "topic": "Ratio",
-      "question": "1580 people were on a ship; 60% adults. Adults alighted until adults were 20% of remaining. Find adults alighting and final children:adults ratio.",
+      "question": "There are 1580 adults and children on a ship. 60% of them are adults. When the ship stops at the harbour, some of the adults alight and the percentage of adults remaining on the ship decreases to 20%. (a) How many adults alight from the ship? (b) What is the ratio of children to adults who remain on the ship?",
       "answer": "(a) 790 adults; (b) 4:1",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 33,
+      "sourcePage": 40,
       "solution": {
         "en": {
           "strategy": "Find the children, who all stay on the ship, then use them to find the adults left.",
@@ -7211,7 +7219,7 @@
           "answerCheck": "答案：(a) 790 adults；(b) 4:1。"
         }
       },
-      "questionZh": "一艘船上有1580人；其中60%是成年人。部分成年人下船后，成年人占剩余人数的20%。求下船的成年人数，以及最后儿童与成年人的人数之比。",
+      "questionZh": "一艘船上有1580名成人和儿童，其中60%是成人。船停靠港口时，一些成人下了船，船上剩下的成人所占的百分比降到20%。(a) 有多少名成人下了船？(b) 留在船上的儿童与成人人数之比是多少？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 83,
@@ -7231,11 +7239,11 @@
     {
       "id": 86,
       "topic": "Ratio",
-      "question": "Chocolate cakes cost $4; strawberry cost $3 more than 2 chocolate cakes. Cake counts were 5:3 and Gibbs sold 8 more. Find total sales.",
+      "question": "Mrs Gibbs sold some chocolate cakes and Mrs Drew sold some strawberry cakes. Each chocolate cake cost $4 and each strawberry cake cost $3 more than 2 chocolate cakes. The number of cakes that Mrs Gibbs and Mrs Drew sold was in the ratio 5 : 3. If Mrs Gibbs sold 8 more cakes than Mrs Drew, how much money did they collect altogether from the sales of the cakes?",
       "answer": "$212",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 33,
+      "sourcePage": 41,
       "solution": {
         "en": {
           "strategy": "Find 1 unit from the 8 extra cakes, then find the number of cakes and the money.",
@@ -7298,7 +7306,7 @@
           "answerCheck": "答案：$212"
         }
       },
-      "questionZh": "巧克力蛋糕每个$4；草莓蛋糕每个比2个巧克力蛋糕贵$3。两种蛋糕的数量之比为5:3，吉布斯卖出的巧克力蛋糕比草莓蛋糕多8个。求总销售额。",
+      "questionZh": "吉布斯太太卖了一些巧克力蛋糕，德鲁太太卖了一些草莓蛋糕。每个巧克力蛋糕$4，每个草莓蛋糕比2个巧克力蛋糕贵$3。吉布斯太太和德鲁太太卖出的蛋糕数之比是5 : 3。如果吉布斯太太比德鲁太太多卖了8个蛋糕，她们卖蛋糕一共收了多少钱？",
       "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 83,
@@ -7318,11 +7326,11 @@
     {
       "id": 87,
       "topic": "Ratio",
-      "question": "Susan sold 1/2 charity tickets; Mark:Jane sold rest 5:3 and Mark exceeded Jane by 18. Tickets cost $1.20. Find total collection.",
+      "question": "Susan, Mark and Jane sold some charity tickets which cost $1.20 each. Susan sold 1/2 of the charity tickets. Mark and Jane sold the rest of the charity tickets in the ratio 5 : 3. If Mark sold 18 more charity tickets than Jane, how much money did they collect in all?",
       "answer": "$172.80",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 33,
+      "sourcePage": 41,
       "solution": {
         "en": {
           "strategy": "Find 1 unit from Mark's 18 extra tickets, then find all the tickets and the money.",
@@ -7377,7 +7385,7 @@
           "answerCheck": "答案：$172.80"
         }
       },
-      "questionZh": "苏珊卖出慈善票的1/2；剩余票中马克与简卖出的数量之比为5:3，马克比简多卖18张。每张票$1.20。求总筹款额。",
+      "questionZh": "苏珊、马克和简卖了一些慈善票，每张$1.20。苏珊卖出了慈善票的1/2。马克和简按5 : 3的比卖出了其余的慈善票。如果马克比简多卖了18张，他们一共收了多少钱？",
       "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 84,
@@ -7397,11 +7405,11 @@
     {
       "id": 88,
       "topic": "Ratio",
-      "question": "Alvin:Zachary:Philip money was 2:5:3. Zachary spent 20%; his remainder was $196 below Alvin-plus-Philip. How much more did Alvin-plus-Zachary have than Philip?",
+      "question": "A sum of money was shared between Alvin, Zachary and Philip in the ratio 2 : 5 : 3 respectively. After Zachary spent 20% of his money, the amount he had left was $196 less than the total amount of money that Alvin and Philip had. How much more money did Alvin and Zachary have than Philip at first?",
       "answer": "$784",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 34,
+      "sourcePage": 42,
       "solution": {
         "en": {
           "strategy": "Find Zachary's units after spending, find 1 unit from the $196 gap, then compare the amounts at first.",
@@ -7456,7 +7464,7 @@
           "answerCheck": "答案：$784"
         }
       },
-      "questionZh": "阿尔文、扎卡里和菲利普的钱数之比为2:5:3。扎卡里花掉20%后，剩下的钱比阿尔文和菲利普的钱数总和少$196。阿尔文和扎卡里的钱数总和比菲利普多多少？",
+      "questionZh": "一笔钱按2 : 5 : 3的比分给阿尔文、扎卡里和菲利普。扎卡里花掉他的钱的20%后，剩下的钱比阿尔文和菲利普的钱的总和少$196。起初阿尔文和扎卡里的钱的总和比菲利普多多少？",
       "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 84,
@@ -7476,11 +7484,11 @@
     {
       "id": 89,
       "topic": "Percentage",
-      "question": "40% of adults left a party; 10% of leavers were men. Men leaving:remaining was 2:5; 105 men were initially present. Find initial women.",
+      "question": "40% of the adults left the party before it ended. 10% of those who left were men. The ratio of the number of men who left the party to the men who remained behind was 2 : 5. If there were 105 men at the party at first, how many women were at the party at first?",
       "answer": "645 women",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 34,
+      "sourcePage": 42,
       "solution": {
         "en": {
           "strategy": "Find the men who left, then all the adults who left, then all the adults, and take away the men.",
@@ -7535,7 +7543,7 @@
           "answerCheck": "答案：645 名女士"
         }
       },
-      "questionZh": "聚会上40%的成年人离开；离开者中有10%是男士。离开的男士与留下的男士人数之比为2:5；起初有105名男士。求起初有多少名女士。",
+      "questionZh": "聚会结束前，40%的成年人离开了。离开的人中有10%是男士。离开聚会的男士人数与留下的男士人数之比是2 : 5。如果聚会上起初有105名男士，起初有多少名女士？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 84,
@@ -7555,11 +7563,11 @@
     {
       "id": 90,
       "topic": "Percentage",
-      "question": "Kate took 30% biscuits; Melissa 25%; Jack took final 80; Ann took 20 more than Melissa. What percentage did Ann take?",
+      "question": "Kate, Melissa, Ann and Jack shared a jar of biscuits. Kate took 30% of the biscuits and Melissa took 25% of the biscuits. Jack took the remaining 80 biscuits. Ann took 20 more biscuits than Melissa. What percentage of the biscuits did Ann take from the jar?",
       "answer": "29%",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 34,
+      "sourcePage": 42,
       "solution": {
         "en": {
           "strategy": "Find the percent left for Ann's extra and Jack, find the biscuits in the jar, then find Ann's percent.",
@@ -7622,7 +7630,7 @@
           "answerCheck": "答案：29%"
         }
       },
-      "questionZh": "凯特拿走30%的饼干；梅利莎拿走25%；杰克拿走最后80块；安拿走的比梅利莎多20块。安拿走了百分之几的饼干？",
+      "questionZh": "凯特、梅利莎、安和杰克分一罐饼干。凯特拿了饼干的30%，梅利莎拿了饼干的25%。杰克拿了剩下的80块饼干。安比梅利莎多拿了20块饼干。安从罐里拿走的饼干占总数的百分比是多少？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 84,
@@ -7642,11 +7650,11 @@
     {
       "id": 91,
       "topic": "Percentage",
-      "question": "Uncle Sam receives 20% of each $8 cup price plus 5% price for every 10 cups. He collected $86.80. How many cups did he sell?",
+      "question": "Uncle Sam sells cups at a shop. For every cup that he sells, he collects 20% of the price of the cup. For every 10 cups that he sells, he earns an extra 5% of the price of a cup. A cup is sold for $8. If he collects $86.80, how many cups does he sell?",
       "answer": "53 cups",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 35,
+      "sourcePage": 43,
       "solution": {
         "en": {
           "strategy": "Find the money for 1 cup and for each 10 cups, then guess and check.",
@@ -7709,7 +7717,7 @@
           "answerCheck": "答案：53 杯"
         }
       },
-      "questionZh": "山姆叔叔从每杯$8的售价中收取20%，并且每卖10杯另收取售价的5%。他共收了$86.80。他卖出了多少杯？",
+      "questionZh": "山姆叔叔在一家商店卖杯子。他每卖出1个杯子，就得到这个杯子售价的20%。他每卖出10个杯子，还额外得到1个杯子售价的5%。每个杯子售价$8。如果他共得到$86.80，他卖出了多少个杯子？",
       "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 85,
@@ -7729,11 +7737,11 @@
     {
       "id": 92,
       "topic": "Percentage",
-      "question": "20% of a class are boys. 20% boys and 10% girls keep pets; 144 girls do not. How many children keep pets?",
+      "question": "In a class, 20% of the students are boys. 20% of the boys and 10% of the girls keep pets. If 144 of the girls do not keep pets, how many children keep pets?",
       "answer": "24 children",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 35,
+      "sourcePage": 43,
       "solution": {
         "en": {
           "strategy": "Find the percent of the class that are girls without pets, find 1%, then add the pet keepers.",
@@ -7796,7 +7804,7 @@
           "answerCheck": "答案：24 名儿童"
         }
       },
-      "questionZh": "一个班级中20%是男生。20%的男生和10%的女生养宠物；144名女生不养宠物。多少名儿童养宠物？",
+      "questionZh": "某班里20%的学生是男生。20%的男生和10%的女生养宠物。如果有144名女生不养宠物，一共有多少名孩子养宠物？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 85,
@@ -7816,11 +7824,11 @@
     {
       "id": 93,
       "topic": "Percentage",
-      "question": "2/5 marbles were red. Of the remainder, 10% were blue and 10% green. Yellow exceeded red by 32. Find blue-plus-green count.",
+      "question": "Samuel had some marbles. 2/5 of them were red. Of the remaining marbles, 10% of them were blue and 10% were green. The rest of the marbles were yellow. If there were 32 more yellow marbles than red marbles, find the total number of blue and green marbles.",
       "answer": "48 blue and green marbles",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 35,
+      "sourcePage": 43,
       "solution": {
         "en": {
           "strategy": "Find each colour's percent, use the 32 difference to find 1%, then find the blue and green marbles.",
@@ -7883,7 +7891,7 @@
           "answerCheck": "答案：48 颗蓝色和绿色弹珠"
         }
       },
-      "questionZh": "弹珠中有2/5是红色的。在其余弹珠中，10%是蓝色的，10%是绿色的。黄色弹珠比红色弹珠多32颗。求蓝色和绿色弹珠的总数。",
+      "questionZh": "塞缪尔有一些弹珠，其中2/5是红色的。在其余的弹珠中，10%是蓝色的，10%是绿色的，剩下的弹珠是黄色的。如果黄色弹珠比红色弹珠多32颗，求蓝色和绿色弹珠的总数。",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 85,
@@ -7903,11 +7911,11 @@
     {
       "id": 94,
       "topic": "Percentage",
-      "question": "Jane had 40% more marbles than Jeffrey. Jane lost 12 and gave Jeffrey 16, then they matched. Find original counts.",
+      "question": "Jane and Jeffrey had some marbles. Jane had 40% more marbles than Jeffrey. When Jane lost 12 marbles and gave 16 marbles to Jeffrey, both of them had an equal number of marbles. How many marbles did each of them have at first?",
       "answer": "Jane: 154; Jeffrey: 110",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 36,
+      "sourcePage": 44,
       "solution": {
         "en": {
           "strategy": "Find how many marbles the 40% difference stands for, then find each person's marbles.",
@@ -7970,7 +7978,7 @@
           "answerCheck": "答案：简：154；杰弗里：110"
         }
       },
-      "questionZh": "简的弹珠比杰弗里的多40%。简丢失12颗并给杰弗里16颗后，两人的弹珠数相等。求两人原来各有多少颗弹珠。",
+      "questionZh": "简和杰弗里有一些弹珠。简的弹珠比杰弗里的多40%。简丢了12颗弹珠，又给了杰弗里16颗弹珠后，2人的弹珠数相等。2人起初各有多少颗弹珠？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 85,
@@ -7990,11 +7998,11 @@
     {
       "id": 95,
       "topic": "Percentage",
-      "question": "Mrs Wood saved 10% salary in month 1 and 50% more in month 2; month-2 saving exceeded month-1 by $496.50. Find 6-month salary.",
+      "question": "Mrs Wood received a fixed monthly salary. She saved 10% of her salary in the first month. The following month, she saved 50% more than what she did in the first month. She saved $496.50 more on the second month than the first month. What was her total salary for 6 months?",
       "answer": "$59580",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 36,
+      "sourcePage": 44,
       "solution": {
         "en": {
           "strategy": "Find the 2nd month's saving percent, use the $496.50 to find 1 month's salary, then multiply by 6.",
@@ -8057,7 +8065,7 @@
           "answerCheck": "答案：$59580"
         }
       },
-      "questionZh": "伍德太太第1个月储蓄工资的10%，第2个月储蓄额比第1个月多50%；第2个月的储蓄额比第1个月多$496.50。求6个月的工资总额。",
+      "questionZh": "伍德太太每月领取固定工资。第1个月她储蓄了工资的10%。第2个月，她储蓄的钱比第1个月多50%。第2个月比第1个月多储蓄了$496.50。她6个月的工资总额是多少？",
       "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 86,
@@ -8077,11 +8085,11 @@
     {
       "id": 96,
       "topic": "Percentage",
-      "question": "A square had area 625 cm². Each side increased 40%. Find percentage area increase.",
+      "question": "The figure shows a square with an area of 625 cm². Find the percentage increase in area if the length of each side is increased by 40%.",
       "answer": "96%",
       "model": "geometry",
       "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-      "sourcePage": 36,
+      "sourcePage": 44,
       "solution": {
         "en": {
           "strategy": "Find the side, make it 40% longer, then compare the 2 areas.",
@@ -8144,7 +8152,7 @@
           "answerCheck": "答案：96%"
         }
       },
-      "questionZh": "一个正方形的面积为625 cm²。每条边增加40%。求面积增加的百分比。",
+      "questionZh": "图中是1个面积为625 cm²的正方形。如果每条边的长度增加40%，求面积增加的百分比。",
       "hintZh": "标出已知的度量。画出示意图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 86,
@@ -8164,11 +8172,11 @@
     {
       "id": 97,
       "topic": "Percentage",
-      "question": "80% of books were second-hand. 10% new and 60% second-hand were English. Adding 15 English gave English:Chinese 3:2. Find initial English and final total.",
+      "question": "80% of the books in a box are second-hand books and the rest are new books. 10% of the new books and 60% of the second-hand books are English books and the rest are Chinese books. After another 15 English books are placed in the box, the ratio of English books to Chinese books is 3 : 2. (a) How many English books are there in the box at first? (b) What is the total number of books in the box in the end?",
       "answer": "(a) 30 English books; (b) 75 books",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 37,
+      "sourcePage": 45,
       "solution": {
         "en": {
           "strategy": "Find the percent of English and Chinese books, then use the 15 added books to find 1 unit.",
@@ -8231,7 +8239,7 @@
           "answerCheck": "答案：(a) 30 本英语书；(b) 75 本书"
         }
       },
-      "questionZh": "书中80%是二手书。新书中有10%是英文书，二手书中有60%是英文书。增加15本英文书后，英文书与中文书之比为3:2。求起初英文书的数量和最后书的总数。",
+      "questionZh": "某个箱子里80%的书是二手书，其余是新书。新书中有10%、二手书中有60%是英文书，其余是中文书。再往箱子里放入15本英文书后，英文书与中文书的数量之比是3 : 2。(a) 箱子里起初有多少本英文书？(b) 最后箱子里一共有多少本书？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 86,
@@ -8255,7 +8263,7 @@
       "answer": "(a) 150%; (b) $125",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 37,
+      "sourcePage": 46,
       "solution": {
         "en": {
           "strategy": "Split the 80% into 10 units, find 1 unit from the $150, then find the increase and the food money.",
@@ -8338,11 +8346,11 @@
     {
       "id": 99,
       "topic": "Percentage",
-      "question": "A theatre had 4500 seats: 10% first-class, 30% second-class, rest third-class. Add 200 first and 250 second. Find final first, second, and third percentage.",
+      "question": "There were 4500 seats in a theatre. 10% of the seats were first-class, 30% were second-class seats and the rest were third-class seats. Another 200 first-class and 250 second-class seats were added to the theatre. (a) How many first-class seats were there in the end? (b) How many second-class seats were there in the end? (c) What percentage of the seats were third-class in the end? (Leave your answer in fraction.)",
       "answer": "(a) 650; (b) 1600; (c) 54 6/11%",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 37,
+      "sourcePage": 47,
       "solution": {
         "en": {
           "strategy": "Find the seats in each class at first, add the new seats, then find the third-class percent.",
@@ -8405,7 +8413,7 @@
           "answerCheck": "答案：(a) 650；(b) 1600；(c) 54 6/11%"
         }
       },
-      "questionZh": "一个剧院有4500个座位：10%是一等座，30%是二等座，其余是三等座。增加200个一等座和250个二等座后，求最后一等、二等和三等座所占的百分比。",
+      "questionZh": "某剧院有4500个座位。其中10%是一等座，30%是二等座，其余是三等座。剧院又增加了200个一等座和250个二等座。(a) 最后有多少个一等座？(b) 最后有多少个二等座？(c) 最后三等座占全部座位的百分比是多少？（答案用分数表示。）",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 87,
@@ -8425,11 +8433,11 @@
     {
       "id": 100,
       "topic": "Percentage",
-      "question": "Jeremy and Alicia had $360; Jeremy had $24 more. Alicia spent 3 times Jeremy’s spending and retained 1/2 Jeremy’s remainder. Find Jeremy initial and remainder.",
+      "question": "Jeremy and Alicia had a total of $360. Jeremy had $24 more than Alicia. Alicia spent 3 times as much money as Jeremy and was left with 50% of the amount of money Jeremy had left. (a) How much did Jeremy have at first? (b) How much had Jeremy left?",
       "answer": "(a) $192; (b) $163.20",
       "model": "money-units",
       "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-      "sourcePage": 38,
+      "sourcePage": 48,
       "solution": {
         "en": {
           "strategy": "Find Jeremy's money at first, then use units and parts to find what Jeremy had left.",
@@ -8440,7 +8448,7 @@
             },
             {
               "title": "Set up units and parts",
-              "text": "Jeremy spent 1 unit and Alicia spent 3 units. Call Alicia's money left 1 part. Jeremy had 2 times as much left, so 2 parts."
+              "text": "Jeremy spent 1 unit and Alicia spent 3 units. Call Alicia's money left 1 part. It is 50% of Jeremy's, and 50% = 1/2. So Jeremy had 2 parts left."
             },
             {
               "title": "Compare the 2 totals",
@@ -8470,7 +8478,7 @@
             },
             {
               "title": "设单位和份数",
-              "text": "杰里米花1个单位，艾丽西亚花3个单位。艾丽西亚剩下的钱算1份。杰里米剩下的是她的2倍，就是2份。"
+              "text": "杰里米花1个单位，艾丽西亚花3个单位。艾丽西亚剩下的钱算1份。它是杰里米剩下的50%，50% = 1/2。所以杰里米剩下2份。"
             },
             {
               "title": "比较两人的钱",
@@ -8492,7 +8500,7 @@
           "answerCheck": "答案：(a) $192；(b) $163.20"
         }
       },
-      "questionZh": "杰里米和艾丽西亚共有$360；杰里米比艾丽西亚多$24。艾丽西亚的花费是杰里米花费的3倍，并且她剩下的钱是杰里米余款的1/2。求杰里米原有的钱和余款。",
+      "questionZh": "杰里米和艾丽西亚共有$360。杰里米比艾丽西亚多$24。艾丽西亚花的钱是杰里米的3倍，她剩下的钱是杰里米剩下的钱的50%。(a) 杰里米起初有多少钱？(b) 杰里米还剩多少钱？",
       "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 88,
@@ -8512,11 +8520,11 @@
     {
       "id": 101,
       "topic": "Percentage",
-      "question": "Crate A had 207 pears, 176 mangoes; B had 293 pears, 274 mangoes. Moving fruit B→A made pears 40% A and 70% B. Find fruit moved.",
+      "question": "There were 207 pears and 176 mangoes in crate A. There were 293 pears and 274 mangoes in crate B. Robert moved some pears and mangoes from crate B to crate A. In the end, 40% of the fruit in crate A and 70% of the fruit in crate B were pears. How many pieces of fruit did Robert move from crate B to crate A?",
       "answer": "167 fruit",
       "model": "fraction-of-remainder",
       "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-      "sourcePage": 38,
+      "sourcePage": 48,
       "solution": {
         "en": {
           "strategy": "Find the total pears and mangoes, write 2 equations in units, then find the fruit moved.",
@@ -8579,7 +8587,7 @@
           "answerCheck": "答案：167 个水果"
         }
       },
-      "questionZh": "箱子A中有207个梨和176个芒果；箱子B中有293个梨和274个芒果。将水果从B移到A后，A中的梨占水果总数的40%，B中的梨占水果总数的70%。求转移了多少个水果。",
+      "questionZh": "A箱里有207个梨和176个芒果，B箱里有293个梨和274个芒果。罗伯特把一些梨和芒果从B箱移到A箱。最后，A箱里40%的水果和B箱里70%的水果是梨。罗伯特从B箱移到A箱的水果一共有多少个？",
       "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
       "answerVisual": {
         "sourcePdfPage": 88,

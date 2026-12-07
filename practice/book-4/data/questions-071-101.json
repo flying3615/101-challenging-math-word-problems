@@ -10,29 +10,45 @@
     "hintZh": "9个小正方形组成一个3×3方阵。先求大正方形的边长，再求面积。",
     "solution": {
       "en": {
-        "strategy": "Arrange the 9 equal squares in a 3-by-3 large square.",
+        "strategy": "Find the side of the large square, then find its area.",
         "steps": [
           {
-            "title": "Find the large side",
-            "text": "Since 9 squares make 3 rows of 3, the large square’s side is 3 × 7 = 21 cm."
+            "title": "Draw the large square",
+            "text": "9 small squares make 3 rows of 3 squares. So each side of the large square is 3 small sides."
+          },
+          {
+            "title": "Find the side of the large square",
+            "text": "Each small side is 7 cm. 3 small sides make 3 × 7 = 21 cm."
           },
           {
             "title": "Find the area",
-            "text": "Its area is 21 × 21 = 441 cm²."
+            "text": "Area = length × breadth. The large square is 21 cm by 21 cm. 21 × 21 = 441 cm²."
+          },
+          {
+            "title": "Check",
+            "text": "1 small square has an area of 7 × 7 = 49 cm². 9 small squares give 9 × 49 = 441 cm², which is correct."
           }
         ],
         "answerCheck": "Therefore, the answer is 441 cm²."
       },
       "zh-Hans": {
-        "strategy": "把9个相同的小正方形看成3×3的排列。",
+        "strategy": "先求大正方形的边长，再求它的面积。",
         "steps": [
           {
-            "title": "求大正方形边长",
-            "text": "9个小正方形排成3行3列，所以大正方形边长是3 × 7 = 21 cm。"
+            "title": "画出大正方形",
+            "text": "9个小正方形排成3行，每行3个。所以大正方形的每条边是3条小边。"
+          },
+          {
+            "title": "求大正方形的边长",
+            "text": "每条小边长7 cm。3条小边是3 × 7 = 21 cm。"
           },
           {
             "title": "求面积",
-            "text": "大正方形面积是21 × 21 = 441 cm²。"
+            "text": "面积 = 长 × 宽。大正方形是21 cm × 21 cm。21 × 21 = 441 cm²。"
+          },
+          {
+            "title": "检查",
+            "text": "1个小正方形的面积是7 × 7 = 49 cm²。9个小正方形是9 × 49 = 441 cm²，正确。"
           }
         ],
         "answerCheck": "所以答案是441 cm²。"
@@ -56,45 +72,69 @@
   {
     "id": 72,
     "topic": "Area & Perimeter",
-    "question": "The diagram shows a square ABCD with an area of 81 cm². A is the top left corner, B the top right, C the bottom right and D the bottom left. A step-shaped line runs from G on side AD horizontally to H, then vertically up to E, then horizontally to F on side BC, so E is level with F and the unshaded portion is ABFEHG. AG is 7 cm, and BF is the same length as GD. Find the perimeter of the unshaded portion.",
+    "question": "The diagram shows a square ABCD with an area of 81 cm². A is the top left corner, B the top right, C the bottom right and D the bottom left. A step-shaped line runs from G on side AD horizontally to H, then vertically up to E, then horizontally to F on side BC, so E is level with F and the unshaded portion is ABFEHG. AG is 7 cm, BF is the same length as GD, and GH is the same length as EF. Find the perimeter of the unshaded portion.",
     "answer": "32 cm",
     "model": "geometry",
     "hint": "The square's side is 9 cm, so BF = GD = 9 − 7 = 2 cm and EH = 7 − 2 = 5 cm. GH and EF together span the full 9 cm. Remember that the 2 step edges are part of the perimeter.",
-    "questionZh": "图中正方形ABCD的面积是81 cm²。A是左上角，B是右上角，C是右下角，D是左下角。一条阶梯形的线从AD边上的G点水平向右到H点，再竖直向上到E点，然后水平向右到BC边上的F点，因此E与F等高，未阴影部分是ABFEHG。AG是7 cm，BF与GD等长。求未阴影部分的周长。",
+    "questionZh": "图中正方形ABCD的面积是81 cm²。A是左上角，B是右上角，C是右下角，D是左下角。阶梯形的线从AD边上的G点水平向右到H点，再竖直向上到E点，然后水平向右到BC边上的F点，因此E与F等高，未阴影部分是ABFEHG。AG是7 cm，BF与GD等长，GH与EF也等长。求未阴影部分的周长。",
     "hintZh": "正方形的边长是9 cm，所以BF = GD = 9 − 7 = 2 cm，EH = 7 − 2 = 5 cm。GH与EF合起来正好是整条边9 cm。注意2段阶梯边也属于周长。",
     "solution": {
       "en": {
-        "strategy": "Use the square’s side and combine the two horizontal step segments.",
+        "strategy": "Find the square's side, then each missing side, then add the unshaded part's sides.",
         "steps": [
           {
-            "title": "Find the needed side lengths",
-            "text": "The square side is √81 = 9 cm. GD = 9 − 7 = 2 cm, so BF = 2 cm. Also EH = AG − BF = 7 − 2 = 5 cm."
+            "title": "Find the side of the square",
+            "text": "The area is 81 cm². 9 × 9 = 81, so each side is 9 cm. So AB = 9 cm."
           },
           {
-            "title": "Combine the horizontal segments",
-            "text": "GH and EF together span the square’s full width, so GH + EF = 9 cm."
+            "title": "Find BF and GD",
+            "text": "AD is 9 cm and AG is 7 cm. So GD = 9 − 7 = 2 cm. BF is the same length as GD, so BF = 2 cm."
           },
           {
-            "title": "Add the boundary",
-            "text": "Perimeter ABFEHG = AB + BF + (EF + HG) + EH + GA = 9 + 2 + 9 + 5 + 7 = 32 cm."
+            "title": "Find EH",
+            "text": "EH goes up from the level of G to the level of F. G is 7 cm below A, and F is 2 cm below B. So EH = 7 − 2 = 5 cm."
+          },
+          {
+            "title": "Find GH + EF",
+            "text": "GH and EF are the 2 flat parts of the step. Together they reach right across the square. So GH + EF = 9 cm."
+          },
+          {
+            "title": "Add the sides",
+            "text": "Perimeter = AB + BF + (GH + EF) + EH + GA. 9 + 2 + 9 + 5 + 7 = 32 cm."
+          },
+          {
+            "title": "Check",
+            "text": "The left side GA is 7 cm. The right parts BF and EH make 2 + 5 = 7 cm too. The top AB and GH + EF are both 9 cm. 2 × 7 + 2 × 9 = 32 cm, which is correct."
           }
         ],
         "answerCheck": "Therefore, the answer is 32 cm."
       },
       "zh-Hans": {
-        "strategy": "先求正方形边长，再把两段水平阶梯边合并。",
+        "strategy": "先求正方形的边长，再求每条缺少的边，最后把未阴影部分的边加起来。",
         "steps": [
           {
-            "title": "求各边长度",
-            "text": "正方形边长是√81 = 9 cm。GD = 9 − 7 = 2 cm，所以BF = 2 cm；EH = AG − BF = 7 − 2 = 5 cm。"
+            "title": "求正方形的边长",
+            "text": "面积是81 cm²。9 × 9 = 81，所以每条边长9 cm。所以AB = 9 cm。"
           },
           {
-            "title": "合并水平边",
-            "text": "GH与EF合起来正好横跨正方形的宽，因此GH + EF = 9 cm。"
+            "title": "求BF和GD",
+            "text": "AD长9 cm，AG长7 cm。所以GD = 9 − 7 = 2 cm。BF与GD等长，所以BF = 2 cm。"
           },
           {
-            "title": "相加求周长",
-            "text": "ABFEHG的周长 = AB + BF + (EF + HG) + EH + GA = 9 + 2 + 9 + 5 + 7 = 32 cm。"
+            "title": "求EH",
+            "text": "EH从G的高度向上到F的高度。G在A下面7 cm，F在B下面2 cm。所以EH = 7 − 2 = 5 cm。"
+          },
+          {
+            "title": "求GH + EF",
+            "text": "GH和EF是台阶上2段平的部分。它们合起来正好横跨整个正方形。所以GH + EF = 9 cm。"
+          },
+          {
+            "title": "把边加起来",
+            "text": "周长 = AB + BF + (GH + EF) + EH + GA。9 + 2 + 9 + 5 + 7 = 32 cm。"
+          },
+          {
+            "title": "检查",
+            "text": "左边GA长7 cm。右边BF和EH合起来是2 + 5 = 7 cm。上边AB和GH + EF都是9 cm。2 × 7 + 2 × 9 = 32 cm，正确。"
           }
         ],
         "answerCheck": "所以答案是32 cm。"
@@ -126,37 +166,61 @@
     "hintZh": "周长包含2条长和2条宽。把1条宽设为1份，长设为3份。",
     "solution": {
       "en": {
-        "strategy": "Use the 3:1 length-to-breadth ratio in the perimeter.",
+        "strategy": "Draw the perimeter in units, find the breadth and the length, then find the area.",
         "steps": [
           {
-            "title": "Split the perimeter into units",
-            "text": "Two lengths and two breadths make 2 × 3 + 2 × 1 = 8 equal units. Each unit is 288 ÷ 8 = 36 cm."
+            "title": "Draw a model",
+            "text": "Draw 2 lengths and 2 breadths. The length is 3 times the breadth. So each length is 3 units and each breadth is 1 unit."
           },
           {
-            "title": "Find the dimensions",
-            "text": "Breadth = 36 cm and length = 3 × 36 = 108 cm."
+            "title": "Count the units",
+            "text": "The perimeter has 3 + 3 + 1 + 1 = 8 units. 8 units → 288 cm."
+          },
+          {
+            "title": "Find the breadth",
+            "text": "1 unit → 288 ÷ 8 = 36 cm. The breadth is 1 unit, so it is 36 cm."
+          },
+          {
+            "title": "Find the length",
+            "text": "The length is 3 units. 3 × 36 = 108 cm."
           },
           {
             "title": "Find the area",
-            "text": "Area = 108 × 36 = 3888 cm²."
+            "text": "Area = length × breadth. 108 × 36 = 3888 cm²."
+          },
+          {
+            "title": "Check",
+            "text": "Perimeter = 108 + 108 + 36 + 36 = 288 cm, which is correct. 108 = 3 × 36, so the length is 3 times the breadth."
           }
         ],
         "answerCheck": "Therefore, the answer is 3888 cm²."
       },
       "zh-Hans": {
-        "strategy": "把长与宽按3:1分份，并利用周长。",
+        "strategy": "把周长画成份数，求出宽和长，再求面积。",
         "steps": [
           {
-            "title": "把周长分成等份",
-            "text": "两条长和两条宽共有2 × 3 + 2 × 1 = 8份。每份为288 ÷ 8 = 36 cm。"
+            "title": "画线段图",
+            "text": "画2条长和2条宽。长是宽的3倍。所以每条长是3份，每条宽是1份。"
           },
           {
-            "title": "求长和宽",
-            "text": "宽为36 cm，长为3 × 36 = 108 cm。"
+            "title": "数份数",
+            "text": "周长一共是3 + 3 + 1 + 1 = 8份。8份 → 288 cm。"
+          },
+          {
+            "title": "求宽",
+            "text": "1份 → 288 ÷ 8 = 36 cm。宽是1份，所以宽是36 cm。"
+          },
+          {
+            "title": "求长",
+            "text": "长是3份。3 × 36 = 108 cm。"
           },
           {
             "title": "求面积",
-            "text": "面积 = 108 × 36 = 3888 cm²。"
+            "text": "面积 = 长 × 宽。108 × 36 = 3888 cm²。"
+          },
+          {
+            "title": "检查",
+            "text": "周长 = 108 + 108 + 36 + 36 = 288 cm，正确。108 = 3 × 36，所以长是宽的3倍。"
           }
         ],
         "answerCheck": "所以答案是3888 cm²。"
@@ -188,37 +252,53 @@
     "hintZh": "由面积求正方形边长，再求周长。这个周长是原来铁丝的2/3。",
     "solution": {
       "en": {
-        "strategy": "The square’s perimeter is two-thirds of the original wire.",
+        "strategy": "Find the square's side, then the wire for the square, then the whole wire.",
         "steps": [
           {
-            "title": "Find the square side",
-            "text": "A square with area 36 cm² has side √36 = 6 cm."
+            "title": "Find the side of the square",
+            "text": "The area is 36 cm². 6 × 6 = 36, so each side is 6 cm."
           },
           {
-            "title": "Find the used wire",
-            "text": "Its perimeter is 4 × 6 = 24 cm. This is 2/3 of the original wire."
+            "title": "Find the wire for the square",
+            "text": "The wire goes all round the square. So it equals the perimeter. 4 × 6 = 24 cm."
           },
           {
-            "title": "Find the original length",
-            "text": "Original length = 24 ÷ 2 × 3 = 36 cm."
+            "title": "Draw a model",
+            "text": "Draw the whole wire as 3 units. The square used 2/3 of the wire. So 2 units → 24 cm."
+          },
+          {
+            "title": "Find the whole wire",
+            "text": "1 unit → 24 ÷ 2 = 12 cm. The whole wire is 3 units. 3 × 12 = 36 cm."
+          },
+          {
+            "title": "Check",
+            "text": "2/3 of 36 cm is 24 cm. A 24 cm square has sides of 24 ÷ 4 = 6 cm. 6 × 6 = 36 cm², which is correct."
           }
         ],
         "answerCheck": "Therefore, the answer is 36 cm."
       },
       "zh-Hans": {
-        "strategy": "正方形的周长就是原来铁丝的2/3。",
+        "strategy": "先求正方形的边长，再求做正方形用的铁丝，最后求整根铁丝。",
         "steps": [
           {
-            "title": "求正方形边长",
-            "text": "正方形面积为36 cm²，所以边长是√36 = 6 cm。"
+            "title": "求正方形的边长",
+            "text": "面积是36 cm²。6 × 6 = 36，所以每条边长6 cm。"
           },
           {
-            "title": "求弯成正方形的铁丝长度",
-            "text": "正方形周长为4 × 6 = 24 cm，这占原来铁丝的2/3。"
+            "title": "求做正方形的铁丝",
+            "text": "铁丝围正方形一圈，所以等于周长。4 × 6 = 24 cm。"
           },
           {
-            "title": "求原来长度",
-            "text": "原来铁丝长度 = 24 ÷ 2 × 3 = 36 cm。"
+            "title": "画线段图",
+            "text": "把整根铁丝画成3份。正方形用了铁丝的2/3。所以2份 → 24 cm。"
+          },
+          {
+            "title": "求整根铁丝",
+            "text": "1份 → 24 ÷ 2 = 12 cm。整根铁丝是3份。3 × 12 = 36 cm。"
+          },
+          {
+            "title": "检查",
+            "text": "36 cm的2/3是24 cm。24 cm围成的正方形边长是24 ÷ 4 = 6 cm。6 × 6 = 36 cm²，正确。"
           }
         ],
         "answerCheck": "所以答案是36 cm。"
@@ -250,37 +330,61 @@
     "hintZh": "边框在两端各增加4 cm，所以纸宽是8 + 4 + 4 cm，而画长是24 − 4 − 4 cm。再用纸的面积减去画的面积。",
     "solution": {
       "en": {
-        "strategy": "Find the paper and picture areas, then subtract.",
+        "strategy": "Find the paper's area and the picture's area, then subtract.",
         "steps": [
           {
-            "title": "Find the two dimensions",
-            "text": "The paper breadth is 8 + 4 + 4 = 16 cm. The picture length is 24 − 4 − 4 = 16 cm."
+            "title": "Find the breadth of the paper",
+            "text": "The picture is 8 cm wide. The border adds 4 cm on each side. 8 + 4 + 4 = 16 cm."
           },
           {
-            "title": "Find both areas",
-            "text": "Paper area = 24 × 16 = 384 cm². Picture area = 16 × 8 = 128 cm²."
+            "title": "Find the area of the paper",
+            "text": "Area = length × breadth. The paper is 24 cm by 16 cm. 24 × 16 = 384 cm²."
           },
           {
-            "title": "Find the border area",
-            "text": "Border area = 384 − 128 = 256 cm²."
+            "title": "Find the length of the picture",
+            "text": "The paper is 24 cm long. Take away 4 cm of border at each end. 24 − 4 − 4 = 16 cm."
+          },
+          {
+            "title": "Find the area of the picture",
+            "text": "The picture is 16 cm by 8 cm. 16 × 8 = 128 cm²."
+          },
+          {
+            "title": "Find the area of the border",
+            "text": "The border is the paper without the picture. 384 − 128 = 256 cm²."
+          },
+          {
+            "title": "Check",
+            "text": "Put the picture back: 256 + 128 = 384 cm². This is 24 × 16, the paper's area, which is correct."
           }
         ],
         "answerCheck": "Therefore, the answer is 256 cm²."
       },
       "zh-Hans": {
-        "strategy": "先求纸和画的面积，再用两者相减。",
+        "strategy": "先求纸的面积和画的面积，再相减。",
         "steps": [
           {
-            "title": "求两个尺寸",
-            "text": "纸的宽是8 + 4 + 4 = 16 cm。画的长是24 − 4 − 4 = 16 cm。"
+            "title": "求纸的宽",
+            "text": "画宽8 cm。边框在两侧各加4 cm。8 + 4 + 4 = 16 cm。"
           },
           {
-            "title": "求两个面积",
-            "text": "纸的面积 = 24 × 16 = 384 cm²。画的面积 = 16 × 8 = 128 cm²。"
+            "title": "求纸的面积",
+            "text": "面积 = 长 × 宽。纸是24 cm × 16 cm。24 × 16 = 384 cm²。"
           },
           {
-            "title": "求边框面积",
-            "text": "边框面积 = 384 − 128 = 256 cm²。"
+            "title": "求画的长",
+            "text": "纸长24 cm。两端各减去4 cm的边框。24 − 4 − 4 = 16 cm。"
+          },
+          {
+            "title": "求画的面积",
+            "text": "画是16 cm × 8 cm。16 × 8 = 128 cm²。"
+          },
+          {
+            "title": "求边框的面积",
+            "text": "边框就是纸去掉画的部分。384 − 128 = 256 cm²。"
+          },
+          {
+            "title": "检查",
+            "text": "把画加回去：256 + 128 = 384 cm²。这就是24 × 16，纸的面积，正确。"
           }
         ],
         "answerCheck": "所以答案是256 cm²。"
@@ -312,37 +416,61 @@
     "hintZh": "长方形的面积是180 cm²，所以1个正方形的周长是它的1/2，即90 cm。把3个正方形的周长、2个长方形的周长和剩下的20 cm相加。",
     "solution": {
       "en": {
-        "strategy": "Find the square perimeter from half the rectangle area, then total all wire pieces.",
+        "strategy": "Find the rectangle's perimeter and area, then the square's perimeter, then add all the wire.",
         "steps": [
           {
-            "title": "Find one square perimeter",
-            "text": "Rectangle area = 15 × 12 = 180 cm². One square perimeter is 1/2 × 180 = 90 cm."
+            "title": "Find the rectangle's perimeter",
+            "text": "A rectangle has 2 lengths and 2 breadths. 15 + 12 = 27 cm. 2 × 27 = 54 cm."
           },
           {
-            "title": "Find wire used for the shapes",
-            "text": "Three squares use 3 × 90 = 270 cm. One rectangle perimeter is 2 × (15 + 12) = 54 cm, so two rectangles use 2 × 54 = 108 cm."
+            "title": "Find the rectangle's area",
+            "text": "Area = length × breadth. 15 × 12 = 180 cm²."
           },
           {
-            "title": "Add the leftover wire",
-            "text": "Total wire = 270 + 108 + 20 = 398 cm."
+            "title": "Find the square's perimeter",
+            "text": "The square's perimeter is 1/2 of the rectangle's area. 180 ÷ 2 = 90 cm."
+          },
+          {
+            "title": "Find the wire for the shapes",
+            "text": "3 squares use 3 × 90 = 270 cm. 2 rectangles use 2 × 54 = 108 cm."
+          },
+          {
+            "title": "Find the whole wire",
+            "text": "Add the wire for the shapes and the 20 cm left. 270 + 108 + 20 = 398 cm."
+          },
+          {
+            "title": "Check",
+            "text": "Work backwards: 398 − 20 = 378 cm for the shapes. 378 − 108 = 270 cm for the squares. 270 ÷ 3 = 90 cm each, which is correct."
           }
         ],
         "answerCheck": "Therefore, the answer is 398 cm."
       },
       "zh-Hans": {
-        "strategy": "先由长方形面积求正方形周长，再把所有铁丝相加。",
+        "strategy": "先求长方形的周长和面积，再求正方形的周长，最后把所有铁丝加起来。",
         "steps": [
           {
-            "title": "求1个正方形周长",
-            "text": "长方形面积 = 15 × 12 = 180 cm²。1个正方形周长是180的1/2，即90 cm。"
+            "title": "求长方形的周长",
+            "text": "长方形有2条长和2条宽。15 + 12 = 27 cm。2 × 27 = 54 cm。"
           },
           {
-            "title": "求图形使用的铁丝",
-            "text": "3个正方形用3 × 90 = 270 cm。1个长方形周长 = 2 × (15 + 12) = 54 cm，2个长方形用2 × 54 = 108 cm。"
+            "title": "求长方形的面积",
+            "text": "面积 = 长 × 宽。15 × 12 = 180 cm²。"
           },
           {
-            "title": "加上剩余铁丝",
-            "text": "铁丝总长 = 270 + 108 + 20 = 398 cm。"
+            "title": "求正方形的周长",
+            "text": "正方形的周长是长方形面积的1/2。180 ÷ 2 = 90 cm。"
+          },
+          {
+            "title": "求做图形的铁丝",
+            "text": "3个正方形用3 × 90 = 270 cm。2个长方形用2 × 54 = 108 cm。"
+          },
+          {
+            "title": "求整根铁丝",
+            "text": "把做图形的铁丝和剩下的20 cm加起来。270 + 108 + 20 = 398 cm。"
+          },
+          {
+            "title": "检查",
+            "text": "倒推：398 − 20 = 378 cm用来做图形。378 − 108 = 270 cm用来做正方形。270 ÷ 3 = 90 cm，正确。"
           }
         ],
         "answerCheck": "所以答案是398 cm。"
@@ -369,42 +497,66 @@
     "question": "The diagram shows rectangle EFGH inside rectangle ABCD. The perimeter of EFGH is 180 cm and EF is 24 cm. The gap between AB and EF is 10 cm, and the gap between HG and DC is 13 cm. Y lies on AD and Z lies on BC, and YH is 2 times GZ. If YH is 12 cm, what is the area of rectangle ABCD?",
     "answer": "3738 cm²",
     "model": "geometry",
-    "hint": "Use the perimeter of EFGH with EF = 24 cm to find EH. GZ is 1/2 of YH. Each side of ABCD is then the sum of 3 pieces: 10 + EH + 13 across, and YH + EF + GZ down.",
+    "hint": "Use the perimeter of EFGH with EF = 24 cm to find EH. GZ is 1/2 of YH. Each side of ABCD is then the sum of 3 pieces: 10 + EH + 13 down, and YH + EF + GZ across.",
     "questionZh": "图中长方形EFGH在长方形ABCD的内部。EFGH的周长是180 cm，EF是24 cm。AB与EF之间的距离是10 cm，HG与DC之间的距离是13 cm。Y在AD上，Z在BC上，YH是GZ的2倍。若YH是12 cm，长方形ABCD的面积是多少？",
-    "hintZh": "利用EFGH的周长和EF = 24 cm求EH。GZ是YH的1/2。于是ABCD的每条边都是3段之和：一个方向是10 + EH + 13，另一个方向是YH + EF + GZ。",
+    "hintZh": "利用EFGH的周长和EF = 24 cm求EH。GZ是YH的1/2。于是ABCD的每条边都是3段之和：竖直方向是10 + EH + 13，水平方向是YH + EF + GZ。",
     "solution": {
       "en": {
-        "strategy": "Use the inner rectangle’s perimeter, then add the surrounding gaps.",
+        "strategy": "Find EH, then the length and breadth of ABCD, then its area.",
         "steps": [
           {
             "title": "Find EH",
-            "text": "For EFGH, 2 × (EF + EH) = 180. Thus EF + EH = 90 and EH = 90 − 24 = 66 cm."
+            "text": "EF = HG = 24 cm. The other 2 sides are 180 − 24 − 24 = 132 cm. So EH = FG = 132 ÷ 2 = 66 cm."
           },
           {
-            "title": "Find the outer dimensions",
-            "text": "GZ = 12 ÷ 2 = 6 cm. One outer side is 10 + 66 + 13 = 89 cm; the other is 12 + 24 + 6 = 42 cm."
+            "title": "Find the length of ABCD",
+            "text": "Go from AB down to DC. Add the 10 cm gap, EH and the 13 cm gap. 10 + 66 + 13 = 89 cm."
           },
           {
-            "title": "Find the outer area",
-            "text": "Area of ABCD = 89 × 42 = 3738 cm²."
+            "title": "Find GZ",
+            "text": "YH is 2 times GZ. So GZ = 12 ÷ 2 = 6 cm."
+          },
+          {
+            "title": "Find the breadth of ABCD",
+            "text": "Across from Y to Z there is YH, then HG, then GZ. 12 + 24 + 6 = 42 cm."
+          },
+          {
+            "title": "Find the area",
+            "text": "Area = length × breadth. 89 × 42 = 3738 cm²."
+          },
+          {
+            "title": "Check",
+            "text": "Perimeter of EFGH = 24 + 66 + 24 + 66 = 180 cm, which is correct. Also 12 = 2 × 6, so YH is 2 times GZ."
           }
         ],
         "answerCheck": "Therefore, the answer is 3738 cm²."
       },
       "zh-Hans": {
-        "strategy": "先由内长方形周长求EH，再把周围的间隔加上。",
+        "strategy": "先用EFGH的周长求EH，再求ABCD的长和宽，最后求面积。",
         "steps": [
           {
             "title": "求EH",
-            "text": "EFGH的周长满足2 × (EF + EH) = 180，所以EF + EH = 90，EH = 90 − 24 = 66 cm。"
+            "text": "EF = HG = 24 cm。另外2条边是180 − 24 − 24 = 132 cm。所以EH = FG = 132 ÷ 2 = 66 cm。"
           },
           {
-            "title": "求外长方形的长和宽",
-            "text": "GZ = 12 ÷ 2 = 6 cm。一个方向为10 + 66 + 13 = 89 cm，另一个方向为12 + 24 + 6 = 42 cm。"
+            "title": "求ABCD的长",
+            "text": "从AB向下到DC，依次是10 cm的距离、EH、13 cm的距离。10 + 66 + 13 = 89 cm。"
           },
           {
-            "title": "求外长方形面积",
-            "text": "ABCD的面积 = 89 × 42 = 3738 cm²。"
+            "title": "求GZ",
+            "text": "YH是GZ的2倍。所以GZ = 12 ÷ 2 = 6 cm。"
+          },
+          {
+            "title": "求ABCD的宽",
+            "text": "从Y横着到Z，依次是YH、HG、GZ。12 + 24 + 6 = 42 cm。"
+          },
+          {
+            "title": "求面积",
+            "text": "面积 = 长 × 宽。89 × 42 = 3738 cm²。"
+          },
+          {
+            "title": "检查",
+            "text": "EFGH的周长 = 24 + 66 + 24 + 66 = 180 cm，正确。12 = 2 × 6，所以YH是GZ的2倍。"
           }
         ],
         "answerCheck": "所以答案是3738 cm²。"
@@ -428,45 +580,69 @@
   {
     "id": 78,
     "topic": "Area & Perimeter",
-    "question": "Mr Cox wants to put a fence around his garden. The garden is a strip 6 m wide shaped like a corner: it runs 34 m along the top, then turns and runs down the right-hand side, so the garden measures 34 m from top to bottom. It is made up of 2 similar rectangles and 3 similar squares. If it costs $23 to fence 2 m of his garden, how much will Mr Cox have to pay to fence the entire garden?",
+    "question": "Mr Cox wants to put a fence around his garden. His garden is in the shape of 2 similar rectangles and 3 similar squares. If it costs $23 to fence 2 m of his garden, how much will Mr Cox have to pay to fence the entire garden? The figure shows the garden. Along the top is a strip 34 m long: 2 squares on the left, then 1 rectangle. A 3rd square sits below the left-hand square. The 2nd rectangle stands upright below the right-hand end of the top strip. Each square has sides of 6 m, and each rectangle is 6 m wide.",
     "answer": "$1564",
     "model": "geometry",
-    "hint": "The strip is 6 m wide, so each square has a side of 6 m. The outline has 6 edges: 2 of 34 m, 2 of 28 m and 2 of 6 m. Find the cost of 1 m before multiplying.",
-    "questionZh": "考克斯先生想在花园周围围篱笆。花园是一条宽6 m的地带，形状像一个拐角：先沿上边延伸34 m，然后转向沿右边向下，因此花园从上到下也是34 m。它由2个相同的长方形和3个相同的正方形组成。若给花园2 m围篱笆的费用是$23，考克斯先生给整个花园围篱笆要付多少钱？",
-    "hintZh": "地带宽6 m，所以每个正方形的边长是6 m。外轮廓有6条边：2条34 m、2条28 m、2条6 m。先算出1 m的费用，再相乘。",
+    "hint": "Each square has a side of 6 m, so each rectangle is 34 − 6 − 6 = 22 m long. Find every side of the outline and add them. Find the cost of 1 m before multiplying.",
+    "questionZh": "考克斯先生想在花园周围围篱笆。他的花园由2个相同的长方形和3个相同的正方形组成。若给花园围2 m篱笆的费用是$23，考克斯先生给整个花园围篱笆要付多少钱？图中显示了这个花园：上边是长34 m的长条，左边是2个正方形，接着是1个长方形。第3个正方形在左边那个正方形的下面。第2个长方形竖着放在上边长条右端的下面。每个正方形的边长是6 m，每个长方形宽6 m。",
+    "hintZh": "每个正方形的边长是6 m，所以每个长方形长34 − 6 − 6 = 22 m。求出外轮廓每条边的长度，再全部相加。先算出1 m的费用，再相乘。",
     "solution": {
       "en": {
-        "strategy": "Find the corner strip’s perimeter from its six outer edges, then apply the fence rate.",
+        "strategy": "Find each rectangle's length, add all the sides of the garden, then find the cost.",
         "steps": [
           {
-            "title": "Find the missing edge length",
-            "text": "The strip is 6 m wide, so each 28 m edge is 34 − 6 = 28 m."
+            "title": "Find each rectangle's length",
+            "text": "The top strip is 34 m. It holds 2 squares of 6 m and 1 rectangle. So each rectangle is 34 − 6 − 6 = 22 m long."
+          },
+          {
+            "title": "Find the right-hand sides",
+            "text": "The right edge runs down the strip and the upright rectangle: 22 + 6 = 28 m. The upright rectangle's bottom is 6 m. Its left edge is 22 m."
+          },
+          {
+            "title": "Find the lower sides",
+            "text": "The upright rectangle covers 6 m under the top rectangle. So 22 − 6 = 16 m shows. The right-hand top square shows 6 m. The 3rd square shows 2 edges of 6 m. The left edge is 2 squares tall: 6 + 6 = 12 m."
           },
           {
             "title": "Find the perimeter",
-            "text": "The perimeter is 2 × 34 + 2 × 28 + 2 × 6 = 136 m."
+            "text": "Add all the sides. 34 + 28 + 6 + 22 + 16 + 6 + 6 + 6 + 12 = 136 m."
           },
           {
-            "title": "Find the fencing cost",
-            "text": "The cost per metre is $23 ÷ 2 = $11.50. Thus the cost is 136 × $11.50 = $1564."
+            "title": "Find the cost",
+            "text": "2 m cost $23, so 1 m costs $23 ÷ 2 = $11.50. 136 × $11.50 = $1564."
+          },
+          {
+            "title": "Check",
+            "text": "The bottom edges 6 + 16 + 6 + 6 = 34 m match the 34 m top. 136 m is 136 ÷ 2 = 68 lots of 2 m. 68 × $23 = $1564, which is correct."
           }
         ],
         "answerCheck": "Therefore, the answer is $1564."
       },
       "zh-Hans": {
-        "strategy": "由外轮廓的6条边求周长，再按篱笆单价计算。",
+        "strategy": "先求每个长方形的长，再把花园所有的边加起来，最后求费用。",
         "steps": [
           {
-            "title": "求较短边",
-            "text": "地带宽为6 m，所以每条28 m的边长为34 − 6 = 28 m。"
+            "title": "求每个长方形的长",
+            "text": "上边的长条长34 m。它由2个边长6 m的正方形和1个长方形组成。所以每个长方形长34 − 6 − 6 = 22 m。"
+          },
+          {
+            "title": "求右边的边",
+            "text": "右边从长条一直到竖着的长方形底部：22 + 6 = 28 m。竖着的长方形底边是6 m。它的左边是22 m。"
+          },
+          {
+            "title": "求下面的边",
+            "text": "竖着的长方形挡住了上面长方形下边的6 m。所以露出22 − 6 = 16 m。上排右边的正方形露出6 m。第3个正方形露出2条6 m的边。左边是2个正方形高：6 + 6 = 12 m。"
           },
           {
             "title": "求周长",
-            "text": "周长 = 2 × 34 + 2 × 28 + 2 × 6 = 136 m。"
+            "text": "把所有的边加起来。34 + 28 + 6 + 22 + 16 + 6 + 6 + 6 + 12 = 136 m。"
           },
           {
-            "title": "求围篱笆费用",
-            "text": "每米费用 = $23 ÷ 2 = $11.50。因此费用 = 136 × $11.50 = $1564。"
+            "title": "求费用",
+            "text": "2 m要$23，所以1 m要$23 ÷ 2 = $11.50。136 × $11.50 = $1564。"
+          },
+          {
+            "title": "检查",
+            "text": "下面的边6 + 16 + 6 + 6 = 34 m，与上边34 m相同。136 m是136 ÷ 2 = 68个2 m。68 × $23 = $1564，正确。"
           }
         ],
         "answerCheck": "所以答案是$1564。"
@@ -495,40 +671,56 @@
     "model": "unit-bar",
     "hint": "Remove the 8 future years for each person from 58. Split the present total into 5 equal units for Mr Richard and 1 unit for his son.",
     "questionZh": "理查德先生现在的年龄是儿子的5倍。8年后，他们的年龄总和将是58岁。 (a) 儿子现在几岁？ (b) 8年后理查德先生几岁？",
-    "hintZh": "从58中减去两人各自未来的8年。把现在年龄总和按理查德先生5等份、儿子1等份分配。",
+    "hintZh": "从58中减去2人各自未来的8年。把现在年龄总和按理查德先生5等份、儿子1等份分配。",
     "solution": {
       "en": {
-        "strategy": "First convert the future total age to the present total, then use the 5:1 ratio.",
+        "strategy": "Find their total age now, then the son's age, then Mr Richard's future age.",
         "steps": [
           {
-            "title": "Find their present total",
-            "text": "In 8 years, each person is 8 years older, so their present total is 58 − 8 − 8 = 42 years."
+            "title": "Draw a model",
+            "text": "Draw Mr Richard as 5 units and his son as 1 unit. Add 8 years to each bar. Together they make 58."
           },
           {
-            "title": "Find the son’s age",
-            "text": "The present ages are 5 + 1 = 6 equal parts. One part is 42 ÷ 6 = 7, so the son is 7 years old now."
+            "title": "Find their total age now",
+            "text": "In 8 years, each of them is 8 years older. So take away 8 for each person. 58 − 8 − 8 = 42."
           },
           {
-            "title": "Find Mr Richard’s future age",
-            "text": "Mr Richard is 5 × 7 = 35 years old now. In 8 years he will be 35 + 8 = 43 years old."
+            "title": "Find the son's age now",
+            "text": "Now they have 5 + 1 = 6 units. 6 units → 42. 1 unit → 42 ÷ 6 = 7. The son is 7 years old."
+          },
+          {
+            "title": "Find Mr Richard's age in 8 years",
+            "text": "Mr Richard is 5 units now. 5 × 7 = 35. In 8 years he will be 35 + 8 = 43."
+          },
+          {
+            "title": "Check",
+            "text": "35 = 5 × 7, so he is 5 times as old as his son. In 8 years the son will be 7 + 8 = 15. 43 + 15 = 58, which is correct."
           }
         ],
         "answerCheck": "Therefore, the answer is (a) 7 years old; (b) 43 years old."
       },
       "zh-Hans": {
-        "strategy": "先把8年后的年龄和还原为现在的年龄和，再按5:1分配。",
+        "strategy": "先求他们现在的年龄总和，再求儿子的年龄，最后求理查德先生8年后的年龄。",
         "steps": [
           {
-            "title": "求现在的年龄和",
-            "text": "8年后两人各增加8岁，所以现在的年龄和是58 − 8 − 8 = 42岁。"
+            "title": "画线段图",
+            "text": "把理查德先生画成5份，儿子画成1份。每条线段再加上8年。合起来是58。"
+          },
+          {
+            "title": "求现在的年龄总和",
+            "text": "8年后，每人都大8岁。所以每人减去8。58 − 8 − 8 = 42。"
           },
           {
             "title": "求儿子现在的年龄",
-            "text": "现在的年龄比为5 + 1 = 6份。每份是42 ÷ 6 = 7，所以儿子现在7岁。"
+            "text": "现在他们一共是5 + 1 = 6份。6份 → 42。1份 → 42 ÷ 6 = 7。儿子7岁。"
           },
           {
             "title": "求理查德先生8年后的年龄",
-            "text": "理查德先生现在是5 × 7 = 35岁。8年后是35 + 8 = 43岁。"
+            "text": "理查德先生现在是5份。5 × 7 = 35。8年后他是35 + 8 = 43岁。"
+          },
+          {
+            "title": "检查",
+            "text": "35 = 5 × 7，所以他的年龄是儿子的5倍。8年后儿子是7 + 8 = 15岁。43 + 15 = 58，正确。"
           }
         ],
         "answerCheck": "所以答案是(a) 7岁；(b) 43岁。"
@@ -560,37 +752,53 @@
     "hintZh": "简给出自己钱的1/2后，把简剩下的钱表示为1份，马克最后的钱表示为4份。",
     "solution": {
       "en": {
-        "strategy": "Use the 1:4 final-money ratio and the unchanged total.",
+        "strategy": "Find 1 unit after Jane gives money, then work back to the start.",
         "steps": [
           {
-            "title": "Represent the final amounts",
-            "text": "After giving away half her money, let Jane’s remaining amount be 1 unit. Mark then has 4 units, so together they have 5 units."
+            "title": "Draw a model",
+            "text": "After giving, Jane has 1 unit. Mark has 4 times as much, so he has 4 units. The total is still $240."
           },
           {
-            "title": "Find the unit and Jane’s original money",
-            "text": "Since the total remains $240, 1 unit = $240 ÷ 5 = $48. Jane’s remaining $48 is half her original money, so she had 2 × $48 = $96."
+            "title": "Find 1 unit",
+            "text": "1 + 4 = 5 units. 5 units → $240. 1 unit → $240 ÷ 5 = $48."
           },
           {
-            "title": "Find Mark’s original money",
-            "text": "Mark originally had $240 − $96 = $144."
+            "title": "Find Jane's money at the start",
+            "text": "Jane gave away 1/2 and kept 1/2. Her 1/2 left is 1 unit, so she had 2 units. 2 × $48 = $96."
+          },
+          {
+            "title": "Find Mark's money at the start",
+            "text": "The total did not change. Jane had 2 units, so Mark had 5 − 2 = 3 units. 3 × $48 = $144."
+          },
+          {
+            "title": "Check",
+            "text": "$96 + $144 = $240. Jane gives $48 and keeps $48. Mark then has $144 + $48 = $192. $192 = 4 × $48, which is correct."
           }
         ],
         "answerCheck": "Therefore, the answer is (a) $96; (b) $144."
       },
       "zh-Hans": {
-        "strategy": "利用转钱后1:4的金额比，以及总钱数不变。",
+        "strategy": "用简给钱以后的线段图求出1份，再倒推开始时的钱。",
         "steps": [
           {
-            "title": "表示转钱后的金额",
-            "text": "简给出一半钱后，设简剩下的钱为1份。马克此时有4份，所以总共有5份。"
+            "title": "画线段图",
+            "text": "给钱以后，简有1份。马克的钱是简的4倍，所以有4份。总数还是$240。"
           },
           {
-            "title": "求每份和简原有的钱",
-            "text": "总钱数仍是$240，所以1份 = $240 ÷ 5 = $48。简剩下的$48是她原来钱的一半，因此她原来有2 × $48 = $96。"
+            "title": "求1份",
+            "text": "1 + 4 = 5份。5份 → $240。1份 → $240 ÷ 5 = $48。"
           },
           {
-            "title": "求马克原有的钱",
-            "text": "马克原来有$240 − $96 = $144。"
+            "title": "求简开始时的钱",
+            "text": "简给出1/2，留下1/2。留下的1/2是1份，所以她原来有2份。2 × $48 = $96。"
+          },
+          {
+            "title": "求马克开始时的钱",
+            "text": "总数没有变。简原来是2份，所以马克原来是5 − 2 = 3份。3 × $48 = $144。"
+          },
+          {
+            "title": "检查",
+            "text": "$96 + $144 = $240。简给出$48，留下$48。马克变成$144 + $48 = $192。$192 = 4 × $48，正确。"
           }
         ],
         "answerCheck": "所以答案是(a) $96；(b) $144。"
@@ -622,37 +830,61 @@
     "hintZh": "把珠宝费用相加。这是买手提包后剩余钱的3/4，所以存款是另外的1/4。",
     "solution": {
       "en": {
-        "strategy": "The jewellery cost is three quarters of the remainder; the saved money is the other quarter.",
+        "strategy": "Draw 6 units, find 1 unit from the jewellery, then find her money.",
         "steps": [
           {
-            "title": "Find the jewellery total",
-            "text": "Jewellery cost = $450 + $90 = $540."
+            "title": "Draw a model",
+            "text": "The handbag is 1/3 = 2/6, so draw 6 units. The handbag is 2 units, so 4 units are left."
           },
           {
-            "title": "Find the saved money",
-            "text": "$540 is 3/4 of the money left after the handbag. Thus 1/4, the saved amount, is $540 ÷ 3 = $180."
+            "title": "Split the rest",
+            "text": "Jewellery is 3/4 of the 4 units, so it is 3 units. Her savings are the last 1 unit."
           },
           {
-            "title": "Find the original money",
-            "text": "The remainder after the handbag was 4 × $180 = $720, which is 2/3 of the original money. Original money = $720 ÷ 2 × 3 = $1080."
+            "title": "Find 1 unit",
+            "text": "The jewellery cost $450 + $90 = $540. 3 units → $540. 1 unit → $540 ÷ 3 = $180."
+          },
+          {
+            "title": "Find her savings",
+            "text": "Her savings are 1 unit, so she saved $180."
+          },
+          {
+            "title": "Find her money at the start",
+            "text": "She had 6 units in all. 6 × $180 = $1080."
+          },
+          {
+            "title": "Check",
+            "text": "1/3 of $1080 is $360 for the handbag. $1080 − $360 = $720 is left. 3/4 of $720 is $540, the jewellery. $720 − $540 = $180 saved."
           }
         ],
         "answerCheck": "Therefore, the answer is (a) $180; (b) $1080."
       },
       "zh-Hans": {
-        "strategy": "珠宝费用是买手提包后余款的3/4，存款就是另外的1/4。",
+        "strategy": "把她的钱画成6份，用珠宝的钱求出1份，再求存款和原有的钱。",
         "steps": [
           {
-            "title": "求珠宝总价",
-            "text": "珠宝费用 = $450 + $90 = $540。"
+            "title": "画线段图",
+            "text": "手提包是1/3 = 2/6，所以画6份。手提包是2份，剩下4份。"
+          },
+          {
+            "title": "分剩下的钱",
+            "text": "珠宝是4份的3/4，所以是3份。存款是最后的1份。"
+          },
+          {
+            "title": "求1份",
+            "text": "珠宝花了$450 + $90 = $540。3份 → $540。1份 → $540 ÷ 3 = $180。"
           },
           {
             "title": "求存款",
-            "text": "$540是买手提包后余款的3/4。因此另外的1/4，即存款，为$540 ÷ 3 = $180。"
+            "text": "存款是1份，所以她存了$180。"
           },
           {
             "title": "求开始时的钱",
-            "text": "买手提包后的余款 = 4 × $180 = $720，这占原来钱的2/3。原来钱 = $720 ÷ 2 × 3 = $1080。"
+            "text": "她一共有6份。6 × $180 = $1080。"
+          },
+          {
+            "title": "检查",
+            "text": "$1080的1/3是$360，买手提包。$1080 − $360 = $720剩下。$720的3/4是$540，就是珠宝。$720 − $540 = $180存起来。"
           }
         ],
         "answerCheck": "所以答案是(a) $180；(b) $1080。"
@@ -684,37 +916,61 @@
     "hintZh": "把总数设为12等份。手表和钱包相差5份，即$65。",
     "solution": {
       "en": {
-        "strategy": "Express the original money as 12 equal units.",
+        "strategy": "Draw 12 units, use the $65 difference to find 1 unit, then find the money.",
         "steps": [
           {
-            "title": "Divide the money into units",
-            "text": "If the total is 12 units, the watch costs 2/3 × 12 = 8 units. The remainder is 4 units, and the wallet costs 3/4 × 4 = 3 units."
+            "title": "Draw a model",
+            "text": "The watch is 2/3 = 8/12, so draw 12 units. The watch is 8 units, so 4 units are left."
           },
           {
-            "title": "Find one unit",
-            "text": "The watch costs 8 − 3 = 5 units more than the wallet. Since this is $65, one unit is $65 ÷ 5 = $13."
+            "title": "Find the wallet",
+            "text": "The wallet is 3/4 of the 4 units, so it is 3 units. Sean has 1 unit left."
           },
           {
-            "title": "Find the requested amounts",
-            "text": "Sean has 1 unit left, or $13. His original money was 12 × $13 = $156."
+            "title": "Find 1 unit",
+            "text": "The watch is 8 − 3 = 5 units more than the wallet. 5 units → $65. 1 unit → $65 ÷ 5 = $13."
+          },
+          {
+            "title": "Find the money left",
+            "text": "Sean has 1 unit left, so he has $13."
+          },
+          {
+            "title": "Find his money at the start",
+            "text": "He had 12 units. 12 × $13 = $156."
+          },
+          {
+            "title": "Check",
+            "text": "Watch = 8 × $13 = $104. Wallet = 3 × $13 = $39. $104 − $39 = $65, which is correct."
           }
         ],
         "answerCheck": "Therefore, the answer is (a) $13; (b) $156."
       },
       "zh-Hans": {
-        "strategy": "把开始时的钱设为12等份，方便表示各个分数。",
+        "strategy": "把钱画成12份，用相差的$65求出1份，再求钱数。",
         "steps": [
           {
-            "title": "按等份表示花费",
-            "text": "总数为12份时，手表花2/3 × 12 = 8份。余下4份，钱包花3/4 × 4 = 3份。"
+            "title": "画线段图",
+            "text": "手表是2/3 = 8/12，所以画12份。手表是8份，剩下4份。"
           },
           {
-            "title": "求每一份",
-            "text": "手表比钱包多花8 − 3 = 5份，这等于$65，所以1份 = $65 ÷ 5 = $13。"
+            "title": "求钱包",
+            "text": "钱包是4份的3/4，所以是3份。肖恩还剩1份。"
           },
           {
-            "title": "求所问金额",
-            "text": "肖恩剩下1份，即$13。开始时的钱为12 × $13 = $156。"
+            "title": "求1份",
+            "text": "手表比钱包多8 − 3 = 5份。5份 → $65。1份 → $65 ÷ 5 = $13。"
+          },
+          {
+            "title": "求剩下的钱",
+            "text": "肖恩剩下1份，所以他还剩$13。"
+          },
+          {
+            "title": "求开始时的钱",
+            "text": "他原来有12份。12 × $13 = $156。"
+          },
+          {
+            "title": "检查",
+            "text": "手表 = 8 × $13 = $104。钱包 = 3 × $13 = $39。$104 − $39 = $65，正确。"
           }
         ],
         "answerCheck": "所以答案是(a) $13；(b) $156。"
@@ -746,37 +1002,61 @@
     "hintZh": "未破损的54本中文书占所有中文书的3/4。再根据书架上各部分的分数倒推。",
     "solution": {
       "en": {
-        "strategy": "Work backward from the untorn Chinese books, then use the shelf fractions.",
+        "strategy": "Draw 12 units, use the 54 untorn Chinese books to find 1 unit, then count.",
         "steps": [
           {
-            "title": "Find all Chinese books",
-            "text": "Untorn Chinese books are 3/4 of all Chinese books. So Chinese books = 54 ÷ 3 × 4 = 72."
+            "title": "Draw a model",
+            "text": "English books are 1/3 = 4/12, so draw 12 units. English is 4 units, and 8 units are left."
           },
           {
-            "title": "Find Malay books",
-            "text": "Chinese books are 1/2 of the books remaining after English books, so that remainder is 2 × 72 = 144. The other half is 72 Malay books."
+            "title": "Split the rest",
+            "text": "Chinese books are 1/2 of the 8 units, so 4 units. Malay books are the other 4 units."
           },
           {
-            "title": "Find the total",
-            "text": "The 144 non-English books are 2/3 of all books. Total books = 144 ÷ 2 × 3 = 216."
+            "title": "Find 1 unit",
+            "text": "1/4 of the Chinese books are torn, so 1 unit is torn. The other 3 units are not torn. 3 units → 54. 1 unit → 54 ÷ 3 = 18."
+          },
+          {
+            "title": "Find the Malay books",
+            "text": "Malay books are 4 units, the same as the Chinese books. 54 + 18 = 72 Malay books."
+          },
+          {
+            "title": "Find all the books",
+            "text": "English, Chinese and Malay are 4 units each. So the total is 3 × 72 = 216 books."
+          },
+          {
+            "title": "Check",
+            "text": "1/3 of 216 is 72 English books. 216 − 72 = 144 are left, and 1/2 of 144 is 72 Chinese books. 1/4 of 72 is 18 torn, so 72 − 18 = 54 are not torn."
           }
         ],
         "answerCheck": "Therefore, the answer is (a) 72 Malay books; (b) 216 books."
       },
       "zh-Hans": {
-        "strategy": "从未破损的中文书倒推，再利用书架上的分数关系。",
+        "strategy": "把书画成12份，用54本未破损的中文书求出1份，再数书。",
         "steps": [
           {
-            "title": "求中文书总数",
-            "text": "未破损中文书占中文书的3/4，所以中文书总数 = 54 ÷ 3 × 4 = 72本。"
+            "title": "画线段图",
+            "text": "英文书是1/3 = 4/12，所以画12份。英文书是4份，剩下8份。"
           },
           {
-            "title": "求马来文书数",
-            "text": "中文书占非英文书的1/2，因此非英文书有2 × 72 = 144本。另一半是72本马来文书。"
+            "title": "分剩下的书",
+            "text": "中文书是8份的1/2，所以是4份。马来文书是另外的4份。"
+          },
+          {
+            "title": "求1份",
+            "text": "中文书的1/4破损，所以1份破损，3份没破损。3份 → 54。1份 → 54 ÷ 3 = 18。"
+          },
+          {
+            "title": "求马来文书",
+            "text": "马来文书是4份，和中文书一样多。54 + 18 = 72本马来文书。"
           },
           {
             "title": "求书的总数",
-            "text": "144本非英文书占全部书的2/3。总数 = 144 ÷ 2 × 3 = 216本。"
+            "text": "英文书、中文书、马来文书各是4份。所以一共是3 × 72 = 216本。"
+          },
+          {
+            "title": "检查",
+            "text": "216的1/3是72本英文书。216 − 72 = 144本剩下，144的1/2是72本中文书。72的1/4是18本破损，所以72 − 18 = 54本没破损。"
           }
         ],
         "answerCheck": "所以答案是(a) 72本马来文书；(b) 216本书。"
@@ -808,37 +1088,61 @@
     "hintZh": "把不戴眼镜的分数表示出来：女生的3/5和男生的9/10。用大小相同的单位使两者相等。",
     "solution": {
       "en": {
-        "strategy": "Set the equal numbers not wearing spectacles equal and use the total.",
+        "strategy": "Draw units so the students without spectacles match, then find 1 unit.",
         "steps": [
           {
-            "title": "Write the equality",
-            "text": "3/5 of the girls and 9/10 of the boys do not wear spectacles, so 3/5 G = 9/10 B."
+            "title": "Find the parts without spectacles",
+            "text": "2/5 of the girls wore spectacles, so 3/5 did not. 1/10 of the boys wore them, so 9/10 did not."
           },
           {
-            "title": "Find the numbers of boys and girls",
-            "text": "Multiplying by 10 gives 6G = 9B, so 2G = 3B and G = 3/2 B. Since G + B = 250, 3/2 B + B = 250, so B = 100 and G = 150."
+            "title": "Draw the girls",
+            "text": "2/5 = 6/15, so draw the girls as 15 units. 6 units wore spectacles and 9 units did not."
           },
           {
-            "title": "Find spectacle wearers",
-            "text": "Boys wearing spectacles = 1/10 × 100 = 10. Girls wearing spectacles = 2/5 × 150 = 60."
+            "title": "Draw the boys",
+            "text": "Boys without spectacles equal girls without them, so they are also 9 units. That is 9/10 of the boys. So the boys are 10 units, and 1 unit wore spectacles."
+          },
+          {
+            "title": "Find 1 unit",
+            "text": "All the students are 15 + 10 = 25 units. 25 units → 250. 1 unit → 250 ÷ 25 = 10."
+          },
+          {
+            "title": "Find the answers",
+            "text": "Boys with spectacles are 1 unit, so 10 boys. Girls with spectacles are 6 units. 6 × 10 = 60 girls."
+          },
+          {
+            "title": "Check",
+            "text": "Girls = 15 × 10 = 150 and boys = 10 × 10 = 100. 150 + 100 = 250. Without spectacles: 150 − 60 = 90 and 100 − 10 = 90, which match."
           }
         ],
         "answerCheck": "Therefore, the answer is (a) 10 boys; (b) 60 girls."
       },
       "zh-Hans": {
-        "strategy": "令不戴眼镜的男生和女生人数相等，再利用总人数。",
+        "strategy": "把女生和男生画成份数，使不戴眼镜的部分相等，再求出1份。",
         "steps": [
           {
-            "title": "列出相等关系",
-            "text": "女生中3/5不戴眼镜，男生中9/10不戴眼镜，所以3/5 G = 9/10 B。"
+            "title": "求不戴眼镜的部分",
+            "text": "女生中2/5戴眼镜，所以3/5不戴。男生中1/10戴眼镜，所以9/10不戴。"
           },
           {
-            "title": "求男生和女生人数",
-            "text": "两边乘10得6G = 9B，所以2G = 3B，即G = 3/2 B。又G + B = 250，故3/2 B + B = 250，B = 100，G = 150。"
+            "title": "画女生",
+            "text": "2/5 = 6/15，所以把女生画成15份。6份戴眼镜，9份不戴。"
           },
           {
-            "title": "求戴眼镜的人数",
-            "text": "戴眼镜的男生 = 1/10 × 100 = 10人。戴眼镜的女生 = 2/5 × 150 = 60人。"
+            "title": "画男生",
+            "text": "不戴眼镜的男生和女生一样多，所以也是9份。这是男生的9/10。所以男生是10份，其中1份戴眼镜。"
+          },
+          {
+            "title": "求1份",
+            "text": "全部学生是15 + 10 = 25份。25份 → 250。1份 → 250 ÷ 25 = 10。"
+          },
+          {
+            "title": "求答案",
+            "text": "戴眼镜的男生是1份，所以是10名。戴眼镜的女生是6份。6 × 10 = 60名。"
+          },
+          {
+            "title": "检查",
+            "text": "女生 = 15 × 10 = 150，男生 = 10 × 10 = 100。150 + 100 = 250。不戴眼镜的：150 − 60 = 90，100 − 10 = 90，相等。"
           }
         ],
         "answerCheck": "所以答案是(a) 10名男生；(b) 60名女生。"
@@ -870,37 +1174,53 @@
     "hintZh": "女孩占儿童的1/3，所以先求男孩人数。再利用男性和男孩之间给定的比例。",
     "solution": {
       "en": {
-        "strategy": "Use girls as one third of all children, then use the men-to-boys and men-to-women ratios.",
+        "strategy": "Find the boys from the girls, then use units to find the men and women.",
         "steps": [
           {
-            "title": "Find the number of boys",
-            "text": "Girls are 1/3 of the children. With 120 girls, total children = 120 × 3 = 360, so boys = 360 − 120 = 240."
+            "title": "Find the boys",
+            "text": "Girls are 1/3 of the children, so boys are 2/3. So there are 2 times as many boys as girls. 2 × 120 = 240."
           },
           {
-            "title": "Find men and women",
-            "text": "Men are 2 times the boys, so men = 2 × 240 = 480. Men are 3 times the women, so women = 480 ÷ 3 = 160."
+            "title": "Draw a model",
+            "text": "Men are 3 times the women and 2 times the boys. Draw the men as 6 units. Women are 6 ÷ 3 = 2 units and boys are 6 ÷ 2 = 3 units."
           },
           {
-            "title": "Find adults",
-            "text": "Adults = men + women = 480 + 160 = 640."
+            "title": "Find 1 unit",
+            "text": "Boys are 3 units. 3 units → 240. 1 unit → 240 ÷ 3 = 80."
+          },
+          {
+            "title": "Find the adults",
+            "text": "Adults are the men and the women: 6 + 2 = 8 units. 8 × 80 = 640."
+          },
+          {
+            "title": "Check",
+            "text": "Men = 6 × 80 = 480 and women = 2 × 80 = 160. 480 = 3 × 160 and 480 = 2 × 240. 480 + 160 = 640, which is correct."
           }
         ],
         "answerCheck": "Therefore, the answer is (a) 240 boys; (b) 640 adults."
       },
       "zh-Hans": {
-        "strategy": "先由女孩占儿童的1/3求男孩人数，再使用男性与男孩、女性的倍数关系。",
+        "strategy": "先用女孩求出男孩，再用份数求男性和女性。",
         "steps": [
           {
-            "title": "求男孩人数",
-            "text": "女孩占儿童的1/3。女孩有120人，所以儿童总数 = 120 × 3 = 360人，男孩 = 360 − 120 = 240人。"
+            "title": "求男孩",
+            "text": "女孩是儿童的1/3，所以男孩是2/3。所以男孩是女孩的2倍。2 × 120 = 240。"
           },
           {
-            "title": "求男性和女性人数",
-            "text": "男性人数是男孩的2倍，所以男性 = 2 × 240 = 480人。男性人数是女性的3倍，所以女性 = 480 ÷ 3 = 160人。"
+            "title": "画线段图",
+            "text": "男性是女性的3倍，也是男孩的2倍。把男性画成6份。女性是6 ÷ 3 = 2份，男孩是6 ÷ 2 = 3份。"
           },
           {
-            "title": "求成人总数",
-            "text": "成人 = 男性 + 女性 = 480 + 160 = 640人。"
+            "title": "求1份",
+            "text": "男孩是3份。3份 → 240。1份 → 240 ÷ 3 = 80。"
+          },
+          {
+            "title": "求成人",
+            "text": "成人是男性和女性：6 + 2 = 8份。8 × 80 = 640。"
+          },
+          {
+            "title": "检查",
+            "text": "男性 = 6 × 80 = 480，女性 = 2 × 80 = 160。480 = 3 × 160，480 = 2 × 240。480 + 160 = 640，正确。"
           }
         ],
         "answerCheck": "所以答案是(a) 240名男孩；(b) 640名成人。"
@@ -932,37 +1252,61 @@
     "hintZh": "把戴帽子的人分成6等份 —— 男性1份，女性5份。它们的差是4份，等于124人。",
     "solution": {
       "en": {
-        "strategy": "Use sixths to compare the men and women who wore hats, then use the hat-wearers' fraction of all the people.",
+        "strategy": "Draw 9 units, use the 124 more women to find 1 unit, then count.",
         "steps": [
           {
-            "title": "Find the number wearing hats",
-            "text": "Among the hat wearers, men are 1/6 and women are 5/6. Their difference is 4/6, and this equals 124 people. So 1/6 = 124 ÷ 4 = 31 people, and the number wearing hats is 6 × 31 = 186 people."
+            "title": "Draw a model",
+            "text": "2/3 = 6/9, so draw 9 units. 6 units wore hats and 3 units did not."
           },
           {
-            "title": "Find the whole fair",
-            "text": "The 186 hat wearers are 2/3 of all the people. Therefore the total is 186 ÷ 2 × 3 = 279 people."
+            "title": "Split the hat wearers",
+            "text": "1/6 of the hat wearers were men, so 1 unit is men. The other 5 units are women."
           },
           {
-            "title": "Find those without hats",
-            "text": "People who did not wear hats = 279 − 186 = 93 people."
+            "title": "Find 1 unit",
+            "text": "Women are 5 − 1 = 4 units more than men. 4 units → 124. 1 unit → 124 ÷ 4 = 31."
+          },
+          {
+            "title": "Find the people without hats",
+            "text": "They are 3 units. 3 × 31 = 93 people."
+          },
+          {
+            "title": "Find all the people",
+            "text": "The fair had 9 units. 9 × 31 = 279 people."
+          },
+          {
+            "title": "Check",
+            "text": "Hat wearers = 6 × 31 = 186, which is 2/3 of 279. Men = 31 and women = 5 × 31 = 155. 155 − 31 = 124, which is correct."
           }
         ],
         "answerCheck": "(a) 93 people; (b) 279 people"
       },
       "zh-Hans": {
-        "strategy": "先把戴帽子的男性和女性按6等份比较，再利用戴帽子的人占总人数的2/3求总人数。",
+        "strategy": "把人画成9份，用女性多出的124人求出1份，再数人数。",
         "steps": [
           {
-            "title": "求戴帽子的人数",
-            "text": "戴帽子的人中，男性占1/6，女性占5/6，相差4/6，等于124人。所以1/6 = 124 ÷ 4 = 31人，戴帽子的人数是6 × 31 = 186人。"
+            "title": "画线段图",
+            "text": "2/3 = 6/9，所以画9份。6份戴帽子，3份没戴。"
           },
           {
-            "title": "求集市总人数",
-            "text": "186个戴帽子的人是总人数的2/3。因此总人数 = 186 ÷ 2 × 3 = 279人。"
+            "title": "分戴帽子的人",
+            "text": "戴帽子的人中1/6是男性，所以男性是1份。另外5份是女性。"
           },
           {
-            "title": "求没戴帽子的人数",
-            "text": "没戴帽子的人数 = 279 − 186 = 93人。"
+            "title": "求1份",
+            "text": "女性比男性多5 − 1 = 4份。4份 → 124。1份 → 124 ÷ 4 = 31。"
+          },
+          {
+            "title": "求没戴帽子的人",
+            "text": "他们是3份。3 × 31 = 93人。"
+          },
+          {
+            "title": "求集市上的总人数",
+            "text": "集市上一共9份。9 × 31 = 279人。"
+          },
+          {
+            "title": "检查",
+            "text": "戴帽子的人 = 6 × 31 = 186，是279的2/3。男性 = 31，女性 = 5 × 31 = 155。155 − 31 = 124，正确。"
           }
         ],
         "answerCheck": "所以(a)有93人没戴帽子；(b)集市上共有279人。"
@@ -989,42 +1333,66 @@
     "question": "2 numbers are written on a piece of paper. 1/5 of the 1st number is 12 more than 1/2 of the 2nd number. The sum of the 2 numbers is 221. (a) What is the 1st number? (b) What is the 2nd number?",
     "answer": "(a) 175; (b) 46",
     "model": "unit-bar",
-    "hint": "Use a common unit for 1/5 of the 1st number and 1/2 of the 2nd number. The 12-unit difference helps split their total.",
-    "questionZh": "一张纸上写着2个数。第1个数的1/5比第2个数的1/2多12。两个数的和是221。 (a) 第1个数是多少？ (b) 第2个数是多少？",
-    "hintZh": "把第1个数的1/5和第2个数的1/2用同一单位表示。相差的12个单位有助于把总数分开。",
+    "hint": "Use a common unit for 1/5 of the 1st number and 1/2 of the 2nd number. The extra 12 is a number, not a unit, so keep it apart when you split the total of 221.",
+    "questionZh": "纸上写着2个数。第1个数的1/5比第2个数的1/2多12。这2个数的和是221。 (a) 第1个数是多少？ (b) 第2个数是多少？",
+    "hintZh": "把第1个数的1/5和第2个数的1/2用同一单位表示。多出的12是一个数，不是单位，所以分总数221时要把它单独处理。",
     "solution": {
       "en": {
-        "strategy": "Write an equation for the fractional comparison and combine it with the given total.",
+        "strategy": "Draw 1/5 of the 1st number as 1 unit and 12, then use the sum.",
         "steps": [
           {
-            "title": "Set up the relationship",
-            "text": "Let the 1st number be x and the 2nd number be y. Since 1/5 of the 1st is 12 more than 1/2 of the 2nd, x/5 = y/2 + 12. Multiplying by 10 gives 2x − 5y = 120."
+            "title": "Draw the 2nd number",
+            "text": "Let 1/2 of the 2nd number be 1 unit. So the 2nd number is 2 units."
           },
           {
-            "title": "Use the sum",
-            "text": "The two numbers total 221, so x + y = 221 and x = 221 − y. Substitute: 2(221 − y) − 5y = 120."
+            "title": "Draw the 1st number",
+            "text": "1/5 of the 1st number is 12 more than 1 unit. The 1st number has 5 such parts. So it is 5 units and 5 × 12 = 60 more."
           },
           {
-            "title": "Solve for both numbers",
-            "text": "442 − 7y = 120, so 7y = 322 and y = 46. Then x = 221 − 46 = 175."
+            "title": "Find 1 unit",
+            "text": "Take the extra 60 out of the sum. 221 − 60 = 161. That leaves 5 + 2 = 7 units. 1 unit → 161 ÷ 7 = 23."
+          },
+          {
+            "title": "Find the 1st number",
+            "text": "1/5 of it is 23 + 12 = 35. So the 1st number is 5 × 35 = 175."
+          },
+          {
+            "title": "Find the 2nd number",
+            "text": "The 2nd number is 2 units. 2 × 23 = 46."
+          },
+          {
+            "title": "Check",
+            "text": "175 + 46 = 221. 1/5 of 175 is 35, and 1/2 of 46 is 23. 35 − 23 = 12, which is correct."
           }
         ],
         "answerCheck": "(a) 175; (b) 46"
       },
       "zh-Hans": {
-        "strategy": "把分数比较写成方程，并与两个数的和联立求解。",
+        "strategy": "把第1个数的1/5画成1份加12，再用和求出1份。",
         "steps": [
           {
-            "title": "列出数量关系",
-            "text": "设第1个数为x，第2个数为y。因为第1个数的1/5比第2个数的1/2多12，所以x/5 = y/2 + 12。两边乘10，得2x − 5y = 120。"
+            "title": "画第2个数",
+            "text": "设第2个数的1/2是1份。所以第2个数是2份。"
           },
           {
-            "title": "利用总和",
-            "text": "两个数的和为221，所以x + y = 221，即x = 221 − y。代入得2(221 − y) − 5y = 120。"
+            "title": "画第1个数",
+            "text": "第1个数的1/5比1份多12。第1个数有5个这样的部分。所以它是5份再多5 × 12 = 60。"
           },
           {
-            "title": "求两个数",
-            "text": "442 − 7y = 120，所以7y = 322，y = 46。于是x = 221 − 46 = 175。"
+            "title": "求1份",
+            "text": "从和里去掉多出的60。221 − 60 = 161。剩下5 + 2 = 7份。1份 → 161 ÷ 7 = 23。"
+          },
+          {
+            "title": "求第1个数",
+            "text": "它的1/5是23 + 12 = 35。所以第1个数是5 × 35 = 175。"
+          },
+          {
+            "title": "求第2个数",
+            "text": "第2个数是2份。2 × 23 = 46。"
+          },
+          {
+            "title": "检查",
+            "text": "175 + 46 = 221。175的1/5是35，46的1/2是23。35 − 23 = 12，正确。"
           }
         ],
         "answerCheck": "所以(a)第1个数是175；(b)第2个数是46。"
@@ -1056,37 +1424,61 @@
     "hintZh": "把所有笔表示为30等份，便能准确表示2/5和1/6。利用相差的12支笔求1份。",
     "solution": {
       "en": {
-        "strategy": "Represent all the pens by 30 equal units so that both fractions can be used exactly.",
+        "strategy": "Draw 10 units, use the red and green pens to find 1 unit, then count.",
         "steps": [
           {
-            "title": "Express each colour in units",
-            "text": "Let all the pens be 30 units. Blue pens are 2/5 × 30 = 12 units. Of the 18 units left, black pens are 1/6 × 18 = 3 units. Thus red and green pens together are 30 − 12 − 3 = 15 units."
+            "title": "Draw a model",
+            "text": "Blue is 2/5 = 4/10, so draw 10 units. Blue is 4 units, and 6 units are left."
           },
           {
-            "title": "Use the red-blue difference",
-            "text": "Red pens are 12 more than blue pens. Since blue is 12 units, red is 12 units plus 12 pens. Green is 24 pens, so red and green total 12 units + 12 + 24 = 15 units. Hence 3 units = 36 pens and 1 unit = 12 pens."
+            "title": "Split the rest",
+            "text": "Black is 1/6 of the 6 units, so it is 1 unit. Red and green are the other 5 units."
           },
           {
-            "title": "Find the requested totals",
-            "text": "Blue = 12 × 12 = 144 pens and red = 144 + 12 = 156 pens, so red and blue total 300 pens. All pens = 30 × 12 = 360 pens."
+            "title": "Find 1 unit",
+            "text": "Red is 12 more than blue, so red is 4 units and 12 more. Red and green fill 5 units. So the last unit holds the 12 extra red pens and the 24 green pens. 1 unit → 24 + 12 = 36."
+          },
+          {
+            "title": "Find the red and blue pens",
+            "text": "Red and blue are 4 + 4 = 8 units and 12 more. 8 × 36 = 288. 288 + 12 = 300."
+          },
+          {
+            "title": "Find all the pens",
+            "text": "All the pens are 10 units. 10 × 36 = 360."
+          },
+          {
+            "title": "Check",
+            "text": "Blue = 4 × 36 = 144. Red = 144 + 12 = 156. Black = 36. 144 + 156 + 36 + 24 = 360, which is correct."
           }
         ],
         "answerCheck": "(a) 300 red and blue pens; (b) 360 pens"
       },
       "zh-Hans": {
-        "strategy": "把全部笔看成30等份，这样2/5和剩余部分的1/6都能准确表示。",
+        "strategy": "把笔画成10份，用红笔和绿笔求出1份，再数笔。",
         "steps": [
           {
-            "title": "用份数表示各种颜色",
-            "text": "设全部笔有30份。蓝笔占2/5 × 30 = 12份。剩下18份，其中黑笔占1/6 × 18 = 3份。所以红笔和绿笔合起来有30 − 12 − 3 = 15份。"
+            "title": "画线段图",
+            "text": "蓝笔是2/5 = 4/10，所以画10份。蓝笔是4份，剩下6份。"
           },
           {
-            "title": "利用红蓝笔相差12支",
-            "text": "蓝笔是12份，红笔比蓝笔多12支，所以红笔是12份加12支。绿笔有24支，因此红笔和绿笔共12份 + 12支 + 24支 = 15份。由此3份 = 36支，1份 = 12支。"
+            "title": "分剩下的笔",
+            "text": "黑笔是6份的1/6，所以是1份。红笔和绿笔是另外的5份。"
           },
           {
-            "title": "求所需数量",
-            "text": "蓝笔 = 12 × 12 = 144支，红笔 = 144 + 12 = 156支，所以红笔和蓝笔共300支。全部笔 = 30 × 12 = 360支。"
+            "title": "求1份",
+            "text": "红笔比蓝笔多12支，所以红笔是4份再多12支。红笔和绿笔占5份。所以最后1份是多出的12支红笔和24支绿笔。1份 → 24 + 12 = 36。"
+          },
+          {
+            "title": "求红笔和蓝笔",
+            "text": "红笔和蓝笔是4 + 4 = 8份再多12支。8 × 36 = 288。288 + 12 = 300。"
+          },
+          {
+            "title": "求笔的总数",
+            "text": "全部的笔是10份。10 × 36 = 360。"
+          },
+          {
+            "title": "检查",
+            "text": "蓝笔 = 4 × 36 = 144。红笔 = 144 + 12 = 156。黑笔 = 36。144 + 156 + 36 + 24 = 360，正确。"
           }
         ],
         "answerCheck": "所以(a)红笔和蓝笔共有300支；(b)一共有360支笔。"
@@ -1118,37 +1510,53 @@
     "hintZh": "卖出后，A箱剩原来橙子的4/7，且数量是B箱的2倍。把最后的比例转换为原来的份数。",
     "solution": {
       "en": {
-        "strategy": "Convert the after-sale ratio into original fractional units for carton A and carton B.",
+        "strategy": "Draw carton A as 7 units, find carton B in units, then find 1 unit.",
         "steps": [
           {
-            "title": "Form the original ratio",
-            "text": "After 3/7 of carton A is sold, 4/7 of A remains. This remaining amount is twice carton B, so 4/7 of A : B = 2 : 1. Therefore A : B = 7 : 2."
+            "title": "Draw carton A",
+            "text": "3/7 of carton A was sold, so draw carton A as 7 units. 3 units were sold and 4 units were left."
           },
           {
-            "title": "Find one ratio unit",
-            "text": "The total 324 oranges represents 7 + 2 = 9 equal units. One unit is 324 ÷ 9 = 36 oranges."
+            "title": "Draw carton B",
+            "text": "The 4 units left are 2 times carton B. So carton B is 4 ÷ 2 = 2 units."
+          },
+          {
+            "title": "Find 1 unit",
+            "text": "At the start, the 2 cartons had 7 + 2 = 9 units. 9 units → 324. 1 unit → 324 ÷ 9 = 36."
           },
           {
             "title": "Find each carton",
-            "text": "Carton A had 7 × 36 = 252 oranges at first. Carton B had 2 × 36 = 72 oranges at first."
+            "text": "Carton A had 7 units. 7 × 36 = 252 oranges. Carton B had 2 units. 2 × 36 = 72 oranges."
+          },
+          {
+            "title": "Check",
+            "text": "252 + 72 = 324. Carton A sold 3 × 36 = 108, so 252 − 108 = 144 were left. 144 = 2 × 72, which is correct."
           }
         ],
         "answerCheck": "(a) 252 oranges; (b) 72 oranges"
       },
       "zh-Hans": {
-        "strategy": "把卖出后的比例换成A箱和B箱原来数量的比例。",
+        "strategy": "把A箱画成7份，用份数表示B箱，再求出1份。",
         "steps": [
           {
-            "title": "建立原来的比例",
-            "text": "A箱卖出3/7后，剩下原来的4/7。剩下的A箱橙子是B箱的2倍，所以4/7的A箱 : B箱 = 2 : 1。因此A箱 : B箱 = 7 : 2。"
+            "title": "画A箱",
+            "text": "A箱卖出3/7，所以把A箱画成7份。卖出3份，剩下4份。"
           },
           {
-            "title": "求每一份",
-            "text": "324个橙子共有7 + 2 = 9份。每份 = 324 ÷ 9 = 36个。"
+            "title": "画B箱",
+            "text": "剩下的4份是B箱的2倍。所以B箱是4 ÷ 2 = 2份。"
           },
           {
-            "title": "求两箱开始时的数量",
-            "text": "A箱开始时有7 × 36 = 252个橙子。B箱开始时有2 × 36 = 72个橙子。"
+            "title": "求1份",
+            "text": "开始时2箱一共是7 + 2 = 9份。9份 → 324。1份 → 324 ÷ 9 = 36。"
+          },
+          {
+            "title": "求每箱",
+            "text": "A箱是7份。7 × 36 = 252个橙子。B箱是2份。2 × 36 = 72个橙子。"
+          },
+          {
+            "title": "检查",
+            "text": "252 + 72 = 324。A箱卖出3 × 36 = 108个，剩下252 − 108 = 144个。144 = 2 × 72，正确。"
           }
         ],
         "answerCheck": "所以(a)A箱开始时有252个橙子；(b)B箱开始时有72个橙子。"
@@ -1176,44 +1584,68 @@
     "answer": "(a) 65 lemons; (b) 517 lemons",
     "model": "unit-bar",
     "hint": "Find Mr Hall's 2-day total 1st. Use 4/7 of that total for Mr Clement's 2-day sales, then remove his Monday sales.",
-    "questionZh": "星期一，霍尔先生卖出246个柠檬，克莱门特先生卖出的柠檬数是霍尔先生的1/2。星期二，霍尔先生卖出83个柠檬，克莱门特先生卖出一些柠檬。2天内克莱门特先生卖出的柠檬总数是霍尔先生卖出总数的4/7。 (a) 克莱门特先生星期二卖出多少个柠檬？ (b) 两人2天共卖出多少个柠檬？",
+    "questionZh": "星期一，霍尔先生卖出246个柠檬，克莱门特先生卖出的柠檬数是霍尔先生的1/2。星期二，霍尔先生卖出83个柠檬，克莱门特先生卖出一些柠檬。2天内克莱门特先生卖出的柠檬总数是霍尔先生卖出总数的4/7。 (a) 克莱门特先生星期二卖出多少个柠檬？ (b) 2人2天共卖出多少个柠檬？",
     "hintZh": "先求霍尔先生2天的总数。用该总数的4/7求克莱门特先生2天的销量，再减去他星期一卖出的数量。",
     "solution": {
       "en": {
-        "strategy": "Find Mr Hall's two-day total first, then use the 4/7 relationship to find Mr Clement's total.",
+        "strategy": "Find Mr Hall's total, then Mr Clement's total in units, then his Tuesday sales.",
         "steps": [
           {
             "title": "Find Mr Hall's total",
-            "text": "Mr Hall sold 246 + 83 = 329 lemons over the two days."
+            "text": "He sold 246 on Monday and 83 on Tuesday. 246 + 83 = 329."
           },
           {
-            "title": "Find Mr Clement's two-day total",
-            "text": "Mr Clement sold 4/7 of Mr Hall's total: 4/7 × 329 = 188 lemons. On Monday he sold 1/2 × 246 = 123 lemons."
+            "title": "Draw a model",
+            "text": "Mr Clement sold 4/7 of Mr Hall's total. Draw Mr Hall as 7 units and Mr Clement as 4 units."
           },
           {
-            "title": "Find Tuesday and the combined sales",
-            "text": "Mr Clement's Tuesday sales were 188 − 123 = 65 lemons. Together, both men sold 329 + 188 = 517 lemons."
+            "title": "Find Mr Clement's total",
+            "text": "7 units → 329. 1 unit → 329 ÷ 7 = 47. 4 units → 4 × 47 = 188."
+          },
+          {
+            "title": "Find his Tuesday sales",
+            "text": "On Monday Mr Clement sold 1/2 of 246. 246 ÷ 2 = 123. On Tuesday he sold 188 − 123 = 65."
+          },
+          {
+            "title": "Find the total for both men",
+            "text": "Add their 2-day totals. 329 + 188 = 517."
+          },
+          {
+            "title": "Check",
+            "text": "Mr Clement sold 123 + 65 = 188. 188 ÷ 4 = 47 and 329 ÷ 7 = 47. So 188 is 4/7 of 329, which is correct."
           }
         ],
         "answerCheck": "(a) 65 lemons; (b) 517 lemons"
       },
       "zh-Hans": {
-        "strategy": "先求霍尔先生两天的销量，再按4/7的关系求克莱门特先生两天的销量。",
+        "strategy": "先求霍尔先生的总数，再用份数求克莱门特先生的总数，最后求他星期二卖的数量。",
         "steps": [
           {
-            "title": "求霍尔先生两天的总数",
-            "text": "霍尔先生两天共卖出246 + 83 = 329个柠檬。"
+            "title": "求霍尔先生的总数",
+            "text": "他星期一卖246个，星期二卖83个。246 + 83 = 329。"
           },
           {
-            "title": "求克莱门特先生两天的总数",
-            "text": "克莱门特先生两天卖出霍尔先生总数的4/7，即4/7 × 329 = 188个柠檬。星期一他卖出1/2 × 246 = 123个。"
+            "title": "画线段图",
+            "text": "克莱门特先生卖的是霍尔先生总数的4/7。把霍尔先生画成7份，克莱门特先生画成4份。"
           },
           {
-            "title": "求星期二和合计",
-            "text": "克莱门特先生星期二卖出188 − 123 = 65个柠檬。两人两天共卖出329 + 188 = 517个柠檬。"
+            "title": "求克莱门特先生的总数",
+            "text": "7份 → 329。1份 → 329 ÷ 7 = 47。4份 → 4 × 47 = 188。"
+          },
+          {
+            "title": "求他星期二卖的数量",
+            "text": "星期一克莱门特先生卖了246的1/2。246 ÷ 2 = 123。星期二他卖了188 − 123 = 65。"
+          },
+          {
+            "title": "求2人的总数",
+            "text": "把2人2天的总数加起来。329 + 188 = 517。"
+          },
+          {
+            "title": "检查",
+            "text": "克莱门特先生卖了123 + 65 = 188。188 ÷ 4 = 47，329 ÷ 7 = 47。所以188是329的4/7，正确。"
           }
         ],
-        "answerCheck": "所以(a)克莱门特先生星期二卖出65个柠檬；(b)两人两天共卖出517个柠檬。"
+        "answerCheck": "所以(a)克莱门特先生星期二卖出65个柠檬；(b)2人2天共卖出517个柠檬。"
       }
     },
     "answerVisual": {
@@ -1239,40 +1671,64 @@
     "model": "fraction-of-remainder",
     "hint": "Convert the weekly saving difference to a 1-day difference. Compare the saving fractions, 3/7 and 1/3, using a common denominator.",
     "questionZh": "克莱奥和戴安娜每天得到同样多的钱。克莱奥每天花掉自己钱的4/7，戴安娜每天花掉自己钱的2/3，然后存下其余的钱。一周后，克莱奥比戴安娜多存$56。 (a) 克莱奥每天花多少钱？ (b) 戴安娜每天花多少钱？",
-    "hintZh": "把每周储蓄差额换算为1天的差额。用公分母比较3/7和1/3这两个储蓄分数。",
+    "hintZh": "把每周储蓄差额换算为1天的差额。用公分母比较3/7和1/3这2个储蓄分数。",
     "solution": {
       "en": {
-        "strategy": "Turn the weekly saving difference into a daily difference, then compare the daily saving fractions.",
+        "strategy": "Find the fractions saved and the daily difference, then use 21 units.",
         "steps": [
           {
-            "title": "Find the daily saving difference",
-            "text": "Over 7 days, Cleo saved $56 more. Therefore she saved $56 ÷ 7 = $8 more per day."
+            "title": "Find the fractions saved",
+            "text": "Cleo spent 4/7, so she saved 1 − 4/7 = 3/7. Diana spent 2/3, so she saved 1 − 2/3 = 1/3."
           },
           {
-            "title": "Find the daily allowance",
-            "text": "Cleo saved 1 − 4/7 = 3/7 of her daily money. Diana saved 1 − 2/3 = 1/3. Their saving difference is 3/7 − 1/3 = 2/21 of the daily amount. Thus 2/21 of the daily amount is $8, so the daily amount is $8 × 21 ÷ 2 = $84."
+            "title": "Find the difference in 1 day",
+            "text": "A week has 7 days. $56 ÷ 7 = $8. So Cleo saved $8 more each day."
           },
           {
-            "title": "Find each daily spending amount",
-            "text": "Cleo spent 4/7 × $84 = $48 per day. Diana spent 2/3 × $84 = $56 per day."
+            "title": "Use the same units",
+            "text": "3/7 = 9/21 and 1/3 = 7/21. So draw each day's money as 21 units. Cleo saves 9 units and Diana saves 7 units."
+          },
+          {
+            "title": "Find 1 unit",
+            "text": "Cleo saves 9 − 7 = 2 units more. 2 units → $8. 1 unit → $8 ÷ 2 = $4."
+          },
+          {
+            "title": "Find the spending",
+            "text": "Cleo spent 21 − 9 = 12 units. 12 × $4 = $48. Diana spent 21 − 7 = 14 units. 14 × $4 = $56."
+          },
+          {
+            "title": "Check",
+            "text": "Each gets 21 × $4 = $84 a day. Cleo saves $84 − $48 = $36. Diana saves $84 − $56 = $28. ($36 − $28) × 7 = $56, which is correct."
           }
         ],
         "answerCheck": "(a) $48; (b) $56"
       },
       "zh-Hans": {
-        "strategy": "先把一周的储蓄差换算成每天的差，再比较每天的储蓄分数。",
+        "strategy": "先求每人存下的分数，再把1周的差换成1天的差，最后用21份来算。",
         "steps": [
           {
-            "title": "求每天储蓄相差多少",
-            "text": "7天后克莱奥多存$56，所以她每天多存$56 ÷ 7 = $8。"
+            "title": "求存下的分数",
+            "text": "克莱奥花掉4/7，所以存下1 − 4/7 = 3/7。戴安娜花掉2/3，所以存下1 − 2/3 = 1/3。"
           },
           {
-            "title": "求每天得到的钱",
-            "text": "克莱奥每天存下1 − 4/7 = 3/7，戴安娜每天存下1 − 2/3 = 1/3。两人的储蓄差为3/7 − 1/3 = 2/21。故每天钱数的2/21是$8，每天得到的钱 = $8 × 21 ÷ 2 = $84。"
+            "title": "求1天的差",
+            "text": "1周有7天。$56 ÷ 7 = $8。所以克莱奥每天多存$8。"
           },
           {
-            "title": "求每天花的钱",
-            "text": "克莱奥每天花4/7 × $84 = $48。戴安娜每天花2/3 × $84 = $56。"
+            "title": "用相同的份数",
+            "text": "3/7 = 9/21，1/3 = 7/21。所以把每天的钱画成21份。克莱奥存9份，戴安娜存7份。"
+          },
+          {
+            "title": "求1份",
+            "text": "克莱奥多存9 − 7 = 2份。2份 → $8。1份 → $8 ÷ 2 = $4。"
+          },
+          {
+            "title": "求花的钱",
+            "text": "克莱奥花了21 − 9 = 12份。12 × $4 = $48。戴安娜花了21 − 7 = 14份。14 × $4 = $56。"
+          },
+          {
+            "title": "检查",
+            "text": "每人每天得到21 × $4 = $84。克莱奥存$84 − $48 = $36。戴安娜存$84 − $56 = $28。($36 − $28) × 7 = $56，正确。"
           }
         ],
         "answerCheck": "所以(a)克莱奥每天花$48；(b)戴安娜每天花$56。"
@@ -1304,40 +1760,56 @@
     "hintZh": "先由90个橙子求一箱橙子的价格，再取该价格的2/7；90的1/3就是苹果数量。",
     "solution": {
       "en": {
-        "strategy": "Find the orange-box price from the unit price, then apply the given price and quantity fractions.",
+        "strategy": "Find the orange box's price, take 2/7 of it, then take 1/3 of 90.",
         "steps": [
           {
-            "title": "Find the orange-box price",
-            "text": "A box contains 90 oranges at 70¢ each, so its price is 90 × 70¢ = 6300¢ = $63."
+            "title": "Find the cost of 90 oranges",
+            "text": "Each orange costs 70¢. 90 × 70¢ = 6300¢. $1 = 100¢, so this is $63."
           },
           {
-            "title": "Find the apple-box price",
-            "text": "A box of apples costs 2/7 of $63: 2/7 × $63 = $18."
+            "title": "Draw a model",
+            "text": "A box of apples costs 2/7 of a box of oranges. Draw the oranges as 7 units and the apples as 2 units."
+          },
+          {
+            "title": "Find the cost of a box of apples",
+            "text": "7 units → $63. 1 unit → $63 ÷ 7 = $9. 2 units → 2 × $9 = $18."
           },
           {
             "title": "Find the number of apples",
-            "text": "The apple count is 1/3 of 90 oranges: 1/3 × 90 = 30 apples."
+            "text": "There are 1/3 as many apples as oranges. So split the 90 oranges into 3 equal parts. 90 ÷ 3 = 30 apples."
+          },
+          {
+            "title": "Check",
+            "text": "$18 ÷ 2 = $9 and $63 ÷ 7 = $9, so $18 is 2/7 of $63. 30 × 3 = 90, so 30 is 1/3 of 90."
           }
         ],
         "answerCheck": "(a) $18; (b) 30 apples"
       },
       "zh-Hans": {
-        "strategy": "先由每个橙子的价钱求一箱橙子的价钱，再用题目给出的价钱和数量分数。",
+        "strategy": "先求1箱橙子的价钱，再求它的2/7，最后求90个橙子的1/3。",
         "steps": [
           {
-            "title": "求一箱橙子的价钱",
-            "text": "一箱有90个橙子，每个70¢，所以一箱橙子的价钱 = 90 × 70¢ = 6300¢ = $63。"
+            "title": "求90个橙子的价钱",
+            "text": "每个橙子70¢。90 × 70¢ = 6300¢。$1 = 100¢，所以是$63。"
           },
           {
-            "title": "求一箱苹果的价钱",
-            "text": "一箱苹果的价钱是一箱橙子的2/7，即2/7 × $63 = $18。"
+            "title": "画线段图",
+            "text": "1箱苹果的价钱是1箱橙子的2/7。把橙子画成7份，苹果画成2份。"
           },
           {
-            "title": "求一箱苹果的数量",
-            "text": "苹果数量是90的1/3，即1/3 × 90 = 30个苹果。"
+            "title": "求1箱苹果的价钱",
+            "text": "7份 → $63。1份 → $63 ÷ 7 = $9。2份 → 2 × $9 = $18。"
+          },
+          {
+            "title": "求苹果的个数",
+            "text": "苹果的个数是橙子的1/3。所以把90个橙子平均分成3份。90 ÷ 3 = 30个苹果。"
+          },
+          {
+            "title": "检查",
+            "text": "$18 ÷ 2 = $9，$63 ÷ 7 = $9，所以$18是$63的2/7。30 × 3 = 90，所以30是90的1/3。"
           }
         ],
-        "answerCheck": "所以(a)一箱苹果价钱是$18；(b)一箱有30个苹果。"
+        "answerCheck": "所以(a)1箱苹果价钱是$18；(b)1箱有30个苹果。"
       }
     },
     "answerVisual": {
@@ -1363,40 +1835,64 @@
     "model": "bar-change",
     "hint": "After the transfer and Katherine's 5 eaten sweets, compare their final amounts as 2 units and 1 unit. Account for the 5 separately.",
     "questionZh": "凯瑟琳和莱斯利共有140颗糖。莱斯利把自己糖的1/4给凯瑟琳，凯瑟琳又吃掉5颗糖后，凯瑟琳的糖是莱斯利的2倍。 (a) 莱斯利开始时有多少颗糖？ (b) 凯瑟琳开始时有多少颗糖？",
-    "hintZh": "转移以及凯瑟琳吃掉5颗糖后，把两人最后的数量比较为2份和1份。5颗糖要另行考虑。",
+    "hintZh": "转移以及凯瑟琳吃掉5颗糖后，把2人最后的数量比较为2份和1份。5颗糖要另行考虑。",
     "solution": {
       "en": {
-        "strategy": "Use the final 2:1 ratio after the transfer and Katherine's 5 sweets were eaten, then work backward.",
+        "strategy": "Draw Leslie's sweets as 4 units, then use the 140 sweets to find 1 unit.",
         "steps": [
           {
-            "title": "Find the final amounts",
-            "text": "After Katherine ate 5 sweets, the two people had 140 − 5 = 135 sweets altogether. Katherine then had twice Leslie's amount, so the final ratio is 2 : 1. Leslie had 135 ÷ 3 = 45 sweets and Katherine had 2 × 45 = 90 sweets."
+            "title": "Draw Leslie's sweets",
+            "text": "Leslie gave away 1/4 of his sweets. So draw his sweets as 4 units. He gave 1 unit and kept 3 units."
           },
           {
-            "title": "Work back to Leslie's starting amount",
-            "text": "Leslie gave away 1/4 of his sweets, so his 45 sweets left were 3/4 of his starting amount. His starting amount was 45 ÷ 3 × 4 = 60 sweets."
+            "title": "Draw Katherine's sweets at the end",
+            "text": "At the end, Katherine had 2 times as many as Leslie. 2 × 3 = 6 units."
           },
           {
-            "title": "Find Katherine's starting amount",
-            "text": "Katherine started with 140 − 60 = 80 sweets. Check: she received 15, then ate 5, leaving 80 + 15 − 5 = 90 sweets."
+            "title": "Work back for Katherine",
+            "text": "Before eating, Katherine had 6 units and 5 sweets. Take away the 1 unit from Leslie. So she started with 5 units and 5 sweets."
+          },
+          {
+            "title": "Find 1 unit",
+            "text": "At the start they had 4 units + 5 units + 5 sweets = 140. 140 − 5 = 135, so 9 units → 135. 1 unit → 135 ÷ 9 = 15."
+          },
+          {
+            "title": "Find their sweets at the start",
+            "text": "Leslie had 4 units. 4 × 15 = 60 sweets. Katherine had 140 − 60 = 80 sweets."
+          },
+          {
+            "title": "Check",
+            "text": "Leslie gives 15, so he has 60 − 15 = 45. Katherine has 80 + 15 − 5 = 90. 90 = 2 × 45, which is correct."
           }
         ],
         "answerCheck": "(a) 60 sweets; (b) 80 sweets"
       },
       "zh-Hans": {
-        "strategy": "利用转移糖果和凯瑟琳吃掉5颗糖后形成的2:1比例，再倒推原来的数量。",
+        "strategy": "把莱斯利的糖画成4份，表示出转移的糖，再用140颗糖求出1份。",
         "steps": [
           {
-            "title": "求最后两人的糖果数",
-            "text": "凯瑟琳吃掉5颗糖后，两人共有140 − 5 = 135颗糖。此时凯瑟琳的糖是莱斯利的2倍，比例为2:1。莱斯利有135 ÷ 3 = 45颗，凯瑟琳有2 × 45 = 90颗。"
+            "title": "画莱斯利的糖",
+            "text": "莱斯利给出自己糖的1/4。所以把他的糖画成4份。他给出1份，留下3份。"
           },
           {
-            "title": "倒推莱斯利原有的糖",
-            "text": "莱斯利给出自己糖的1/4后，剩下的45颗是原来的3/4。因此他开始时有45 ÷ 3 × 4 = 60颗糖。"
+            "title": "画凯瑟琳最后的糖",
+            "text": "最后凯瑟琳的糖是莱斯利的2倍。2 × 3 = 6份。"
           },
           {
-            "title": "求凯瑟琳原有的糖",
-            "text": "凯瑟琳开始时有140 − 60 = 80颗糖。验算：她收到15颗后吃掉5颗，剩80 + 15 − 5 = 90颗。"
+            "title": "倒推凯瑟琳的糖",
+            "text": "吃糖之前，凯瑟琳有6份再加5颗。减去莱斯利给的1份。所以她开始时有5份再加5颗。"
+          },
+          {
+            "title": "求1份",
+            "text": "开始时他们一共有4份 + 5份 + 5颗 = 140。140 − 5 = 135，所以9份 → 135。1份 → 135 ÷ 9 = 15。"
+          },
+          {
+            "title": "求开始时的糖",
+            "text": "莱斯利有4份。4 × 15 = 60颗。凯瑟琳有140 − 60 = 80颗。"
+          },
+          {
+            "title": "检查",
+            "text": "莱斯利给出15颗，剩60 − 15 = 45颗。凯瑟琳有80 + 15 − 5 = 90颗。90 = 2 × 45，正确。"
           }
         ],
         "answerCheck": "所以(a)莱斯利开始时有60颗糖；(b)凯瑟琳开始时有80颗糖。"
@@ -1428,37 +1924,61 @@
     "hintZh": "第1个条件表明原来梨的数量比苹果多4。把这个关系代入第2个条件。",
     "solution": {
       "en": {
-        "strategy": "Use the first condition to express pears in terms of apples, then substitute into the second condition.",
+        "strategy": "Compare the 2 ways of taking out pears to find 1 unit, then count.",
         "steps": [
           {
-            "title": "Relate the original amounts",
-            "text": "Taking out 4 pears leaves the same number of pears as apples. Therefore the original number of pears was 4 more than the number of apples."
+            "title": "Use the 1st condition",
+            "text": "Taking out 4 pears makes the pears equal to the apples. So there are 4 more pears than apples."
           },
           {
-            "title": "Use the second condition",
-            "text": "Let the original number of apples be A. Then the original number of pears is A + 4. After 7 pears are taken out, there are A − 3 pears, and this is 4/5 as many as the apples: A − 3 = 4/5A."
+            "title": "Draw a model",
+            "text": "Taking out 7 pears leaves 4/5 as many pears as apples. Draw the apples as 5 units and those pears as 4 units."
           },
           {
-            "title": "Solve for both fruits",
-            "text": "A − 4/5A = 3, so 1/5A = 3 and A = 15. The number of pears was 15 + 4 = 19."
+            "title": "Find 1 unit",
+            "text": "After taking out 4 pears, the pears are 5 units. After taking out 7, they are 4 units. So 7 − 4 = 3 pears make 1 unit. 1 unit → 3."
+          },
+          {
+            "title": "Find the apples",
+            "text": "The apples are 5 units. 5 × 3 = 15 apples."
+          },
+          {
+            "title": "Find the pears",
+            "text": "After taking out 7, the pears are 4 units. 4 × 3 = 12. Put the 7 back: 12 + 7 = 19 pears."
+          },
+          {
+            "title": "Check",
+            "text": "19 − 4 = 15, the same as the apples. 19 − 7 = 12, and 4/5 of 15 is 12, which is correct."
           }
         ],
         "answerCheck": "(a) 15 apples; (b) 19 pears"
       },
       "zh-Hans": {
-        "strategy": "先由第一个条件把梨的数量表示成苹果的数量，再代入第二个条件。",
+        "strategy": "比较2种取出梨的情况求出1份，再数水果。",
         "steps": [
           {
-            "title": "建立原来数量的关系",
-            "text": "取出4个梨后，梨和苹果一样多。因此原来梨的数量比苹果多4个。"
+            "title": "用第1个条件",
+            "text": "取出4个梨后，梨和苹果一样多。所以梨比苹果多4个。"
           },
           {
-            "title": "使用第二个条件",
-            "text": "设原来有A个苹果，则原来有A + 4个梨。取出7个梨后剩A − 3个梨，它是苹果数量的4/5，所以A − 3 = 4/5A。"
+            "title": "画线段图",
+            "text": "取出7个梨后，梨是苹果的4/5。把苹果画成5份，这时的梨画成4份。"
           },
           {
-            "title": "求两种水果的数量",
-            "text": "A − 4/5A = 3，所以1/5A = 3，A = 15。梨的数量为15 + 4 = 19。"
+            "title": "求1份",
+            "text": "取出4个梨后，梨是5份。取出7个后，梨是4份。所以7 − 4 = 3个梨是1份。1份 → 3。"
+          },
+          {
+            "title": "求苹果",
+            "text": "苹果是5份。5 × 3 = 15个苹果。"
+          },
+          {
+            "title": "求梨",
+            "text": "取出7个后，梨是4份。4 × 3 = 12。把7个放回去：12 + 7 = 19个梨。"
+          },
+          {
+            "title": "检查",
+            "text": "19 − 4 = 15，和苹果一样多。19 − 7 = 12，15的4/5是12，正确。"
           }
         ],
         "answerCheck": "所以(a)开始时有15个苹果；(b)开始时有19个梨。"
@@ -1490,37 +2010,61 @@
     "hintZh": "在非会员中，成人是1份，儿童是5份。利用相差的4份，再把非会员与占1/3的俱乐部会员联系起来。",
     "solution": {
       "en": {
-        "strategy": "Split the non-members into sixths, then use the fact that non-members are 2/3 of all spectators.",
+        "strategy": "Draw 9 units, use the 120 more children to find 1 unit, then count.",
         "steps": [
           {
-            "title": "Find the number of non-members",
-            "text": "Among the non-members, adults are 1/6 and children are 5/6. Their difference is 4/6 and equals 120 people. Thus 1/6 = 120 ÷ 4 = 30 people, so there are 6 × 30 = 180 non-members."
+            "title": "Draw a model",
+            "text": "1/3 = 3/9, so draw 9 units. The club is 3 units, so 6 units are not in the club."
           },
           {
-            "title": "Find the total number of spectators",
-            "text": "Since 1/3 belong to the club, 2/3 do not belong. The 180 non-members are 2/3 of the spectators, so the total is 180 ÷ 2 × 3 = 270 spectators."
+            "title": "Split the non-members",
+            "text": "1/6 of the 6 units are adults, so adults are 1 unit. Children are the other 5 units."
           },
           {
-            "title": "Find club members",
-            "text": "The number belonging to the club is 1/3 × 270 = 90 people."
+            "title": "Find 1 unit",
+            "text": "Children are 5 − 1 = 4 units more than adults. 4 units → 120. 1 unit → 120 ÷ 4 = 30."
+          },
+          {
+            "title": "Find the club members",
+            "text": "The club is 3 units. 3 × 30 = 90 people."
+          },
+          {
+            "title": "Find all the spectators",
+            "text": "There are 9 units. 9 × 30 = 270 spectators."
+          },
+          {
+            "title": "Check",
+            "text": "1/3 of 270 is 90. Adults = 30 and children = 5 × 30 = 150. 150 − 30 = 120, which is correct."
           }
         ],
         "answerCheck": "(a) 90 people; (b) 270 spectators"
       },
       "zh-Hans": {
-        "strategy": "把非会员按6等份分开，再利用非会员占总观众人数的2/3。",
+        "strategy": "把观众画成9份，用儿童多出的120人求出1份，再数人数。",
         "steps": [
           {
-            "title": "求非会员人数",
-            "text": "在非会员中，成人占1/6，儿童占5/6，相差4/6，等于120人。所以1/6 = 120 ÷ 4 = 30人，非会员共有6 × 30 = 180人。"
+            "title": "画线段图",
+            "text": "1/3 = 3/9，所以画9份。俱乐部是3份，所以6份不属于俱乐部。"
           },
           {
-            "title": "求观众总人数",
-            "text": "俱乐部会员占1/3，因此非会员占2/3。180名非会员是观众的2/3，所以观众总数 = 180 ÷ 2 × 3 = 270名。"
+            "title": "分不属于俱乐部的人",
+            "text": "6份的1/6是成人，所以成人是1份。儿童是另外的5份。"
           },
           {
-            "title": "求俱乐部会员人数",
-            "text": "属于俱乐部的人数 = 1/3 × 270 = 90人。"
+            "title": "求1份",
+            "text": "儿童比成人多5 − 1 = 4份。4份 → 120。1份 → 120 ÷ 4 = 30。"
+          },
+          {
+            "title": "求俱乐部的人",
+            "text": "俱乐部是3份。3 × 30 = 90人。"
+          },
+          {
+            "title": "求观众总数",
+            "text": "一共有9份。9 × 30 = 270名观众。"
+          },
+          {
+            "title": "检查",
+            "text": "270的1/3是90。成人 = 30，儿童 = 5 × 30 = 150。150 − 30 = 120，正确。"
           }
         ],
         "answerCheck": "所以(a)有90人属于网球俱乐部；(b)共有270名观众。"
@@ -1552,37 +2096,53 @@
     "hintZh": "剩下的$30等于6个木瓜的价钱。再利用5个苹果 = 2个木瓜，求苹果的价钱。",
     "solution": {
       "en": {
-        "strategy": "Use the $30 left as the cost of the 6 papayas not bought, then use the apple-papaya cost relationship.",
+        "strategy": "Find the papaya price from the $30 left, then the apple price, then the cost.",
         "steps": [
           {
+            "title": "Find the papayas not bought",
+            "text": "Her money buys 18 papayas. She bought only 12. So the $30 left is the price of 18 − 12 = 6 papayas."
+          },
+          {
             "title": "Find the papaya price",
-            "text": "Mrs Lynch could buy 18 papayas, but buying 12 would leave $30. The $30 is the cost of 18 − 12 = 6 papayas. Each papaya costs $30 ÷ 6 = $5."
+            "text": "6 papayas cost $30. So 1 papaya costs $30 ÷ 6 = $5."
           },
           {
             "title": "Find the apple price",
-            "text": "Two papayas cost 2 × $5 = $10. Since 5 apples cost as much as 2 papayas, one apple costs $10 ÷ 5 = $2."
+            "text": "5 apples cost as much as 2 papayas. 2 × $5 = $10. So 1 apple costs $10 ÷ 5 = $2."
           },
           {
-            "title": "Find the combined cost",
-            "text": "Three apples and three papayas cost 3 × $2 + 3 × $5 = $6 + $15 = $21."
+            "title": "Find the cost of 3 of each",
+            "text": "3 apples cost 3 × $2 = $6. 3 papayas cost 3 × $5 = $15. $6 + $15 = $21."
+          },
+          {
+            "title": "Check",
+            "text": "Her money is 18 × $5 = $90. 12 papayas cost $60, and $90 − $60 = $30. 5 apples cost $10, the same as 2 papayas."
           }
         ],
         "answerCheck": "(a) $5; (b) $21"
       },
       "zh-Hans": {
-        "strategy": "把剩下的$30看作没有买的6个木瓜的价钱，再利用苹果和木瓜的价钱关系。",
+        "strategy": "先用剩下的$30求木瓜的价钱，再求苹果的价钱，最后求总价。",
         "steps": [
           {
-            "title": "求每个木瓜的价钱",
-            "text": "林奇太太本可买18个木瓜；买12个会剩$30。这$30是18 − 12 = 6个木瓜的价钱，所以每个木瓜 = $30 ÷ 6 = $5。"
+            "title": "求没买的木瓜",
+            "text": "她的钱能买18个木瓜，只买了12个。所以剩下的$30是18 − 12 = 6个木瓜的价钱。"
           },
           {
-            "title": "求每个苹果的价钱",
-            "text": "2个木瓜值2 × $5 = $10。5个苹果和2个木瓜一样贵，所以每个苹果 = $10 ÷ 5 = $2。"
+            "title": "求木瓜的价钱",
+            "text": "6个木瓜$30。所以1个木瓜$30 ÷ 6 = $5。"
           },
           {
-            "title": "求3个苹果和3个木瓜的总价",
-            "text": "3个苹果和3个木瓜的价钱 = 3 × $2 + 3 × $5 = $6 + $15 = $21。"
+            "title": "求苹果的价钱",
+            "text": "5个苹果的价钱等于2个木瓜。2 × $5 = $10。所以1个苹果$10 ÷ 5 = $2。"
+          },
+          {
+            "title": "求3个苹果和3个木瓜的价钱",
+            "text": "3个苹果3 × $2 = $6。3个木瓜3 × $5 = $15。$6 + $15 = $21。"
+          },
+          {
+            "title": "检查",
+            "text": "她的钱是18 × $5 = $90。12个木瓜$60，$90 − $60 = $30。5个苹果$10，等于2个木瓜的价钱。"
           }
         ],
         "answerCheck": "所以(a)每个木瓜是$5；(b)3个苹果和3个木瓜共$21。"
@@ -1614,37 +2174,53 @@
     "hintZh": "若用掉1/3，剩下的$9.60就是总价值的2/3。先求用掉的金额，再检验硬币枚数的1:2比例。",
     "solution": {
       "en": {
-        "strategy": "Find the value of the coins used, then apply the 1:2 ratio of 20-cent to 10-cent coins used.",
+        "strategy": "Find the money Joey used, then guess and check the coins.",
         "steps": [
           {
-            "title": "Find the value used",
-            "text": "The $9.60 left is 2/3 of the original value because 1/3 was used. The original value was $9.60 ÷ 2 × 3 = $14.40, so the value used was $14.40 − $9.60 = $4.80."
+            "title": "Draw a model",
+            "text": "She used 1/3, so the $9.60 left is 2/3. Draw the money as 3 units. 2 units → $9.60."
           },
           {
-            "title": "Use the coin-count ratio",
-            "text": "Let the number of 20-cent coins used be x. She used twice as many 10-cent coins, or 2x. Their value is 20x cents + 10(2x) cents = 40x cents."
+            "title": "Find the money used",
+            "text": "1 unit → $9.60 ÷ 2 = $4.80. She used 1 unit, so she used $4.80."
           },
           {
-            "title": "Solve for the coin counts",
-            "text": "$4.80 = 480 cents, so 40x = 480 and x = 12. Thus she used 12 twenty-cent coins and 2 × 12 = 24 ten-cent coins."
+            "title": "Know the coin rule",
+            "text": "She used 1/2 as many 20-cent coins as 10-cent coins. So there are 2 times as many 10-cent coins."
+          },
+          {
+            "title": "Guess and check",
+            "text": "Try 4 and 8 coins: 80¢ + 80¢ = $1.60, too little. Try 10 and 20: 200¢ + 200¢ = $4, too little. Try 12 and 24: 240¢ + 240¢ = $4.80."
+          },
+          {
+            "title": "Check",
+            "text": "12 × 20¢ = 240¢ and 24 × 10¢ = 240¢. Together they make 480¢ = $4.80. 24 is 2 times 12, which is correct."
           }
         ],
-        "answerCheck": "(a) 12 twenty-cent coins; (b) 24 ten-cent coins"
+        "answerCheck": "(a) 12 20-cent coins; (b) 24 10-cent coins"
       },
       "zh-Hans": {
-        "strategy": "先求用掉的硬币总值，再利用用掉的20分硬币和10分硬币的1:2数量比。",
+        "strategy": "先求乔伊用掉的钱，再用猜测检验法求硬币数。",
         "steps": [
           {
-            "title": "求用掉的金额",
-            "text": "剩下的$9.60是原来总值的2/3，因为用掉了1/3。原来总值 = $9.60 ÷ 2 × 3 = $14.40，所以用掉的金额 = $14.40 − $9.60 = $4.80。"
+            "title": "画线段图",
+            "text": "她用掉1/3，所以剩下的$9.60是2/3。把钱画成3份。2份 → $9.60。"
           },
           {
-            "title": "利用硬币数量比",
-            "text": "设用掉x枚20分硬币，则用掉2x枚10分硬币。它们的总值为20x分 + 10(2x)分 = 40x分。"
+            "title": "求用掉的钱",
+            "text": "1份 → $9.60 ÷ 2 = $4.80。她用掉1份，所以用掉$4.80。"
           },
           {
-            "title": "求硬币枚数",
-            "text": "$4.80 = 480分，所以40x = 480，x = 12。因此用掉12枚20分硬币和2 × 12 = 24枚10分硬币。"
+            "title": "找硬币的关系",
+            "text": "她用的20分硬币数量是10分硬币的1/2。所以10分硬币是20分硬币的2倍。"
+          },
+          {
+            "title": "猜测检验",
+            "text": "试4枚和8枚：80¢ + 80¢ = $1.60，太少。试10枚和20枚：200¢ + 200¢ = $4，太少。试12枚和24枚：240¢ + 240¢ = $4.80。"
+          },
+          {
+            "title": "检查",
+            "text": "12 × 20¢ = 240¢，24 × 10¢ = 240¢。合起来480¢ = $4.80。24是12的2倍，正确。"
           }
         ],
         "answerCheck": "所以(a)用了12枚20分硬币；(b)用了24枚10分硬币。"
@@ -1676,37 +2252,61 @@
     "hintZh": "兄弟们一共得到$40。这是前2次购买后剩余钱的5等份；利用这一点倒推。",
     "solution": {
       "en": {
-        "strategy": "Find the brothers' combined share, then work backward through the fraction saved from the money remaining after spending.",
+        "strategy": "Draw 10 units, use the brothers' $40 to find 1 unit, then find the amounts.",
         "steps": [
           {
-            "title": "Find the amount given to the brothers",
-            "text": "The 8 brothers received 8 × $5 = $40 altogether."
+            "title": "Find the brothers' money",
+            "text": "8 brothers got $5 each. 8 × $5 = $40."
           },
           {
-            "title": "Relate this to James's original money",
-            "text": "James spent 1/5 + 1/10 = 3/10 of his money, leaving 7/10. He saved 2/7 of this remainder, so he gave the brothers the other 5/7. Thus the $40 given is 5/7 × 7/10 = 1/2 of his original money."
+            "title": "Draw a model",
+            "text": "1/5 = 2/10, so draw 10 units. The shoes are 2 units and the book is 1 unit. 7 units are left."
           },
           {
-            "title": "Find the original amount and spending",
-            "text": "If 1/2 is $40, the original amount was $80. He spent 3/10 × $80 = $24."
+            "title": "Split the rest",
+            "text": "He saved 2/7 of the 7 units, so 2 units. The brothers got the other 5 units."
+          },
+          {
+            "title": "Find his money at the start",
+            "text": "5 units → $40. 1 unit → $40 ÷ 5 = $8. He had 10 units, so 10 × $8 = $80."
+          },
+          {
+            "title": "Find the money spent",
+            "text": "He spent money on the shoes and the book: 2 + 1 = 3 units. 3 × $8 = $24."
+          },
+          {
+            "title": "Check",
+            "text": "Shoes $16 and book $8 make $24. $80 − $24 = $56 is left. 2/7 of $56 is $16 saved. $56 − $16 = $40, and $40 ÷ 8 = $5."
           }
         ],
         "answerCheck": "(a) $80; (b) $24"
       },
       "zh-Hans": {
-        "strategy": "先求8个兄弟一共得到的钱，再从前两次花钱后剩余的钱中存下的分数倒推。",
+        "strategy": "把他的钱画成10份，用兄弟们的$40求出1份，再求钱数。",
         "steps": [
           {
-            "title": "求给兄弟们的钱",
-            "text": "8个兄弟每人得到$5，共得到8 × $5 = $40。"
+            "title": "求兄弟们得到的钱",
+            "text": "8个兄弟每人得到$5。8 × $5 = $40。"
           },
           {
-            "title": "把这笔钱和原有的钱联系起来",
-            "text": "詹姆斯花了原有钱的1/5 + 1/10 = 3/10，剩下7/10。他把剩余钱的2/7存起来，给兄弟们的是其余的5/7。因此给出的$40 = 5/7 × 7/10 = 原有钱的1/2。"
+            "title": "画线段图",
+            "text": "1/5 = 2/10，所以画10份。鞋是2份，书是1份。剩下7份。"
           },
           {
-            "title": "求原有的钱和花掉的钱",
-            "text": "原有钱的1/2是$40，所以开始时有$80。他花了3/10 × $80 = $24。"
+            "title": "分剩下的钱",
+            "text": "他存下7份的2/7，就是2份。兄弟们得到另外的5份。"
+          },
+          {
+            "title": "求开始时的钱",
+            "text": "5份 → $40。1份 → $40 ÷ 5 = $8。他原来有10份，所以10 × $8 = $80。"
+          },
+          {
+            "title": "求花掉的钱",
+            "text": "他把钱花在鞋和书上：2 + 1 = 3份。3 × $8 = $24。"
+          },
+          {
+            "title": "检查",
+            "text": "鞋$16加书$8是$24。$80 − $24 = $56剩下。$56的2/7是$16，存起来。$56 − $16 = $40，$40 ÷ 8 = $5。"
           }
         ],
         "answerCheck": "所以(a)詹姆斯开始时有$80；(b)他花了$24。"
@@ -1738,29 +2338,53 @@
     "hintZh": "薇薇安的$78是她开始时钱的2/3，而哥哥的$78是他开始时钱的3/5。",
     "solution": {
       "en": {
-        "strategy": "Use the common $78 left by both people and reverse each person's spending fraction.",
+        "strategy": "Use the $78 left to find each person's money at the start.",
         "steps": [
           {
-            "title": "Find Vivian's starting amount",
-            "text": "After spending 1/3, Vivian had 2/3 of her money left. Since this was $78, her starting amount was $78 ÷ 2 × 3 = $117."
+            "title": "Draw Vivian's model",
+            "text": "Vivian spent 1/3, so draw her money as 3 units. She has 2 units left, which is $78."
           },
           {
-            "title": "Find her brother's starting amount",
-            "text": "After spending 2/5, Vivian's brother had 3/5 of his money left. Since this was $78, his starting amount was $78 ÷ 3 × 5 = $130."
+            "title": "Find Vivian's money",
+            "text": "1 unit → $78 ÷ 2 = $39. 3 units → 3 × $39 = $117."
+          },
+          {
+            "title": "Draw her brother's model",
+            "text": "Her brother spent 2/5, so draw his money as 5 units. He has 3 units left, which is also $78."
+          },
+          {
+            "title": "Find her brother's money",
+            "text": "1 unit → $78 ÷ 3 = $26. 5 units → 5 × $26 = $130."
+          },
+          {
+            "title": "Check",
+            "text": "1/3 of $117 is $39, and $117 − $39 = $78. 2/5 of $130 is $52, and $130 − $52 = $78. They have the same left."
           }
         ],
         "answerCheck": "(a) $117; (b) $130"
       },
       "zh-Hans": {
-        "strategy": "利用两人最后都剩下的$78，分别按各自花掉的分数倒推。",
+        "strategy": "用剩下的$78分别求出每人的1份，再求他们开始时的钱。",
         "steps": [
           {
-            "title": "求薇薇安开始时的钱",
-            "text": "薇薇安花掉1/3后，剩下原有钱的2/3。这个数是$78，所以她开始时有$78 ÷ 2 × 3 = $117。"
+            "title": "画薇薇安的线段图",
+            "text": "薇薇安花掉1/3，所以把她的钱画成3份。她剩下2份，是$78。"
           },
           {
-            "title": "求哥哥开始时的钱",
-            "text": "哥哥花掉2/5后，剩下原有钱的3/5。这个数是$78，所以他开始时有$78 ÷ 3 × 5 = $130。"
+            "title": "求薇薇安的钱",
+            "text": "1份 → $78 ÷ 2 = $39。3份 → 3 × $39 = $117。"
+          },
+          {
+            "title": "画哥哥的线段图",
+            "text": "哥哥花掉2/5，所以把他的钱画成5份。他剩下3份，也是$78。"
+          },
+          {
+            "title": "求哥哥的钱",
+            "text": "1份 → $78 ÷ 3 = $26。5份 → 5 × $26 = $130。"
+          },
+          {
+            "title": "检查",
+            "text": "$117的1/3是$39，$117 − $39 = $78。$130的2/5是$52，$130 − $52 = $78。2人剩下的钱相同。"
           }
         ],
         "answerCheck": "所以(a)薇薇安开始时有$117；(b)她哥哥开始时有$130。"
@@ -1792,37 +2416,61 @@
     "hintZh": "2个边长12 cm的正方形用去96 cm铁丝。这是原来铁丝的1/2，也等于3个长方形所用的铁丝。",
     "solution": {
       "en": {
-        "strategy": "Use the wire around the two squares to find each half of the original wire, then use the other half for the three rectangles.",
+        "strategy": "Find the wire for the squares, then the whole wire, then the rectangles.",
         "steps": [
           {
-            "title": "Find the original wire length",
-            "text": "Each square has perimeter 4 × 12 = 48 cm. The two squares use 2 × 48 = 96 cm. This is one of the two equal wire pieces, so the original wire length was 2 × 96 = 192 cm."
+            "title": "Find the wire for 1 square",
+            "text": "A square has 4 sides of 12 cm. 4 × 12 = 48 cm."
+          },
+          {
+            "title": "Find the whole wire",
+            "text": "2 squares use 2 × 48 = 96 cm. This is 1 of 2 equal pieces. So the wire was 2 × 96 = 192 cm."
           },
           {
             "title": "Find each rectangle's perimeter",
-            "text": "The other 96 cm of wire forms 3 identical rectangles. Each rectangle therefore has perimeter 96 ÷ 3 = 32 cm."
+            "text": "The other piece is also 96 cm. It makes 3 rectangles. 96 ÷ 3 = 32 cm each."
           },
           {
-            "title": "Find each rectangle's area",
-            "text": "For a rectangle, 2(length + breadth) = 32, so length + breadth = 16 cm. Its breadth is 6 cm, hence its length is 16 − 6 = 10 cm. Area = 10 × 6 = 60 cm²."
+            "title": "Find each rectangle's length",
+            "text": "Take away the 2 breadths: 32 − 6 − 6 = 20 cm. That is 2 lengths, so 1 length is 20 ÷ 2 = 10 cm."
+          },
+          {
+            "title": "Find the area",
+            "text": "Area = length × breadth. 10 × 6 = 60 cm²."
+          },
+          {
+            "title": "Check",
+            "text": "1 rectangle's perimeter is 10 + 6 + 10 + 6 = 32 cm. 3 × 32 = 96 cm, and 96 + 96 = 192 cm, which is correct."
           }
         ],
         "answerCheck": "(a) 192 cm; (b) 60 cm²"
       },
       "zh-Hans": {
-        "strategy": "先利用围成两个正方形的铁丝长度求原铁丝的一半，再把另一半用于3个长方形。",
+        "strategy": "先求2个正方形用的铁丝，再求整根铁丝，最后用另一段求长方形。",
         "steps": [
           {
-            "title": "求原铁丝的长度",
-            "text": "每个正方形的周长 = 4 × 12 = 48 cm。两个正方形用去2 × 48 = 96 cm。这是两段等长铁丝中的一段，所以原铁丝长度 = 2 × 96 = 192 cm。"
+            "title": "求1个正方形用的铁丝",
+            "text": "正方形有4条12 cm的边。4 × 12 = 48 cm。"
+          },
+          {
+            "title": "求整根铁丝",
+            "text": "2个正方形用2 × 48 = 96 cm。这是2段相等铁丝中的1段。所以整根铁丝是2 × 96 = 192 cm。"
           },
           {
             "title": "求每个长方形的周长",
-            "text": "另一段96 cm铁丝围成3个相同长方形，所以每个长方形的周长 = 96 ÷ 3 = 32 cm。"
+            "text": "另一段也是96 cm。它弯成3个长方形。96 ÷ 3 = 32 cm。"
           },
           {
-            "title": "求每个长方形的面积",
-            "text": "长方形满足2(长 + 宽) = 32，所以长 + 宽 = 16 cm。宽是6 cm，因此长 = 16 − 6 = 10 cm。面积 = 10 × 6 = 60 cm²。"
+            "title": "求每个长方形的长",
+            "text": "减去2条宽：32 − 6 − 6 = 20 cm。这是2条长，所以1条长是20 ÷ 2 = 10 cm。"
+          },
+          {
+            "title": "求面积",
+            "text": "面积 = 长 × 宽。10 × 6 = 60 cm²。"
+          },
+          {
+            "title": "检查",
+            "text": "1个长方形的周长是10 + 6 + 10 + 6 = 32 cm。3 × 32 = 96 cm，96 + 96 = 192 cm，正确。"
           }
         ],
         "answerCheck": "所以(a)原铁丝长192 cm；(b)每个长方形的面积是60 cm²。"
@@ -1854,37 +2502,61 @@
     "hintZh": "每个重叠正方形是5 cm × 5 cm。第(a)问：3个长方形的边长共132 cm，每处重叠会遮住其中20 cm。第(b)问：中间的长方形减去2个重叠正方形，两端的长方形各只减1个。",
     "solution": {
       "en": {
-        "strategy": "Find the side of each overlap square, then subtract the edges and areas hidden by the two overlaps.",
+        "strategy": "Find the overlap square's side, fill in the lengths, then add edges and areas.",
         "steps": [
           {
-            "title": "Find the overlap dimensions",
-            "text": "Each shaded overlap square has area 25 cm², so its side length is 5 cm."
+            "title": "Find the side of each square",
+            "text": "Each overlap square is 25 cm². 5 × 5 = 25, so each side is 5 cm."
+          },
+          {
+            "title": "Find the missing lengths",
+            "text": "Each rectangle is 13 cm by 9 cm. Beside an overlap square, 13 − 5 = 8 cm and 9 − 5 = 4 cm show."
           },
           {
             "title": "Find the perimeter",
-            "text": "One 13 cm by 9 cm rectangle has perimeter 2(13 + 9) = 44 cm. Three rectangles have 3 × 44 = 132 cm of perimeter before overlapping. At each of the 2 overlaps, 20 cm of edge is hidden, so the whole perimeter is 132 − 2 × 20 = 92 cm."
+            "text": "Go round the whole figure and add each edge. 13 + 9 + 8 + 4 + 8 + 4 + 13 + 9 + 8 + 4 + 8 + 4 = 92 cm."
           },
           {
-            "title": "Find the total unshaded area",
-            "text": "Each rectangle has area 13 × 9 = 117 cm², so their areas total 3 × 117 = 351 cm². The middle rectangle has 2 shaded 25 cm² squares and each end rectangle has 1, giving 4 × 25 = 100 cm² of shaded rectangle area. Unshaded area = 351 − 100 = 251 cm²."
+            "title": "Find each rectangle's area",
+            "text": "Area = length × breadth. 13 × 9 = 117 cm²."
+          },
+          {
+            "title": "Find the unshaded area",
+            "text": "Each end rectangle loses 1 square: 117 − 25 = 92 cm². The middle rectangle loses 2 squares: 117 − 25 − 25 = 67 cm². 92 + 67 + 92 = 251 cm²."
+          },
+          {
+            "title": "Check",
+            "text": "3 rectangles are 3 × 117 = 351 cm². Each of the 2 squares sits in 2 rectangles. So take away 4 × 25 = 100 cm². 351 − 100 = 251 cm², which is correct."
           }
         ],
         "answerCheck": "(a) 92 cm; (b) 251 cm²"
       },
       "zh-Hans": {
-        "strategy": "先求每个重叠正方形的边长，再扣除两个重叠处被遮住的边和阴影面积。",
+        "strategy": "先求每个重叠正方形的边长，补上缺少的长度，再把边和面积加起来。",
         "steps": [
           {
-            "title": "求重叠正方形的边长",
-            "text": "每个阴影重叠正方形的面积是25 cm²，所以边长是5 cm。"
+            "title": "求每个正方形的边长",
+            "text": "每个重叠正方形的面积是25 cm²。5 × 5 = 25，所以边长是5 cm。"
           },
           {
-            "title": "求整个图形的周长",
-            "text": "一个13 cm × 9 cm长方形的周长是2(13 + 9) = 44 cm。3个长方形未重叠时周长合计3 × 44 = 132 cm。2个重叠处各遮住20 cm的边，所以整个图形的周长 = 132 − 2 × 20 = 92 cm。"
+            "title": "求缺少的长度",
+            "text": "每个长方形是13 cm × 9 cm。在重叠正方形旁边，露出13 − 5 = 8 cm和9 − 5 = 4 cm。"
           },
           {
-            "title": "求未阴影部分总面积",
-            "text": "每个长方形面积 = 13 × 9 = 117 cm²，3个合计3 × 117 = 351 cm²。中间长方形有2个面积为25 cm²的阴影正方形，两端长方形各有1个，共4 × 25 = 100 cm²。因此未阴影部分总面积 = 351 − 100 = 251 cm²。"
+            "title": "求周长",
+            "text": "沿整个图形走一圈，把每条边加起来。13 + 9 + 8 + 4 + 8 + 4 + 13 + 9 + 8 + 4 + 8 + 4 = 92 cm。"
+          },
+          {
+            "title": "求每个长方形的面积",
+            "text": "面积 = 长 × 宽。13 × 9 = 117 cm²。"
+          },
+          {
+            "title": "求未阴影部分的面积",
+            "text": "两端的长方形各少1个正方形：117 − 25 = 92 cm²。中间的长方形少2个正方形：117 − 25 − 25 = 67 cm²。92 + 67 + 92 = 251 cm²。"
+          },
+          {
+            "title": "检查",
+            "text": "3个长方形是3 × 117 = 351 cm²。2个正方形各在2个长方形里。所以减去4 × 25 = 100 cm²。351 − 100 = 251 cm²，正确。"
           }
         ],
         "answerCheck": "所以(a)整个图形的周长是92 cm；(b)未阴影部分总面积是251 cm²。"

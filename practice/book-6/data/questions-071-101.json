@@ -6,40 +6,64 @@
     "answer": "(a) 360 km; (b) 144 km/h",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 28,
+    "sourcePage": 33,
     "solution": {
       "en": {
-        "strategy": "Partition the 600 km route bar into five equal units, then read the 2-unit meeting section and the 3-unit remaining section.",
+        "strategy": "Find the whole distance from Jane's trip, then find the distance left after they meet and Mark's new speed.",
         "steps": [
           {
-            "title": "Build the five-unit route bar",
-            "text": "Jane travels from 11 am to 4 pm for 5 h at 120 km/h, so P–Q is 120 × 5 = 600 km. Each of the 5 equal units is 600 ÷ 5 = 120 km; the first 2 units are 240 km and the last 3 units are 360 km."
+            "title": "Find Jane's travel time",
+            "text": "Jane left 1 hour after Mark, so she left at 11 am. From 11 am to 4 pm is 5 h."
           },
           {
-            "title": "Mark the meeting point",
-            "text": "Jane reaches the 2-unit section after 240 ÷ 120 = 2 h, so she passes Mark at 1 pm. The distance from that point to Q is the remaining 3-unit section, 360 km."
+            "title": "Find the whole distance",
+            "text": "Distance = speed × time. 120 × 5 = 600 km from P to Q."
           },
           {
-            "title": "Use the final time strip",
-            "text": "From 1 pm to 3:30 pm is 2.5 h. Mark’s speed over the labelled 360 km section is 360 ÷ 2.5 = 144 km/h."
+            "title": "Find the distance left",
+            "text": "Jane had travelled 2/5 of the journey, so 1 − 2/5 = 3/5 was left. 1/5 of 600 km is 600 ÷ 5 = 120 km. So 3/5 is 3 × 120 = 360 km."
+          },
+          {
+            "title": "Find when they met",
+            "text": "Jane had travelled 2 × 120 = 240 km. At 120 km/h this takes 240 ÷ 120 = 2 h. So they met at 1 pm."
+          },
+          {
+            "title": "Find Mark's new speed",
+            "text": "Mark has 360 km left. From 1 pm to 3:30 pm is 2.5 h. Speed = distance ÷ time. 360 ÷ 2.5 = 144 km/h."
+          },
+          {
+            "title": "Check",
+            "text": "Mark drives at 144 km/h for 2.5 h. He goes 144 × 2.5 = 360 km. That is the distance left, so he reaches Q at 3:30 pm. Also 240 + 360 = 600 km, the whole journey."
           }
         ],
         "answerCheck": "Checked answers: (a) 360 km; (b) 144 km/h."
       },
       "zh-Hans": {
-        "strategy": "把 600 km 路程条分成 5 个等份，再读出会面前的 2 份和会面后的 3 份。",
+        "strategy": "先由简的行程求全程，再求相遇后剩下的路程和马克的新速度。",
         "steps": [
           {
-            "title": "画出 5 等份路程条",
-            "text": "结合上面的图示模型，Jane 从 11 am 到 4 pm 行驶 5 h，速度为 120 km/h，所以 P–Q 是 120 × 5 = 600 km。每一份为 600 ÷ 5 = 120 km；前 2 份是 240 km，后 3 份是 360 km。"
+            "title": "求简行驶的时间",
+            "text": "简比马克晚1小时出发，所以她11 am出发。从11 am到4 pm是5 h。"
           },
           {
-            "title": "标出会面点",
-            "text": "Jane 走前 2 份需要 240 ÷ 120 = 2 h，所以她在 1 pm 超过 Mark。该点到 Q 的距离是剩下的 3 份，即 360 km。"
+            "title": "求全程",
+            "text": "路程 = 速度 × 时间。120 × 5 = 600 km，这是P到Q的距离。"
           },
           {
-            "title": "利用最后的时间线",
-            "text": "从 1 pm 到 3:30 pm 是 2.5 h。Mark 在标出的 360 km 路段的速度是 360 ÷ 2.5 = 144 km/h。"
+            "title": "求剩下的路程",
+            "text": "简走了全程的2/5，所以还剩1 − 2/5 = 3/5。600 km的1/5是600 ÷ 5 = 120 km。所以3/5是3 × 120 = 360 km。"
+          },
+          {
+            "title": "求相遇的时刻",
+            "text": "简走了2 × 120 = 240 km。以120 km/h行驶，要240 ÷ 120 = 2 h。所以他们在1 pm相遇。"
+          },
+          {
+            "title": "求马克的新速度",
+            "text": "马克还剩360 km。从1 pm到3:30 pm是2.5 h。速度 = 路程 ÷ 时间。360 ÷ 2.5 = 144 km/h。"
+          },
+          {
+            "title": "检查",
+            "text": "以144 km/h行驶2.5 h，马克走144 × 2.5 = 360 km。正好是剩下的路程，所以他3:30 pm到Q。而且240 + 360 = 600 km，是全程。"
           }
         ],
         "answerCheck": "答案：(a) 360 km；(b) 144 km/h。"
@@ -65,50 +89,74 @@
   {
     "id": 72,
     "topic": "Distance, Speed and Time",
-    "question": "A 15 cm × 20 cm × 30 cm container was 1/5 full. Taps at 120 and 180 ml/min fill it. How much faster is filling if each tap flows 200 ml/min?",
+    "question": "A container measured 15 cm by 20 cm by 30 cm. It was already 1/5 filled with water. It was then filled with more water from 2 taps simultaneously. Water flowed from the first tap at a rate of 120 ml/min and from the second tap at a rate of 180 ml/min. How much faster would it take to fill the container completely if the water flowed from each tap at a rate of 200 ml/min?",
     "answer": "6 minutes",
     "model": "geometry",
     "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-    "sourcePage": 28,
+    "sourcePage": 34,
     "solution": {
       "en": {
-        "strategy": "Use the four unfilled bands of the tank, then compare the two rows of the flow-rate table.",
+        "strategy": "Find the volume still to fill, then find the time at each flow rate and compare.",
         "steps": [
           {
-            "title": "Label the unfilled tank bands",
-            "text": "The tank capacity is 15 × 20 × 30 = 9000 cm³. It is 1/5 full, so the 4 highlighted unfilled bands total 4/5 × 9000 = 7200 cm³."
+            "title": "Find the volume to fill",
+            "text": "The container holds 15 × 20 × 30 = 9000 cm³. It is 1/5 full, so 4/5 is still empty. 4/5 × 9000 = 7200 cm³."
           },
           {
-            "title": "Complete the original row",
-            "text": "The original taps give 120 + 180 = 300 cm³/min. The table’s first time cell is 7200 ÷ 300 = 24 min."
+            "title": "Find the first flow",
+            "text": "Both taps run together, so add their flows. 120 + 180 = 300 ml each minute. 1 ml = 1 cm³, so this is 300 cm³."
           },
           {
-            "title": "Complete the revised row and compare",
-            "text": "The revised taps give 200 + 200 = 400 cm³/min, so the second time cell is 7200 ÷ 400 = 18 min. The arrow between the time cells shows 24 − 18 = 6 minutes faster."
+            "title": "Find the first time",
+            "text": "Each minute fills 300 cm³. 7200 ÷ 300 = 24 minutes."
+          },
+          {
+            "title": "Find the new time",
+            "text": "With 200 ml from each tap, the flow is 200 + 200 = 400 cm³ each minute. 7200 ÷ 400 = 18 minutes."
+          },
+          {
+            "title": "Compare the times",
+            "text": "The new way takes less time. 24 − 18 = 6 minutes faster."
+          },
+          {
+            "title": "Check",
+            "text": "24 × 300 = 7200 and 18 × 400 = 7200. Both fill the same empty part, so 6 minutes faster is correct."
           }
         ],
         "answerCheck": "Checked answer: 6 minutes."
       },
       "zh-Hans": {
-        "strategy": "先用水箱中 4 个未装满的体积分层，再比较流量表的两行。",
+        "strategy": "先求还要装的体积，再分别求两种流量的时间并比较。",
         "steps": [
           {
-            "title": "标出水箱未装满的分层",
-            "text": "水箱容量为 15 × 20 × 30 = 9000 cm³。它已有 1/5 满，图中突出的 4 层未装满部分是 4/5 × 9000 = 7200 cm³。"
+            "title": "求要装的体积",
+            "text": "容器能装15 × 20 × 30 = 9000 cm³。已经装了1/5，所以还空4/5。4/5 × 9000 = 7200 cm³。"
           },
           {
-            "title": "完成原来流量的一行",
-            "text": "原来两个水龙头的合流量是 120 + 180 = 300 cm³/min。表中第一格时间为 7200 ÷ 300 = 24 min。"
+            "title": "求原来的流量",
+            "text": "两个水龙头同时放水，所以把流量相加。120 + 180 = 300 ml每分钟。1 ml = 1 cm³，所以是300 cm³。"
           },
           {
-            "title": "完成调整后的一行并比较",
-            "text": "调整后合流量是 200 + 200 = 400 cm³/min，因此第二格时间为 7200 ÷ 400 = 18 min。两格之间的箭头表示 24 − 18 = 6 minutes 更快。"
+            "title": "求原来的时间",
+            "text": "每分钟装300 cm³。7200 ÷ 300 = 24分钟。"
+          },
+          {
+            "title": "求新的时间",
+            "text": "每个水龙头200 ml时，流量是200 + 200 = 400 cm³每分钟。7200 ÷ 400 = 18分钟。"
+          },
+          {
+            "title": "比较时间",
+            "text": "新的方法用时更少。24 − 18 = 6，快了6分钟。"
+          },
+          {
+            "title": "检查",
+            "text": "24 × 300 = 7200，18 × 400 = 7200。两种都正好装满空的部分，所以快6分钟是对的。"
           }
         ],
         "answerCheck": "答案：6 minutes。"
       }
     },
-    "questionZh": "一个15 cm × 20 cm × 30 cm的容器装有1/5满的水。两个水龙头的流量分别为120 ml/min和180 ml/min。若每个水龙头的流量均为200 ml/min，注满速度会快多少？",
+    "questionZh": "有1个容器，长15 cm、宽20 cm、高30 cm，里面已经装了1/5的水。接着用2个水龙头同时往里注水。第1个水龙头的流量是每分钟120 ml，第2个水龙头的流量是每分钟180 ml。如果每个水龙头的流量都是每分钟200 ml，把容器注满可以快多少时间？",
     "hintZh": "标出已知的度量。画出示意图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 78,
@@ -128,50 +176,74 @@
   {
     "id": 73,
     "topic": "Distance, Speed and Time",
-    "question": "A car left P at 9:00 at 90 km/h, reached Q 1:00. A lorry left Q at 10:00 and met it after 1/4 distance. Find car distance at meeting and lorry travel time.",
+    "question": "A car began travelling from point P to point Q at 9 am. It travelled at a uniform speed of 90 km/h and reached point Q at 1 pm. A lorry began travelling from point Q to point P an hour after the car had started its journey. After travelling for 1/4 of the distance, the lorry met the car. (a) What was the distance travelled by the car when it passed the lorry? (b) What was the total time taken by the lorry to travel from point Q to point P?",
     "answer": "(a) 270 km; (b) 8 h",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 29,
+    "sourcePage": 34,
     "solution": {
       "en": {
-        "strategy": "Use the four equal route units and the clock strip: the car covers three units while the lorry covers one.",
+        "strategy": "Find the whole distance and the car's part at the meeting, then find the lorry's speed and time.",
         "steps": [
           {
-            "title": "Make the four-unit route",
-            "text": "The car travels from 9 am to 1 pm for 4 h at 90 km/h, so P–Q is 90 × 4 = 360 km. One of the 4 equal units is 360 ÷ 4 = 90 km."
+            "title": "Find the whole distance",
+            "text": "From 9 am to 1 pm is 4 h. Distance = speed × time. 90 × 4 = 360 km."
           },
           {
-            "title": "Read the meeting sections",
-            "text": "At the meeting, the car’s shaded 3 units are 3 × 90 = 270 km. The lorry’s section from Q is the remaining 1 unit, or 90 km."
+            "title": "Find the car's part",
+            "text": "The lorry had gone 1/4 of the way from Q. So the car had gone the other 3/4 from P. 3/4 × 360 = 270 km."
           },
           {
-            "title": "Use the clock strip for the lorry",
-            "text": "The car takes 270 ÷ 90 = 3 h to the meeting. The lorry starts 1 h later, so its clock strip is 2 h. Its speed is 90 ÷ 2 = 45 km/h, and the full 360 km route takes 360 ÷ 45 = 8 h."
+            "title": "Find the lorry's driving time",
+            "text": "The car took 270 ÷ 90 = 3 h to reach the meeting point. The lorry started 1 h later, so it had driven 3 − 1 = 2 h."
+          },
+          {
+            "title": "Find the lorry's speed",
+            "text": "The lorry drove 360 − 270 = 90 km in 2 h. Speed = 90 ÷ 2 = 45 km/h."
+          },
+          {
+            "title": "Find the lorry's whole time",
+            "text": "The lorry must drive all 360 km. Time = distance ÷ speed. 360 ÷ 45 = 8 h."
+          },
+          {
+            "title": "Check",
+            "text": "They met at 9 am + 3 h = 12 pm. By then the lorry drove 45 × 2 = 90 km. 270 + 90 = 360 km, the whole way."
           }
         ],
         "answerCheck": "Checked answers: (a) 270 km; (b) 8 h."
       },
       "zh-Hans": {
-        "strategy": "用 4 等份路线条和时间线：汽车走了 3 份，货车走了 1 份。",
+        "strategy": "先求全程和相遇时汽车走的路程，再求货车的速度和时间。",
         "steps": [
           {
-            "title": "画出 4 等份路线",
-            "text": "汽车从 9 am 到 1 pm 行驶 4 h，速度为 90 km/h，所以 P–Q 是 90 × 4 = 360 km。4 个等份中的每一份是 360 ÷ 4 = 90 km。"
+            "title": "求全程",
+            "text": "从9 am到1 pm是4 h。路程 = 速度 × 时间。90 × 4 = 360 km。"
           },
           {
-            "title": "读出会面时的两段",
-            "text": "会面时，汽车涂色的 3 份是 3 × 90 = 270 km。货车从 Q 走的是剩下的 1 份，即 90 km。"
+            "title": "求汽车走的路程",
+            "text": "货车从Q走了全程的1/4。所以汽车从P走了另外的3/4。3/4 × 360 = 270 km。"
           },
           {
-            "title": "用货车的时间线",
-            "text": "汽车到会面点需 270 ÷ 90 = 3 h。货车晚 1 h 出发，所以时间线显示它行驶 2 h。货车速度为 90 ÷ 2 = 45 km/h，走完全程 360 km 需要 360 ÷ 45 = 8 h。"
+            "title": "求货车行驶的时间",
+            "text": "汽车到相遇点用了270 ÷ 90 = 3 h。货车晚1 h出发，所以它行驶了3 − 1 = 2 h。"
+          },
+          {
+            "title": "求货车的速度",
+            "text": "货车2 h走了360 − 270 = 90 km。速度 = 90 ÷ 2 = 45 km/h。"
+          },
+          {
+            "title": "求货车的全程时间",
+            "text": "货车要走完360 km。时间 = 路程 ÷ 速度。360 ÷ 45 = 8 h。"
+          },
+          {
+            "title": "检查",
+            "text": "它们在9 am + 3 h = 12 pm相遇。这时货车走了45 × 2 = 90 km。270 + 90 = 360 km，正好是全程。"
           }
         ],
         "answerCheck": "答案：(a) 270 km；(b) 8 h。"
       }
     },
-    "questionZh": "一辆汽车上午9:00从P出发，车速90 km/h，下午1:00到达Q。一辆卡车上午10:00从Q出发，在全程的1/4处与汽车相遇。求相遇时汽车行驶的距离和卡车行驶的时间。",
+    "questionZh": "一辆汽车上午9点从P点出发开往Q点，以90 km/h的匀速行驶，下午1点到达Q点。汽车出发1小时后，一辆卡车从Q点出发开往P点。卡车行驶了全程的1/4时与汽车相遇。(a) 汽车与卡车相遇时，汽车行驶了多少千米？(b) 卡车从Q点到P点一共用了多长时间？",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 78,
@@ -195,40 +267,64 @@
     "answer": "(a) 34.5 minutes; (b) 120 km/h",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 29,
+    "sourcePage": 35,
     "solution": {
       "en": {
-        "strategy": "Use the nine equal route cells: the final 4 cells are 24 km, so every cell has the same distance.",
+        "strategy": "Use the last 24 km to find the first part, then add the 2 times and find the second speed.",
         "steps": [
           {
-            "title": "Label one route unit",
-            "text": "The final 4/9 is 24 km, so 1/9 is 24 ÷ 4 = 6 km. The first 5 cells therefore show 5 × 6 = 30 km."
+            "title": "Find 1/9 of the journey",
+            "text": "The first part is 5/9, so the rest is 4/9. 4/9 is 24 km. So 1/9 is 24 ÷ 4 = 6 km."
           },
           {
-            "title": "Read the first-part time",
-            "text": "The first block takes 30 ÷ 80 = 0.375 h = 22.5 min. Adding the labelled final 12 min gives 22.5 + 12 = 34.5 minutes."
+            "title": "Find the first part",
+            "text": "The first part is 5/9. 5 × 6 = 30 km."
           },
           {
-            "title": "Convert the final time for the rate",
-            "text": "The final strip is 12 min = 0.2 h. Its speed is 24 ÷ 0.2 = 120 km/h."
+            "title": "Find the first time",
+            "text": "Time = distance ÷ speed. 30 ÷ 80 = 0.375 h. 1 h is 60 min, so 0.375 × 60 = 22.5 min."
+          },
+          {
+            "title": "Find the total time",
+            "text": "Add the 12 minutes for the second part. 22.5 + 12 = 34.5 minutes."
+          },
+          {
+            "title": "Find the second speed",
+            "text": "12 min = 12 ÷ 60 = 0.2 h. Speed = distance ÷ time. 24 ÷ 0.2 = 120 km/h."
+          },
+          {
+            "title": "Check",
+            "text": "Jack drives at 120 km/h for 0.2 h. He goes 120 × 0.2 = 24 km. The whole journey is 30 + 24 = 54 km. 54 ÷ 9 = 6 km, which matches 1/9."
           }
         ],
         "answerCheck": "Checked answers: (a) 34.5 minutes; (b) 120 km/h."
       },
       "zh-Hans": {
-        "strategy": "用 9 个等格的路程条：最后 4 格是 24 km，所以每一格距离相同。",
+        "strategy": "用最后的24 km求出第1段，再把2段时间相加，并求第2段速度。",
         "steps": [
           {
-            "title": "标出 1 个路程单位",
-            "text": "最后的 4/9 是 24 km，所以 1/9 是 24 ÷ 4 = 6 km。因此前 5 格为 5 × 6 = 30 km。"
+            "title": "求全程的1/9",
+            "text": "第1段是5/9，所以剩下4/9。4/9是24 km。所以1/9是24 ÷ 4 = 6 km。"
           },
           {
-            "title": "读出第 1 段时间",
-            "text": "第 1 段需要 30 ÷ 80 = 0.375 h = 22.5 min。加上图中最后一段的 12 min，得到 22.5 + 12 = 34.5 minutes。"
+            "title": "求第1段路程",
+            "text": "第1段是5/9。5 × 6 = 30 km。"
           },
           {
-            "title": "把最后一段时间换成小时",
-            "text": "最后一段为 12 min = 0.2 h。它的速度是 24 ÷ 0.2 = 120 km/h。"
+            "title": "求第1段时间",
+            "text": "时间 = 路程 ÷ 速度。30 ÷ 80 = 0.375 h。1 h是60 min，所以0.375 × 60 = 22.5 min。"
+          },
+          {
+            "title": "求总时间",
+            "text": "加上第2段的12分钟。22.5 + 12 = 34.5分钟。"
+          },
+          {
+            "title": "求第2段速度",
+            "text": "12 min = 12 ÷ 60 = 0.2 h。速度 = 路程 ÷ 时间。24 ÷ 0.2 = 120 km/h。"
+          },
+          {
+            "title": "检查",
+            "text": "以120 km/h行驶0.2 h，他走120 × 0.2 = 24 km。全程是30 + 24 = 54 km。54 ÷ 9 = 6 km，和1/9相符。"
           }
         ],
         "answerCheck": "答案：(a) 34.5 minutes；(b) 120 km/h。"
@@ -254,50 +350,74 @@
   {
     "id": 75,
     "topic": "Distance, Speed and Time",
-    "question": "Tom started from A for B at 5:45 am. Jane started along the same route 2 hours later at 100 km/h. She overtook Tom after completing 3/5 of her journey and reached B 4 hours later. Find (a) the distance Tom was from B when Jane overtook him, (b) Tom’s speed, and (c) the time Tom reached B.",
+    "question": "Tom drove from point A to point B at 5.45 am. Jane began the same journey 2 hours later, travelling at a uniform speed of 100 km/h. Jane overtook Tom after completing 3/5 of her journey and reached point B 4 hours later. (a) How far was Tom from point B when Jane overtook him? (b) What was Tom's average speed? (c) At what time would Tom reach point B?",
     "answer": "(a) 400 km; (b) 75 km/h; (c) 7:05 pm",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 29,
+    "sourcePage": 35,
     "solution": {
       "en": {
-        "strategy": "Use the five-unit overtaking bar and its time strip: Jane’s 3-unit section is paired with Tom’s 2-hour earlier start.",
+        "strategy": "Use Jane's last 4 hours to find her time and distance, then find Tom's speed and arrival time.",
         "steps": [
           {
-            "title": "Read Jane’s three-unit section",
-            "text": "The bar labels Jane’s 3/5 section as 600 km. Therefore 1 unit is 600 ÷ 3 = 200 km, and all 5 units make 5 × 200 = 1000 km."
+            "title": "Find Jane's time for 1/5",
+            "text": "Jane still had 1 − 3/5 = 2/5 to go after overtaking. That took 4 h. So 1/5 takes 4 ÷ 2 = 2 h."
           },
           {
-            "title": "Match the overtaking times",
-            "text": "Jane’s 600 km section at 100 km/h takes 600 ÷ 100 = 6 h. Tom started 2 h earlier, so the paired time strip gives him 6 + 2 = 8 h to the same point."
+            "title": "Find Jane's distance",
+            "text": "3/5 takes 3 × 2 = 6 h. Distance = speed × time. 100 × 6 = 600 km."
           },
           {
-            "title": "Finish the full-route calculation",
-            "text": "Tom’s speed shown by the route-and-time comparison is 600 ÷ 8 = 75 km/h. The full-route strip gives 1000 ÷ 75 = 13 h 20 min; from 5:45 am, that ends at 7:05 pm."
+            "title": "Find the whole distance",
+            "text": "3/5 is 600 km, so 1/5 is 600 ÷ 3 = 200 km. The whole way is 5 × 200 = 1000 km. Tom was at the same point, so he had 1000 − 600 = 400 km left."
+          },
+          {
+            "title": "Find Tom's speed",
+            "text": "Tom started 2 h before Jane. So he took 6 + 2 = 8 h to drive 600 km. 600 ÷ 8 = 75 km/h."
+          },
+          {
+            "title": "Find Tom's arrival time",
+            "text": "Whole trip: 1000 ÷ 75 = 13 1/3 h = 13 h 20 min. 5:45 am + 13 h 20 min = 7:05 pm."
+          },
+          {
+            "title": "Check",
+            "text": "Jane overtook Tom at 5:45 am + 2 h + 6 h = 1:45 pm. Tom's last 400 km takes 400 ÷ 75 = 5 h 20 min. 1:45 pm + 5 h 20 min = 7:05 pm, which matches."
           }
         ],
         "answerCheck": "Checked answers: (a) 400 km; (b) 75 km/h; (c) 7:05 pm."
       },
       "zh-Hans": {
-        "strategy": "用 5 等份追及路线条和时间线：Jane 的 3 份路程与 Tom 提前 2 h 出发对应。",
+        "strategy": "用简最后的4小时求出她的时间和路程，再求汤姆的速度和到达时刻。",
         "steps": [
           {
-            "title": "读出 Jane 的 3 份路程",
-            "text": "路程条把 Jane 的 3/5 标为 600 km。因此 1 份为 600 ÷ 3 = 200 km，全部 5 份为 5 × 200 = 1000 km。"
+            "title": "求简走1/5的时间",
+            "text": "超过汤姆后，简还剩1 − 3/5 = 2/5。这段用了4 h。所以1/5要4 ÷ 2 = 2 h。"
           },
           {
-            "title": "对齐追及时刻",
-            "text": "Jane 以 100 km/h 走 600 km 需要 600 ÷ 100 = 6 h。Tom 早出发 2 h，所以时间线显示他到同一点用了 6 + 2 = 8 h。"
+            "title": "求简走的路程",
+            "text": "3/5要3 × 2 = 6 h。路程 = 速度 × 时间。100 × 6 = 600 km。"
           },
           {
-            "title": "完成全程计算",
-            "text": "由路线和时间比较，Tom 的速度是 600 ÷ 8 = 75 km/h。全程条给出 1000 ÷ 75 = 13 h 20 min；从 5:45 am 起算，到达时刻是 7:05 pm。"
+            "title": "求全程",
+            "text": "3/5是600 km，所以1/5是600 ÷ 3 = 200 km。全程是5 × 200 = 1000 km。汤姆在同一点，所以他还剩1000 − 600 = 400 km。"
+          },
+          {
+            "title": "求汤姆的速度",
+            "text": "汤姆比简早出发2 h。所以他用6 + 2 = 8 h走了600 km。600 ÷ 8 = 75 km/h。"
+          },
+          {
+            "title": "求汤姆到达的时刻",
+            "text": "全程：1000 ÷ 75 = 13 1/3 h = 13 h 20 min。5:45 am + 13 h 20 min = 7:05 pm。"
+          },
+          {
+            "title": "检查",
+            "text": "简在5:45 am + 2 h + 6 h = 1:45 pm超过汤姆。汤姆最后的400 km要400 ÷ 75 = 5 h 20 min。1:45 pm + 5 h 20 min = 7:05 pm，相符。"
           }
         ],
         "answerCheck": "答案：(a) 400 km；(b) 75 km/h；(c) 7:05 pm。"
       }
     },
-    "questionZh": "汤姆上午5:45从A出发前往B。简在2小时后沿同一路线以100 km/h出发。她走完全程的3/5时超过汤姆，并在4小时后到达B。求(a)简超过汤姆时，汤姆距离B多远，(b)汤姆的速度，(c)汤姆到达B的时间。",
+    "questionZh": "汤姆上午5:45从A点开车前往B点。2小时后，简沿同一路线出发，以100 km/h的匀速行驶。简走完全程的3/5时超过了汤姆，再过4小时到达B点。(a) 简超过汤姆时，汤姆离B点多远？(b) 汤姆的平均速度是多少？(c) 汤姆会在什么时间到达B点？",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 79,
@@ -317,50 +437,74 @@
   {
     "id": 76,
     "topic": "Distance, Speed and Time",
-    "question": "Motorist A left P 9:30 at 80 km/h and arrived Q 3:30. B left 2 h later at 100 km/h. Find B arrival and speed needed to arrive 3:30.",
+    "question": "Motorist A left town P for town Q at 9.30 am, travelling at a speed of 80 km/h. He arrived at town Q at 3.30 pm. Motorist B left town P for town Q 2 hours after motorist A, travelling at a speed of 100 km/h. (a) What time did motorist B arrive at town Q? (b) How fast would motorist B have to travel if he wanted to reach town Q at the same time as motorist A?",
     "answer": "(a) 4:18 pm; (b) 120 km/h",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 30,
+    "sourcePage": 36,
     "solution": {
       "en": {
-        "strategy": "Fill the distance–speed–time table, then use the labelled clock timeline to compare B’s two possible travel times.",
+        "strategy": "Find the distance from motorist A, then find B's travel time and the speed B needs.",
         "steps": [
           {
-            "title": "Complete motorist A’s row",
-            "text": "A travels from 9:30 to 3:30 for 6 h. At 80 km/h, the table gives P–Q = 80 × 6 = 480 km."
+            "title": "Find A's time",
+            "text": "From 9:30 am to 3:30 pm is 6 h."
           },
           {
-            "title": "Follow B’s normal clock arcs",
-            "text": "For B, 480 ÷ 100 = 4.8 h = 4 h 48 min. Starting at 11:30, the timeline’s four 1-hour arcs, then 30 min and 18 min, end at 4:18 pm."
+            "title": "Find the distance",
+            "text": "Distance = speed × time. 80 × 6 = 480 km."
           },
           {
-            "title": "Highlight the 3:30 target",
-            "text": "From 11:30 to 3:30, the highlighted timeline is 4 h. To cover the same 480 km in 4 h, B needs 480 ÷ 4 = 120 km/h."
+            "title": "Find B's travel time",
+            "text": "Time = distance ÷ speed. 480 ÷ 100 = 4.8 h. 0.8 h is 0.8 × 60 = 48 min. So B takes 4 h 48 min."
+          },
+          {
+            "title": "Find B's arrival time",
+            "text": "B left 2 h after A, at 11:30 am. 11:30 am + 4 h = 3:30 pm. Then 3:30 pm + 48 min = 4:18 pm."
+          },
+          {
+            "title": "Find the speed B needs",
+            "text": "To arrive at 3:30 pm, B drives from 11:30 am to 3:30 pm. That is 4 h. 480 ÷ 4 = 120 km/h."
+          },
+          {
+            "title": "Check",
+            "text": "At 120 km/h for 4 h, B goes 120 × 4 = 480 km. That is the whole distance, so B arrives at 3:30 pm with A."
           }
         ],
         "answerCheck": "Checked answers: (a) 4:18 pm; (b) 120 km/h."
       },
       "zh-Hans": {
-        "strategy": "先完成距离—速度—时间表，再用标有刻度的时间线比较 B 的两种行驶时间。",
+        "strategy": "先由驾车人A求出距离，再求B行驶的时间和B需要的速度。",
         "steps": [
           {
-            "title": "完成驾车人 A 的一行",
-            "text": "A 从 9:30 到 3:30 行驶 6 h。以 80 km/h 行驶，表中得到 P–Q = 80 × 6 = 480 km。"
+            "title": "求A的时间",
+            "text": "从9:30 am到3:30 pm是6 h。"
           },
           {
-            "title": "沿 B 的正常时间线读刻度",
-            "text": "B 需要 480 ÷ 100 = 4.8 h = 4 h 48 min。从 11:30 开始，时间线上的 4 个 1 h 弧、再加 30 min 和 18 min，终点是 4:18 pm。"
+            "title": "求距离",
+            "text": "路程 = 速度 × 时间。80 × 6 = 480 km。"
           },
           {
-            "title": "突出 3:30 的目标时刻",
-            "text": "从 11:30 到 3:30 的突出时间段为 4 h。B 要在 4 h 内走同样的 480 km，所需速度是 480 ÷ 4 = 120 km/h。"
+            "title": "求B行驶的时间",
+            "text": "时间 = 路程 ÷ 速度。480 ÷ 100 = 4.8 h。0.8 h是0.8 × 60 = 48 min。所以B要4 h 48 min。"
+          },
+          {
+            "title": "求B到达的时刻",
+            "text": "B比A晚2 h出发，是11:30 am。11:30 am + 4 h = 3:30 pm。再加48 min是4:18 pm。"
+          },
+          {
+            "title": "求B需要的速度",
+            "text": "要在3:30 pm到达，B从11:30 am开到3:30 pm。这是4 h。480 ÷ 4 = 120 km/h。"
+          },
+          {
+            "title": "检查",
+            "text": "以120 km/h行驶4 h，B走120 × 4 = 480 km。正好是全程，所以B和A一起在3:30 pm到达。"
           }
         ],
         "answerCheck": "答案：(a) 4:18 pm；(b) 120 km/h。"
       }
     },
-    "questionZh": "驾车人A上午9:30从P出发，车速80 km/h，下午3:30到达Q。B在2 h后以100 km/h从P出发。求B到达时间，以及B若在下午3:30到达所需的速度。",
+    "questionZh": "驾车人A上午9:30从P镇出发前往Q镇，车速为80 km/h，下午3:30到达Q镇。驾车人B比A晚2小时从P镇出发前往Q镇，车速为100 km/h。(a) 驾车人B什么时间到达Q镇？(b) 如果驾车人B想和A同时到达Q镇，他的速度应该是多少？",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 80,
@@ -380,50 +524,74 @@
   {
     "id": 77,
     "topic": "Distance, Speed and Time",
-    "question": "Train A ran X→Z at 160 km/h. Train B took 6 h; both passed Y 2:00 and B reached Z 4:00; Y–Z was 400 km. Find A departure and arrival.",
+    "question": "Train A travelled from town X to town Z at 160 km/h. Train B took 6 hours to travel the same distance. Both the trains passed town Y at 2 pm and train B arrived at town Z at 4 pm. If town Y was 400 km away from town Z, (a) what time did train A leave town X? (b) what time did train A reach town Z?",
     "answer": "(a) 9:00 am; (b) 4:30 pm",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 30,
+    "sourcePage": 36,
     "solution": {
       "en": {
-        "strategy": "Work backward along the X–Y–Z route strip: find B’s speed on Y–Z, use B’s full 6-hour bar for X–Y, then place A’s 5-hour bar ending at 2 pm.",
+        "strategy": "Find train B's speed and the X–Y distance, then work out train A's times.",
         "steps": [
           {
-            "title": "Label B’s route and time bars",
-            "text": "B travels the 400 km Y–Z segment from 2 pm to 4 pm, or 2 h. So B’s speed is 400 ÷ 2 = 200 km/h. Its 6-hour bar leaves 6 − 2 = 4 h for X–Y, giving X–Y = 200 × 4 = 800 km."
+            "title": "Find train B's speed",
+            "text": "B went from Y to Z between 2 pm and 4 pm, so 2 h. Speed = 400 ÷ 2 = 200 km/h."
           },
           {
-            "title": "Work backward to A’s departure",
-            "text": "A’s parallel X–Y bar is 800 ÷ 160 = 5 h. Since it ends at Y at 2 pm, A starts at 9:00 am."
+            "title": "Find the X–Y distance",
+            "text": "B took 6 h in all. So X to Y took 6 − 2 = 4 h. Distance = 200 × 4 = 800 km."
           },
           {
-            "title": "Extend A’s bar to Z",
-            "text": "The full route is 800 + 400 = 1200 km. At 160 km/h, A needs 1200 ÷ 160 = 7.5 h = 7 h 30 min, so 9:00 am + 7 h 30 min = 4:30 pm."
+            "title": "Find when A left X",
+            "text": "A drove 800 km at 160 km/h. Time = 800 ÷ 160 = 5 h. A reached Y at 2 pm, so it left 5 h earlier, at 9:00 am."
+          },
+          {
+            "title": "Find A's whole time",
+            "text": "The whole way is 800 + 400 = 1200 km. Time = 1200 ÷ 160 = 7.5 h = 7 h 30 min."
+          },
+          {
+            "title": "Find when A reached Z",
+            "text": "A left at 9:00 am. 9:00 am + 7 h 30 min = 4:30 pm."
+          },
+          {
+            "title": "Check",
+            "text": "From Y to Z, A drives 400 ÷ 160 = 2.5 h. A was at Y at 2 pm. 2 pm + 2.5 h = 4:30 pm, which matches."
           }
         ],
         "answerCheck": "Checked answers: (a) 9:00 am; (b) 4:30 pm."
       },
       "zh-Hans": {
-        "strategy": "沿 X–Y–Z 路线条倒推：先用 B 在 Y–Z 的速度，再用 B 的 6 h 时间条求 X–Y，最后把 A 在 2 pm 结束的 5 h 时间条向前推。",
+        "strategy": "先求B车的速度和X–Y的距离，再求A车的出发和到达时刻。",
         "steps": [
           {
-            "title": "标出 B 的路程和时间条",
-            "text": "B 从 2 pm 到 4 pm 走完 Y–Z 的 400 km，共 2 h。因此 B 的速度是 400 ÷ 2 = 200 km/h。B 的全程时间条是 6 h，X–Y 用时为 6 − 2 = 4 h，所以 X–Y = 200 × 4 = 800 km。"
+            "title": "求B车的速度",
+            "text": "B车2 pm到4 pm从Y开到Z，用了2 h。速度 = 400 ÷ 2 = 200 km/h。"
           },
           {
-            "title": "倒推 A 的出发时刻",
-            "text": "A 在平行的 X–Y 时间条上用时 800 ÷ 160 = 5 h。它在 2 pm 到 Y，因此出发时刻是 9:00 am。"
+            "title": "求X–Y的距离",
+            "text": "B车全程用6 h。所以X到Y用了6 − 2 = 4 h。距离 = 200 × 4 = 800 km。"
           },
           {
-            "title": "把 A 的时间条延长到 Z",
-            "text": "全程为 800 + 400 = 1200 km。A 以 160 km/h 行驶，需要 1200 ÷ 160 = 7.5 h = 7 h 30 min，因此 9:00 am + 7 h 30 min = 4:30 pm。"
+            "title": "求A车离开X的时刻",
+            "text": "A车以160 km/h走800 km。时间 = 800 ÷ 160 = 5 h。A车2 pm到Y，所以早5 h出发，是9:00 am。"
+          },
+          {
+            "title": "求A车的全程时间",
+            "text": "全程是800 + 400 = 1200 km。时间 = 1200 ÷ 160 = 7.5 h = 7 h 30 min。"
+          },
+          {
+            "title": "求A车到达Z的时刻",
+            "text": "A车9:00 am出发。9:00 am + 7 h 30 min = 4:30 pm。"
+          },
+          {
+            "title": "检查",
+            "text": "从Y到Z，A车要400 ÷ 160 = 2.5 h。A车2 pm在Y。2 pm + 2.5 h = 4:30 pm，相符。"
           }
         ],
         "answerCheck": "答案：(a) 9:00 am；(b) 4:30 pm。"
       }
     },
-    "questionZh": "火车A以160 km/h从X开往Z。火车B用了6 h；两车都在2:00经过Y，B在4:00到达Z；Y到Z为400 km。求A的出发和到达时间。",
+    "questionZh": "火车A以160 km/h的速度从X镇开往Z镇。火车B走同样的路程用了6小时。2列火车都在下午2点经过Y镇，火车B在下午4点到达Z镇。如果Y镇到Z镇的距离是400 km，(a) 火车A什么时间从X镇出发？(b) 火车A什么时间到达Z镇？",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 80,
@@ -447,40 +615,56 @@
     "answer": "3200 red and white towels",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 30,
+    "sourcePage": 37,
     "solution": {
       "en": {
-        "strategy": "Use the segmented towel model: scale blue:red from 2:1 to 4:2, mark the 1600 towels sold, and compare the equal red and blue sections.",
+        "strategy": "Draw the blue and red towels in units, find the towels sold, then double them.",
         "steps": [
           {
-            "title": "Set up the first segmented bar",
-            "text": "Scale blue:red = 2:1 to 4:2. The 4000-total bar is shown as red, red, blue, blue, blue, blue, white, white, so the red and blue sections can be compared in whole equal cells."
+            "title": "Make the units",
+            "text": "Blue : red = 2 : 1 = 4 : 2. Now blue is 4 units and red is 2 units. So 1/4 of the blue towels is 1 unit."
           },
           {
-            "title": "Mark the sold section",
-            "text": "The after-sale bar leaves 2400 towels, so its bracketed sold amount is 4000 − 2400 = 1600 towels."
+            "title": "Find the towels sold",
+            "text": "There were 4000 towels and 2400 were left. 4000 − 2400 = 1600 towels were sold."
           },
           {
-            "title": "Use the equal-unit comparison",
-            "text": "In the model, blue is 2 equal units and red is 2 equal units. The red-and-white bracket is therefore 2 lots of the 1600 sold section: 1600 × 2 = 3200 red and white towels."
+            "title": "See what was sold",
+            "text": "The towels sold are 1 unit of blue and 1/2 of the white towels."
+          },
+          {
+            "title": "Find red and white",
+            "text": "Red is 2 units, which is 2 times the 1 blue unit sold. White is 2 times the 1/2 sold. So red and white = 2 × 1600 = 3200 towels."
+          },
+          {
+            "title": "Check",
+            "text": "Blue = 4000 − 3200 = 800, so red = 400 and white = 2800. Sold: 800 ÷ 4 + 2800 ÷ 2 = 200 + 1400 = 1600. 4000 − 1600 = 2400, which matches."
           }
         ],
         "answerCheck": "Checked answer: 3200 red and white towels."
       },
       "zh-Hans": {
-        "strategy": "使用分段毛巾条：把 blue:red 从 2:1 扩成 4:2，标出卖出的 1600 条，再比较相等的 red 和 blue 单位段。",
+        "strategy": "把蓝色和红色毛巾画成单位，求出卖掉的毛巾，再乘2。",
         "steps": [
           {
-            "title": "画出第一条分段模型",
-            "text": "把 blue:red = 2:1 扩成 4:2。总数 4000 的条形图依次为 red、red、blue、blue、blue、blue、white、white，这样可以用完整等格比较 red 和 blue 部分。"
+            "title": "确定单位",
+            "text": "蓝 : 红 = 2 : 1 = 4 : 2。这样蓝色是4个单位，红色是2个单位。所以蓝色毛巾的1/4正好是1个单位。"
           },
           {
-            "title": "标出售出的部分",
-            "text": "售后条形图还剩 2400 条，所以括号标出的售出数量为 4000 − 2400 = 1600 条。"
+            "title": "求卖掉的毛巾",
+            "text": "原来有4000条，剩下2400条。4000 − 2400 = 1600条被卖掉。"
           },
           {
-            "title": "利用相等单位的比较",
-            "text": "在图中，blue 为 2 个等单位，red 也为 2 个等单位。因此 red 和 white 的括号部分是售出 1600 条的 2 倍：1600 × 2 = 3200 条 red and white towels。"
+            "title": "看清卖掉了什么",
+            "text": "卖掉的是蓝色的1个单位和白色毛巾的1/2。"
+          },
+          {
+            "title": "求红色和白色",
+            "text": "红色是2个单位，是卖掉的1个蓝色单位的2倍。白色是卖掉的1/2的2倍。所以红色和白色 = 2 × 1600 = 3200条。"
+          },
+          {
+            "title": "检查",
+            "text": "蓝色 = 4000 − 3200 = 800，所以红色 = 400，白色 = 2800。卖掉：800 ÷ 4 + 2800 ÷ 2 = 200 + 1400 = 1600。4000 − 1600 = 2400，相符。"
           }
         ],
         "answerCheck": "答案：3200 red and white towels。"
@@ -506,50 +690,74 @@
   {
     "id": 79,
     "topic": "Ratio",
-    "question": "Jar A:B beads were 2:3 and B:C were 2:1. Equal transfers B→A/C make A=B and C=297. Find total beads.",
+    "question": "Paul puts some beads in 3 jars, A, B and C. The ratio of the number of beads in jar A to jar B is 2 : 3. The ratio of the number of beads in jar B to jar C is 2 : 1. If Paul transfers an equal number of beads from jar B to jars A and C, he will have an equal number of beads in jars A and B and the total number of beads in jar C will increase to 297. Find the total number of beads in the 3 jars.",
     "answer": "1053 beads",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 31,
+    "sourcePage": 37,
     "solution": {
       "en": {
-        "strategy": "Follow the A:B:C ratio table: make B common, scale to whole transfer units, then apply the +2, −4, +2 change row.",
+        "strategy": "Make 1 ratio for jars A, B and C, move the beads in units, then use the 297 beads in C.",
         "steps": [
           {
-            "title": "Make one three-column ratio",
-            "text": "The table first aligns A:B = 2:3 and B:C = 2:1 as A:B:C = 4:6:3. Multiply every column by 3 to get 12:18:9."
+            "title": "Make B the same",
+            "text": "A : B = 2 : 3 and B : C = 2 : 1. B must be the same in both, so use 6. A : B : C = 4 : 6 : 3."
           },
           {
-            "title": "Apply the transfer arrows",
-            "text": "B gives 2 units to A and 2 units to C, so the table changes by +2, −4, +2. Thus 12:18:9 becomes 14:14:11."
+            "title": "Make the transfer whole",
+            "text": "B gives the same amount to A and to C. So B loses 2 lots while A gains 1 lot. The gap between A and B closes by 3 lots. In 4 : 6 : 3 the gap is 2, which does not split into 3. Multiply by 3: 12 : 18 : 9. Now the gap is 6, so each lot is 6 ÷ 3 = 2 units."
           },
           {
-            "title": "Value a unit and total the columns",
-            "text": "C’s 11 units equal 297, so 1 unit is 297 ÷ 11 = 27. The total is 14 + 14 + 11 = 39 units, and 39 × 27 = 1053 beads."
+            "title": "Move the beads",
+            "text": "B gives 2 units to A and 2 units to C. A = 12 + 2 = 14. B = 18 − 4 = 14. C = 9 + 2 = 11."
+          },
+          {
+            "title": "Find 1 unit",
+            "text": "C now has 11 units, which is 297 beads. 1 unit = 297 ÷ 11 = 27."
+          },
+          {
+            "title": "Find the total",
+            "text": "Moving beads does not change the total. 12 + 18 + 9 = 39 units. 39 × 27 = 1053 beads."
+          },
+          {
+            "title": "Check",
+            "text": "A = 14 × 27 = 378 and B = 14 × 27 = 378, so A and B are equal. C = 11 × 27 = 297. 378 + 378 + 297 = 1053."
           }
         ],
         "answerCheck": "Checked answer: 1053 beads."
       },
       "zh-Hans": {
-        "strategy": "按 A:B:C 比例表计算：先把 B 对齐，再扩成可转移的整数单位，最后应用 +2、−4、+2 的变换行。",
+        "strategy": "先把A、B、C写成1个比，再按单位移动珠子，最后用C的297颗珠子。",
         "steps": [
           {
-            "title": "合并成三栏比例",
-            "text": "表中先把 A:B = 2:3 和 B:C = 2:1 对齐成 A:B:C = 4:6:3。每栏同乘 3，得到 12:18:9。"
+            "title": "让B相同",
+            "text": "A : B = 2 : 3，B : C = 2 : 1。两个比中B要相同，所以用6。A : B : C = 4 : 6 : 3。"
           },
           {
-            "title": "应用转移箭头",
-            "text": "B 给 A 2 个单位、给 C 2 个单位，所以表中变化为 +2、−4、+2。12:18:9 变为 14:14:11。"
+            "title": "让转移的数是整数",
+            "text": "B给A和C的数量一样。所以A得到1份时，B失去2份。A和B的差每次缩小3份。4 : 6 : 3中差是2，不能分成3份。都乘3：12 : 18 : 9。现在差是6，所以每份是6 ÷ 3 = 2个单位。"
           },
           {
-            "title": "求每单位和总数",
-            "text": "C 的 11 个单位等于 297，所以 1 个单位是 297 ÷ 11 = 27。总数是 14 + 14 + 11 = 39 个单位，39 × 27 = 1053 beads。"
+            "title": "移动珠子",
+            "text": "B给A 2个单位，给C 2个单位。A = 12 + 2 = 14。B = 18 − 4 = 14。C = 9 + 2 = 11。"
+          },
+          {
+            "title": "求1个单位",
+            "text": "C现在有11个单位，就是297颗。1个单位 = 297 ÷ 11 = 27。"
+          },
+          {
+            "title": "求总数",
+            "text": "移动珠子不改变总数。12 + 18 + 9 = 39个单位。39 × 27 = 1053颗珠子。"
+          },
+          {
+            "title": "检查",
+            "text": "A = 14 × 27 = 378，B = 14 × 27 = 378，所以A和B相等。C = 11 × 27 = 297。378 + 378 + 297 = 1053。"
           }
         ],
         "answerCheck": "答案：1053 beads。"
       }
     },
-    "questionZh": "罐子A和B中的珠子数量之比为2:3，B和C中的珠子数量之比为2:1。从B向A和C分别转移相同数量的珠子后，A与B数量相等，C中有297颗。求珠子总数。",
+    "questionZh": "保罗把一些珠子放进A、B、C 3个罐子里。A罐与B罐的珠子数之比是2 : 3，B罐与C罐的珠子数之比是2 : 1。如果保罗从B罐分别往A罐和C罐转移相同数量的珠子，那么A罐和B罐的珠子数会相等，而C罐的珠子数会增加到297颗。求3个罐子里珠子的总数。",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 81,
@@ -569,50 +777,74 @@
   {
     "id": 80,
     "topic": "Ratio",
-    "question": "1/3 of party people were men. After 1/2 men and 8 women left, women exceeded men by 96 before the women left. Find final men:women ratio.",
+    "question": "1/3 of the people at a party are men. When 1/2 of the number of men leave the party, there are 96 more women than men. If 8 women leave the party, find the ratio of the number of men to the number of women who remain at the party.",
     "answer": "4:15",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 31,
+    "sourcePage": 38,
     "solution": {
       "en": {
-        "strategy": "Use the aligned men/women bars after half the men leave: the women’s extra 3 units are 96, then remove the separate 8-woman block.",
+        "strategy": "Draw the men and women in units, use the 96 difference, then take away the 8 women.",
         "steps": [
           {
-            "title": "Read the remaining-unit bars",
-            "text": "The men row has 2 equal cells, with 1 shaded as the half that left, leaving 1 unit. The women row has 4 units, so its extra 3 units over the men are labelled 96."
+            "title": "Draw the units",
+            "text": "1/3 of the people are men, so 2/3 are women. So there are 2 times as many women as men. Draw men as 2 units and women as 4 units."
           },
           {
-            "title": "Find the unit size",
-            "text": "The brace gives 3 units = 96, so 1 unit = 96 ÷ 3 = 32. The women’s 4 units are 4 × 32 = 128."
+            "title": "Remove the men who left",
+            "text": "1/2 of the men leave, so 1 unit of men is left. The women still have 4 units."
           },
           {
-            "title": "Remove the 8-woman block",
-            "text": "After 8 women leave, women remaining are 128 − 8 = 120, while men remaining are 32. The final strip is 32:120 = 4:15."
+            "title": "Find 1 unit",
+            "text": "The women are 4 − 1 = 3 units more than the men. 3 units = 96. 1 unit = 96 ÷ 3 = 32."
+          },
+          {
+            "title": "Find the people who remain",
+            "text": "Men = 1 unit = 32. Women = 4 × 32 = 128. After 8 women leave, 128 − 8 = 120 women remain."
+          },
+          {
+            "title": "Write the ratio",
+            "text": "Men : women = 32 : 120. Divide both by 8 to get 4 : 15."
+          },
+          {
+            "title": "Check",
+            "text": "At first there were 64 men and 128 women. 64 is 1/3 of 64 + 128 = 192. After 32 men leave, 128 − 32 = 96 more women, which matches."
           }
         ],
         "answerCheck": "Checked answer: 4:15."
       },
       "zh-Hans": {
-        "strategy": "使用一半男士离开后的对齐男女格条：女士多出的 3 个单位是 96，再减去单独标出的 8 名女士。",
+        "strategy": "把男士和女士画成单位，用相差的96人求单位，再减去8名女士。",
         "steps": [
           {
-            "title": "读出留下人数的单位条",
-            "text": "男士一行有 2 个等格，其中 1 格涂色表示离开的一半，留下 1 个单位。女士一行有 4 个单位，比男士多出的 3 个单位标为 96。"
+            "title": "画出单位",
+            "text": "1/3的人是男士，所以2/3是女士。所以女士是男士的2倍。男士画2个单位，女士画4个单位。"
           },
           {
-            "title": "求每单位人数",
-            "text": "括号给出 3 个单位 = 96，所以 1 个单位 = 96 ÷ 3 = 32。女士的 4 个单位为 4 × 32 = 128。"
+            "title": "去掉离开的男士",
+            "text": "1/2的男士离开，所以男士剩1个单位。女士仍是4个单位。"
           },
           {
-            "title": "减去 8 名女士的方块",
-            "text": "8 名女士离开后，女士剩下 128 − 8 = 120，男士剩下 32。最后比例条为 32:120 = 4:15。"
+            "title": "求1个单位",
+            "text": "女士比男士多4 − 1 = 3个单位。3个单位 = 96。1个单位 = 96 ÷ 3 = 32。"
+          },
+          {
+            "title": "求留下的人数",
+            "text": "男士 = 1个单位 = 32。女士 = 4 × 32 = 128。8名女士离开后，剩下128 − 8 = 120名女士。"
+          },
+          {
+            "title": "写出比",
+            "text": "男士 : 女士 = 32 : 120。两边同时除以8，得4 : 15。"
+          },
+          {
+            "title": "检查",
+            "text": "原来有64名男士和128名女士。64是64 + 128 = 192的1/3。32名男士离开后，女士多128 − 32 = 96人，相符。"
           }
         ],
         "answerCheck": "答案：4:15。"
       }
     },
-    "questionZh": "聚会上有1/3是男士。1/2的男士和8名女士离开后，在女士离开前，女士比男士多96人。求最后男士与女士人数之比。",
+    "questionZh": "聚会上1/3的人是男士。当1/2的男士离开聚会后，女士比男士多96人。如果再有8名女士离开聚会，求留在聚会上的男士人数与女士人数之比。",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 81,
@@ -632,50 +864,74 @@
   {
     "id": 81,
     "topic": "Ratio",
-    "question": "Cindy:Mark marbles were 3:2 of total 80. After Cindy gave away some, she had 1/4 as many as Mark. How many did Cindy give away?",
+    "question": "Cindy and Mark had a total of 80 marbles in the ratio 3 : 2. After giving away some of her marbles, Cindy had 1/4 as many marbles as Mark. How many marbles did Cindy give away?",
     "answer": "40 marbles",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 31,
+    "sourcePage": 38,
     "solution": {
       "en": {
-        "strategy": "Use the two-row Cindy–Mark bar: first split 80 in 3:2, then use the four-unit comparison to identify Cindy’s remaining 8 marbles.",
+        "strategy": "Find each person's marbles, then use Mark's marbles to find how many Cindy had left.",
         "steps": [
           {
-            "title": "Fill the starting bars",
-            "text": "Cindy:Mark = 3:2, so the two bars have 3 + 2 = 5 equal units. One unit is 80 ÷ 5 = 16, giving Cindy 48 marbles and Mark 32 marbles."
+            "title": "Find 1 unit",
+            "text": "Cindy : Mark = 3 : 2, so there are 3 + 2 = 5 units. 5 units = 80. 1 unit = 80 ÷ 5 = 16."
           },
           {
-            "title": "Use the four-unit comparison",
-            "text": "The model labels Mark’s unchanged bar as 32 and divides that comparison into 4 equal units. Thus 4 units = 32 and 1 unit = 8; Cindy’s final bar is 1 of those 4 units, or 8 marbles."
+            "title": "Find each person's marbles",
+            "text": "Cindy has 3 units, so 3 × 16 = 48. Mark has 2 units, so 2 × 16 = 32."
           },
           {
-            "title": "Compare Cindy’s before and after bars",
-            "text": "Cindy started with 48 marbles and the final comparison bar shows 8. She gave away 48 − 8 = 40 marbles."
+            "title": "Split Mark's marbles",
+            "text": "Mark gave nothing away, so he still has 32. Cindy ends with 1/4 as many as Mark. So split Mark's 32 into 4 equal parts."
+          },
+          {
+            "title": "Find Cindy's marbles left",
+            "text": "1 part = 32 ÷ 4 = 8. Cindy has 1 part, so she has 8 left."
+          },
+          {
+            "title": "Find the marbles given away",
+            "text": "She had 48 and has 8 left. 48 − 8 = 40 marbles."
+          },
+          {
+            "title": "Check",
+            "text": "48 − 40 = 8 marbles left. 4 × 8 = 32, so Cindy has 1/4 as many as Mark."
           }
         ],
         "answerCheck": "Checked answer: 40 marbles."
       },
       "zh-Hans": {
-        "strategy": "用 Cindy–Mark 的两行条形图：先把 80 按 3:2 分配，再用 4 单位比较读出 Cindy 剩下的 8 颗。",
+        "strategy": "先求每人的弹珠，再用马克的弹珠求辛迪剩下多少。",
         "steps": [
           {
-            "title": "填入起初的两条格条",
-            "text": "Cindy:Mark = 3:2，因此两条格条共有 3 + 2 = 5 个等单位。1 个单位是 80 ÷ 5 = 16，所以 Cindy 有 48 颗，Mark 有 32 颗。"
+            "title": "求1个单位",
+            "text": "辛迪:马克= 3 : 2，所以共有3 + 2 = 5个单位。5个单位 = 80。1个单位 = 80 ÷ 5 = 16。"
           },
           {
-            "title": "利用 4 单位比较",
-            "text": "图中 Mark 不变的格条标为 32，并把比较段分成 4 个等单位。因此 4 个单位 = 32，1 个单位 = 8；Cindy 最后的格条是这 4 个单位中的 1 个，即 8 颗。"
+            "title": "求每人的弹珠",
+            "text": "辛迪有3个单位，所以3 × 16 = 48。马克有2个单位，所以2 × 16 = 32。"
           },
           {
-            "title": "比较 Cindy 的前后格条",
-            "text": "Cindy 起初有 48 颗，最后比较条显示 8 颗。她送出 48 − 8 = 40 颗。"
+            "title": "把马克的弹珠分开",
+            "text": "马克没有送出弹珠，所以他还有32颗。辛迪最后是马克的1/4。所以把马克的32颗分成4等份。"
+          },
+          {
+            "title": "求辛迪剩下的弹珠",
+            "text": "1份 = 32 ÷ 4 = 8。辛迪有1份，所以她剩8颗。"
+          },
+          {
+            "title": "求送出的弹珠",
+            "text": "她原来有48颗，剩8颗。48 − 8 = 40颗。"
+          },
+          {
+            "title": "检查",
+            "text": "48 − 40 = 8颗。4 × 8 = 32，所以辛迪是马克的1/4。"
           }
         ],
         "answerCheck": "答案：40 marbles。"
       }
     },
-    "questionZh": "辛迪与马克的弹珠数之比为3:2，共80颗。辛迪送出一些弹珠后，她的弹珠数是马克的1/4。辛迪送出了多少颗？",
+    "questionZh": "辛迪和马克共有80颗弹珠，数量之比是3 : 2。辛迪送出一些弹珠后，她的弹珠数是马克的1/4。辛迪送出了多少颗弹珠？",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 82,
@@ -699,40 +955,64 @@
     "answer": "120 people",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 32,
+    "sourcePage": 39,
     "solution": {
       "en": {
-        "strategy": "Use the source’s six-unit and four-unit bars for people remaining and people leaving, then reconstruct the initial 10-unit whole.",
+        "strategy": "Show the men and women in units, find who left and who stayed, then use the 24 difference.",
         "steps": [
           {
-            "title": "Read the two comparison bars",
-            "text": "After the stated fractions leave, the diagram represents people remaining by 6 equal units and people who left by 4 equal units. The unshared difference is 24."
+            "title": "Make the units",
+            "text": "Men : women = 2 : 3 = 4 : 6. Now 1/4 of the men is 1 whole unit. 1/2 of the women is 3 units."
           },
           {
-            "title": "Find the value of a unit",
-            "text": "The bracket gives 6 units − 4 units = 24, so 2 units = 24 and 1 unit = 12."
+            "title": "Find who left",
+            "text": "1 unit of men and 3 units of women left. 1 + 3 = 4 units left."
           },
           {
-            "title": "Rebuild the original whole",
-            "text": "The initial attendance is the 6-unit remaining bar plus the 4-unit leaving bar: 6 + 4 = 10 units. Therefore 10 × 12 = 120 people."
+            "title": "Find who stayed",
+            "text": "4 − 1 = 3 units of men stayed. 6 − 3 = 3 units of women stayed. 3 + 3 = 6 units stayed."
+          },
+          {
+            "title": "Find 1 unit",
+            "text": "The people who stayed are 24 more than those who left. 6 − 4 = 2 units = 24. 1 unit = 24 ÷ 2 = 12."
+          },
+          {
+            "title": "Find the people at first",
+            "text": "At first everyone either stayed or left. 6 + 4 = 10 units. 10 × 12 = 120 people."
+          },
+          {
+            "title": "Check",
+            "text": "Men = 4 × 12 = 48 and women = 6 × 12 = 72. Left: 12 + 36 = 48. Stayed: 120 − 48 = 72. 72 − 48 = 24, which matches."
           }
         ],
         "answerCheck": "Checked answer: 120 people."
       },
       "zh-Hans": {
-        "strategy": "用原图中留下的 6 单位条和离开的 4 单位条，再重建起初的 10 单位总数。",
+        "strategy": "把男士和女士画成单位，求出离开和留下的人，再用相差的24人。",
         "steps": [
           {
-            "title": "读出两条比较格条",
-            "text": "按题目给出的离开分数，图中把留下的人表示为 6 个等单位，把离开的人表示为 4 个等单位。两条未重合部分的差是 24。"
+            "title": "确定单位",
+            "text": "男士 : 女士 = 2 : 3 = 4 : 6。这样男士的1/4正好是1个单位。女士的1/2是3个单位。"
           },
           {
-            "title": "求每单位人数",
-            "text": "括号表示 6 个单位 − 4 个单位 = 24，所以 2 个单位 = 24，1 个单位 = 12。"
+            "title": "求离开的人",
+            "text": "离开的是1个单位男士和3个单位女士。1 + 3 = 4个单位。"
           },
           {
-            "title": "重建起初总人数",
-            "text": "起初人数是留下的 6 单位加离开的 4 单位：6 + 4 = 10 个单位。因此 10 × 12 = 120 people。"
+            "title": "求留下的人",
+            "text": "男士留下4 − 1 = 3个单位。女士留下6 − 3 = 3个单位。3 + 3 = 6个单位留下。"
+          },
+          {
+            "title": "求1个单位",
+            "text": "留下的人比离开的人多24人。6 − 4 = 2个单位 = 24。1个单位 = 24 ÷ 2 = 12。"
+          },
+          {
+            "title": "求原来的人数",
+            "text": "原来的人不是留下就是离开。6 + 4 = 10个单位。10 × 12 = 120人。"
+          },
+          {
+            "title": "检查",
+            "text": "男士 = 4 × 12 = 48，女士 = 6 × 12 = 72。离开：12 + 36 = 48。留下：120 − 48 = 72。72 − 48 = 24，相符。"
           }
         ],
         "answerCheck": "答案：120 people。"
@@ -758,50 +1038,74 @@
   {
     "id": 83,
     "topic": "Ratio",
-    "question": "Mandy:Jack sweets were 5:7; after Mandy gave Jack sweets, ratio became 3:21. Jack initially had 168. How many must Jack return to equalise?",
+    "question": "Mandy and Jack had some sweets in the ratio 5 : 7. After Mandy gave Jack some sweets, the ratio of the number of sweets that Mandy had to the number of sweets Jack had was 3 : 21. If Jack had 168 sweets at first, how many sweets should Jack return to Mandy so that both of them would then have an equal number of sweets?",
     "answer": "108 sweets",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 32,
+    "sourcePage": 39,
     "solution": {
       "en": {
-        "strategy": "Use the Mandy–Jack–total ratio table: scale the initial 5:7:12 row, place the 3:21:24 row after Mandy’s transfer, then move to the equal 12:12:24 row.",
+        "strategy": "Make both ratios have the same total, find 1 unit from Jack's 168 sweets, then share equally.",
         "steps": [
           {
-            "title": "Scale the initial row",
-            "text": "The initial table row Mandy:Jack:total = 5:7:12 is doubled to 10:14:24. Since Jack’s 14 units equal 168 sweets, 1 unit is 168 ÷ 14 = 12 sweets."
+            "title": "Match the totals",
+            "text": "Mandy only gives sweets to Jack, so the total stays the same. 5 : 7 has 12 units and 3 : 21 has 24 units. Double the first ratio: 10 : 14."
           },
           {
-            "title": "Read the after-Mandy-transfer row",
-            "text": "After Mandy gives sweets, the table shows 3:21:24. To make the two columns equal, Jack must return sweets until the row becomes 12:12:24."
+            "title": "Find 1 unit",
+            "text": "Jack had 14 units at first. 14 units = 168. 1 unit = 168 ÷ 14 = 12 sweets."
           },
           {
-            "title": "Measure Jack’s return",
-            "text": "Jack’s column changes from 21 units to 12 units, a return of 21 − 12 = 9 units. Thus he returns 9 × 12 = 108 sweets."
+            "title": "Find the equal share",
+            "text": "The total is 24 units. Equal shares are 24 ÷ 2 = 12 units each."
+          },
+          {
+            "title": "Find the units Jack returns",
+            "text": "Jack has 21 units now. He must go down to 12 units. 21 − 12 = 9 units."
+          },
+          {
+            "title": "Find the sweets",
+            "text": "Each unit is 12 sweets. So 9 units = 9 × 12 = 108 sweets."
+          },
+          {
+            "title": "Check",
+            "text": "Now Mandy has 3 × 12 = 36 and Jack has 21 × 12 = 252. After 108 go back, 36 + 108 = 144 and 252 − 108 = 144."
           }
         ],
         "answerCheck": "Checked answer: 108 sweets."
       },
       "zh-Hans": {
-        "strategy": "使用 Mandy–Jack–total 比例表：先把初始的 5:7:12 行放大，再写 Mandy 转移后的 3:21:24 行，最后变到相等的 12:12:24 行。",
+        "strategy": "先让两个比的总数相同，用杰克的168颗糖求1个单位，再平分。",
         "steps": [
           {
-            "title": "放大初始行",
-            "text": "初始表格 Mandy:Jack:total = 5:7:12，加倍为 10:14:24。Jack 的 14 个单位等于 168 颗糖，所以 1 个单位是 168 ÷ 14 = 12 颗。"
+            "title": "让总数相同",
+            "text": "曼迪只是把糖给杰克，所以总数不变。5 : 7共12个单位，3 : 21共24个单位。把第1个比乘2：10 : 14。"
           },
           {
-            "title": "读出 Mandy 转移后的行",
-            "text": "Mandy 给出糖果后，表中为 3:21:24。要让两栏相等，Jack 要归还糖果，直到该行变为 12:12:24。"
+            "title": "求1个单位",
+            "text": "杰克原来有14个单位。14个单位 = 168。1个单位 = 168 ÷ 14 = 12颗糖。"
           },
           {
-            "title": "量出 Jack 归还的单位数",
-            "text": "Jack 一栏从 21 个单位变为 12 个单位，归还了 21 − 12 = 9 个单位。因此他归还 9 × 12 = 108 颗糖。"
+            "title": "求平分后每人的单位",
+            "text": "总数是24个单位。平分后每人24 ÷ 2 = 12个单位。"
+          },
+          {
+            "title": "求杰克要还的单位",
+            "text": "杰克现在有21个单位。他要减到12个单位。21 − 12 = 9个单位。"
+          },
+          {
+            "title": "求糖果数",
+            "text": "每个单位是12颗糖。所以9个单位 = 9 × 12 = 108颗糖。"
+          },
+          {
+            "title": "检查",
+            "text": "现在曼迪有3 × 12 = 36颗，杰克有21 × 12 = 252颗。还了108颗后，36 + 108 = 144，252 − 108 = 144。"
           }
         ],
         "answerCheck": "答案：108 sweets。"
       }
     },
-    "questionZh": "曼迪与杰克的糖果数之比为5:7；曼迪给杰克一些糖果后，数量之比变为3:21。杰克起初有168颗糖果。为使两人的糖果数相等，杰克必须还给曼迪多少颗？",
+    "questionZh": "曼迪和杰克的糖果数之比是5 : 7。曼迪给了杰克一些糖果后，曼迪的糖果数与杰克的糖果数之比变为3 : 21。如果杰克起初有168颗糖果，杰克应该还给曼迪多少颗糖果，才能使2人的糖果数相等？",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 82,
@@ -821,50 +1125,74 @@
   {
     "id": 84,
     "topic": "Ratio",
-    "question": "The ratio of A’s sweets to B’s sweets was 7:4, and the ratio of B’s sweets to C’s sweets was 3:2. After 36 sweets were removed from A, C had 2/3 as many sweets as A. Find the total number of sweets left.",
+    "question": "Some sweets were placed in 3 containers, A, B and C. The ratio of the sweets in A to B was 7 : 4 and the ratio of the sweets in B to C was 3 : 2. After 36 sweets were taken from A, the number of sweets in C was 2/3 the number of sweets in A. What was the total number of sweets left in the 3 containers?",
     "answer": "128 sweets",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 32,
+    "sourcePage": 40,
     "solution": {
       "en": {
-        "strategy": "Use the ratio ladder and three-row bars: align A:B:C, then compare A’s removed 9 cells with the 36-sweets label.",
+        "strategy": "Make 1 ratio for A, B and C, find the units taken from A, then count what is left.",
         "steps": [
           {
-            "title": "Build the aligned ratio ladder",
-            "text": "Make B common: A:B:C = 7:4:3 becomes 21:12:9. After removal, the diagram shows 12:12:8, matching C as 2/3 of A because 8 is 2/3 of 12."
+            "title": "Make B the same",
+            "text": "A : B = 7 : 4 and B : C = 3 : 2. B must be the same in both, so use 12. A : B : C = 21 : 12 : 8."
           },
           {
-            "title": "Value the removed cells",
-            "text": "A changes from 21 units to 12 units, so its shaded removed part is 21 − 12 = 9 units. The bar labels this part 36 sweets, hence 1 unit = 36 ÷ 9 = 4 sweets."
+            "title": "Find A after",
+            "text": "B and C do not change. C is 8 units and is 2/3 of A. So 2 parts are 8 units, 1 part is 4 units. A = 3 × 4 = 12 units."
           },
           {
-            "title": "Total the remaining bars",
-            "text": "The three remaining bars contain 12 + 12 + 8 = 32 units. Therefore the total sweets left are 32 × 4 = 128 sweets."
+            "title": "Find 1 unit",
+            "text": "A went from 21 units to 12 units. 21 − 12 = 9 units were taken. 9 units = 36. 1 unit = 36 ÷ 9 = 4."
+          },
+          {
+            "title": "Find the units left",
+            "text": "A, B and C now have 12 + 12 + 8 = 32 units."
+          },
+          {
+            "title": "Find the sweets left",
+            "text": "Each unit is 4 sweets. So 32 units = 32 × 4 = 128 sweets."
+          },
+          {
+            "title": "Check",
+            "text": "At first A = 21 × 4 = 84. 84 − 36 = 48 left. C = 8 × 4 = 32, and 2/3 × 48 = 32, which matches."
           }
         ],
         "answerCheck": "Checked answer: 128 sweets."
       },
       "zh-Hans": {
-        "strategy": "使用比例阶梯和 A、B、C 三条格条：先对齐 A:B:C，再把 A 被取走的 9 格与 36 颗糖对应。",
+        "strategy": "先把A、B、C写成1个比，求出A被拿走的单位，再数剩下的。",
         "steps": [
           {
-            "title": "画出对齐的比例阶梯",
-            "text": "把 B 对齐：A:B:C = 7:4:3 变为 21:12:9。取走后图中为 12:12:8；因为 8 是 12 的 2/3，所以符合 C 是 A 的 2/3。"
+            "title": "让B相同",
+            "text": "A : B = 7 : 4，B : C = 3 : 2。两个比中B要相同，所以用12。A : B : C = 21 : 12 : 8。"
           },
           {
-            "title": "求被取走格子的单位值",
-            "text": "A 从 21 个单位变为 12 个单位，因此涂色的取走部分是 21 − 12 = 9 个单位。图中该部分标为 36 颗糖，所以 1 个单位 = 36 ÷ 9 = 4 颗。"
+            "title": "求A后来的单位",
+            "text": "B和C不变。C是8个单位，是A的2/3。所以2份是8个单位，1份是4个单位。A = 3 × 4 = 12个单位。"
           },
           {
-            "title": "合计剩下的三条格条",
-            "text": "剩下的三条格条共有 12 + 12 + 8 = 32 个单位。因此剩下糖果总数是 32 × 4 = 128 sweets。"
+            "title": "求1个单位",
+            "text": "A从21个单位变成12个单位。21 − 12 = 9个单位被拿走。9个单位 = 36。1个单位 = 36 ÷ 9 = 4。"
+          },
+          {
+            "title": "求剩下的单位",
+            "text": "A、B、C现在共有12 + 12 + 8 = 32个单位。"
+          },
+          {
+            "title": "求剩下的糖果",
+            "text": "每个单位是4颗糖。所以32个单位 = 32 × 4 = 128颗糖。"
+          },
+          {
+            "title": "检查",
+            "text": "原来A = 21 × 4 = 84。84 − 36 = 48颗。C = 8 × 4 = 32，2/3 × 48 = 32，相符。"
           }
         ],
         "answerCheck": "答案：128 sweets。"
       }
     },
-    "questionZh": "A与B的糖果数之比为7:4，B与C的糖果数之比为3:2。从A取走36颗糖果后，C的糖果数是A的2/3。求剩下糖果的总数。",
+    "questionZh": "一些糖果放在A、B、C 3个容器里。A与B中糖果数之比是7 : 4，B与C中糖果数之比是3 : 2。从A中取走36颗糖果后，C中的糖果数是A中糖果数的2/3。3个容器里剩下的糖果一共有多少颗？",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 83,
@@ -884,50 +1212,74 @@
   {
     "id": 85,
     "topic": "Ratio",
-    "question": "1580 people were on a ship; 60% adults. Adults alighted until adults were 20% of remaining. Find adults alighting and final children:adults ratio.",
+    "question": "There are 1580 adults and children on a ship. 60% of them are adults. When the ship stops at the harbour, some of the adults alight and the percentage of adults remaining on the ship decreases to 20%. (a) How many adults alight from the ship? (b) What is the ratio of children to adults who remain on the ship?",
     "answer": "(a) 790 adults; (b) 4:1",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 33,
+    "sourcePage": 40,
     "solution": {
       "en": {
-        "strategy": "Use the before/after percentage table: keep the child block fixed at 632 while it changes from 40% to 80% of the new total.",
+        "strategy": "Find the children, who all stay on the ship, then use them to find the adults left.",
         "steps": [
           {
-            "title": "Fill the before column",
-            "text": "Using the visual model above, Before adults alight, adults are 60% of 1580: 0.60 × 1580 = 948. The children block is 1580 − 948 = 632, or 40%."
+            "title": "Find the adults at first",
+            "text": "60% of the 1580 people are adults. 60/100 × 1580 = 948 adults."
           },
           {
-            "title": "Read the fixed child block after",
-            "text": "No children alight, so the same 632 block is 80% after the change. The adults block is then 20%, so adults remaining are 632 ÷ 80 × 20 = 158."
+            "title": "Find the children",
+            "text": "Children = 1580 − 948 = 632. No children get off the ship."
           },
           {
-            "title": "Compare adult blocks and simplify",
-            "text": "The adult blocks show 948 − 158 = 790 adults alighting. The after column gives children:adults = 632:158 = 4:1."
+            "title": "Find the adults left",
+            "text": "Adults left are 20%, so the 632 children are 100% − 20% = 80%. 1% = 632 ÷ 80 = 7.9. 20% = 20 × 7.9 = 158 adults."
+          },
+          {
+            "title": "Find the adults who got off",
+            "text": "948 adults at first and 158 left. 948 − 158 = 790 adults got off."
+          },
+          {
+            "title": "Write the ratio",
+            "text": "Children : adults = 632 : 158. Divide both by 158 to get 4 : 1."
+          },
+          {
+            "title": "Check",
+            "text": "632 + 158 = 790 people stay on the ship. 158 ÷ 790 = 1/5 = 20%, which matches."
           }
         ],
         "answerCheck": "Checked answers: (a) 790 adults; (b) 4:1."
       },
       "zh-Hans": {
-        "strategy": "用前后百分比表：保持 children 的 632 方块不变，它从新变化前的 40% 变为变化后的 80%。",
+        "strategy": "先求儿童人数，儿童都留在船上，再用它求留下的成年人。",
         "steps": [
           {
-            "title": "填入变化前的一列",
-            "text": "成年人下船前，adults 是 1580 的 60%：0.60 × 1580 = 948。children 方块为 1580 − 948 = 632，也就是 40%。"
+            "title": "求原来的成年人",
+            "text": "1580人中60%是成年人。60/100 × 1580 = 948名成年人。"
           },
           {
-            "title": "读出变化后固定的 children 方块",
-            "text": "没有 children 下船，所以同一个 632 方块在变化后占 80%。adults 方块占 20%，留下的 adults 为 632 ÷ 80 × 20 = 158。"
+            "title": "求儿童",
+            "text": "儿童 = 1580 − 948 = 632。没有儿童下船。"
           },
           {
-            "title": "比较 adults 方块并化简比例",
-            "text": "两个 adults 方块相差 948 − 158 = 790，表示下船的成年人。变化后 children:adults = 632:158 = 4:1。"
+            "title": "求留下的成年人",
+            "text": "留下的成年人占20%，所以632名儿童占100% − 20% = 80%。1% = 632 ÷ 80 = 7.9。20% = 20 × 7.9 = 158名成年人。"
+          },
+          {
+            "title": "求下船的成年人",
+            "text": "原来948名成年人，留下158名。948 − 158 = 790名下船。"
+          },
+          {
+            "title": "写出比",
+            "text": "儿童 : 成年人 = 632 : 158。两边同时除以158，得4 : 1。"
+          },
+          {
+            "title": "检查",
+            "text": "船上留下632 + 158 = 790人。158 ÷ 790 = 1/5 = 20%，相符。"
           }
         ],
         "answerCheck": "答案：(a) 790 adults；(b) 4:1。"
       }
     },
-    "questionZh": "一艘船上有1580人；其中60%是成年人。部分成年人下船后，成年人占剩余人数的20%。求下船的成年人数，以及最后儿童与成年人的人数之比。",
+    "questionZh": "一艘船上有1580名成人和儿童，其中60%是成人。船停靠港口时，一些成人下了船，船上剩下的成人所占的百分比降到20%。(a) 有多少名成人下了船？(b) 留在船上的儿童与成人人数之比是多少？",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 83,
@@ -947,50 +1299,74 @@
   {
     "id": 86,
     "topic": "Ratio",
-    "question": "Chocolate cakes cost $4; strawberry cost $3 more than 2 chocolate cakes. Cake counts were 5:3 and Gibbs sold 8 more. Find total sales.",
+    "question": "Mrs Gibbs sold some chocolate cakes and Mrs Drew sold some strawberry cakes. Each chocolate cake cost $4 and each strawberry cake cost $3 more than 2 chocolate cakes. The number of cakes that Mrs Gibbs and Mrs Drew sold was in the ratio 5 : 3. If Mrs Gibbs sold 8 more cakes than Mrs Drew, how much money did they collect altogether from the sales of the cakes?",
     "answer": "$212",
     "model": "money-units",
     "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-    "sourcePage": 33,
+    "sourcePage": 41,
     "solution": {
       "en": {
-        "strategy": "Use the 5-unit chocolate bar and 3-unit strawberry bar. The exposed 2 units give the value of one unit before the two cake sales are added.",
+        "strategy": "Find 1 unit from the 8 extra cakes, then find the number of cakes and the money.",
         "steps": [
           {
-            "title": "Value one bar unit",
-            "text": "The diagram shows that the extra 2 units of chocolate cakes equal 8 cakes. So 1 unit = 8 ÷ 2 = 4 cakes."
+            "title": "Find 1 unit",
+            "text": "Chocolate : strawberry = 5 : 3. So Mrs Gibbs sold 5 − 3 = 2 units more. 2 units = 8 cakes, so 1 unit = 8 ÷ 2 = 4."
           },
           {
-            "title": "Find each cake count",
-            "text": "Chocolate cakes = 5 × 4 = 20. Strawberry cakes = 3 × 4 = 12."
+            "title": "Find the cakes",
+            "text": "Chocolate is 5 units, so 5 × 4 = 20 cakes. Strawberry is 3 units, so 3 × 4 = 12 cakes."
           },
           {
-            "title": "Price both parts",
-            "text": "Chocolate sales = 20 × $4 = $80. One strawberry cake costs 2 × $4 + $3 = $11, so strawberry sales = 12 × $11 = $132. Total = $80 + $132 = $212."
+            "title": "Find a strawberry cake's price",
+            "text": "2 chocolate cakes cost 2 × $4 = $8. A strawberry cake costs $3 more: $8 + $3 = $11."
+          },
+          {
+            "title": "Find each sale",
+            "text": "Chocolate: 20 × $4 = $80. Strawberry: 12 × $11 = $132."
+          },
+          {
+            "title": "Find the total",
+            "text": "Add the money from both kinds of cake. $80 + $132 = $212."
+          },
+          {
+            "title": "Check",
+            "text": "20 − 12 = 8 and 20 : 12 = 5 : 3, so the cake numbers fit. $212 − $132 = $80, which is 20 × $4."
           }
         ],
         "answerCheck": "Answer: $212"
       },
       "zh-Hans": {
-        "strategy": "利用图中的 5 个巧克力单位和 3 个草莓单位。多出的 2 个单位确定每个单位的数量，再分别计算两种蛋糕的销售额。",
+        "strategy": "用多卖的8个蛋糕求1个单位，再求蛋糕数和钱数。",
         "steps": [
           {
-            "title": "求 1 个单位",
-            "text": "图中巧克力蛋糕多出的 2 个单位是 8 个蛋糕，所以 1 个单位 = 8 ÷ 2 = 4 个蛋糕。"
+            "title": "求1个单位",
+            "text": "巧克力 : 草莓 = 5 : 3。所以巧克力蛋糕多5 − 3 = 2个单位。2个单位 = 8个，所以1个单位 = 8 ÷ 2 = 4。"
           },
           {
-            "title": "求两种蛋糕的数量",
-            "text": "巧克力蛋糕有 5 × 4 = 20 个；草莓蛋糕有 3 × 4 = 12 个。"
+            "title": "求蛋糕数",
+            "text": "巧克力蛋糕是5个单位，所以5 × 4 = 20个。草莓蛋糕是3个单位，所以3 × 4 = 12个。"
           },
           {
-            "title": "分别计算销售额",
-            "text": "巧克力蛋糕销售额是 20 × $4 = $80。1 个草莓蛋糕价格是 2 × $4 + $3 = $11，所以草莓蛋糕销售额是 12 × $11 = $132。总销售额 = $80 + $132 = $212。"
+            "title": "求草莓蛋糕的价格",
+            "text": "2个巧克力蛋糕是2 × $4 = $8。草莓蛋糕贵$3：$8 + $3 = $11。"
+          },
+          {
+            "title": "求每种的销售额",
+            "text": "巧克力：20 × $4 = $80。草莓：12 × $11 = $132。"
+          },
+          {
+            "title": "求总数",
+            "text": "把两种蛋糕的钱相加。$80 + $132 = $212。"
+          },
+          {
+            "title": "检查",
+            "text": "20 − 12 = 8，20 : 12 = 5 : 3，所以蛋糕数相符。$212 − $132 = $80，正是20 × $4。"
           }
         ],
         "answerCheck": "答案：$212"
       }
     },
-    "questionZh": "巧克力蛋糕每个$4；草莓蛋糕每个比2个巧克力蛋糕贵$3。两种蛋糕的数量之比为5:3，吉布斯卖出的巧克力蛋糕比草莓蛋糕多8个。求总销售额。",
+    "questionZh": "吉布斯太太卖了一些巧克力蛋糕，德鲁太太卖了一些草莓蛋糕。每个巧克力蛋糕$4，每个草莓蛋糕比2个巧克力蛋糕贵$3。吉布斯太太和德鲁太太卖出的蛋糕数之比是5 : 3。如果吉布斯太太比德鲁太太多卖了8个蛋糕，她们卖蛋糕一共收了多少钱？",
     "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 83,
@@ -1010,50 +1386,66 @@
   {
     "id": 87,
     "topic": "Ratio",
-    "question": "Susan sold 1/2 charity tickets; Mark:Jane sold rest 5:3 and Mark exceeded Jane by 18. Tickets cost $1.20. Find total collection.",
+    "question": "Susan, Mark and Jane sold some charity tickets which cost $1.20 each. Susan sold 1/2 of the charity tickets. Mark and Jane sold the rest of the charity tickets in the ratio 5 : 3. If Mark sold 18 more charity tickets than Jane, how much money did they collect in all?",
     "answer": "$172.80",
     "model": "money-units",
     "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-    "sourcePage": 33,
+    "sourcePage": 41,
     "solution": {
       "en": {
-        "strategy": "Read Mark and Jane as the 5-unit and 3-unit bars, then double their combined tickets because Susan sold one half of all tickets.",
+        "strategy": "Find 1 unit from Mark's 18 extra tickets, then find all the tickets and the money.",
         "steps": [
           {
-            "title": "Find one unit",
-            "text": "Mark exceeds Jane by 2 units, and the diagram labels those 2 units as 18 tickets. Thus 1 unit = 18 ÷ 2 = 9 tickets."
+            "title": "Find 1 unit",
+            "text": "Mark : Jane = 5 : 3. Mark sold 5 − 3 = 2 units more. 2 units = 18, so 1 unit = 18 ÷ 2 = 9."
           },
           {
-            "title": "Find all tickets",
-            "text": "Mark and Jane sold 5 + 3 = 8 units, or 8 × 9 = 72 tickets. This is the half not sold by Susan, so all tickets = 2 × 72 = 144."
+            "title": "Find Mark and Jane's tickets",
+            "text": "Together they sold 5 + 3 = 8 units. 8 × 9 = 72 tickets."
           },
           {
-            "title": "Find the collection",
-            "text": "At $1.20 per ticket, the collection is 144 × $1.20 = $172.80."
+            "title": "Find all the tickets",
+            "text": "Susan sold 1/2, so Mark and Jane sold the other 1/2. All tickets = 2 × 72 = 144."
+          },
+          {
+            "title": "Find the money",
+            "text": "Each ticket costs $1.20. 144 × $1.20 = $172.80."
+          },
+          {
+            "title": "Check",
+            "text": "Mark sold 45 and Jane sold 27, and 45 − 27 = 18. Susan sold 72. 45 + 27 + 72 = 144, and $172.80 ÷ $1.20 = 144."
           }
         ],
         "answerCheck": "Answer: $172.80"
       },
       "zh-Hans": {
-        "strategy": "把马克和简看作图中的 5 个单位和 3 个单位。两人卖出的票是总票数的一半，所以求出后要加倍。",
+        "strategy": "用马克多卖的18张票求1个单位，再求总票数和钱数。",
         "steps": [
           {
-            "title": "求 1 个单位",
-            "text": "马克比简多 2 个单位，图中这 2 个单位是 18 张票。因此 1 个单位 = 18 ÷ 2 = 9 张票。"
+            "title": "求1个单位",
+            "text": "马克 : 简 = 5 : 3。马克多卖5 − 3 = 2个单位。2个单位 = 18，所以1个单位 = 18 ÷ 2 = 9。"
+          },
+          {
+            "title": "求马克和简的票数",
+            "text": "两人共卖5 + 3 = 8个单位。8 × 9 = 72张票。"
           },
           {
             "title": "求总票数",
-            "text": "马克和简卖出 5 + 3 = 8 个单位，即 8 × 9 = 72 张票。这是苏珊未卖出的那一半，所以总票数 = 2 × 72 = 144 张。"
+            "text": "苏珊卖了1/2，所以马克和简卖了另外的1/2。总票数 = 2 × 72 = 144张。"
           },
           {
-            "title": "求筹款额",
-            "text": "每张票 $1.20，筹款额 = 144 × $1.20 = $172.80。"
+            "title": "求钱数",
+            "text": "每张票$1.20。144 × $1.20 = $172.80。"
+          },
+          {
+            "title": "检查",
+            "text": "马克卖45张，简卖27张，45 − 27 = 18。苏珊卖72张。45 + 27 + 72 = 144，$172.80 ÷ $1.20 = 144。"
           }
         ],
         "answerCheck": "答案：$172.80"
       }
     },
-    "questionZh": "苏珊卖出慈善票的1/2；剩余票中马克与简卖出的数量之比为5:3，马克比简多卖18张。每张票$1.20。求总筹款额。",
+    "questionZh": "苏珊、马克和简卖了一些慈善票，每张$1.20。苏珊卖出了慈善票的1/2。马克和简按5 : 3的比卖出了其余的慈善票。如果马克比简多卖了18张，他们一共收了多少钱？",
     "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 84,
@@ -1073,50 +1465,66 @@
   {
     "id": 88,
     "topic": "Ratio",
-    "question": "Alvin:Zachary:Philip money was 2:5:3. Zachary spent 20%; his remainder was $196 below Alvin-plus-Philip. How much more did Alvin-plus-Zachary have than Philip?",
+    "question": "A sum of money was shared between Alvin, Zachary and Philip in the ratio 2 : 5 : 3 respectively. After Zachary spent 20% of his money, the amount he had left was $196 less than the total amount of money that Alvin and Philip had. How much more money did Alvin and Zachary have than Philip at first?",
     "answer": "$784",
     "model": "money-units",
     "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-    "sourcePage": 34,
+    "sourcePage": 42,
     "solution": {
       "en": {
-        "strategy": "Compare the before-and-after ratio strips. Zachary spends one of his five units, and that one-unit change is the labelled $196 gap.",
+        "strategy": "Find Zachary's units after spending, find 1 unit from the $196 gap, then compare the amounts at first.",
         "steps": [
           {
-            "title": "Show Zachary after spending",
-            "text": "20% of Zachary’s 5 units is 1 unit. His bar changes from 5 units to 4 units, while Alvin and Philip remain 2 units and 3 units."
+            "title": "Find Zachary's units after",
+            "text": "At first Alvin : Zachary : Philip = 2 : 5 : 3. 20% of Zachary's 5 units is 1 unit. So he has 5 − 1 = 4 units left."
           },
           {
-            "title": "Value a unit",
-            "text": "After the spending, Alvin plus Philip is 2 + 3 = 5 units and Zachary has 4 units. Their difference is 1 unit = $196."
+            "title": "Find 1 unit",
+            "text": "Alvin and Philip have 2 + 3 = 5 units. Zachary has 4 units. 5 − 4 = 1 unit = $196."
           },
           {
-            "title": "Use the original bars",
-            "text": "Originally Alvin plus Zachary exceeds Philip by (2 + 5 − 3) = 4 units. So the difference is 4 × $196 = $784."
+            "title": "Compare at first",
+            "text": "At first Alvin and Zachary had 2 + 5 = 7 units. Philip had 3 units. 7 − 3 = 4 units more."
+          },
+          {
+            "title": "Find the money",
+            "text": "Each unit is $196. So 4 units = 4 × $196 = $784."
+          },
+          {
+            "title": "Check",
+            "text": "Alvin has $392 and Zachary has $980. Philip has $588. Zachary spends $196 and has $784. $392 + $588 − $784 = $196. $392 + $980 − $588 = $784."
           }
         ],
         "answerCheck": "Answer: $784"
       },
       "zh-Hans": {
-        "strategy": "比较图中原来和后来两条比例带。扎卡里从 5 个单位中花掉 1 个单位，这个单位正是标出的 $196 差额。",
+        "strategy": "先求扎卡里花钱后的单位，用相差的$196求1个单位，再比较原来的钱。",
         "steps": [
           {
-            "title": "画出花钱后的比例",
-            "text": "扎卡里原有 5 个单位，花掉其中的 20%，即 1 个单位，所以剩下 4 个单位。阿尔文和菲利普仍分别是 2 个单位和 3 个单位。"
+            "title": "求扎卡里后来的单位",
+            "text": "原来阿尔文 : 扎卡里 : 菲利普 = 2 : 5 : 3。扎卡里5个单位的20%是1个单位。所以他剩5 − 1 = 4个单位。"
           },
           {
-            "title": "求 1 个单位的金额",
-            "text": "花钱后，阿尔文加菲利普是 2 + 3 = 5 个单位，扎卡里是 4 个单位，相差 1 个单位 = $196。"
+            "title": "求1个单位",
+            "text": "阿尔文和菲利普共2 + 3 = 5个单位。扎卡里有4个单位。5 − 4 = 1个单位 = $196。"
           },
           {
-            "title": "回到原来的比例",
-            "text": "原来阿尔文加扎卡里比菲利普多 (2 + 5 − 3) = 4 个单位，所以多 4 × $196 = $784。"
+            "title": "比较原来的钱",
+            "text": "原来阿尔文和扎卡里共2 + 5 = 7个单位。菲利普有3个单位。7 − 3 = 4个单位。"
+          },
+          {
+            "title": "求钱数",
+            "text": "每个单位是$196。所以4个单位 = 4 × $196 = $784。"
+          },
+          {
+            "title": "检查",
+            "text": "阿尔文 = $392，扎卡里 = $980，菲利普 = $588。扎卡里花$196后剩$784。$392 + $588 − $784 = $196。$392 + $980 − $588 = $784。"
           }
         ],
         "answerCheck": "答案：$784"
       }
     },
-    "questionZh": "阿尔文、扎卡里和菲利普的钱数之比为2:5:3。扎卡里花掉20%后，剩下的钱比阿尔文和菲利普的钱数总和少$196。阿尔文和扎卡里的钱数总和比菲利普多多少？",
+    "questionZh": "一笔钱按2 : 5 : 3的比分给阿尔文、扎卡里和菲利普。扎卡里花掉他的钱的20%后，剩下的钱比阿尔文和菲利普的钱的总和少$196。起初阿尔文和扎卡里的钱的总和比菲利普多多少？",
     "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 84,
@@ -1136,50 +1544,66 @@
   {
     "id": 89,
     "topic": "Percentage",
-    "question": "40% of adults left a party; 10% of leavers were men. Men leaving:remaining was 2:5; 105 men were initially present. Find initial women.",
+    "question": "40% of the adults left the party before it ended. 10% of those who left were men. The ratio of the number of men who left the party to the men who remained behind was 2 : 5. If there were 105 men at the party at first, how many women were at the party at first?",
     "answer": "645 women",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 34,
+    "sourcePage": 42,
     "solution": {
       "en": {
-        "strategy": "Follow the diagram’s chain from the 2:5 men bars to the percentage bars for all leavers and then all adults.",
+        "strategy": "Find the men who left, then all the adults who left, then all the adults, and take away the men.",
         "steps": [
           {
             "title": "Find the men who left",
-            "text": "The 7 units for men who left and stayed equal 105 men, so 1 unit = 105 ÷ 7 = 15. Men who left = 2 × 15 = 30."
+            "text": "Men who left : men who stayed = 2 : 5. 2 + 5 = 7 units = 105 men. 1 unit = 105 ÷ 7 = 15. 2 units = 2 × 15 = 30 men left."
           },
           {
-            "title": "Find the original adults",
-            "text": "The diagram marks 30 men as 10% of all leavers, so all leavers = 30 ÷ 10% = 300. Those 300 adults are 40% of the original adults, so the original number of adults = 300 ÷ 40% = 750."
+            "title": "Find the adults who left",
+            "text": "The 30 men are 10% of the adults who left. So 100% is 10 × 30 = 300 adults."
           },
           {
-            "title": "Remove the men",
-            "text": "Initial women = 750 − 105 = 645."
+            "title": "Find all the adults",
+            "text": "The 300 adults are 40% of all the adults. 1% = 300 ÷ 40 = 7.5. 100% = 100 × 7.5 = 750 adults."
+          },
+          {
+            "title": "Find the women",
+            "text": "The adults are the men and the women. 750 − 105 = 645 women."
+          },
+          {
+            "title": "Check",
+            "text": "40% of 750 = 300 left. 10% of 300 = 30 men left. 105 − 30 = 75 men stayed. 30 : 75 = 2 : 5, which matches."
           }
         ],
         "answerCheck": "Answer: 645 women"
       },
       "zh-Hans": {
-        "strategy": "按照图示，从离开和留下男子的 2:5 单位条，依次连接到所有离开者和所有成人的百分比条。",
+        "strategy": "先求离开的男子，再求所有离开的成人和全部成人，最后减去男子。",
         "steps": [
           {
-            "title": "求离开的男子人数",
-            "text": "离开和留下的男子共 7 个单位，对应 105 人，所以 1 个单位 = 105 ÷ 7 = 15 人。离开的男子 = 2 × 15 = 30 人。"
+            "title": "求离开的男子",
+            "text": "离开的男子 : 留下的男子 = 2 : 5。2 + 5 = 7个单位 = 105人。1个单位 = 105 ÷ 7 = 15。2个单位 = 2 × 15 = 30人离开。"
           },
           {
-            "title": "求原来成人总数",
-            "text": "图中 30 名男子是所有离开者的 10%，所以所有离开者 = 30 ÷ 10% = 300 人。这 300 人是原来成人的 40%，所以原来成人总数 = 300 ÷ 40% = 750 人。"
+            "title": "求离开的成人",
+            "text": "这30名男子是离开者的10%。所以100%是10 × 30 = 300人。"
           },
           {
-            "title": "减去男子人数",
-            "text": "原来女士人数 = 750 − 105 = 645。"
+            "title": "求全部成人",
+            "text": "这300人是全部成人的40%。1% = 300 ÷ 40 = 7.5。100% = 100 × 7.5 = 750人。"
+          },
+          {
+            "title": "求女士",
+            "text": "成人就是男子和女士。750 − 105 = 645名女士。"
+          },
+          {
+            "title": "检查",
+            "text": "750的40% = 300人离开。300的10% = 30名男子离开。105 − 30 = 75名男子留下。30 : 75 = 2 : 5，相符。"
           }
         ],
         "answerCheck": "答案：645 名女士"
       }
     },
-    "questionZh": "聚会上40%的成年人离开；离开者中有10%是男士。离开的男士与留下的男士人数之比为2:5；起初有105名男士。求起初有多少名女士。",
+    "questionZh": "聚会结束前，40%的成年人离开了。离开的人中有10%是男士。离开聚会的男士人数与留下的男士人数之比是2 : 5。如果聚会上起初有105名男士，起初有多少名女士？",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 84,
@@ -1199,50 +1623,74 @@
   {
     "id": 90,
     "topic": "Percentage",
-    "question": "Kate took 30% biscuits; Melissa 25%; Jack took final 80; Ann took 20 more than Melissa. What percentage did Ann take?",
+    "question": "Kate, Melissa, Ann and Jack shared a jar of biscuits. Kate took 30% of the biscuits and Melissa took 25% of the biscuits. Jack took the remaining 80 biscuits. Ann took 20 more biscuits than Melissa. What percentage of the biscuits did Ann take from the jar?",
     "answer": "29%",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 34,
+    "sourcePage": 42,
     "solution": {
       "en": {
-        "strategy": "Use the 10-cell percentage bar. Its final 20% section combines Ann’s extra 20 biscuits with Jack’s 80 biscuits.",
+        "strategy": "Find the percent left for Ann's extra and Jack, find the biscuits in the jar, then find Ann's percent.",
         "steps": [
           {
-            "title": "Value the percentage bar",
-            "text": "The final 20% of the bar is 20 + 80 = 100 biscuits. Therefore 10% = 50 biscuits and 100% = 500 biscuits."
+            "title": "Split Ann's share",
+            "text": "Ann took 20 more than Melissa. So Ann took 25% and 20 more biscuits."
           },
           {
-            "title": "Convert Ann’s extra biscuits",
-            "text": "Ann took 20 more biscuits than Melissa. As a share of 500, 20 biscuits = 20 ÷ 500 × 100% = 4%."
+            "title": "Find the last 20%",
+            "text": "Kate took 30% and Melissa took 25%. With Ann's 25%, that makes 30% + 25% + 25% = 80%. The rest is 100% − 80% = 20%."
           },
           {
-            "title": "Add to Melissa’s share",
-            "text": "Melissa took 25%, so Ann took 25% + 4% = 29%."
+            "title": "Find the biscuits in the jar",
+            "text": "The last 20% is Ann's extra 20 and Jack's 80. 20 + 80 = 100 biscuits. So 10% = 50 and 100% = 10 × 50 = 500 biscuits."
+          },
+          {
+            "title": "Change Ann's extra to a percent",
+            "text": "20 out of 500 is 20/500 × 100% = 4%."
+          },
+          {
+            "title": "Find Ann's percent",
+            "text": "Ann took 25% + 4% = 29%."
+          },
+          {
+            "title": "Check",
+            "text": "Kate took 150 and Melissa took 125. Ann took 145 and Jack took 80. 150 + 125 + 145 + 80 = 500. 145 − 125 = 20, which matches."
           }
         ],
         "answerCheck": "Answer: 29%"
       },
       "zh-Hans": {
-        "strategy": "使用 10 格百分比条。最后的 20% 一段由安多拿的 20 块饼干和杰克拿的 80 块组成。",
+        "strategy": "先求安多拿的部分和杰克占的百分比，再求饼干总数，最后求安的百分比。",
         "steps": [
           {
-            "title": "确定整条的数量",
-            "text": "条形图最后的 20% = 20 + 80 = 100 块饼干。因此 10% = 50 块，100% = 500 块。"
+            "title": "拆开安拿的部分",
+            "text": "安比梅利莎多拿20块。所以安拿了25%再多20块。"
           },
           {
-            "title": "把安多拿的饼干化成百分比",
-            "text": "安比梅利莎多拿 20 块。占 500 块的百分比是 20 ÷ 500 × 100% = 4%。"
+            "title": "求最后的20%",
+            "text": "凯特拿30%，梅利莎拿25%。加上安的25%，共30% + 25% + 25% = 80%。剩下100% − 80% = 20%。"
           },
           {
-            "title": "加到梅利莎的百分比",
-            "text": "梅利莎拿了 25%，所以安拿了 25% + 4% = 29%。"
+            "title": "求饼干总数",
+            "text": "最后的20%是安多拿的20块和杰克的80块。20 + 80 = 100块。所以10% = 50块，100% = 10 × 50 = 500块。"
+          },
+          {
+            "title": "把安多拿的化成百分比",
+            "text": "500块中的20块是20/500 × 100% = 4%。"
+          },
+          {
+            "title": "求安的百分比",
+            "text": "安拿了25% + 4% = 29%。"
+          },
+          {
+            "title": "检查",
+            "text": "凯特拿150块，梅利莎拿125块。安拿145块，杰克拿80块。150 + 125 + 145 + 80 = 500。145 − 125 = 20，相符。"
           }
         ],
         "answerCheck": "答案：29%"
       }
     },
-    "questionZh": "凯特拿走30%的饼干；梅利莎拿走25%；杰克拿走最后80块；安拿走的比梅利莎多20块。安拿走了百分之几的饼干？",
+    "questionZh": "凯特、梅利莎、安和杰克分一罐饼干。凯特拿了饼干的30%，梅利莎拿了饼干的25%。杰克拿了剩下的80块饼干。安比梅利莎多拿了20块饼干。安从罐里拿走的饼干占总数的百分比是多少？",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 84,
@@ -1262,50 +1710,74 @@
   {
     "id": 91,
     "topic": "Percentage",
-    "question": "Uncle Sam receives 20% of each $8 cup price plus 5% price for every 10 cups. He collected $86.80. How many cups did he sell?",
+    "question": "Uncle Sam sells cups at a shop. For every cup that he sells, he collects 20% of the price of the cup. For every 10 cups that he sells, he earns an extra 5% of the price of a cup. A cup is sold for $8. If he collects $86.80, how many cups does he sell?",
     "answer": "53 cups",
     "model": "money-units",
     "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-    "sourcePage": 35,
+    "sourcePage": 43,
     "solution": {
       "en": {
-        "strategy": "Use the guess-and-check table after finding the earnings for one cup and for each group of ten cups.",
+        "strategy": "Find the money for 1 cup and for each 10 cups, then guess and check.",
         "steps": [
           {
-            "title": "Find the two earnings rates",
-            "text": "20% of $8 is $1.60 for each cup. The extra 5% of $8 for every 10 cups is $0.40 per group of 10."
+            "title": "Find the money for 1 cup",
+            "text": "He collects 20% of $8 for each cup. 20/100 × $8 = $1.60."
           },
           {
-            "title": "Read the table trial",
-            "text": "For 50 cups, the table gives 50 × $1.60 + 5 × $0.40 = $82. This is $86.80 − $82 = $4.80 short."
+            "title": "Find the extra for 10 cups",
+            "text": "He gets 5% of $8 more for every 10 cups. 5/100 × $8 = $0.40."
           },
           {
-            "title": "Add the missing cups",
-            "text": "The $4.80 difference buys 4.80 ÷ 1.60 = 3 more cups; it does not complete another group of 10. Thus 50 + 3 = 53 cups."
+            "title": "Guess and check",
+            "text": "20 cups: 20 × $1.60 + 2 × $0.40 = $32.80. 40 cups: 40 × $1.60 + 4 × $0.40 = $65.60. 50 cups: 50 × $1.60 + 5 × $0.40 = $82."
+          },
+          {
+            "title": "Find the money still needed",
+            "text": "50 cups give $82. $86.80 − $82 = $4.80 is still needed."
+          },
+          {
+            "title": "Find the extra cups",
+            "text": "$4.80 ÷ $1.60 = 3 more cups. 3 cups do not make another 10, so there is no extra $0.40. 50 + 3 = 53 cups."
+          },
+          {
+            "title": "Check",
+            "text": "53 cups make 5 full groups of 10. 53 × $1.60 + 5 × $0.40 = $84.80 + $2.00 = $86.80, which matches."
           }
         ],
         "answerCheck": "Answer: 53 cups"
       },
       "zh-Hans": {
-        "strategy": "先求每杯和每 10 杯带来的收入，再按照猜测与检验表继续。",
+        "strategy": "先求卖1杯和每10杯得到的钱，再猜测并检验。",
         "steps": [
           {
-            "title": "求两种收入",
-            "text": "每杯 $8 的 20% 是 $1.60。每卖 10 杯另收的 $8 的 5% 是每 10 杯 $0.40。"
+            "title": "求卖1杯得到的钱",
+            "text": "每杯他收$8的20%。20/100 × $8 = $1.60。"
           },
           {
-            "title": "使用表中的试算",
-            "text": "50 杯时，表中总收入是 50 × $1.60 + 5 × $0.40 = $82，比 $86.80 少 $86.80 − $82 = $4.80。"
+            "title": "求每10杯另得的钱",
+            "text": "每卖10杯他另收$8的5%。5/100 × $8 = $0.40。"
           },
           {
-            "title": "补上所差的杯数",
-            "text": "$4.80 ÷ $1.60 = 3 杯，而且没有凑满新的 10 杯。因此共卖出 50 + 3 = 53 杯。"
+            "title": "猜测并检验",
+            "text": "20杯：20 × $1.60 + 2 × $0.40 = $32.80。40杯：40 × $1.60 + 4 × $0.40 = $65.60。50杯：50 × $1.60 + 5 × $0.40 = $82。"
+          },
+          {
+            "title": "求还差的钱",
+            "text": "50杯得$82。$86.80 − $82 = $4.80，还差这么多。"
+          },
+          {
+            "title": "求多卖的杯数",
+            "text": "$4.80 ÷ $1.60 = 3杯。3杯不够再凑10杯，所以没有另外的$0.40。50 + 3 = 53杯。"
+          },
+          {
+            "title": "检查",
+            "text": "53杯有5个完整的10杯。53 × $1.60 + 5 × $0.40 = $84.80 + $2.00 = $86.80，相符。"
           }
         ],
         "answerCheck": "答案：53 杯"
       }
     },
-    "questionZh": "山姆叔叔从每杯$8的售价中收取20%，并且每卖10杯另收取售价的5%。他共收了$86.80。他卖出了多少杯？",
+    "questionZh": "山姆叔叔在一家商店卖杯子。他每卖出1个杯子，就得到这个杯子售价的20%。他每卖出10个杯子，还额外得到1个杯子售价的5%。每个杯子售价$8。如果他共得到$86.80，他卖出了多少个杯子？",
     "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 85,
@@ -1325,50 +1797,74 @@
   {
     "id": 92,
     "topic": "Percentage",
-    "question": "20% of a class are boys. 20% boys and 10% girls keep pets; 144 girls do not. How many children keep pets?",
+    "question": "In a class, 20% of the students are boys. 20% of the boys and 10% of the girls keep pets. If 144 of the girls do not keep pets, how many children keep pets?",
     "answer": "24 children",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 35,
+    "sourcePage": 43,
     "solution": {
       "en": {
-        "strategy": "Partition the whole-class percentage bar into boys and girls, then locate the pet-keeping sections within both parts.",
+        "strategy": "Find the percent of the class that are girls without pets, find 1%, then add the pet keepers.",
         "steps": [
           {
-            "title": "Use the girls-without-pets section",
-            "text": "Using the visual model above, Girls are 100% − 20% = 80% of the class. 90% of those girls have no pets, so this is 90% × 80% = 72% of the class = 144 children. Hence 1% = 2 children."
+            "title": "Find the girls' percent",
+            "text": "20% are boys, so 100% − 20% = 80% are girls."
           },
           {
-            "title": "Find both pet sections",
-            "text": "Boys with pets are 20% of 20% = 4% of the class. Girls with pets are 10% of 80% = 8% of the class."
+            "title": "Find the girls without pets",
+            "text": "10% of the girls keep pets, so 90% do not. 90/100 × 80% = 72% of the class."
           },
           {
-            "title": "Combine the sections",
-            "text": "Children with pets make up 4% + 8% = 12% of the class, or 12 × 2 = 24 children."
+            "title": "Find 1%",
+            "text": "72% of the class = 144 children. 1% = 144 ÷ 72 = 2 children."
+          },
+          {
+            "title": "Find the pet keepers' percent",
+            "text": "Boys: 20/100 × 20% = 4% of the class. Girls: 80% − 72% = 8% of the class."
+          },
+          {
+            "title": "Find the children with pets",
+            "text": "Children with pets are boys with pets and girls with pets. 4% + 8% = 12%. 1% is 2 children, so 12 × 2 = 24 children."
+          },
+          {
+            "title": "Check",
+            "text": "The class has 100 × 2 = 200 children. Girls = 160, and 16 of them keep pets. 160 − 16 = 144, which matches."
           }
         ],
         "answerCheck": "Answer: 24 children"
       },
       "zh-Hans": {
-        "strategy": "把全班百分比条分成男生和女生，再在两部分中找出养宠物的区域。",
+        "strategy": "先求不养宠物的女生占全班的百分比，求出1%，再把养宠物的人相加。",
         "steps": [
           {
-            "title": "利用女生中不养宠物的部分",
-            "text": "结合上面的图示模型，女生占全班 100% − 20% = 80%。其中 90% 不养宠物，所以占全班 90% × 80% = 72%，即 144 人。因此 1% = 2 人。"
+            "title": "求女生的百分比",
+            "text": "20%是男生，所以100% − 20% = 80%是女生。"
           },
           {
-            "title": "求两部分养宠物的百分比",
-            "text": "养宠物的男生占全班 20% 的 20%，即 4%。养宠物的女生占全班 80% 的 10%，即 8%。"
+            "title": "求不养宠物的女生",
+            "text": "女生中10%养宠物，所以90%不养。90/100 × 80% = 72%，这是占全班的百分比。"
           },
           {
-            "title": "合并两部分",
-            "text": "养宠物的儿童占 4% + 8% = 12%，即 12 × 2 = 24 人。"
+            "title": "求1%",
+            "text": "全班的72% = 144人。1% = 144 ÷ 72 = 2人。"
+          },
+          {
+            "title": "求养宠物的百分比",
+            "text": "男生：20/100 × 20% = 全班的4%。女生：80% − 72% = 全班的8%。"
+          },
+          {
+            "title": "求养宠物的人数",
+            "text": "养宠物的人包括男生和女生。4% + 8% = 12%。1%是2人，所以12 × 2 = 24人。"
+          },
+          {
+            "title": "检查",
+            "text": "全班有100 × 2 = 200人。女生 = 160人，其中16人养宠物。160 − 16 = 144，相符。"
           }
         ],
         "answerCheck": "答案：24 名儿童"
       }
     },
-    "questionZh": "一个班级中20%是男生。20%的男生和10%的女生养宠物；144名女生不养宠物。多少名儿童养宠物？",
+    "questionZh": "某班里20%的学生是男生。20%的男生和10%的女生养宠物。如果有144名女生不养宠物，一共有多少名孩子养宠物？",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 85,
@@ -1388,50 +1884,74 @@
   {
     "id": 93,
     "topic": "Percentage",
-    "question": "2/5 marbles were red. Of the remainder, 10% were blue and 10% green. Yellow exceeded red by 32. Find blue-plus-green count.",
+    "question": "Samuel had some marbles. 2/5 of them were red. Of the remaining marbles, 10% of them were blue and 10% were green. The rest of the marbles were yellow. If there were 32 more yellow marbles than red marbles, find the total number of blue and green marbles.",
     "answer": "48 blue and green marbles",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 35,
+    "sourcePage": 43,
     "solution": {
       "en": {
-        "strategy": "Use the percentage-bar model to partition the whole by colour. Blue and green each take 10% of the 60% remaining after red.",
+        "strategy": "Find each colour's percent, use the 32 difference to find 1%, then find the blue and green marbles.",
         "steps": [
           {
-            "title": "Fill the percentage partitions",
-            "text": "Using the visual model above, Red = 2/5 = 40%, so 60% remains. Blue = 10% of 60% = 6%, and green = 6%; therefore yellow = 60% − 6% − 6% = 48%."
+            "title": "Find red's percent",
+            "text": "Red is 2/5 = 40%. The rest is 100% − 40% = 60%."
           },
           {
-            "title": "Value 1%",
-            "text": "Yellow exceeds red by 48% − 40% = 8%, and this equals 32 marbles. So 1% = 32 ÷ 8 = 4 marbles."
+            "title": "Find blue and green",
+            "text": "Blue is 10% of the 60%. 10/100 × 60% = 6%. Green is also 6%."
           },
           {
-            "title": "Take the blue-and-green section",
-            "text": "Blue plus green is 6% + 6% = 12%, so it contains 12 × 4 = 48 marbles."
+            "title": "Find yellow's percent",
+            "text": "Yellow is the rest. 40% + 6% + 6% = 52%. 100% − 52% = 48%."
+          },
+          {
+            "title": "Find 1%",
+            "text": "Yellow is 48% − 40% = 8% more than red. 8% = 32 marbles. 1% = 32 ÷ 8 = 4."
+          },
+          {
+            "title": "Find the blue and green marbles",
+            "text": "Blue and green together are 6% + 6% = 12%. 1% is 4 marbles, so 12 × 4 = 48 marbles."
+          },
+          {
+            "title": "Check",
+            "text": "All the marbles = 100 × 4 = 400. Red = 160 and yellow = 192. 192 − 160 = 32, which matches."
           }
         ],
         "answerCheck": "Answer: 48 blue and green marbles"
       },
       "zh-Hans": {
-        "strategy": "使用百分比条形模型按颜色把整体分成百分比部分。红色之后剩下的 60% 中，蓝色和绿色各占其中的 10%。",
+        "strategy": "先求每种颜色的百分比，用相差的32颗求1%，再求蓝色和绿色弹珠。",
         "steps": [
           {
-            "title": "填出各颜色的百分比",
-            "text": "结合上面的图示模型，红色占 2/5 = 40%，剩下 60%。蓝色占 60% 的 10%，即 6%；绿色也是 6%，所以黄色占 60% − 6% − 6% = 48%。"
+            "title": "求红色的百分比",
+            "text": "红色是2/5 = 40%。剩下100% − 40% = 60%。"
           },
           {
-            "title": "求 1% 对应的颗数",
-            "text": "黄色比红色多 48% − 40% = 8%，对应 32 颗弹珠。因此 1% = 32 ÷ 8 = 4 颗。"
+            "title": "求蓝色和绿色",
+            "text": "蓝色是这60%的10%。10/100 × 60% = 6%。绿色也是6%。"
           },
           {
-            "title": "取蓝色和绿色部分",
-            "text": "蓝色加绿色占 6% + 6% = 12%，所以有 12 × 4 = 48 颗弹珠。"
+            "title": "求黄色的百分比",
+            "text": "黄色是剩下的。40% + 6% + 6% = 52%。100% − 52% = 48%。"
+          },
+          {
+            "title": "求1%",
+            "text": "黄色比红色多48% − 40% = 8%。8% = 32颗。1% = 32 ÷ 8 = 4。"
+          },
+          {
+            "title": "求蓝色和绿色弹珠",
+            "text": "蓝色和绿色共6% + 6% = 12%。1%是4颗，所以12 × 4 = 48颗。"
+          },
+          {
+            "title": "检查",
+            "text": "弹珠总数 = 100 × 4 = 400。红色 = 160，黄色 = 192。192 − 160 = 32，相符。"
           }
         ],
         "answerCheck": "答案：48 颗蓝色和绿色弹珠"
       }
     },
-    "questionZh": "弹珠中有2/5是红色的。在其余弹珠中，10%是蓝色的，10%是绿色的。黄色弹珠比红色弹珠多32颗。求蓝色和绿色弹珠的总数。",
+    "questionZh": "塞缪尔有一些弹珠，其中2/5是红色的。在其余的弹珠中，10%是蓝色的，10%是绿色的，剩下的弹珠是黄色的。如果黄色弹珠比红色弹珠多32颗，求蓝色和绿色弹珠的总数。",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 85,
@@ -1451,50 +1971,74 @@
   {
     "id": 94,
     "topic": "Percentage",
-    "question": "Jane had 40% more marbles than Jeffrey. Jane lost 12 and gave Jeffrey 16, then they matched. Find original counts.",
+    "question": "Jane and Jeffrey had some marbles. Jane had 40% more marbles than Jeffrey. When Jane lost 12 marbles and gave 16 marbles to Jeffrey, both of them had an equal number of marbles. How many marbles did each of them have at first?",
     "answer": "Jane: 154; Jeffrey: 110",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 36,
+    "sourcePage": 44,
     "solution": {
       "en": {
-        "strategy": "Use the 140% Jane bar and 100% Jeffrey bar. The diagram’s 16, 16, and 12 pieces make the original 40% difference.",
+        "strategy": "Find how many marbles the 40% difference stands for, then find each person's marbles.",
         "steps": [
           {
-            "title": "Match the 40% extension",
-            "text": "After Jane loses 12 and gives Jeffrey 16, equality requires the original difference to cover 12 + 16 + 16 = 44. Thus 40% = 44."
+            "title": "Draw the 2 bars",
+            "text": "Jeffrey is 100%. Jane has 40% more, so she is 140%. The difference is 40%."
           },
           {
-            "title": "Scale Jane’s bar",
-            "text": "Jane’s original bar is 140%, so Jane had 44 ÷ 40 × 140 = 154 marbles."
+            "title": "Use the lost marbles",
+            "text": "Jane lost 12 marbles. This makes the difference 12 smaller."
           },
           {
-            "title": "Scale Jeffrey’s bar",
-            "text": "Jeffrey’s original bar is 100%, so Jeffrey had 44 ÷ 40 × 100 = 110 marbles."
+            "title": "Use the marbles given",
+            "text": "Jane gave 16 to Jeffrey. Jane goes down 16 and Jeffrey goes up 16. So the difference shrinks by 16 + 16 = 32."
+          },
+          {
+            "title": "Find 40%",
+            "text": "Now they are equal, so the difference is gone. 40% = 12 + 16 + 16 = 44 marbles."
+          },
+          {
+            "title": "Find their marbles",
+            "text": "Jane is 140%: 44/40 × 140 = 154. Jeffrey is 100%: 44/40 × 100 = 110."
+          },
+          {
+            "title": "Check",
+            "text": "Jane: 154 − 12 − 16 = 126. Jeffrey: 110 + 16 = 126. They are equal, which matches."
           }
         ],
         "answerCheck": "Answer: Jane: 154; Jeffrey: 110"
       },
       "zh-Hans": {
-        "strategy": "使用图中的简 140% 条和杰弗里 100% 条。标出的 16、16 和 12 组成原来相差的 40%。",
+        "strategy": "先求相差的40%是多少颗，再求每人的弹珠。",
         "steps": [
           {
-            "title": "对应 40% 的长度",
-            "text": "结合上面的图示模型，简丢 12 颗并给杰弗里 16 颗后相等，所以原来的差额 = 12 + 16 + 16 = 44。因此 40% = 44。"
+            "title": "画出2条",
+            "text": "杰弗里是100%。简多40%，所以是140%。相差40%。"
           },
           {
-            "title": "按简的比例条计算",
-            "text": "简原来的数量是 140%，所以是 44 ÷ 40 × 140 = 154 颗。"
+            "title": "看丢失的弹珠",
+            "text": "简丢了12颗。这让相差少了12颗。"
           },
           {
-            "title": "按杰弗里的比例条计算",
-            "text": "杰弗里原来的数量是 100%，所以是 44 ÷ 40 × 100 = 110 颗。"
+            "title": "看送出的弹珠",
+            "text": "简给杰弗里16颗。简少16颗，杰弗里多16颗。所以相差少了16 + 16 = 32颗。"
+          },
+          {
+            "title": "求40%",
+            "text": "现在两人相等，所以相差没有了。40% = 12 + 16 + 16 = 44颗。"
+          },
+          {
+            "title": "求两人的弹珠",
+            "text": "简是140%：44/40 × 140 = 154。杰弗里是100%：44/40 × 100 = 110。"
+          },
+          {
+            "title": "检查",
+            "text": "简：154 − 12 − 16 = 126。杰弗里：110 + 16 = 126。两人相等，相符。"
           }
         ],
         "answerCheck": "答案：简：154；杰弗里：110"
       }
     },
-    "questionZh": "简的弹珠比杰弗里的多40%。简丢失12颗并给杰弗里16颗后，两人的弹珠数相等。求两人原来各有多少颗弹珠。",
+    "questionZh": "简和杰弗里有一些弹珠。简的弹珠比杰弗里的多40%。简丢了12颗弹珠，又给了杰弗里16颗弹珠后，2人的弹珠数相等。2人起初各有多少颗弹珠？",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 85,
@@ -1514,50 +2058,74 @@
   {
     "id": 95,
     "topic": "Percentage",
-    "question": "Mrs Wood saved 10% salary in month 1 and 50% more in month 2; month-2 saving exceeded month-1 by $496.50. Find 6-month salary.",
+    "question": "Mrs Wood received a fixed monthly salary. She saved 10% of her salary in the first month. The following month, she saved 50% more than what she did in the first month. She saved $496.50 more on the second month than the first month. What was her total salary for 6 months?",
     "answer": "$59580",
     "model": "money-units",
     "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-    "sourcePage": 36,
+    "sourcePage": 44,
     "solution": {
       "en": {
-        "strategy": "Use the two saving percentage strips: a 50% increase on the first 10% saving adds 5%, so their difference values a percentage of the salary.",
+        "strategy": "Find the 2nd month's saving percent, use the $496.50 to find 1 month's salary, then multiply by 6.",
         "steps": [
           {
-            "title": "Compare the saving strips",
-            "text": "Using the visual model above, 50% of the first month’s 10% saving is 5%. The second-month saving is 10% + 5% = 15%, so the difference is 5%."
+            "title": "Find the 2nd month's percent",
+            "text": "She saved 50% more than 10%. 50/100 × 10% = 5%. 10% + 5% = 15%."
           },
           {
-            "title": "Find one monthly salary",
-            "text": "5% = $496.50, so 1% = $496.50 ÷ 5 = $99.30. Then 100% = 100 × $99.30 = $9930."
+            "title": "Find the difference",
+            "text": "The 2nd month is 15% − 10% = 5% of her salary more. This is $496.50."
           },
           {
-            "title": "Multiply for six months",
-            "text": "Six months of salary = 6 × $9930 = $59580."
+            "title": "Find 1%",
+            "text": "5% = $496.50. 1% = $496.50 ÷ 5 = $99.30."
+          },
+          {
+            "title": "Find 1 month's salary",
+            "text": "Her whole salary is 100%. 100 × $99.30 = $9930."
+          },
+          {
+            "title": "Find 6 months' salary",
+            "text": "Her salary is the same each month. 6 × $9930 = $59580."
+          },
+          {
+            "title": "Check",
+            "text": "10% of $9930 = $993. 15% of $9930 = $1489.50. $1489.50 − $993 = $496.50, which matches."
           }
         ],
         "answerCheck": "Answer: $59580"
       },
       "zh-Hans": {
-        "strategy": "利用两个月储蓄百分比条：第 1 个月的 10% 增加 50%，就是再增加 5%，两条之间的差可确定工资的百分比。",
+        "strategy": "先求第2个月储蓄的百分比，用$496.50求1个月工资，再乘6。",
         "steps": [
           {
-            "title": "比较两条储蓄百分比",
-            "text": "结合上面的图示模型，第 1 个月 10% 的 50% 是 5%。第 2 个月储蓄为 10% + 5% = 15%，因此相差 5%。"
+            "title": "求第2个月的百分比",
+            "text": "她比10%多存50%。50/100 × 10% = 5%。10% + 5% = 15%。"
           },
           {
-            "title": "求 1 个月工资",
-            "text": "5% = $496.50，所以 1% = $496.50 ÷ 5 = $99.30，100% = 100 × $99.30 = $9930。"
+            "title": "求相差的百分比",
+            "text": "第2个月多存15% − 10% = 工资的5%。这就是$496.50。"
           },
           {
-            "title": "计算 6 个月工资",
-            "text": "6 个月工资 = 6 × $9930 = $59580。"
+            "title": "求1%",
+            "text": "5% = $496.50。1% = $496.50 ÷ 5 = $99.30。"
+          },
+          {
+            "title": "求1个月工资",
+            "text": "她的全部工资是100%。100 × $99.30 = $9930。"
+          },
+          {
+            "title": "求6个月工资",
+            "text": "每个月工资一样。6 × $9930 = $59580。"
+          },
+          {
+            "title": "检查",
+            "text": "$9930的10% = $993。$9930的15% = $1489.50。$1489.50 − $993 = $496.50，相符。"
           }
         ],
         "answerCheck": "答案：$59580"
       }
     },
-    "questionZh": "伍德太太第1个月储蓄工资的10%，第2个月储蓄额比第1个月多50%；第2个月的储蓄额比第1个月多$496.50。求6个月的工资总额。",
+    "questionZh": "伍德太太每月领取固定工资。第1个月她储蓄了工资的10%。第2个月，她储蓄的钱比第1个月多50%。第2个月比第1个月多储蓄了$496.50。她6个月的工资总额是多少？",
     "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 86,
@@ -1577,50 +2145,74 @@
   {
     "id": 96,
     "topic": "Percentage",
-    "question": "A square had area 625 cm². Each side increased 40%. Find percentage area increase.",
+    "question": "The figure shows a square with an area of 625 cm². Find the percentage increase in area if the length of each side is increased by 40%.",
     "answer": "96%",
     "model": "geometry",
     "hint": "Label the given measures. Draw a model, then calculate the requested value.",
-    "sourcePage": 36,
+    "sourcePage": 44,
     "solution": {
       "en": {
-        "strategy": "Use the two square diagrams: recover the original side from its area, extend the side to 140%, then compare the two areas.",
+        "strategy": "Find the side, make it 40% longer, then compare the 2 areas.",
         "steps": [
           {
-            "title": "Find the original side",
-            "text": "Using the visual model above, The original area is 625 cm², so its side is √625 = 25 cm."
+            "title": "Find the side",
+            "text": "The area is 625 cm². 25 × 25 = 625, so the side is 25 cm."
           },
           {
-            "title": "Build the enlarged square",
-            "text": "10% of 25 cm is 2.5 cm. A 40% increase makes the side 25 + 4 × 2.5 = 35 cm, so the new area is 35 × 35 = 1225 cm²."
+            "title": "Find the new side",
+            "text": "100% is 25 cm, so 10% is 25 ÷ 10 = 2.5 cm. The new side is 140%. 14 × 2.5 = 35 cm."
           },
           {
-            "title": "Compare the areas",
-            "text": "The increase is 1225 − 625 = 600 cm². As a percentage of 625 cm², this is 600 ÷ 625 × 100% = 96%."
+            "title": "Find the new area",
+            "text": "Area = side × side. 35 × 35 = 1225 cm²."
+          },
+          {
+            "title": "Find the increase",
+            "text": "Take the old area from the new area. 1225 − 625 = 600 cm² more."
+          },
+          {
+            "title": "Change it to a percent",
+            "text": "Compare with the old area. 600/625 × 100% = 96%."
+          },
+          {
+            "title": "Check",
+            "text": "96% of 625 = 96/100 × 625 = 600. 625 + 600 = 1225 cm², which is the new area."
           }
         ],
         "answerCheck": "Answer: 96%"
       },
       "zh-Hans": {
-        "strategy": "使用两个正方形图：先由面积求原边长，把边长增加到 140%，再比较两个面积。",
+        "strategy": "先求边长，再让边长增加40%，最后比较2个面积。",
         "steps": [
           {
-            "title": "求原来的边长",
-            "text": "结合上面的图示模型，原面积是 625 cm²，所以边长 = √625 = 25 cm。"
+            "title": "求边长",
+            "text": "面积是625 cm²。25 × 25 = 625，所以边长是25 cm。"
           },
           {
-            "title": "画出增加后的正方形",
-            "text": "25 cm 的 10% 是 2.5 cm。边长增加 40% 后为 25 + 4 × 2.5 = 35 cm，新面积 = 35 × 35 = 1225 cm²。"
+            "title": "求新边长",
+            "text": "100%是25 cm，所以10%是25 ÷ 10 = 2.5 cm。新边长是140%。14 × 2.5 = 35 cm。"
           },
           {
-            "title": "比较两个面积",
-            "text": "面积增加了 1225 − 625 = 600 cm²。相对于 625 cm²，增加百分比 = 600 ÷ 625 × 100% = 96%。"
+            "title": "求新面积",
+            "text": "面积 = 边长 × 边长。35 × 35 = 1225 cm²。"
+          },
+          {
+            "title": "求增加的面积",
+            "text": "用新面积减去原来的面积。1225 − 625 = 600 cm²。"
+          },
+          {
+            "title": "化成百分比",
+            "text": "和原来的面积比。600/625 × 100% = 96%。"
+          },
+          {
+            "title": "检查",
+            "text": "625的96% = 96/100 × 625 = 600。625 + 600 = 1225 cm²，正是新面积。"
           }
         ],
         "answerCheck": "答案：96%"
       }
     },
-    "questionZh": "一个正方形的面积为625 cm²。每条边增加40%。求面积增加的百分比。",
+    "questionZh": "图中是1个面积为625 cm²的正方形。如果每条边的长度增加40%，求面积增加的百分比。",
     "hintZh": "标出已知的度量。画出示意图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 86,
@@ -1640,50 +2232,74 @@
   {
     "id": 97,
     "topic": "Percentage",
-    "question": "80% of books were second-hand. 10% new and 60% second-hand were English. Adding 15 English gave English:Chinese 3:2. Find initial English and final total.",
+    "question": "80% of the books in a box are second-hand books and the rest are new books. 10% of the new books and 60% of the second-hand books are English books and the rest are Chinese books. After another 15 English books are placed in the box, the ratio of English books to Chinese books is 3 : 2. (a) How many English books are there in the box at first? (b) What is the total number of books in the box in the end?",
     "answer": "(a) 30 English books; (b) 75 books",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 37,
+    "sourcePage": 45,
     "solution": {
       "en": {
-        "strategy": "Build the percentage partition for new and second-hand books, then use the before-and-after English:Chinese unit bars.",
+        "strategy": "Find the percent of English and Chinese books, then use the 15 added books to find 1 unit.",
         "steps": [
           {
-            "title": "Find the language shares",
-            "text": "New books are 20% and second-hand books are 80%. English books are 10% of 20% = 2% plus 60% of 80% = 48%, giving 50% English; Chinese books are the other 50%."
+            "title": "Find the new books",
+            "text": "80% are second-hand, so 100% − 80% = 20% are new."
           },
           {
-            "title": "Use the changing ratio",
-            "text": "Initially English:Chinese is 50%:50% = 2 units:2 units. After 15 English books are added, the ratio becomes 3 units:2 units, so 1 unit = 15 books."
+            "title": "Find the English percent",
+            "text": "New: 10/100 × 20% = 2%. Second-hand: 60/100 × 80% = 48%. English = 2% + 48% = 50%."
           },
           {
-            "title": "Read both requested amounts",
-            "text": "Initial English books = 2 × 15 = 30. The initial total is 4 × 15 = 60, so the final total is 60 + 15 = 75 books."
+            "title": "Find the Chinese percent",
+            "text": "The rest are Chinese. 100% − 2% − 48% = 50%. So English : Chinese = 2 : 2 at first."
+          },
+          {
+            "title": "Find 1 unit",
+            "text": "Then 15 English books are added. Now English : Chinese = 3 : 2. Chinese stays 2 units, so English went from 2 to 3 units. 1 unit = 15 books."
+          },
+          {
+            "title": "Find the 2 answers",
+            "text": "English at first = 2 × 15 = 30 books. In the end there are 3 + 2 = 5 units. 5 × 15 = 75 books."
+          },
+          {
+            "title": "Check",
+            "text": "At first there are 30 English and 30 Chinese books. Adding 15 gives 45 English books. 45 : 30 = 3 : 2, which matches."
           }
         ],
         "answerCheck": "Answer: (a) 30 English books; (b) 75 books"
       },
       "zh-Hans": {
-        "strategy": "先建立新书和二手书的百分比分区，再使用英语书与中文书前后变化的单位条。",
+        "strategy": "先求英语书和中文书的百分比，再用加入的15本书求1个单位。",
         "steps": [
           {
-            "title": "求两种语言书的占比",
-            "text": "新书占 20%，二手书占 80%。英语书占新书的 10%，即 20% 的 10% = 2%，再占二手书的 60%，即 80% 的 60% = 48%，共 50%；中文书也占 50%。"
+            "title": "求新书",
+            "text": "80%是二手书，所以100% − 80% = 20%是新书。"
           },
           {
-            "title": "使用变化后的比例",
-            "text": "原来英语书：中文书 = 50%：50% = 2 个单位：2 个单位。增加 15 本英语书后变为 3 个单位：2 个单位，所以 1 个单位 = 15 本。"
+            "title": "求英语书的百分比",
+            "text": "新书：10/100 × 20% = 2%。二手书：60/100 × 80% = 48%。英语书 = 2% + 48% = 50%。"
           },
           {
-            "title": "读出两个所求数量",
-            "text": "原来英语书 = 2 × 15 = 30 本。原来总数 = 4 × 15 = 60 本，最后总数 = 60 + 15 = 75 本。"
+            "title": "求中文书的百分比",
+            "text": "其余是中文书。100% − 2% − 48% = 50%。所以原来英语书 : 中文书 = 2 : 2。"
+          },
+          {
+            "title": "求1个单位",
+            "text": "加入15本英语书后，英语书 : 中文书 = 3 : 2。中文书仍是2个单位，所以英语书从2个单位变成3个单位。1个单位 = 15本。"
+          },
+          {
+            "title": "求2个答案",
+            "text": "原来英语书 = 2 × 15 = 30本。最后共3 + 2 = 5个单位。5 × 15 = 75本。"
+          },
+          {
+            "title": "检查",
+            "text": "原来有30本英语书和30本中文书。加入15本后，英语书有45本。45 : 30 = 3 : 2，相符。"
           }
         ],
         "answerCheck": "答案：(a) 30 本英语书；(b) 75 本书"
       }
     },
-    "questionZh": "书中80%是二手书。新书中有10%是英文书，二手书中有60%是英文书。增加15本英文书后，英文书与中文书之比为3:2。求起初英文书的数量和最后书的总数。",
+    "questionZh": "某个箱子里80%的书是二手书，其余是新书。新书中有10%、二手书中有60%是英文书，其余是中文书。再往箱子里放入15本英文书后，英文书与中文书的数量之比是3 : 2。(a) 箱子里起初有多少本英文书？(b) 最后箱子里一共有多少本书？",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 86,
@@ -1707,40 +2323,64 @@
     "answer": "(a) 150%; (b) $125",
     "model": "money-units",
     "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-    "sourcePage": 37,
+    "sourcePage": 46,
     "solution": {
       "en": {
-        "strategy": "Use the month-by-month 10-unit spending grid. February’s three mother units value a unit, which sets the 80% salary base and both requested quantities.",
+        "strategy": "Split the 80% into 10 units, find 1 unit from the $150, then find the increase and the food money.",
         "steps": [
           {
-            "title": "Value the grid units",
-            "text": "The February mother bracket shows 3 units = $150. Therefore 1 unit = $150 ÷ 3 = $50, and the 10 units that represent 80% equal 10 × $50 = $500."
+            "title": "Draw the units",
+            "text": "Split the 80% she kept into 10 equal units. In January her mother got 1/5 of it. 1/5 × 10 = 2 units."
           },
           {
-            "title": "Find Joyce’s salary",
-            "text": "If 80% = $500, then 1% = $500 ÷ 80 = $6.25 and 100% = 100 × $6.25 = $625."
+            "title": "Find February's units",
+            "text": "Food and clothing stay the same, so the 80% stays the same. In February the mother's money and the savings are equal. So her mother got 10 ÷ 2 = 5 units."
           },
           {
-            "title": "Read the two requested changes",
-            "text": "In January, Joyce gave her mother 2 units = 2 × $50 = $100. In February the mother's amount equals the savings, 5 units = 5 × $50 = $250, an increase of $250 − $100 = $150. $150 ÷ $100 × 100% = 150%. Food and clothing are the unchanged 20%, so 20% of $625 = $125."
+            "title": "Find 1 unit",
+            "text": "Her mother got 5 − 2 = 3 units more. 3 units = $150. 1 unit = $150 ÷ 3 = $50."
+          },
+          {
+            "title": "Find the percent increase",
+            "text": "In January her mother got 2 × $50 = $100. The increase is $150. $150 ÷ $100 × 100% = 150%."
+          },
+          {
+            "title": "Find the food and clothing money",
+            "text": "10 units = 10 × $50 = $500, which is 80%. 1% = $500 ÷ 80 = $6.25. Food and clothing is 20%. 20 × $6.25 = $125."
+          },
+          {
+            "title": "Check",
+            "text": "Her salary is 100 × $6.25 = $625. In February her mother gets 5 × $50 = $250. Savings = $500 − $250 = $250, the same. $250 − $100 = $150, which matches."
           }
         ],
         "answerCheck": "Answer: (a) 150%; (b) $125"
       },
       "zh-Hans": {
-        "strategy": "使用按月份画出的 10 个单位支出格。2 月给母亲的 3 个单位确定 1 个单位的金额，从而确定工资的 80% 和两个所求量。",
+        "strategy": "把80%分成10个单位，用$150求1个单位，再求增加的百分比和食物衣服的钱。",
         "steps": [
           {
-            "title": "确定格子单位的金额",
-            "text": "2 月给母亲的括号显示 3 个单位 = $150。因此 1 个单位 = $150 ÷ 3 = $50，代表 80% 的 10 个单位 = 10 × $50 = $500。"
+            "title": "画出单位",
+            "text": "把她保留的80%分成10个相等的单位。1月给母亲其中的1/5。1/5 × 10 = 2个单位。"
           },
           {
-            "title": "求乔伊斯的工资",
-            "text": "80% = $500，所以 1% = $500 ÷ 80 = $6.25，100% = 100 × $6.25 = $625。"
+            "title": "求2月的单位",
+            "text": "食物和衣服的钱不变，所以80%也不变。2月给母亲的钱和储蓄相等。所以母亲得到10 ÷ 2 = 5个单位。"
           },
           {
-            "title": "求两个所求量",
-            "text": "1 月给母亲的钱是 2 个单位 = 2 × $50 = $100；2 月给母亲的钱等于储蓄，是 5 个单位 = 5 × $50 = $250，增加 $250 − $100 = $150。增加百分比 = $150 ÷ $100 × 100% = 150%。食物和衣服占不变的 20%，所以金额 = 20% × $625 = $125。"
+            "title": "求1个单位",
+            "text": "母亲多得5 − 2 = 3个单位。3个单位 = $150。1个单位 = $150 ÷ 3 = $50。"
+          },
+          {
+            "title": "求增加的百分比",
+            "text": "1月给母亲2 × $50 = $100。增加了$150。$150 ÷ $100 × 100% = 150%。"
+          },
+          {
+            "title": "求食物和衣服的钱",
+            "text": "10个单位 = 10 × $50 = $500，这是80%。1% = $500 ÷ 80 = $6.25。食物和衣服占20%。20 × $6.25 = $125。"
+          },
+          {
+            "title": "检查",
+            "text": "工资是100 × $6.25 = $625。2月母亲得5 × $50 = $250。储蓄 = $500 − $250 = $250，两者相等。$250 − $100 = $150，相符。"
           }
         ],
         "answerCheck": "答案：(a) 150%；(b) $125"
@@ -1766,50 +2406,74 @@
   {
     "id": 99,
     "topic": "Percentage",
-    "question": "A theatre had 4500 seats: 10% first-class, 30% second-class, rest third-class. Add 200 first and 250 second. Find final first, second, and third percentage.",
+    "question": "There were 4500 seats in a theatre. 10% of the seats were first-class, 30% were second-class seats and the rest were third-class seats. Another 200 first-class and 250 second-class seats were added to the theatre. (a) How many first-class seats were there in the end? (b) How many second-class seats were there in the end? (c) What percentage of the seats were third-class in the end? (Leave your answer in fraction.)",
     "answer": "(a) 650; (b) 1600; (c) 54 6/11%",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 37,
+    "sourcePage": 47,
     "solution": {
       "en": {
-        "strategy": "Follow the class table: calculate each original share of 4500, apply the two increases, then divide the unchanged third-class seats by the new total.",
+        "strategy": "Find the seats in each class at first, add the new seats, then find the third-class percent.",
         "steps": [
           {
-            "title": "Find first- and second-class seats",
-            "text": "Using the visual model above, First class starts at 10% × 4500 = 450 and ends at 450 + 200 = 650. Second class starts at 30% × 4500 = 1350 and ends at 1350 + 250 = 1600."
+            "title": "Find first class",
+            "text": "10% of 4500 = 10/100 × 4500 = 450. Add 200: 450 + 200 = 650 seats."
+          },
+          {
+            "title": "Find second class",
+            "text": "30% of 4500 = 30/100 × 4500 = 1350. Add 250: 1350 + 250 = 1600 seats."
+          },
+          {
+            "title": "Find third class",
+            "text": "Third class is the rest: 100% − 10% − 30% = 60%. 60/100 × 4500 = 2700. No third-class seats were added."
           },
           {
             "title": "Find the new total",
-            "text": "Third class remains 60% × 4500 = 2700 seats. The final total is 4500 + 200 + 250 = 4950 seats."
+            "text": "Add the new seats to the old total. 4500 + 200 + 250 = 4950 seats."
           },
           {
-            "title": "Find the final third-class percentage",
-            "text": "Third class is 2700 ÷ 4950 × 100% = 54 6/11%."
+            "title": "Find the percent",
+            "text": "Third class has 2700 seats out of 4950. 2700/4950 × 100% = 54 6/11%."
+          },
+          {
+            "title": "Check",
+            "text": "650 + 1600 + 2700 = 4950, the new total. 2700 ÷ 450 = 6 and 4950 ÷ 450 = 11. 6/11 × 100% = 54 6/11%."
           }
         ],
         "answerCheck": "Answer: (a) 650; (b) 1600; (c) 54 6/11%"
       },
       "zh-Hans": {
-        "strategy": "按照座位等级表，先算 4500 个座位中各等级原来的份额，加上两项增加量，最后用不变的三等座除以新总数。",
+        "strategy": "先求原来各等座位数，加上新座位，再求三等座的百分比。",
         "steps": [
           {
-            "title": "求一等座和二等座",
-            "text": "结合上面的图示模型，一等座原来有 10% × 4500 = 450 个，最后有 450 + 200 = 650 个。二等座原来有 30% × 4500 = 1350 个，最后有 1350 + 250 = 1600 个。"
+            "title": "求一等座",
+            "text": "4500的10% = 10/100 × 4500 = 450。加200：450 + 200 = 650个。"
           },
           {
-            "title": "求最后座位总数",
-            "text": "三等座保持为 60% × 4500 = 2700 个。最后总数 = 4500 + 200 + 250 = 4950 个。"
+            "title": "求二等座",
+            "text": "4500的30% = 30/100 × 4500 = 1350。加250：1350 + 250 = 1600个。"
           },
           {
-            "title": "求三等座最后的百分比",
-            "text": "三等座占 2700 ÷ 4950 × 100% = 54 6/11%。"
+            "title": "求三等座",
+            "text": "三等座是其余的：100% − 10% − 30% = 60%。60/100 × 4500 = 2700。三等座没有增加。"
+          },
+          {
+            "title": "求新的总数",
+            "text": "把新座位加到原来的总数上。4500 + 200 + 250 = 4950个。"
+          },
+          {
+            "title": "求百分比",
+            "text": "三等座是4950个中的2700个。2700/4950 × 100% = 54 6/11%。"
+          },
+          {
+            "title": "检查",
+            "text": "650 + 1600 + 2700 = 4950，正是新总数。2700 ÷ 450 = 6，4950 ÷ 450 = 11。6/11 × 100% = 54 6/11%。"
           }
         ],
         "answerCheck": "答案：(a) 650；(b) 1600；(c) 54 6/11%"
       }
     },
-    "questionZh": "一个剧院有4500个座位：10%是一等座，30%是二等座，其余是三等座。增加200个一等座和250个二等座后，求最后一等、二等和三等座所占的百分比。",
+    "questionZh": "某剧院有4500个座位。其中10%是一等座，30%是二等座，其余是三等座。剧院又增加了200个一等座和250个二等座。(a) 最后有多少个一等座？(b) 最后有多少个二等座？(c) 最后三等座占全部座位的百分比是多少？（答案用分数表示。）",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 87,
@@ -1829,50 +2493,74 @@
   {
     "id": 100,
     "topic": "Percentage",
-    "question": "Jeremy and Alicia had $360; Jeremy had $24 more. Alicia spent 3 times Jeremy’s spending and retained 1/2 Jeremy’s remainder. Find Jeremy initial and remainder.",
+    "question": "Jeremy and Alicia had a total of $360. Jeremy had $24 more than Alicia. Alicia spent 3 times as much money as Jeremy and was left with 50% of the amount of money Jeremy had left. (a) How much did Jeremy have at first? (b) How much had Jeremy left?",
     "answer": "(a) $192; (b) $163.20",
     "model": "money-units",
     "hint": "Label each money amount. Draw equal units, then calculate the requested value.",
-    "sourcePage": 38,
+    "sourcePage": 48,
     "solution": {
       "en": {
-        "strategy": "Use the spent-and-left bars. First split the $360 total using the $24 initial difference; then use Alicia’s half-left bar to value Jeremy’s remaining units.",
+        "strategy": "Find Jeremy's money at first, then use units and parts to find what Jeremy had left.",
         "steps": [
           {
-            "title": "Find Jeremy’s initial amount",
-            "text": "Remove the $24 difference: $360 − $24 = $336. Split the equal part: $336 ÷ 2 = $168. Jeremy had the extra $24, so he started with $168 + $24 = $192."
+            "title": "Find Jeremy's money at first",
+            "text": "Take away Jeremy's extra $24: $360 − $24 = $336. Split it equally: $336 ÷ 2 = $168. Jeremy had $168 + $24 = $192."
           },
           {
-            "title": "Set up the left-amount units",
-            "text": "Alicia’s left amount is half Jeremy’s left amount. The shaded part is 2 units + $24, so the diagram gives 5 units + $24 = $168."
+            "title": "Set up units and parts",
+            "text": "Jeremy spent 1 unit and Alicia spent 3 units. Call Alicia's money left 1 part. It is 50% of Jeremy's, and 50% = 1/2. So Jeremy had 2 parts left."
           },
           {
-            "title": "Find what Jeremy had left",
-            "text": "5 units = $168 − $24 = $144, so 1 unit = $144 ÷ 5 = $28.80. Jeremy’s 4 units are 4 × $28.80 = $115.20; including the two $24 parts shown gives $115.20 + ($24 × 2) = $163.20."
+            "title": "Compare the 2 totals",
+            "text": "Jeremy had 1 unit + 2 parts. Alicia had 3 units + 1 part. Jeremy had $24 more. So 1 part = 2 units + $24."
+          },
+          {
+            "title": "Find 1 unit",
+            "text": "Alicia had 3 units + 1 part = 5 units + $24 = $168. 5 units = $168 − $24 = $144. 1 unit = $144 ÷ 5 = $28.80."
+          },
+          {
+            "title": "Find Jeremy's money left",
+            "text": "Jeremy's 2 parts = 4 units + ($24 × 2). 4 × $28.80 = $115.20. $115.20 + ($24 × 2) = $163.20."
+          },
+          {
+            "title": "Check",
+            "text": "Jeremy spent $28.80, and $192 − $28.80 = $163.20. Alicia spent 3 × $28.80 = $86.40, so $81.60 is left. 2 × $81.60 = $163.20, which matches."
           }
         ],
         "answerCheck": "Answer: (a) $192; (b) $163.20"
       },
       "zh-Hans": {
-        "strategy": "使用花掉和剩下的钱的条形图。先用总数 $360 和相差 $24 求杰里米原有的钱，再利用艾丽西亚剩下的是一半的单位条求杰里米余款。",
+        "strategy": "先求杰里米原有的钱，再用单位和份数求杰里米的余款。",
         "steps": [
           {
             "title": "求杰里米原有的钱",
-            "text": "先去掉相差的 $24：$360 − $24 = $336。平分相同部分：$336 ÷ 2 = $168。杰里米多 $24，所以原有 $168 + $24 = $192。"
+            "text": "先去掉杰里米多的$24：$360 − $24 = $336。平分：$336 ÷ 2 = $168。杰里米有$168 + $24 = $192。"
           },
           {
-            "title": "建立余款的单位关系",
-            "text": "艾丽西亚剩下的钱是杰里米余款的一半。阴影部分是 2 个单位 + $24，所以图中给出 5 个单位 + $24 = $168。"
+            "title": "设单位和份数",
+            "text": "杰里米花1个单位，艾丽西亚花3个单位。艾丽西亚剩下的钱算1份。它是杰里米剩下的50%，50% = 1/2。所以杰里米剩下2份。"
+          },
+          {
+            "title": "比较两人的钱",
+            "text": "杰里米有1个单位 + 2份。艾丽西亚有3个单位 + 1份。杰里米多$24。所以1份 = 2个单位 + $24。"
+          },
+          {
+            "title": "求1个单位",
+            "text": "艾丽西亚有3个单位 + 1份 = 5个单位 + $24 = $168。5个单位 = $168 − $24 = $144。1个单位 = $144 ÷ 5 = $28.80。"
           },
           {
             "title": "求杰里米的余款",
-            "text": "5 个单位 = $168 − $24 = $144，所以 1 个单位 = $144 ÷ 5 = $28.80。杰里米的 4 个单位 = 4 × $28.80 = $115.20；再加图中的 2 个 $24，得到 $115.20 + ($24 × 2) = $163.20。"
+            "text": "杰里米的2份 = 4个单位 + ($24 × 2)。4 × $28.80 = $115.20。$115.20 + ($24 × 2) = $163.20。"
+          },
+          {
+            "title": "检查",
+            "text": "杰里米花了$28.80，$192 − $28.80 = $163.20。艾丽西亚花了3 × $28.80 = $86.40，剩$81.60。2 × $81.60 = $163.20，相符。"
           }
         ],
         "answerCheck": "答案：(a) $192；(b) $163.20"
       }
     },
-    "questionZh": "杰里米和艾丽西亚共有$360；杰里米比艾丽西亚多$24。艾丽西亚的花费是杰里米花费的3倍，并且她剩下的钱是杰里米余款的1/2。求杰里米原有的钱和余款。",
+    "questionZh": "杰里米和艾丽西亚共有$360。杰里米比艾丽西亚多$24。艾丽西亚花的钱是杰里米的3倍，她剩下的钱是杰里米剩下的钱的50%。(a) 杰里米起初有多少钱？(b) 杰里米还剩多少钱？",
     "hintZh": "标出各项金额。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 88,
@@ -1892,50 +2580,74 @@
   {
     "id": 101,
     "topic": "Percentage",
-    "question": "Crate A had 207 pears, 176 mangoes; B had 293 pears, 274 mangoes. Moving fruit B→A made pears 40% A and 70% B. Find fruit moved.",
+    "question": "There were 207 pears and 176 mangoes in crate A. There were 293 pears and 274 mangoes in crate B. Robert moved some pears and mangoes from crate B to crate A. In the end, 40% of the fruit in crate A and 70% of the fruit in crate B were pears. How many pieces of fruit did Robert move from crate B to crate A?",
     "answer": "167 fruit",
     "model": "fraction-of-remainder",
     "hint": "Underline the given values. Draw equal units, then calculate the requested value.",
-    "sourcePage": 38,
+    "sourcePage": 48,
     "solution": {
       "en": {
-        "strategy": "Use the fruit table to total pears and mangoes, turn the percentage labels into the two unit equations, then eliminate one crate variable.",
+        "strategy": "Find the total pears and mangoes, write 2 equations in units, then find the fruit moved.",
         "steps": [
           {
-            "title": "Total each fruit",
-            "text": "Using the visual model above, Pears total 293 + 207 = 500, and mangoes total 176 + 274 = 450. Let A and B be the final amounts of fruit in crates A and B."
+            "title": "Find each total",
+            "text": "Moving fruit does not change the totals. Pears: 207 + 293 = 500. Mangoes: 176 + 274 = 450."
           },
           {
-            "title": "Use the percentage-unit equations",
-            "text": "For pears, 40% of A plus 70% of B gives 4A + 7B = 500. For mangoes, 60% of A plus 30% of B gives 6A + 3B = 450."
+            "title": "Write the pear equation",
+            "text": "Let A be 1/10 of the fruit in crate A at the end. Let B be 1/10 of the fruit in crate B. Pears are 40% of crate A, so 4A. In crate B they are 70%, so 7B. 4A + 7B = 500."
           },
           {
-            "title": "Eliminate and count transfers",
-            "text": "Multiply the pear equation by 3 and the mango equation by 2: 12A + 21B = 1500 and 12A + 6B = 900. Subtracting gives 15B = 600, so B = 40 and 3B = 120 mangoes; 274 − 120 = 154 mangoes moved. Then 6A = 450 − 120 = 330, so A = 55 and 4A = 220 pears; 220 − 207 = 13 pears moved. Total moved = 154 + 13 = 167 fruit."
+            "title": "Write the mango equation",
+            "text": "Mangoes are 100% − 40% = 60% of crate A, so 6A. In crate B they are 30%, so 3B. 6A + 3B = 450."
+          },
+          {
+            "title": "Solve for B",
+            "text": "Multiply the pear equation by 3: 12A + 21B = 1500. Multiply the mango equation by 2: 12A + 6B = 900. Subtract: 15B = 600, so B = 40."
+          },
+          {
+            "title": "Find the fruit moved",
+            "text": "Mangoes left in B: 3 × 40 = 120. So 274 − 120 = 154 mangoes moved. 6A = 450 − 120 = 330, so A = 55. Pears in A: 4 × 55 = 220. So 220 − 207 = 13 pears moved. 154 + 13 = 167 fruit."
+          },
+          {
+            "title": "Check",
+            "text": "Crate A starts with 207 + 176 = 383 fruit. It ends with 10 × 55 = 550 fruit. 550 − 383 = 167, which matches."
           }
         ],
         "answerCheck": "Answer: 167 fruit"
       },
       "zh-Hans": {
-        "strategy": "使用水果表先求梨和芒果总数，把百分比标签化成两个单位方程，再消去一个箱子的未知量。",
+        "strategy": "先求梨和芒果的总数，用单位列出2个方程，再求移动的水果。",
         "steps": [
           {
-            "title": "求每种水果总数",
-            "text": "梨总数 = 293 + 207 = 500，芒果总数 = 176 + 274 = 450。设 A 和 B 分别为转移后 A 箱和 B 箱的水果单位数。"
+            "title": "求每种水果的总数",
+            "text": "移动水果不改变总数。梨：207 + 293 = 500。芒果：176 + 274 = 450。"
           },
           {
-            "title": "列出百分比单位方程",
-            "text": "梨的方程为 4A + 7B = 500，因为 A 中占 40%，B 中占 70%。芒果的方程为 6A + 3B = 450，因为 A 中占 60%，B 中占 30%。"
+            "title": "列出梨的方程",
+            "text": "设A是最后A箱水果的1/10，B是最后B箱水果的1/10。A箱中梨占40%，所以是4A。B箱中梨占70%，所以是7B。4A + 7B = 500。"
           },
           {
-            "title": "消元并计算转移量",
-            "text": "第一个方程乘 3，第二个方程乘 2，得 12A + 21B = 1500 和 12A + 6B = 900。相减得 15B = 600，所以 B = 40，3B = 120；转移的芒果 = 274 − 120 = 154。再由 6A = 450 − 120 = 330，得 A = 55，4A = 220；转移的梨 = 220 − 207 = 13。共转移 = 154 + 13 = 167 个水果。"
+            "title": "列出芒果的方程",
+            "text": "A箱中芒果占100% − 40% = 60%，所以是6A。B箱中芒果占30%，所以是3B。6A + 3B = 450。"
+          },
+          {
+            "title": "求B",
+            "text": "梨的方程乘3：12A + 21B = 1500。芒果的方程乘2：12A + 6B = 900。相减：15B = 600，所以B = 40。"
+          },
+          {
+            "title": "求移动的水果",
+            "text": "B箱剩下的芒果：3 × 40 = 120。所以移动了274 − 120 = 154个芒果。6A = 450 − 120 = 330，所以A = 55。A箱的梨：4 × 55 = 220。所以移动了220 − 207 = 13个梨。154 + 13 = 167个水果。"
+          },
+          {
+            "title": "检查",
+            "text": "A箱原来有207 + 176 = 383个水果。最后有10 × 55 = 550个。550 − 383 = 167，相符。"
           }
         ],
         "answerCheck": "答案：167 个水果"
       }
     },
-    "questionZh": "箱子A中有207个梨和176个芒果；箱子B中有293个梨和274个芒果。将水果从B移到A后，A中的梨占水果总数的40%，B中的梨占水果总数的70%。求转移了多少个水果。",
+    "questionZh": "A箱里有207个梨和176个芒果，B箱里有293个梨和274个芒果。罗伯特把一些梨和芒果从B箱移到A箱。最后，A箱里40%的水果和B箱里70%的水果是梨。罗伯特从B箱移到A箱的水果一共有多少个？",
     "hintZh": "标出已知量。画出等量单位图，再计算所求的值。",
     "answerVisual": {
       "sourcePdfPage": 88,

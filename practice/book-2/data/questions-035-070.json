@@ -2,56 +2,384 @@
   {
     "id": 35,
     "topic": "Four Operations",
-    "question": "Mark had some marbles. His mother gave him 12 and he gave his sister 15. He had 80 left. How many marbles did he have at first?",
+    "question": "Mark had some marbles. His mother gave him 12 marbles and he gave his sister 15 marbles. He had 80 marbles left. How many marbles did he have at first?",
     "answer": "83",
     "model": "unit-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 83.",
-    "sourcePage": 16
+    "hint": "Work backwards from the marbles he kept: the 12 his mother gave pushed the count up, so take that off, and the 15 he handed over pulled it down, so put it back.",
+    "sourcePage": 16,
+    "questionZh": "马克有一些弹珠。妈妈给了他12颗弹珠，他给了妹妹15颗弹珠。他还剩80颗弹珠。马克开始时有多少颗弹珠？",
+    "hintZh": "从最后剩下的 80 颗倒着推：妈妈给的要减掉，给妹妹的要加回来。",
+    "solution": {
+      "en": {
+        "strategy": "Work backwards: put back the 15 marbles, then take away the 12 from Mother.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar for Mark's marbles. Split it into 15 to his sister, 80 left and 12 from Mother."
+          },
+          {
+            "title": "Put back the 15",
+            "text": "He gave away 15, so add them back. Use adding without regrouping. 80 + 15 = 95."
+          },
+          {
+            "title": "Take away the 12",
+            "text": "Mother's 12 were not his at first, so take them away. 95 − 12 = 83."
+          },
+          {
+            "title": "Check",
+            "text": "Start with 83. Mother gives 12: 83 + 12 = 95. He gives 15: 95 − 15 = 80. That matches."
+          }
+        ],
+        "answerCheck": "Mark had 83 marbles at first."
+      },
+      "zh-Hans": {
+        "strategy": "倒着想：先把给出的15颗加回来，再减去妈妈给的12颗。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画1条线段表示马克的弹珠。分成给妹妹的15颗、剩下的80颗和妈妈给的12颗。"
+          },
+          {
+            "title": "加回15颗",
+            "text": "他给出了15颗，所以加回来。用不进位加法。80 + 15 = 95。"
+          },
+          {
+            "title": "减去12颗",
+            "text": "妈妈给的12颗不是他原来的，所以减去。95 − 12 = 83。"
+          },
+          {
+            "title": "检查",
+            "text": "从83颗开始。妈妈给12颗：83 + 12 = 95。他给出15颗：95 − 15 = 80。对上了。"
+          }
+        ],
+        "answerCheck": "马克开始时有83颗弹珠。"
+      }
+    }
   },
   {
     "id": 36,
     "topic": "Four Operations",
-    "question": "There were 124 passengers on a train. At the 1st stop, 16 boarded and 52 alighted. At the 2nd stop, some alighted and none boarded. There were 26 left. How many alighted at the 2nd stop?",
+    "question": "There were 124 passengers on a train. At the 1st stop, 16 passengers boarded and 52 passengers alighted. At the 2nd stop, some passengers alighted but none boarded. There were then 26 passengers left on the train. How many passengers alighted at the 2nd stop?",
     "answer": "62",
     "model": "unit-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 62.",
-    "sourcePage": 16
+    "hint": "At the 1st stop the count moves 2 ways: add those who boarded, then subtract those who got off. Only then is the 2nd stop the gap down to 26.",
+    "sourcePage": 16,
+    "questionZh": "火车上有124名乘客。在第1站，有16名乘客上车，52名乘客下车。在第2站，有一些乘客下车，但没有人上车。这时火车上还剩26名乘客。在第2站有多少名乘客下车？",
+    "hintZh": "第 1 站要分两步算：先加上车的，再减下车的。第 2 站下车的人数就是这个结果与 26 的差。",
+    "solution": {
+      "en": {
+        "strategy": "Follow the train stop by stop, then find how many got off at the 2nd stop.",
+        "steps": [
+          {
+            "title": "People get off at the 1st stop",
+            "text": "52 passengers got off, so subtract. Use subtracting with regrouping. 124 − 52 = 72."
+          },
+          {
+            "title": "People get on at the 1st stop",
+            "text": "16 passengers got on, so add. Use adding without regrouping. 72 + 16 = 88."
+          },
+          {
+            "title": "Find who got off at the 2nd stop",
+            "text": "Nobody got on at the 2nd stop. 26 were left. So take 26 from 88. 88 − 26 = 62."
+          },
+          {
+            "title": "Check",
+            "text": "Start with 124. 124 − 52 + 16 = 88. Then 88 − 62 = 26. That is the number left."
+          }
+        ],
+        "answerCheck": "62 passengers alighted at the 2nd stop."
+      },
+      "zh-Hans": {
+        "strategy": "一站一站地算火车上的人数，再求第2站下车的人数。",
+        "steps": [
+          {
+            "title": "第1站有人下车",
+            "text": "有52人下车，所以减。用退位减法。124 − 52 = 72。"
+          },
+          {
+            "title": "第1站有人上车",
+            "text": "有16人上车，所以加。用不进位加法。72 + 16 = 88。"
+          },
+          {
+            "title": "求第2站下车的人数",
+            "text": "第2站没有人上车。最后剩26人。所以从88里减去26。88 − 26 = 62。"
+          },
+          {
+            "title": "检查",
+            "text": "从124人开始。124 − 52 + 16 = 88。再88 − 62 = 26。正好是剩下的人数。"
+          }
+        ],
+        "answerCheck": "第2站有62名乘客下车。"
+      }
+    }
   },
   {
     "id": 37,
     "topic": "Four Operations",
-    "question": "Andrew read 146 pages on Sunday, 12 more than on Monday. If there were 76 unread pages, how many pages were in the book?",
+    "question": "Andrew read 146 pages of a book on Sunday. He read 12 more pages on Sunday than on Monday. If there were 76 unread pages, how many pages were there in the book?",
     "answer": "356",
     "model": "bar-change",
-    "hint": "Write the known quantities, choose the operation signs, then check against 356.",
-    "sourcePage": 17
+    "hint": "Monday is stated as the smaller day, so drop 12 from Sunday's 146 before anything else. The book holds both reading days plus the unread pages.",
+    "sourcePage": 17,
+    "questionZh": "安德鲁星期日读了1本书的146页。他星期日比星期一多读了12页。如果还有76页没有读，这本书一共有多少页？",
+    "hintZh": "星期一比星期日读得少，所以先用 146 减去 12。全书页数是星期日、星期一和未读页数相加。",
+    "solution": {
+      "en": {
+        "strategy": "Find Monday's pages, add both days, then add the unread pages.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 3 bars: Sunday, Monday and unread pages. Sunday's bar is 12 longer than Monday's."
+          },
+          {
+            "title": "Find Monday's pages",
+            "text": "He read 12 fewer pages on Monday, so subtract. 146 − 12 = 134."
+          },
+          {
+            "title": "Find the pages read",
+            "text": "Add the 2 days. Use adding with regrouping. 146 + 134 = 280."
+          },
+          {
+            "title": "Find the pages in the book",
+            "text": "The book is the pages read plus the unread pages. 280 + 76 = 356."
+          },
+          {
+            "title": "Check",
+            "text": "356 − 76 = 280 pages read. 280 − 146 = 134 on Monday. 146 − 134 = 12. Correct."
+          }
+        ],
+        "answerCheck": "There were 356 pages in the book."
+      },
+      "zh-Hans": {
+        "strategy": "先求星期一读的页数，再把2天加起来，最后加上没读的页数。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画3条线段：星期日、星期一和没读的页数。星期日的线段比星期一长12。"
+          },
+          {
+            "title": "求星期一读的页数",
+            "text": "星期一少读12页，所以减。146 − 12 = 134。"
+          },
+          {
+            "title": "求读了的页数",
+            "text": "把2天加起来。用进位加法。146 + 134 = 280。"
+          },
+          {
+            "title": "求全书的页数",
+            "text": "全书 = 读了的页数 + 没读的页数。280 + 76 = 356。"
+          },
+          {
+            "title": "检查",
+            "text": "356 − 76 = 280页读了。280 − 146 = 134是星期一。146 − 134 = 12。正确。"
+          }
+        ],
+        "answerCheck": "这本书一共有356页。"
+      }
+    }
   },
   {
     "id": 38,
     "topic": "Four Operations",
-    "question": "There were 174 eggs in a carton. 12 rotten eggs were thrown away and some were used to bake 4 similar cakes. 138 eggs were left. How many eggs were needed for each cake?",
+    "question": "There were 174 eggs in a carton. 12 rotten ones were thrown away and some were used to bake 4 similar cakes. 138 eggs were left. How many eggs were needed to bake each cake?",
     "answer": "6",
     "model": "unit-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 6.",
-    "sourcePage": 17
+    "hint": "Rotten eggs come out of the carton before the baking does. Then measure the drop from that down to 138 — that drop is what all the cakes used, ready to divide by 4.",
+    "sourcePage": 17,
+    "questionZh": "1个蛋盒里有174个鸡蛋。扔掉了12个坏鸡蛋，又用一些鸡蛋烤了4个同样的蛋糕。还剩138个鸡蛋。烤每个蛋糕需要多少个鸡蛋？",
+    "hintZh": "先扣掉坏掉的鸡蛋，再看它与 138 相差多少；这个差才是做蛋糕用掉的总数，最后平均分给 4 个蛋糕。",
+    "solution": {
+      "en": {
+        "strategy": "Take away the rotten eggs, find the eggs for 4 cakes, then share them.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar for 174 eggs. Split it into 12 rotten, 4 cakes and 138 left."
+          },
+          {
+            "title": "Take away the rotten eggs",
+            "text": "The 12 rotten eggs were thrown away first. 174 − 12 = 162."
+          },
+          {
+            "title": "Find the eggs for the cakes",
+            "text": "138 eggs were left after baking. So the cakes used 162 − 138 = 24 eggs."
+          },
+          {
+            "title": "Find the eggs for 1 cake",
+            "text": "The 4 cakes are the same, so divide. 24 ÷ 4 = 6, because 4 × 6 = 24."
+          },
+          {
+            "title": "Check",
+            "text": "4 cakes need 4 × 6 = 24 eggs. 12 + 24 + 138 = 174. That is all the eggs."
+          }
+        ],
+        "answerCheck": "6 eggs were needed to bake each cake."
+      },
+      "zh-Hans": {
+        "strategy": "先减去坏鸡蛋，再求4个蛋糕用的鸡蛋，最后平均分。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画1条线段表示174个鸡蛋。分成坏的12个、4个蛋糕和剩下的138个。"
+          },
+          {
+            "title": "减去坏鸡蛋",
+            "text": "先扔掉了12个坏鸡蛋。174 − 12 = 162。"
+          },
+          {
+            "title": "求蛋糕用的鸡蛋",
+            "text": "烤完后还剩138个。所以蛋糕用了162 − 138 = 24个。"
+          },
+          {
+            "title": "求1个蛋糕用的鸡蛋",
+            "text": "4个蛋糕一样，所以除。24 ÷ 4 = 6，因为4 × 6 = 24。"
+          },
+          {
+            "title": "检查",
+            "text": "4个蛋糕要4 × 6 = 24个鸡蛋。12 + 24 + 138 = 174。正好是全部鸡蛋。"
+          }
+        ],
+        "answerCheck": "烤每个蛋糕需要6个鸡蛋。"
+      }
+    }
   },
   {
     "id": 39,
     "topic": "Four Operations",
-    "question": "There were 40 marbles in 3 boxes A, B and C. A and B had equal numbers. C had 3 times as many as B. How many marbles were in C?",
+    "question": "There were 40 marbles in 3 boxes, A, B and C. There was an equal number of marbles in boxes A and B. There were 3 times as many marbles in box C than in box B. How many marbles were there in box C?",
     "answer": "24",
     "model": "unit-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 24.",
-    "sourcePage": 17
+    "hint": "Measure everything in copies of B: A is 1 copy, B is 1 copy and C is 3 copies, so 40 covers 5 equal copies. Size 1 copy before you answer for C.",
+    "sourcePage": 17,
+    "questionZh": "A、B、C这3个盒子里共有40颗弹珠。A盒和B盒的弹珠一样多。C盒的弹珠是B盒的3倍。C盒里有多少颗弹珠？",
+    "hintZh": "把 B 当作 1 份来数：A 是 1 份，C 是 3 份，40 颗一共是 5 份。先求出 1 份是多少。",
+    "solution": {
+      "en": {
+        "strategy": "Count the units, find 1 unit, then find box C's 3 units.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 3 bars. Box A and box B are 1 unit each. Box C is 3 units."
+          },
+          {
+            "title": "Count the units",
+            "text": "Add all the units. 1 + 1 + 3 = 5 units."
+          },
+          {
+            "title": "Find 1 unit",
+            "text": "5 units → 40. Divide to share equally. 1 unit → 40 ÷ 5 = 8, because 5 × 8 = 40."
+          },
+          {
+            "title": "Find box C",
+            "text": "Box C has 3 units. 3 units → 3 × 8 = 24."
+          },
+          {
+            "title": "Check",
+            "text": "Box A has 8 and box B has 8. 8 + 8 + 24 = 40. 24 is 3 times 8. Correct."
+          }
+        ],
+        "answerCheck": "There were 24 marbles in box C."
+      },
+      "zh-Hans": {
+        "strategy": "先数份数，再求1份，最后求C盒的3份。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画3条线段。A盒和B盒各1份。C盒是3份。"
+          },
+          {
+            "title": "数份数",
+            "text": "把份数加起来。1 + 1 + 3 = 5份。"
+          },
+          {
+            "title": "求1份",
+            "text": "5份 → 40。平均分用除法。1份 → 40 ÷ 5 = 8，因为5 × 8 = 40。"
+          },
+          {
+            "title": "求C盒",
+            "text": "C盒有3份。3份 → 3 × 8 = 24。"
+          },
+          {
+            "title": "检查",
+            "text": "A盒有8颗，B盒有8颗。8 + 8 + 24 = 40。24是8的3倍。正确。"
+          }
+        ],
+        "answerCheck": "C盒里有24颗弹珠。"
+      }
+    }
   },
   {
     "id": 40,
     "topic": "Four Operations",
-    "question": "Tina has 10 red buttons, 8 green buttons and 7 more orange buttons than green buttons. If the buttons are put equally in 3 groups, how many are in each group?",
+    "question": "Tina has some buttons. There are 10 red buttons, 8 green buttons and 7 more orange buttons than green buttons. If the buttons are put equally in 3 groups, how many buttons are there in each group?",
     "answer": "11",
     "model": "bar-change",
-    "hint": "Write the known quantities, choose the operation signs, then check against 11.",
-    "sourcePage": 18
+    "hint": "Orange is built on top of green, so raise 8 by 7 before counting anything. Bring all 3 colours together into a total, and divide only after that.",
+    "sourcePage": 18,
+    "questionZh": "蒂娜有一些纽扣。其中有10颗红纽扣、8颗绿纽扣，橙色纽扣比绿纽扣多7颗。如果把这些纽扣平均分成3组，每组有多少颗纽扣？",
+    "hintZh": "橙色是在绿色的基础上加出来的，先把 8 加 7。三种颜色全部加起来之后，再平均分成 3 组。",
+    "solution": {
+      "en": {
+        "strategy": "Find the orange buttons, add all the buttons, then share them into 3 groups.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar: red 10, green 8, then orange. Orange is 8 and 7 more."
+          },
+          {
+            "title": "Find the orange buttons",
+            "text": "Orange has 7 more than green, so add. 8 + 7 = 15."
+          },
+          {
+            "title": "Add red and green",
+            "text": "Put red and green together. 10 + 8 = 18."
+          },
+          {
+            "title": "Find all the buttons",
+            "text": "Use number bonds for 18 + 15. 18 is 10 and 8. 15 is 10 and 5. 8 + 5 = 13. 10 + 10 = 20. 13 + 20 = 33."
+          },
+          {
+            "title": "Share into 3 groups",
+            "text": "The groups are equal, so divide. 33 ÷ 3 = 11, because 3 × 11 = 33."
+          },
+          {
+            "title": "Check",
+            "text": "3 groups of 11 make 33. 33 − 10 − 8 = 15 orange. 15 is 7 more than 8. Correct."
+          }
+        ],
+        "answerCheck": "There are 11 buttons in each group."
+      },
+      "zh-Hans": {
+        "strategy": "先求橙色纽扣，再求纽扣总数，最后平均分成3组。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画1条线段：红色10，绿色8，再是橙色。橙色是8再多7。"
+          },
+          {
+            "title": "求橙色纽扣",
+            "text": "橙色比绿色多7颗，所以加。8 + 7 = 15。"
+          },
+          {
+            "title": "红色加绿色",
+            "text": "把红色和绿色合起来。10 + 8 = 18。"
+          },
+          {
+            "title": "求纽扣总数",
+            "text": "用数的分合算18 + 15。18分成10和8。15分成10和5。8 + 5 = 13。10 + 10 = 20。13 + 20 = 33。"
+          },
+          {
+            "title": "平均分成3组",
+            "text": "每组一样多，所以除。33 ÷ 3 = 11，因为3 × 11 = 33。"
+          },
+          {
+            "title": "检查",
+            "text": "3组每组11颗是33颗。33 − 10 − 8 = 15颗橙色。15比8多7。正确。"
+          }
+        ],
+        "answerCheck": "每组有11颗纽扣。"
+      }
+    }
   },
   {
     "id": 41,
@@ -59,8 +387,64 @@
     "question": "At a restaurant, there are 4 tables of 10 people, 5 tables of 4 people and 7 tables of 2 people. How many people are there altogether?",
     "answer": "74",
     "model": "unit-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 74.",
-    "sourcePage": 18
+    "hint": "Each kind of table is a multiplication, not a count of tables: tables times the people sitting at each. Get 3 products, then add them.",
+    "sourcePage": 18,
+    "questionZh": "一家餐厅里有 4 桌，每桌 10 人；5 桌，每桌 4 人；还有 7 桌，每桌 2 人。一共有多少人？",
+    "hintZh": "每一种桌子都要先做乘法：桌数乘每桌人数。算出 3 个乘积后再相加。",
+    "solution": {
+      "en": {
+        "strategy": "Multiply for each kind of table, then add the 3 answers.",
+        "steps": [
+          {
+            "title": "Tables of 2 people",
+            "text": "Each table has 2 people, so multiply. 7 × 2 = 14."
+          },
+          {
+            "title": "Tables of 4 people",
+            "text": "Each table has 4 people. 5 × 4 = 20."
+          },
+          {
+            "title": "Tables of 10 people",
+            "text": "Each table has 10 people. 4 × 10 = 40."
+          },
+          {
+            "title": "Add by counting on",
+            "text": "Add 14 + 20 + 40. 20 and 40 make 6 tens. Count on 6 tens from 14: 24, 34, 44, 54, 64, 74."
+          },
+          {
+            "title": "Check",
+            "text": "Work backwards: 74 − 40 − 20 = 14. 14 people fill 7 tables of 2. Correct."
+          }
+        ],
+        "answerCheck": "There are 74 people altogether."
+      },
+      "zh-Hans": {
+        "strategy": "每种桌子分别用乘法，再把3个结果加起来。",
+        "steps": [
+          {
+            "title": "每桌2人的桌子",
+            "text": "每桌有2人，所以乘。7 × 2 = 14。"
+          },
+          {
+            "title": "每桌4人的桌子",
+            "text": "每桌有4人。5 × 4 = 20。"
+          },
+          {
+            "title": "每桌10人的桌子",
+            "text": "每桌有10人。4 × 10 = 40。"
+          },
+          {
+            "title": "接着数来加",
+            "text": "算14 + 20 + 40。20和40是6个10。从14开始数6个10：24，34，44，54，64，74。"
+          },
+          {
+            "title": "检查",
+            "text": "倒着算：74 − 40 − 20 = 14。14人正好坐7桌，每桌2人。正确。"
+          }
+        ],
+        "answerCheck": "一共有74人。"
+      }
+    }
   },
   {
     "id": 42,
@@ -68,35 +452,243 @@
     "question": "Sam tied 4 bunches of 7 balloons each. Linda tied 8 bunches of 6 balloons each. How many more balloons did Linda tie than Sam?",
     "answer": "20",
     "model": "unit-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 20.",
-    "sourcePage": 18
+    "hint": "Multiply bunches by balloons per bunch for each person before comparing. The question asks how many more Linda tied, so hers is the amount you subtract from.",
+    "sourcePage": 18,
+    "questionZh": "萨姆扎了 4 束气球，每束 7 个。琳达扎了 8 束气球，每束 6 个。琳达比萨姆多扎了多少个气球？",
+    "hintZh": "先各自用乘法算出两人扎的气球数。问的是琳达比萨姆多多少，所以要用她的减去他的。",
+    "solution": {
+      "en": {
+        "strategy": "Find each person's balloons, then subtract to compare.",
+        "steps": [
+          {
+            "title": "Find Sam's balloons",
+            "text": "Sam tied 4 bunches of 7, so multiply. 4 × 7 = 28."
+          },
+          {
+            "title": "Find Linda's balloons",
+            "text": "Linda tied 8 bunches of 6, so multiply. 8 × 6 = 48."
+          },
+          {
+            "title": "Find how many more",
+            "text": "Take the smaller number from the bigger number. Use subtracting without regrouping. 48 − 28 = 20."
+          },
+          {
+            "title": "Check",
+            "text": "Add the difference to Sam's balloons. 28 + 20 = 48. That is Linda's number."
+          }
+        ],
+        "answerCheck": "Linda tied 20 more balloons than Sam."
+      },
+      "zh-Hans": {
+        "strategy": "先求每人扎的气球，再相减比较。",
+        "steps": [
+          {
+            "title": "求萨姆的气球",
+            "text": "萨姆扎了4束，每束7个，所以乘。4 × 7 = 28。"
+          },
+          {
+            "title": "求琳达的气球",
+            "text": "琳达扎了8束，每束6个，所以乘。8 × 6 = 48。"
+          },
+          {
+            "title": "求多多少",
+            "text": "用大数减小数。用不退位减法。48 − 28 = 20。"
+          },
+          {
+            "title": "检查",
+            "text": "把相差的数加到萨姆的气球上。28 + 20 = 48。正好是琳达的个数。"
+          }
+        ],
+        "answerCheck": "琳达比萨姆多扎了20个气球。"
+      }
+    }
   },
   {
     "id": 43,
     "topic": "Four Operations",
-    "question": "Thomas had 70 stickers. Jane had 94 more than him and Pat had 16 fewer than Jane. How many stickers did they have altogether?",
+    "question": "Thomas had 70 stickers. Jane had 94 stickers more than him and Pat had 16 stickers fewer than Jane. How many stickers did they have altogether?",
     "answer": "382",
     "model": "bar-change",
-    "hint": "Write the known quantities, choose the operation signs, then check against 382.",
-    "sourcePage": 19
+    "hint": "Jane sits above Thomas and Pat sits below Jane, so Jane's count has to be built before Pat's can be. Add all 3 people only at the end.",
+    "sourcePage": 19,
+    "questionZh": "托马斯有70张贴纸。简比他多94张贴纸，帕特比简少16张贴纸。他们一共有多少张贴纸？",
+    "hintZh": "简比托马斯多，帕特比简少，所以要先求出简的数量，才能求帕特，最后把 3 人相加。",
+    "solution": {
+      "en": {
+        "strategy": "Find Jane's stickers, then Pat's, then add all 3 people.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 3 bars. Jane's is 94 longer than Thomas's. Pat's is 16 shorter than Jane's."
+          },
+          {
+            "title": "Find Jane's stickers",
+            "text": "Jane has 94 more than Thomas, so add. Use adding with regrouping. 70 + 94 = 164."
+          },
+          {
+            "title": "Find Pat's stickers",
+            "text": "Pat has 16 fewer than Jane, so subtract. Use subtracting with regrouping. 164 − 16 = 148."
+          },
+          {
+            "title": "Add all 3 people",
+            "text": "Add Jane and Thomas first. 164 + 70 = 234. Then add Pat. 234 + 148 = 382."
+          },
+          {
+            "title": "Check",
+            "text": "382 − 148 = 234. 234 − 164 = 70. That is Thomas's 70 stickers."
+          }
+        ],
+        "answerCheck": "They had 382 stickers altogether."
+      },
+      "zh-Hans": {
+        "strategy": "先求简的贴纸，再求帕特的，最后把3人加起来。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画3条线段。简的比托马斯的长94。帕特的比简的短16。"
+          },
+          {
+            "title": "求简的贴纸",
+            "text": "简比托马斯多94张，所以加。用进位加法。70 + 94 = 164。"
+          },
+          {
+            "title": "求帕特的贴纸",
+            "text": "帕特比简少16张，所以减。用退位减法。164 − 16 = 148。"
+          },
+          {
+            "title": "把3人加起来",
+            "text": "先加简和托马斯。164 + 70 = 234。再加帕特。234 + 148 = 382。"
+          },
+          {
+            "title": "检查",
+            "text": "382 − 148 = 234。234 − 164 = 70。正好是托马斯的70张。"
+          }
+        ],
+        "answerCheck": "他们一共有382张贴纸。"
+      }
+    }
   },
   {
     "id": 44,
     "topic": "Four Operations",
-    "question": "Sam and Alex had 20 marbles altogether. Sam gave Alex 6 marbles so they had equal numbers. How many marbles did Sam have at first?",
+    "question": "Sam and Alex had 20 marbles altogether. Sam gave Alex 6 marbles so that they would have an equal number of marbles. How many marbles did Sam have at first?",
     "answer": "16",
     "model": "unit-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 16.",
-    "sourcePage": 19
+    "hint": "After the giving they match, so each holds an equal share of the 20. Sam's starting count is that share with the 6 he handed over added back on.",
+    "sourcePage": 19,
+    "questionZh": "萨姆和亚历克斯一共有20颗弹珠。萨姆给了亚历克斯6颗弹珠，这样他们的弹珠就一样多了。萨姆开始时有多少颗弹珠？",
+    "hintZh": "给完之后两人一样多，所以每人是 20 颗的一半。萨姆原来的数量要把送出的 6 颗加回去。",
+    "solution": {
+      "en": {
+        "strategy": "Share 20 equally to find the end amount, then add back Sam's 6.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 2 bars. Sam's bar is longer. Sam gives 6 to Alex. Then the bars are equal."
+          },
+          {
+            "title": "Find each at the end",
+            "text": "The total is still 20. Equal means 2 same parts. 20 ÷ 2 = 10 each."
+          },
+          {
+            "title": "Find Sam at first",
+            "text": "Sam gave away 6, so add them back. 10 + 6 = 16."
+          },
+          {
+            "title": "Check",
+            "text": "Alex had 20 − 16 = 4. Sam gives 6. 16 − 6 = 10 and 4 + 6 = 10. They are equal."
+          }
+        ],
+        "answerCheck": "Sam had 16 marbles at first."
+      },
+      "zh-Hans": {
+        "strategy": "先把20平均分求出最后每人的数，再加回萨姆给的6颗。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画2条线段。萨姆的长。萨姆给亚历克斯6颗。然后2条线段一样长。"
+          },
+          {
+            "title": "求最后每人的数",
+            "text": "总数还是20。一样多就是分成2份。20 ÷ 2 = 10，每人10颗。"
+          },
+          {
+            "title": "求萨姆原来的数",
+            "text": "萨姆给出了6颗，所以加回来。10 + 6 = 16。"
+          },
+          {
+            "title": "检查",
+            "text": "亚历克斯原来有20 − 16 = 4颗。萨姆给6颗。16 − 6 = 10，4 + 6 = 10。一样多。"
+          }
+        ],
+        "answerCheck": "萨姆开始时有16颗弹珠。"
+      }
+    }
   },
   {
     "id": 45,
     "topic": "Four Operations",
-    "question": "There were 8 apple pies and chocolate pies in a box. An apple pie cost $5 and a chocolate pie cost $4. If $34 was collected, how many of each pie were sold?",
+    "question": "There were 8 apple pies and chocolate pies in a box. An apple pie cost $5 and a chocolate pie cost $4. If $34 was collected from the sale of all pies, how many apple pies and chocolate pies were sold?",
     "answer": "2 apple pies and 6 chocolate pies",
     "model": "unit-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 2 apple pies and 6 chocolate pies.",
-    "sourcePage": 19
+    "hint": "Suppose all 8 pies were the cheaper kind — the takings would fall short of $34. Every pie swapped to an apple pie lifts the takings by $1.",
+    "sourcePage": 19,
+    "questionZh": "盒子里共有8个苹果派和巧克力派。每个苹果派$5，每个巧克力派$4。如果卖完所有的派共收到$34，卖出了多少个苹果派和多少个巧克力派？",
+    "hintZh": "先假设 8 个都是便宜的派，收到的钱会比 $34 少。每换成 1 个苹果派，总额就多 $1。",
+    "solution": {
+      "en": {
+        "strategy": "Guess the number of each pie, then check if the money makes $34.",
+        "steps": [
+          {
+            "title": "Start with equal numbers",
+            "text": "Make a table. Try 4 apple pies and 4 chocolate pies. 4 + 4 = 8 pies."
+          },
+          {
+            "title": "Check the 1st guess",
+            "text": "4 × $5 = $20. 4 × $4 = $16. $20 + $16 = $36. That is too much."
+          },
+          {
+            "title": "Try fewer apple pies",
+            "text": "Apple pies cost more, so use fewer. Try 3 apple and 5 chocolate. 3 × $5 = $15. 5 × $4 = $20. $15 + $20 = $35. Still too much."
+          },
+          {
+            "title": "Try again",
+            "text": "Try 2 apple and 6 chocolate. 2 × $5 = $10. 6 × $4 = $24. $10 + $24 = $34. That is right."
+          },
+          {
+            "title": "Check",
+            "text": "2 + 6 = 8 pies. $10 + $24 = $34. Both facts match the question."
+          }
+        ],
+        "answerCheck": "2 apple pies and 6 chocolate pies were sold."
+      },
+      "zh-Hans": {
+        "strategy": "先猜每种派的个数，再检查钱数是不是$34。",
+        "steps": [
+          {
+            "title": "从一样多开始",
+            "text": "列1个表。先试4个苹果派和4个巧克力派。4 + 4 = 8个。"
+          },
+          {
+            "title": "检查第1次猜测",
+            "text": "4 × $5 = $20。4 × $4 = $16。$20 + $16 = $36。太多了。"
+          },
+          {
+            "title": "少用苹果派",
+            "text": "苹果派更贵，所以少用。试3个苹果派和5个巧克力派。3 × $5 = $15。5 × $4 = $20。$15 + $20 = $35。还是太多。"
+          },
+          {
+            "title": "再试",
+            "text": "试2个苹果派和6个巧克力派。2 × $5 = $10。6 × $4 = $24。$10 + $24 = $34。对了。"
+          },
+          {
+            "title": "检查",
+            "text": "2 + 6 = 8个派。$10 + $24 = $34。2个条件都符合。"
+          }
+        ],
+        "answerCheck": "卖出了2个苹果派和6个巧克力派。"
+      }
+    }
   },
   {
     "id": 46,
@@ -104,80 +696,568 @@
     "question": "There were 9 cars and 10 motorcycles in a car park. How many more car wheels were there than motorcycle wheels?",
     "answer": "16",
     "model": "bar-change",
-    "hint": "Write the known quantities, choose the operation signs, then check against 16.",
-    "sourcePage": 20
+    "hint": "A car and a motorcycle do not carry the same number of wheels, so turn each vehicle count into a wheel count by multiplying before you compare them.",
+    "sourcePage": 20,
+    "questionZh": "停车场里有 9 辆汽车和 10 辆摩托车。汽车的车轮比摩托车的车轮多多少个？",
+    "hintZh": "汽车和摩托车的轮子数不同，要先各自乘上自己的轮子数，把车数换成轮子数，再比较。",
+    "solution": {
+      "en": {
+        "strategy": "Find the car wheels and the motorcycle wheels, then subtract.",
+        "steps": [
+          {
+            "title": "Find the car wheels",
+            "text": "A car has 4 wheels, so multiply. 9 × 4 = 36."
+          },
+          {
+            "title": "Find the motorcycle wheels",
+            "text": "A motorcycle has 2 wheels, so multiply. 10 × 2 = 20."
+          },
+          {
+            "title": "Find how many more",
+            "text": "Take the smaller number from the bigger number. Use subtracting without regrouping. 36 − 20 = 16."
+          },
+          {
+            "title": "Check",
+            "text": "Add the difference to the motorcycle wheels. 20 + 16 = 36. That is the car wheels."
+          }
+        ],
+        "answerCheck": "There were 16 more car wheels than motorcycle wheels."
+      },
+      "zh-Hans": {
+        "strategy": "先求汽车的车轮和摩托车的车轮，再相减。",
+        "steps": [
+          {
+            "title": "求汽车的车轮",
+            "text": "每辆汽车有4个车轮，所以乘。9 × 4 = 36。"
+          },
+          {
+            "title": "求摩托车的车轮",
+            "text": "每辆摩托车有2个车轮，所以乘。10 × 2 = 20。"
+          },
+          {
+            "title": "求多多少",
+            "text": "用大数减小数。用不退位减法。36 − 20 = 16。"
+          },
+          {
+            "title": "检查",
+            "text": "把相差的数加到摩托车车轮上。20 + 16 = 36。正好是汽车的车轮。"
+          }
+        ],
+        "answerCheck": "汽车的车轮比摩托车的车轮多16个。"
+      }
+    }
   },
   {
     "id": 47,
     "topic": "Four Operations",
-    "question": "Mrs Jones bought 35 apples and put them equally into 5 boxes. She gave 3 boxes to friends. How many apples had she left?",
+    "question": "Mrs Jones bought 35 apples and put them equally into 5 boxes. She gave 3 boxes to her friends. How many apples had she left?",
     "answer": "14",
     "model": "unit-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 14.",
-    "sourcePage": 20
+    "hint": "Divide before you subtract: find what sits in a single box, then take away the boxes that went to friends.",
+    "sourcePage": 20,
+    "questionZh": "琼斯太太买了35个苹果，平均装进5个盒子里。她把3盒送给了朋友。她还剩多少个苹果？",
+    "hintZh": "先除后减：先算出 1 盒装多少个，再减去送人的 3 盒。",
+    "solution": {
+      "en": {
+        "strategy": "Find the apples in 1 box, find the boxes left, then multiply.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar for 35 apples. Cut it into 5 equal boxes."
+          },
+          {
+            "title": "Find the apples in 1 box",
+            "text": "The boxes are equal, so divide. 35 ÷ 5 = 7."
+          },
+          {
+            "title": "Find the boxes left",
+            "text": "She gave away 3 boxes. 5 − 3 = 2 boxes left."
+          },
+          {
+            "title": "Find the apples left",
+            "text": "2 boxes with 7 apples each, so multiply. 2 × 7 = 14."
+          },
+          {
+            "title": "Check",
+            "text": "The friends got 3 × 7 = 21 apples. 21 + 14 = 35. That is all the apples."
+          }
+        ],
+        "answerCheck": "She had 14 apples left."
+      },
+      "zh-Hans": {
+        "strategy": "先求1盒的苹果，再求剩下几盒，最后相乘。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画1条线段表示35个苹果。平均分成5盒。"
+          },
+          {
+            "title": "求1盒的苹果",
+            "text": "每盒一样多，所以除。35 ÷ 5 = 7。"
+          },
+          {
+            "title": "求剩下几盒",
+            "text": "她送出3盒。5 − 3 = 2，剩2盒。"
+          },
+          {
+            "title": "求剩下的苹果",
+            "text": "2盒，每盒7个，所以乘。2 × 7 = 14。"
+          },
+          {
+            "title": "检查",
+            "text": "朋友们得到3 × 7 = 21个。21 + 14 = 35。正好是全部苹果。"
+          }
+        ],
+        "answerCheck": "琼斯太太还剩14个苹果。"
+      }
+    }
   },
   {
     "id": 48,
     "topic": "Four Operations",
-    "question": "A farmer collected 245 eggs. He sold 133 in the morning and 96 in the afternoon. The rest were placed equally on 2 trays. How many eggs were on each tray?",
+    "question": "A farmer collected 245 eggs. He sold 133 of them in the morning and 96 of them in the afternoon. The remaining eggs were placed equally on 2 trays. How many eggs were there on each tray?",
     "answer": "8",
     "model": "unit-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 8.",
-    "sourcePage": 20
+    "hint": "Both sales come off the 245 before anything is shared out. What survives the morning and the afternoon is the amount to split over the trays.",
+    "sourcePage": 20,
+    "questionZh": "1位农夫收集了245个鸡蛋。他上午卖出133个，下午卖出96个。剩下的鸡蛋平均放在2个托盘上。每个托盘上有多少个鸡蛋？",
+    "hintZh": "上午和下午卖出的都要先从 245 里减掉，剩下的才是要平均放到托盘上的数量。",
+    "solution": {
+      "en": {
+        "strategy": "Add the eggs sold, find the eggs left, then share them on 2 trays.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar for 245 eggs. Split it into morning 133, afternoon 96 and 2 trays."
+          },
+          {
+            "title": "Find the eggs sold",
+            "text": "He sold eggs 2 times, so add. Use adding with regrouping. 133 + 96 = 229."
+          },
+          {
+            "title": "Find the eggs left",
+            "text": "Take the sold eggs from 245. Use subtracting with regrouping. 245 − 229 = 16."
+          },
+          {
+            "title": "Share on 2 trays",
+            "text": "The trays are equal, so divide. 16 ÷ 2 = 8, because 2 × 8 = 16."
+          },
+          {
+            "title": "Check",
+            "text": "2 trays of 8 make 16. 133 + 96 + 16 = 245. That is all the eggs."
+          }
+        ],
+        "answerCheck": "There were 8 eggs on each tray."
+      },
+      "zh-Hans": {
+        "strategy": "先加起卖出的鸡蛋，再求剩下的，最后平均放在2个托盘上。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画1条线段表示245个鸡蛋。分成上午133个、下午96个和2个托盘。"
+          },
+          {
+            "title": "求卖出的鸡蛋",
+            "text": "他卖了2次，所以加。用进位加法。133 + 96 = 229。"
+          },
+          {
+            "title": "求剩下的鸡蛋",
+            "text": "从245里减去卖出的。用退位减法。245 − 229 = 16。"
+          },
+          {
+            "title": "平均放在2个托盘上",
+            "text": "每盘一样多，所以除。16 ÷ 2 = 8，因为2 × 8 = 16。"
+          },
+          {
+            "title": "检查",
+            "text": "2盘每盘8个是16个。133 + 96 + 16 = 245。正好是全部鸡蛋。"
+          }
+        ],
+        "answerCheck": "每个托盘上有8个鸡蛋。"
+      }
+    }
   },
   {
     "id": 49,
     "topic": "Four Operations",
-    "question": "Mrs Cook baked 6 trays of cookies with 9 cookies on each tray. She gave 12 cookies to her children and packed the rest equally into 2 bags. How many cookies were in each bag?",
+    "question": "Mrs Cook baked 6 trays of cookies. There were 9 cookies on each tray. She then gave 12 cookies to her children and packed the rest equally into 2 bags. How many cookies were there in each bag?",
     "answer": "21",
     "model": "bar-change",
-    "hint": "Write the known quantities, choose the operation signs, then check against 21.",
-    "sourcePage": 21
+    "hint": "Build the whole batch with a multiplication, take away the 12 given to her children, and share what remains between the bags.",
+    "sourcePage": 21,
+    "questionZh": "库克太太烤了6盘饼干，每盘有9块饼干。她给了孩子们12块饼干，把剩下的平均装进2个袋子。每个袋子里有多少块饼干？",
+    "hintZh": "先用乘法算出烤好的总数，减去送给孩子的 12 块，再把剩下的平均装袋。",
+    "solution": {
+      "en": {
+        "strategy": "Find all the cookies, take away 12, then share the rest into 2 bags.",
+        "steps": [
+          {
+            "title": "Find all the cookies",
+            "text": "6 trays with 9 cookies each, so multiply. 6 × 9 = 54."
+          },
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar for 54 cookies. Split it into 12 for the children and 2 equal bags."
+          },
+          {
+            "title": "Take away the 12",
+            "text": "She gave 12 to her children, so subtract. Use subtracting without regrouping. 54 − 12 = 42."
+          },
+          {
+            "title": "Share into 2 bags",
+            "text": "The bags are equal, so divide. 42 ÷ 2 = 21."
+          },
+          {
+            "title": "Check",
+            "text": "2 bags of 21 make 42. 42 + 12 = 54. That is all the cookies."
+          }
+        ],
+        "answerCheck": "There were 21 cookies in each bag."
+      },
+      "zh-Hans": {
+        "strategy": "先求全部饼干，再减去12块，最后把剩下的平均装进2袋。",
+        "steps": [
+          {
+            "title": "求全部饼干",
+            "text": "6盘，每盘9块，所以乘。6 × 9 = 54。"
+          },
+          {
+            "title": "画图",
+            "text": "画1条线段表示54块饼干。分成给孩子们的12块和同样多的2袋。"
+          },
+          {
+            "title": "减去12块",
+            "text": "她给了孩子们12块，所以减。用不退位减法。54 − 12 = 42。"
+          },
+          {
+            "title": "平均装进2袋",
+            "text": "每袋一样多，所以除。42 ÷ 2 = 21。"
+          },
+          {
+            "title": "检查",
+            "text": "2袋每袋21块是42块。42 + 12 = 54。正好是全部饼干。"
+          }
+        ],
+        "answerCheck": "每个袋子里有21块饼干。"
+      }
+    }
   },
   {
     "id": 50,
     "topic": "Four Operations",
-    "question": "Mike and Giggs had 24 apples. Mike ate 4 apples and gave away 6. They then had the same number. How many apples did Giggs have?",
+    "question": "Mike and Giggs had 24 apples. Mike ate 4 apples and gave away 6 apples. They then had the same number of apples. How many apples did Giggs have?",
     "answer": "7",
     "model": "unit-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 7.",
-    "sourcePage": 21
+    "hint": "Eating and giving away both remove apples from the pair, so lower their joint total by everything Mike lost. Giggs never changed, so an equal split of what remains is his.",
+    "sourcePage": 21,
+    "questionZh": "迈克和吉格斯共有24个苹果。迈克吃了4个苹果，又送出6个苹果。这时他们的苹果一样多。吉格斯有多少个苹果？",
+    "hintZh": "吃掉和送出的苹果都离开了两人，所以要从两人的总数里减去迈克失去的全部。吉格斯的数量没变，平分后就是他的。",
+    "solution": {
+      "en": {
+        "strategy": "Take away all the apples Mike lost, then split the rest into 2 equal parts.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 2 bars. Mike's bar has 4 eaten and 6 given away at the end. The rest matches Giggs."
+          },
+          {
+            "title": "Find what Mike lost",
+            "text": "Mike lost apples in 2 ways, so add. 4 + 6 = 10."
+          },
+          {
+            "title": "Find the apples left",
+            "text": "Take them from the total. Use subtracting without regrouping. 24 − 10 = 14."
+          },
+          {
+            "title": "Find Giggs's apples",
+            "text": "Now they have the same number. So divide 14 into 2 equal parts. 14 ÷ 2 = 7."
+          },
+          {
+            "title": "Check",
+            "text": "Mike had 7 + 10 = 17 at first. 17 + 7 = 24. That is the total."
+          }
+        ],
+        "answerCheck": "Giggs had 7 apples."
+      },
+      "zh-Hans": {
+        "strategy": "先减去迈克少了的苹果，再把剩下的平均分成2份。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画2条线段。迈克的末尾有吃掉的4个和送出的6个。其余部分和吉格斯一样长。"
+          },
+          {
+            "title": "求迈克少了多少",
+            "text": "迈克少了2次苹果，所以加。4 + 6 = 10。"
+          },
+          {
+            "title": "求剩下的苹果",
+            "text": "从总数里减去。用不退位减法。24 − 10 = 14。"
+          },
+          {
+            "title": "求吉格斯的苹果",
+            "text": "这时他们一样多。所以把14平均分成2份。14 ÷ 2 = 7。"
+          },
+          {
+            "title": "检查",
+            "text": "迈克原来有7 + 10 = 17个。17 + 7 = 24。正好是总数。"
+          }
+        ],
+        "answerCheck": "吉格斯有7个苹果。"
+      }
+    }
   },
   {
     "id": 51,
     "topic": "Four Operations",
-    "question": "There were 15 children at a party. 6 ate 2 chicken wings each and the rest ate 5 each. How many chicken wings were eaten?",
+    "question": "There were 15 children at a party. 6 of them ate 2 chicken wings each and the rest ate 5 chicken wings each. How many chicken wings were eaten?",
     "answer": "57",
     "model": "unit-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 57.",
-    "sourcePage": 21
+    "hint": "The children split into 2 unequal groups. Subtract to size the group that ate more, multiply each group by its own rate, then join the results.",
+    "sourcePage": 21,
+    "questionZh": "派对上有15个孩子。其中6个孩子每人吃了2只鸡翅，其余的孩子每人吃了5只鸡翅。一共吃了多少只鸡翅？",
+    "hintZh": "孩子分成吃得少和吃得多的两组。先用减法求出吃得多的那组人数，各组分别相乘，最后相加。",
+    "solution": {
+      "en": {
+        "strategy": "Find the size of each group, multiply each group, then add.",
+        "steps": [
+          {
+            "title": "Find the 2nd group",
+            "text": "Use a number bond. 15 is 6 and 9. So 15 − 6 = 9 children ate 5 wings each."
+          },
+          {
+            "title": "Wings for the 1st group",
+            "text": "6 children ate 2 wings each, so multiply. 6 × 2 = 12."
+          },
+          {
+            "title": "Wings for the 2nd group",
+            "text": "9 children ate 5 wings each, so multiply. 9 × 5 = 45."
+          },
+          {
+            "title": "Add both groups",
+            "text": "Use adding without regrouping. 12 + 45 = 57."
+          },
+          {
+            "title": "Check",
+            "text": "6 + 9 = 15 children. 57 − 12 = 45, and 45 ÷ 5 = 9. Correct."
+          }
+        ],
+        "answerCheck": "57 chicken wings were eaten."
+      },
+      "zh-Hans": {
+        "strategy": "先求每组人数，再分别相乘，最后相加。",
+        "steps": [
+          {
+            "title": "求第2组人数",
+            "text": "用数的分合。15分成6和9。所以15 − 6 = 9个孩子每人吃5只。"
+          },
+          {
+            "title": "第1组的鸡翅",
+            "text": "6个孩子每人吃2只，所以乘。6 × 2 = 12。"
+          },
+          {
+            "title": "第2组的鸡翅",
+            "text": "9个孩子每人吃5只，所以乘。9 × 5 = 45。"
+          },
+          {
+            "title": "2组相加",
+            "text": "用不进位加法。12 + 45 = 57。"
+          },
+          {
+            "title": "检查",
+            "text": "6 + 9 = 15个孩子。57 − 12 = 45，45 ÷ 5 = 9。正确。"
+          }
+        ],
+        "answerCheck": "一共吃了57只鸡翅。"
+      }
+    }
   },
   {
     "id": 52,
     "topic": "Four Operations",
-    "question": "A box had 50 muffins: 18 strawberry, 24 chocolate and the rest blueberry. How many blueberry muffins were there in 5 such boxes?",
+    "question": "A box contained 50 muffins. There were 18 strawberry muffins, 24 chocolate muffins and some blueberry muffins. How many blueberry muffins were there in 5 such boxes?",
     "answer": "40",
     "model": "bar-change",
-    "hint": "Write the known quantities, choose the operation signs, then check against 40.",
-    "sourcePage": 22
+    "hint": "Blueberry is whatever the named flavours leave behind, so clear those out of 50 before anything else. The multiplication by 5 comes last.",
+    "sourcePage": 22,
+    "questionZh": "每盒装有50个松饼，其中有18个草莓松饼、24个巧克力松饼，其余是蓝莓松饼。5盒这样的松饼里共有多少个蓝莓松饼？",
+    "hintZh": "蓝莓是另外 2 种口味剩下的部分，所以先从 50 里减去它们，最后再乘以 5。",
+    "solution": {
+      "en": {
+        "strategy": "Find the blueberry muffins in 1 box, then multiply by 5.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar for 50 muffins. Split it into strawberry 18, chocolate 24 and blueberry."
+          },
+          {
+            "title": "Add the known muffins",
+            "text": "Use adding with regrouping. 18 + 24 = 42."
+          },
+          {
+            "title": "Find blueberry in 1 box",
+            "text": "Blueberry is the rest of the box, so subtract. 50 − 42 = 8."
+          },
+          {
+            "title": "Find blueberry in 5 boxes",
+            "text": "Each box has 8, so multiply. 5 × 8 = 40."
+          },
+          {
+            "title": "Check",
+            "text": "18 + 24 + 8 = 50, a full box. 40 ÷ 5 = 8. Correct."
+          }
+        ],
+        "answerCheck": "There were 40 blueberry muffins in 5 such boxes."
+      },
+      "zh-Hans": {
+        "strategy": "先求1盒里的蓝莓松饼，再乘5。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画1条线段表示50个松饼。分成草莓18个、巧克力24个和蓝莓。"
+          },
+          {
+            "title": "加起知道的松饼",
+            "text": "用进位加法。18 + 24 = 42。"
+          },
+          {
+            "title": "求1盒里的蓝莓",
+            "text": "蓝莓是盒里剩下的，所以减。50 − 42 = 8。"
+          },
+          {
+            "title": "求5盒里的蓝莓",
+            "text": "每盒有8个，所以乘。5 × 8 = 40。"
+          },
+          {
+            "title": "检查",
+            "text": "18 + 24 + 8 = 50，正好1盒。40 ÷ 5 = 8。正确。"
+          }
+        ],
+        "answerCheck": "5盒里共有40个蓝莓松饼。"
+      }
+    }
   },
   {
     "id": 53,
     "topic": "Four Operations",
-    "question": "Alvin, Bob and Chris have 109 stickers altogether. Alvin has 25. Chris has 2 times as many as Bob. How many stickers does Chris have?",
+    "question": "Alvin, Bob and Chris have 109 stickers altogether. Alvin has 25 stickers. Chris has 2 times as many stickers as Bob. How many stickers does Chris have?",
     "answer": "56",
     "model": "unit-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 56.",
-    "sourcePage": 22
+    "hint": "Lift Alvin's 25 out of the total as the 1st move. The rest is Bob's share plus 2 more shares of the same size, so it divides into 3 equal parts.",
+    "sourcePage": 22,
+    "questionZh": "阿尔文、鲍勃和克里斯一共有109张贴纸。阿尔文有25张贴纸。克里斯的贴纸是鲍勃的2倍。克里斯有多少张贴纸？",
+    "hintZh": "先把阿尔文的 25 张从总数里拿出来。剩下的是鲍勃的 1 份加上同样大小的 2 份，所以要平分成 3 份。",
+    "solution": {
+      "en": {
+        "strategy": "Take away Alvin's stickers, find 1 unit for Bob, then find Chris's 2 units.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 3 bars. Alvin's is 25. Bob's is 1 unit. Chris's is 2 units."
+          },
+          {
+            "title": "Find Chris and Bob",
+            "text": "Take away Alvin's 25. Use subtracting with regrouping. 109 − 25 = 84."
+          },
+          {
+            "title": "Find Bob's stickers",
+            "text": "Bob has 1 unit and Chris has 2 units. That is 3 units. 84 ÷ 3 = 28."
+          },
+          {
+            "title": "Find Chris's stickers",
+            "text": "Chris has 2 units, so add 28 + 28. Use number bonds. 2 + 8 = 10. 26 + 20 = 46. 10 + 46 = 56."
+          },
+          {
+            "title": "Check",
+            "text": "25 + 28 + 56 = 109. 56 is 2 times 28. Correct."
+          }
+        ],
+        "answerCheck": "Chris has 56 stickers."
+      },
+      "zh-Hans": {
+        "strategy": "先减去阿尔文的贴纸，再求鲍勃的1份，最后求克里斯的2份。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画3条线段。阿尔文是25。鲍勃是1份。克里斯是2份。"
+          },
+          {
+            "title": "求克里斯和鲍勃",
+            "text": "减去阿尔文的25张。用退位减法。109 − 25 = 84。"
+          },
+          {
+            "title": "求鲍勃的贴纸",
+            "text": "鲍勃1份，克里斯2份，一共3份。84 ÷ 3 = 28。"
+          },
+          {
+            "title": "求克里斯的贴纸",
+            "text": "克里斯有2份，所以算28 + 28。用数的分合。2 + 8 = 10。26 + 20 = 46。10 + 46 = 56。"
+          },
+          {
+            "title": "检查",
+            "text": "25 + 28 + 56 = 109。56是28的2倍。正确。"
+          }
+        ],
+        "answerCheck": "克里斯有56张贴纸。"
+      }
+    }
   },
   {
     "id": 54,
     "topic": "Length and Mass",
-    "question": "Sally has 7 erasers in a row measuring 28 cm. What is the length of 3 erasers?",
+    "question": "Sally has 7 erasers. She arranges them in a row. The length of the row of erasers is 28 cm long. What is the length of 3 erasers?",
     "answer": "12 cm",
     "model": "mass-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 12 cm.",
-    "sourcePage": 22
+    "hint": "The erasers are identical, so divide 28 cm by the number in the row to price a single eraser, then multiply back up.",
+    "sourcePage": 22,
+    "questionZh": "萨莉有7块橡皮。她把它们排成一行。这行橡皮长28 cm。3块橡皮有多长？",
+    "hintZh": "橡皮一样长，所以先用 28 cm 除以排里的块数，求出 1 块的长度，再乘回去。",
+    "solution": {
+      "en": {
+        "strategy": "Find the length of 1 eraser, then multiply by 3.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw a row of 7 equal erasers. The whole row is 28 cm."
+          },
+          {
+            "title": "Find 1 eraser",
+            "text": "The erasers are the same, so divide. 28 ÷ 7 = 4 cm, because 4 × 7 = 28."
+          },
+          {
+            "title": "Find 3 erasers",
+            "text": "3 erasers are 3 lots of 4 cm, so multiply. 4 × 3 = 12 cm."
+          },
+          {
+            "title": "Check",
+            "text": "The other 4 erasers are 4 × 4 = 16 cm. 12 + 16 = 28 cm. That is the whole row."
+          }
+        ],
+        "answerCheck": "The length of 3 erasers is 12 cm."
+      },
+      "zh-Hans": {
+        "strategy": "先求1块橡皮的长度，再乘3。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画1行7块同样的橡皮。整行长28 cm。"
+          },
+          {
+            "title": "求1块橡皮",
+            "text": "橡皮一样长，所以除。28 ÷ 7 = 4 cm，因为4 × 7 = 28。"
+          },
+          {
+            "title": "求3块橡皮",
+            "text": "3块就是3个4 cm，所以乘。4 × 3 = 12 cm。"
+          },
+          {
+            "title": "检查",
+            "text": "另外4块是4 × 4 = 16 cm。12 + 16 = 28 cm。正好是整行。"
+          }
+        ],
+        "answerCheck": "3块橡皮长12 cm。"
+      }
+    }
   },
   {
     "id": 55,
@@ -185,35 +1265,243 @@
     "question": "Tim is 10 cm taller than Jack. Jack is 5 cm taller than Alex. If Alex is 142 cm tall, how tall is Tim?",
     "answer": "157 cm",
     "model": "mass-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 157 cm.",
-    "sourcePage": 23
+    "hint": "Climb the chain upwards from Alex: add Jack's lead over Alex, then add Tim's lead over Jack. Every figure stays in cm.",
+    "sourcePage": 23,
+    "questionZh": "蒂姆比杰克高 10 cm。杰克比亚历克斯高 5 cm。如果亚历克斯身高 142 cm，蒂姆身高多少？",
+    "hintZh": "从亚历克斯开始一层层往上加：先加杰克比亚历克斯高的部分，再加蒂姆比杰克高的部分。单位一律用 cm。",
+    "solution": {
+      "en": {
+        "strategy": "Start from Alex, find Jack's height, then find Tim's height.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 3 bars. Alex is 142 cm. Jack is 5 cm longer. Tim is 10 cm longer than Jack."
+          },
+          {
+            "title": "Find Jack's height",
+            "text": "Jack is 5 cm taller than Alex, so add. 142 + 5 = 147 cm."
+          },
+          {
+            "title": "Find Tim's height",
+            "text": "Tim is 10 cm taller than Jack. Count on 10 from 147. 147 + 10 = 157 cm."
+          },
+          {
+            "title": "Check",
+            "text": "Work backwards. 157 − 10 = 147 is Jack. 147 − 5 = 142 is Alex. Correct."
+          }
+        ],
+        "answerCheck": "Tim is 157 cm tall."
+      },
+      "zh-Hans": {
+        "strategy": "从亚历克斯开始，先求杰克的身高，再求蒂姆的身高。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画3条线段。亚历克斯是142 cm。杰克长5 cm。蒂姆比杰克长10 cm。"
+          },
+          {
+            "title": "求杰克的身高",
+            "text": "杰克比亚历克斯高5 cm，所以加。142 + 5 = 147 cm。"
+          },
+          {
+            "title": "求蒂姆的身高",
+            "text": "蒂姆比杰克高10 cm。从147往后数10。147 + 10 = 157 cm。"
+          },
+          {
+            "title": "检查",
+            "text": "倒着算。157 − 10 = 147是杰克。147 − 5 = 142是亚历克斯。正确。"
+          }
+        ],
+        "answerCheck": "蒂姆身高157 cm。"
+      }
+    }
   },
   {
     "id": 56,
     "topic": "Length and Mass",
-    "question": "Mrs Drew used 13 kg of flour and packed the rest into 4 bags of 3 kg each. How much flour did she have at first?",
+    "question": "Mrs Drew bought some flour. She used 13 kg and packed the rest into 4 bags of 3 kg each. How much flour did she have at first?",
     "answer": "25 kg",
     "model": "mass-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 25 kg.",
-    "sourcePage": 23
+    "hint": "The packed flour is 4 lots of the same bag mass — work that out, then add the flour she had already used, because the sack started with both.",
+    "sourcePage": 23,
+    "questionZh": "德鲁太太买了一些面粉。她用了13 kg，把剩下的装进4袋，每袋3 kg。她开始时有多少面粉？",
+    "hintZh": "装袋的面粉是 4 袋，每袋质量相同，先算出这部分，再把已经用掉的加回去，因为一开始两部分都在。",
+    "solution": {
+      "en": {
+        "strategy": "Find the flour she packed, then add the flour she used.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar. Split it into 13 kg used and 4 bags of 3 kg."
+          },
+          {
+            "title": "Find the packed flour",
+            "text": "4 bags of 3 kg each, so multiply. 4 × 3 = 12 kg."
+          },
+          {
+            "title": "Find the flour at first",
+            "text": "At first = used + packed. Use adding without regrouping. 13 + 12 = 25 kg."
+          },
+          {
+            "title": "Check",
+            "text": "25 − 13 = 12 kg left to pack. 12 ÷ 3 = 4 bags. Correct."
+          }
+        ],
+        "answerCheck": "She had 25 kg of flour at first."
+      },
+      "zh-Hans": {
+        "strategy": "先求装袋的面粉，再加上用掉的面粉。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画1条线段。分成用掉的13 kg和4袋，每袋3 kg。"
+          },
+          {
+            "title": "求装袋的面粉",
+            "text": "4袋，每袋3 kg，所以乘。4 × 3 = 12 kg。"
+          },
+          {
+            "title": "求原来的面粉",
+            "text": "原来的 = 用掉的 + 装袋的。用不进位加法。13 + 12 = 25 kg。"
+          },
+          {
+            "title": "检查",
+            "text": "25 − 13 = 12 kg要装袋。12 ÷ 3 = 4袋。正确。"
+          }
+        ],
+        "answerCheck": "德鲁太太开始时有25 kg面粉。"
+      }
+    }
   },
   {
     "id": 57,
     "topic": "Length and Mass",
-    "question": "4 bags of flour and 3 bags of sugar have a mass of 39 kg. Each bag of sugar has a mass of 5 kg. What is the mass of each bag of flour?",
+    "question": "4 bags of flour and 3 bags of sugar have a mass of 39 kg. If each bag of sugar has a mass of 5 kg, what is the mass of each bag of flour?",
     "answer": "6 kg",
     "model": "mass-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 6 kg.",
-    "sourcePage": 23
+    "hint": "The sugar's mass can be found on its own, so clear it out of the 39 kg and what is left belongs entirely to the flour. Divide that by the number of flour bags.",
+    "sourcePage": 23,
+    "questionZh": "4袋面粉和3袋糖共重39 kg。如果每袋糖重5 kg，每袋面粉有多重？",
+    "hintZh": "糖的总质量可以单独算出来，从 39 kg 里减掉之后，剩下的全是面粉，再除以面粉的袋数。",
+    "solution": {
+      "en": {
+        "strategy": "Find the sugar's mass, take it away, then share the rest among 4 flour bags.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar for 39 kg. Split it into 4 flour bags and 3 sugar bags."
+          },
+          {
+            "title": "Find the sugar",
+            "text": "Each sugar bag is 5 kg, so multiply. 3 × 5 = 15 kg."
+          },
+          {
+            "title": "Find the flour",
+            "text": "The rest is flour, so subtract. 39 − 15 = 24 kg."
+          },
+          {
+            "title": "Find 1 bag of flour",
+            "text": "4 flour bags share 24 kg equally. 24 ÷ 4 = 6 kg, because 4 × 6 = 24."
+          },
+          {
+            "title": "Check",
+            "text": "4 × 6 = 24 kg of flour. 24 + 15 = 39 kg. Correct."
+          }
+        ],
+        "answerCheck": "Each bag of flour is 6 kg."
+      },
+      "zh-Hans": {
+        "strategy": "先求糖的质量，再减去它，最后把剩下的平均分给4袋面粉。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画1条线段表示39 kg。分成4袋面粉和3袋糖。"
+          },
+          {
+            "title": "求糖",
+            "text": "每袋糖5 kg，所以乘。3 × 5 = 15 kg。"
+          },
+          {
+            "title": "求面粉",
+            "text": "剩下的是面粉，所以减。39 − 15 = 24 kg。"
+          },
+          {
+            "title": "求1袋面粉",
+            "text": "4袋面粉平分24 kg。24 ÷ 4 = 6 kg，因为4 × 6 = 24。"
+          },
+          {
+            "title": "检查",
+            "text": "4 × 6 = 24 kg面粉。24 + 15 = 39 kg。正确。"
+          }
+        ],
+        "answerCheck": "每袋面粉重6 kg。"
+      }
+    }
   },
   {
     "id": 58,
     "topic": "Length and Mass",
-    "question": "There was 39 kg of flour in a sack. Mrs Taylor used 13 kg and packed the rest into bags of 2 kg each. How many bags did she have?",
+    "question": "There was 39 kg of flour in a sack. Mrs Taylor used 13 kg and packed the rest into small bags of 2 kg each. How many bags of flour did she have?",
     "answer": "13",
     "model": "mass-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 13.",
-    "sourcePage": 24
+    "hint": "Only the flour still in the sack after her cooking gets packed, so subtract before dividing, and divide by the mass of a single bag.",
+    "sourcePage": 24,
+    "questionZh": "1个麻袋里有39 kg面粉。泰勒太太用了13 kg，把剩下的装进小袋，每小袋2 kg。她装了多少袋面粉？",
+    "hintZh": "只有她用剩的面粉才拿去装袋，所以先减后除，除数是每袋的质量。",
+    "solution": {
+      "en": {
+        "strategy": "Find the flour left to pack, then see how many 2 kg bags it fills.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar for 39 kg. Mark 13 kg used. The rest is 2 kg bags."
+          },
+          {
+            "title": "Split with number bonds",
+            "text": "Only the rest is packed, so find 39 − 13. Split 39 into 30 and 9. Split 13 into 10 and 3."
+          },
+          {
+            "title": "Find the packed flour",
+            "text": "Take ones from ones: 9 − 3 = 6. Take tens from tens: 30 − 10 = 20. 6 + 20 = 26 kg."
+          },
+          {
+            "title": "Find the bags",
+            "text": "Each bag holds 2 kg, so divide. 26 ÷ 2 = 13, because 2 × 13 = 26."
+          },
+          {
+            "title": "Check",
+            "text": "13 bags of 2 kg make 26 kg. 26 + 13 = 39 kg. That is the whole sack."
+          }
+        ],
+        "answerCheck": "She had 13 bags of flour."
+      },
+      "zh-Hans": {
+        "strategy": "先求要装袋的面粉，再看能装几个2 kg的小袋。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画1条线段表示39 kg。标出用掉的13 kg。其余是每袋2 kg的小袋。"
+          },
+          {
+            "title": "用数的分合拆数",
+            "text": "只有剩下的才装袋，所以算39 − 13。39分成30和9。13分成10和3。"
+          },
+          {
+            "title": "求装袋的面粉",
+            "text": "个位减个位：9 − 3 = 6。整十减整十：30 − 10 = 20。6 + 20 = 26 kg。"
+          },
+          {
+            "title": "求袋数",
+            "text": "每袋装2 kg，所以除。26 ÷ 2 = 13，因为2 × 13 = 26。"
+          },
+          {
+            "title": "检查",
+            "text": "13袋每袋2 kg是26 kg。26 + 13 = 39 kg。正好是整麻袋。"
+          }
+        ],
+        "answerCheck": "泰勒太太装了13袋面粉。"
+      }
+    }
   },
   {
     "id": 59,
@@ -221,71 +1509,479 @@
     "question": "A jackfruit is 250 g heavier than a durian. If the jackfruit is 590 g, what is the mass of 2 similar durians?",
     "answer": "680 g",
     "model": "mass-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 680 g.",
-    "sourcePage": 24
+    "hint": "The jackfruit is the heavier fruit, so the durian sits 250 g below 590 g. Double the durian, never the jackfruit.",
+    "sourcePage": 24,
+    "questionZh": "一个菠萝蜜比一个榴莲重 250 g。如果菠萝蜜重 590 g，2 个相同的榴莲质量是多少？",
+    "hintZh": "菠萝蜜更重，所以榴莲比 590 g 轻 250 g。要加倍的是榴莲的质量，不是菠萝蜜的。",
+    "solution": {
+      "en": {
+        "strategy": "Find the mass of 1 durian, then add 2 of them.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 2 bars. The jackfruit is 590 g. The durian is 250 g shorter."
+          },
+          {
+            "title": "Find 1 durian",
+            "text": "The durian is 250 g lighter, so subtract. 590 − 250 = 340 g."
+          },
+          {
+            "title": "Find 2 durians",
+            "text": "2 durians are 340 g and 340 g, so add. 340 + 340 = 680 g."
+          },
+          {
+            "title": "Check",
+            "text": "680 g shared by 2 is 340 g. 340 + 250 = 590 g. That is the jackfruit."
+          }
+        ],
+        "answerCheck": "The mass of 2 similar durians is 680 g."
+      },
+      "zh-Hans": {
+        "strategy": "先求1个榴莲的质量，再把2个加起来。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画2条线段。菠萝蜜是590 g。榴莲短250 g。"
+          },
+          {
+            "title": "求1个榴莲",
+            "text": "榴莲轻250 g，所以减。590 − 250 = 340 g。"
+          },
+          {
+            "title": "求2个榴莲",
+            "text": "2个榴莲是340 g加340 g，所以加。340 + 340 = 680 g。"
+          },
+          {
+            "title": "检查",
+            "text": "680 g平分成2份是340 g。340 + 250 = 590 g。正好是菠萝蜜。"
+          }
+        ],
+        "answerCheck": "2个相同的榴莲重680 g。"
+      }
+    }
   },
   {
     "id": 60,
     "topic": "Fractions",
-    "question": "Mrs Blake gave 2/7 of a watermelon to a neighbour and her children ate 3/7. What fraction of the watermelon was left?",
+    "question": "Mrs Blake bought a watermelon. She gave 2/7 of the watermelon to the neighbour and her children ate 3/7 of the watermelon. What fraction of the watermelon was left?",
     "answer": "2/7",
     "model": "fraction-of-remainder",
-    "hint": "Write the known quantities, choose the operation signs, then check against 2/7.",
-    "sourcePage": 24
+    "hint": "The uncut watermelon is 7/7. Both the neighbour's share and the children's share come off that same whole.",
+    "sourcePage": 24,
+    "questionZh": "布莱克太太买了1个西瓜。她把西瓜的2/7送给邻居，她的孩子们吃了西瓜的3/7。还剩这个西瓜的几分之几？",
+    "hintZh": "完整的西瓜是 7/7。邻居的那份和孩子吃的那份都要从这个整体里减去。",
+    "solution": {
+      "en": {
+        "strategy": "Add the parts that are gone, then take them from the whole melon.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar cut into 7 equal parts. 2 parts for the neighbour. 3 parts for the children."
+          },
+          {
+            "title": "Add the parts gone",
+            "text": "Both parts left the melon, so add. 2/7 + 3/7 = 5/7."
+          },
+          {
+            "title": "Find the part left",
+            "text": "1 whole = 7/7. Take away the parts gone. 7/7 − 5/7 = 2/7."
+          },
+          {
+            "title": "Check",
+            "text": "2/7 + 3/7 + 2/7 = 7/7. That is the whole watermelon."
+          }
+        ],
+        "answerCheck": "2/7 of the watermelon was left."
+      },
+      "zh-Hans": {
+        "strategy": "先把拿走的部分加起来，再从整个西瓜里减去。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画1条线段，平均分成7份。邻居2份。孩子们3份。"
+          },
+          {
+            "title": "加起拿走的部分",
+            "text": "这2部分都没有了，所以加。2/7 + 3/7 = 5/7。"
+          },
+          {
+            "title": "求剩下的部分",
+            "text": "1个整体 = 7/7。减去拿走的部分。7/7 − 5/7 = 2/7。"
+          },
+          {
+            "title": "检查",
+            "text": "2/7 + 3/7 + 2/7 = 7/7。正好是整个西瓜。"
+          }
+        ],
+        "answerCheck": "还剩这个西瓜的2/7。"
+      }
+    }
   },
   {
     "id": 61,
     "topic": "Fractions",
-    "question": "A shepherd’s pie was cut into equal pieces. Anna ate 2, Aaron ate 4 and Adele ate 3. There were 2 pieces left. What fraction was eaten?",
+    "question": "A shepherd’s pie was cut into equal pieces. Anna ate 2 pieces, Aaron ate 4 pieces and Adele ate 3 pieces. There were 2 pieces left. What fraction of the shepherd’s pie was eaten?",
     "answer": "9/11",
     "model": "fraction-of-remainder",
-    "hint": "Write the known quantities, choose the operation signs, then check against 9/11.",
-    "sourcePage": 25
+    "hint": "Nobody states the number of pieces, so build it: the 3 helpings plus the leftovers make the denominator, and the eaten pieces make the numerator.",
+    "sourcePage": 25,
+    "questionZh": "1个牧羊人派被切成大小相同的几块。安娜吃了2块，亚伦吃了4块，阿黛尔吃了3块。还剩2块。吃掉的是这个派的几分之几？",
+    "hintZh": "题目没有直接给出总块数，要自己算：3 人吃的加上剩下的就是分母，吃掉的块数就是分子。",
+    "solution": {
+      "en": {
+        "strategy": "Find all the pieces, find the pieces eaten, then make the fraction.",
+        "steps": [
+          {
+            "title": "Find all the pieces",
+            "text": "The pie is the pieces eaten plus the pieces left. 2 + 4 + 3 + 2 = 11."
+          },
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar of 11 equal pieces. Mark Anna 2, Aaron 4, Adele 3 and 2 left."
+          },
+          {
+            "title": "Find the pieces eaten",
+            "text": "Add what the 3 children ate. 2 + 4 + 3 = 9."
+          },
+          {
+            "title": "Make the fraction",
+            "text": "Total → 11. Eaten → 9. So the fraction eaten is 9/11."
+          },
+          {
+            "title": "Check",
+            "text": "2 of 11 pieces are left, so 2/11 is left. 9/11 + 2/11 = 11/11, the whole pie."
+          }
+        ],
+        "answerCheck": "9/11 of the shepherd's pie was eaten."
+      },
+      "zh-Hans": {
+        "strategy": "先求一共几块，再求吃掉几块，最后写出分数。",
+        "steps": [
+          {
+            "title": "求一共几块",
+            "text": "整个派 = 吃掉的块数 + 剩下的块数。2 + 4 + 3 + 2 = 11。"
+          },
+          {
+            "title": "画图",
+            "text": "画1条线段，平均分成11块。标出安娜2块、亚伦4块、阿黛尔3块和剩下2块。"
+          },
+          {
+            "title": "求吃掉几块",
+            "text": "把3人吃的加起来。2 + 4 + 3 = 9。"
+          },
+          {
+            "title": "写出分数",
+            "text": "总数 → 11。吃掉 → 9。所以吃掉的是9/11。"
+          },
+          {
+            "title": "检查",
+            "text": "11块剩2块，剩下2/11。9/11 + 2/11 = 11/11，正好是整个派。"
+          }
+        ],
+        "answerCheck": "吃掉的是这个派的9/11。"
+      }
+    }
   },
   {
     "id": 62,
     "topic": "Fractions",
-    "question": "Andy has some erasers. 4/7 are blue and 1/7 are green. The rest are white. What fraction are white?",
-    "answer": "2/7",
+    "question": "Andy has some erasers. 2/13 of the erasers are blue and 4/13 of the erasers are green. The rest are white. What fraction of the erasers are white?",
+    "answer": "7/13",
     "model": "fraction-of-remainder",
-    "hint": "Write the known quantities, choose the operation signs, then check against 2/7.",
-    "sourcePage": 25
+    "hint": "Blue and green already share a denominator, so combine them and take the result off 13/13.",
+    "sourcePage": 25,
+    "questionZh": "安迪有一些橡皮。其中2/13是蓝色的，4/13是绿色的，其余是白色的。白色橡皮占全部橡皮的几分之几？",
+    "hintZh": "蓝色和绿色的分母相同，先把它们合起来，再用 13/13 减去。",
+    "solution": {
+      "en": {
+        "strategy": "Add blue and green, then take them from the whole.",
+        "steps": [
+          {
+            "title": "Add blue and green",
+            "text": "Blue and green have the same bottom number, so add the tops. 2/13 + 4/13 = 6/13."
+          },
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar of 13 equal parts. Blue is 2 parts. Green is 4 parts. The rest is white."
+          },
+          {
+            "title": "Find the white part",
+            "text": "1 whole = 13/13. White is the rest, so subtract. 13/13 − 6/13 = 7/13."
+          },
+          {
+            "title": "Check",
+            "text": "2/13 + 4/13 + 7/13 = 13/13. That is all the erasers."
+          }
+        ],
+        "answerCheck": "7/13 of the erasers are white."
+      },
+      "zh-Hans": {
+        "strategy": "先把蓝色和绿色加起来，再从整体里减去。",
+        "steps": [
+          {
+            "title": "蓝色加绿色",
+            "text": "蓝色和绿色的分母一样，所以分子相加。2/13 + 4/13 = 6/13。"
+          },
+          {
+            "title": "画图",
+            "text": "画1条线段，平均分成13份。蓝色2份。绿色4份。其余是白色。"
+          },
+          {
+            "title": "求白色部分",
+            "text": "1个整体 = 13/13。白色是剩下的，所以减。13/13 − 6/13 = 7/13。"
+          },
+          {
+            "title": "检查",
+            "text": "2/13 + 4/13 + 7/13 = 13/13。正好是全部橡皮。"
+          }
+        ],
+        "answerCheck": "白色橡皮占全部橡皮的7/13。"
+      }
+    }
   },
   {
     "id": 63,
     "topic": "Volume",
-    "question": "Container A has 4 litres more detergent than B. B has 2 litres more than C. If A has 15 litres, how many litres are in the 3 containers?",
+    "question": "There are 3 containers of detergent. Container A has 4 litres of detergent more than container B. Container B has 2 litres of detergent more than container C. If there are 15 litres of detergent in container A, how many litres of detergent are there in the 3 containers?",
     "answer": "35 litres",
     "model": "mass-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 35 litres.",
-    "sourcePage": 25
+    "hint": "A is the largest and the only amount given, so step downwards: B is 4 below A and C is 2 below B. Add all 3 containers at the end.",
+    "sourcePage": 25,
+    "questionZh": "有3个装洗涤剂的容器。A容器比B容器多4 L洗涤剂。B容器比C容器多2 L洗涤剂。如果A容器里有15 L洗涤剂，3个容器里一共有多少升洗涤剂？",
+    "hintZh": "A 最多而且是唯一已知的，所以要往下推：B 比 A 少 4 升，C 比 B 少 2 升。最后把 3 个容器加起来。",
+    "solution": {
+      "en": {
+        "strategy": "Step down from A to find B and C, then add all 3 containers.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 3 bars. A is 15 litres. B is 4 litres shorter. C is 2 litres shorter than B."
+          },
+          {
+            "title": "Find B",
+            "text": "B has 4 litres less than A, so subtract. 15 − 4 = 11 litres."
+          },
+          {
+            "title": "Find C",
+            "text": "C has 2 litres less than B, so subtract. 11 − 2 = 9 litres."
+          },
+          {
+            "title": "Add all 3",
+            "text": "Add B and C first. 11 + 9 = 20. Then add A. 15 + 20 = 35 litres."
+          },
+          {
+            "title": "Check",
+            "text": "15 − 11 = 4 and 11 − 9 = 2. 15 + 11 + 9 = 35 litres. Correct."
+          }
+        ],
+        "answerCheck": "There are 35 litres of detergent in the 3 containers."
+      },
+      "zh-Hans": {
+        "strategy": "从A往下求出B和C，再把3个容器加起来。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画3条线段。A是15 L。B短4 L。C比B短2 L。"
+          },
+          {
+            "title": "求B",
+            "text": "B比A少4 L，所以减。15 − 4 = 11 L。"
+          },
+          {
+            "title": "求C",
+            "text": "C比B少2 L，所以减。11 − 2 = 9 L。"
+          },
+          {
+            "title": "3个相加",
+            "text": "先加B和C。11 + 9 = 20。再加A。15 + 20 = 35 L。"
+          },
+          {
+            "title": "检查",
+            "text": "15 − 11 = 4，11 − 9 = 2。15 + 11 + 9 = 35 L。正确。"
+          }
+        ],
+        "answerCheck": "3个容器里一共有35 L洗涤剂。"
+      }
+    }
   },
   {
     "id": 64,
     "topic": "Volume",
-    "question": "Betty collected 8 pails of rainwater with 7 litres in each. She used 12 litres. How many litres were left?",
+    "question": "Betty collected 8 pails of rainwater. Each pail contained 7 litres of water. She used 12 litres of rainwater. How many litres of rainwater were left?",
     "answer": "44 litres",
     "model": "mass-bar",
-    "hint": "Write the known quantities, choose the operation signs, then check against 44 litres.",
-    "sourcePage": 26
+    "hint": "Start with the pails: multiply to find how much rain she gathered, then take away what she used. Keep every figure in litres.",
+    "sourcePage": 26,
+    "questionZh": "贝蒂收集了8桶雨水，每桶有7 L水。她用了12 L雨水。还剩多少升雨水？",
+    "hintZh": "先算桶数：用乘法求出收集到的雨水，再减去用掉的。所有数字都用升。",
+    "solution": {
+      "en": {
+        "strategy": "Find all the rainwater, then take away the 12 litres she used.",
+        "steps": [
+          {
+            "title": "Find all the rainwater",
+            "text": "8 pails with 7 litres each, so multiply. 8 × 7 = 56 litres."
+          },
+          {
+            "title": "Split with number bonds",
+            "text": "She used 12 litres, so find 56 − 12. Split 56 into 50 and 6. Split 12 into 10 and 2."
+          },
+          {
+            "title": "Find the water left",
+            "text": "Take ones from ones: 6 − 2 = 4. Take tens from tens: 50 − 10 = 40. 4 + 40 = 44 litres."
+          },
+          {
+            "title": "Check",
+            "text": "Put back the water she used. 44 + 12 = 56 litres. 56 ÷ 7 = 8 pails. Correct."
+          }
+        ],
+        "answerCheck": "44 litres of rainwater were left."
+      },
+      "zh-Hans": {
+        "strategy": "先求全部雨水，再减去用掉的12 L。",
+        "steps": [
+          {
+            "title": "求全部雨水",
+            "text": "8桶，每桶7 L，所以乘。8 × 7 = 56 L。"
+          },
+          {
+            "title": "用数的分合拆数",
+            "text": "她用了12 L，所以算56 − 12。56分成50和6。12分成10和2。"
+          },
+          {
+            "title": "求剩下的水",
+            "text": "个位减个位：6 − 2 = 4。整十减整十：50 − 10 = 40。4 + 40 = 44 L。"
+          },
+          {
+            "title": "检查",
+            "text": "加回用掉的水。44 + 12 = 56 L。56 ÷ 7 = 8桶。正确。"
+          }
+        ],
+        "answerCheck": "还剩44 L雨水。"
+      }
+    }
   },
   {
     "id": 65,
     "topic": "Money",
-    "question": "Pencils are sold at 3 for $2. How many pencils can Tom buy with $12?",
+    "question": "At a shop, pencils are sold at 3 for $2. How many pencils can Tom buy if he has $12?",
     "answer": "18",
     "model": "money-units",
-    "hint": "Write the known quantities, choose the operation signs, then check against 18.",
-    "sourcePage": 26
+    "hint": "Pencils are priced in sets, not singly. Work out how many $2 sets $12 buys, then turn sets into pencils.",
+    "sourcePage": 26,
+    "questionZh": "在一家商店里，铅笔每3支卖$2。如果汤姆有$12，他能买多少支铅笔？",
+    "hintZh": "铅笔是按组卖的，不是按支卖。先算出 $12 能买几组 $2 的一组，再把组数换成支数。",
+    "solution": {
+      "en": {
+        "strategy": "Find how many $2 sets Tom can buy, then change sets into pencils.",
+        "steps": [
+          {
+            "title": "Find the sets",
+            "text": "1 set is 3 pencils for $2. Divide to see how many sets $12 buys. 12 ÷ 2 = 6, because 2 × 6 = 12."
+          },
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar for $12. Cut it into 6 parts of $2. Each part is 3 pencils."
+          },
+          {
+            "title": "Find the pencils",
+            "text": "6 sets of 3 pencils, so multiply. 6 × 3 = 18."
+          },
+          {
+            "title": "Check",
+            "text": "18 pencils make 18 ÷ 3 = 6 sets. 6 sets cost 6 × $2 = $12. Correct."
+          }
+        ],
+        "answerCheck": "Tom can buy 18 pencils."
+      },
+      "zh-Hans": {
+        "strategy": "先求汤姆能买几组$2的铅笔，再把组数变成支数。",
+        "steps": [
+          {
+            "title": "求组数",
+            "text": "1组是3支，卖$2。用除法看$12能买几组。12 ÷ 2 = 6，因为2 × 6 = 12。"
+          },
+          {
+            "title": "画图",
+            "text": "画1条线段表示$12。分成6段，每段$2。每段是3支铅笔。"
+          },
+          {
+            "title": "求铅笔支数",
+            "text": "6组，每组3支，所以乘。6 × 3 = 18。"
+          },
+          {
+            "title": "检查",
+            "text": "18支是18 ÷ 3 = 6组。6组要6 × $2 = $12。正确。"
+          }
+        ],
+        "answerCheck": "汤姆能买18支铅笔。"
+      }
+    }
   },
   {
     "id": 66,
     "topic": "Money",
-    "question": "A cap cost $9 and sunglasses cost $22. During a sale, both prices were reduced by $3. What was the total sale price?",
+    "question": "A cap cost $9 and a pair of sunglasses cost $22. During a sale, the prices of all items were reduced by $3. How much would it cost to buy the cap and the pair of sunglasses during the sale?",
     "answer": "$25",
     "model": "money-units",
-    "hint": "Write the known quantities, choose the operation signs, then check against $25.",
-    "sourcePage": 26
+    "hint": "The reduction hits each item separately, so lower both prices before adding them — the total falls by the cut applied to a pair of items.",
+    "sourcePage": 26,
+    "questionZh": "1顶帽子$9，1副太阳镜$22。促销期间，所有商品都降价$3。促销期间买这顶帽子和这副太阳镜共要多少钱？",
+    "hintZh": "降价对每件商品各减一次，所以要先把两件的价钱各减 $3，再相加。",
+    "solution": {
+      "en": {
+        "strategy": "Take $3 off each item, then add the 2 sale prices.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar for the cap $9 and the sunglasses $22. Cut $3 off each item."
+          },
+          {
+            "title": "Find the cap's sale price",
+            "text": "The cap is $3 cheaper, so subtract. $9 − $3 = $6."
+          },
+          {
+            "title": "Find the sunglasses' sale price",
+            "text": "The sunglasses are $3 cheaper too. Count back 3 from 22: 21, 20, 19. $22 − $3 = $19."
+          },
+          {
+            "title": "Add the sale prices",
+            "text": "Use adding with regrouping. $19 + $6 = $25."
+          },
+          {
+            "title": "Check",
+            "text": "Before the sale: $9 + $22 = $31. Each item lost $3, so $6 in all. $31 − $6 = $25."
+          }
+        ],
+        "answerCheck": "It would cost $25."
+      },
+      "zh-Hans": {
+        "strategy": "每件商品减去$3，再把2个促销价加起来。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画1条线段表示帽子$9和太阳镜$22。每件商品去掉$3。"
+          },
+          {
+            "title": "求帽子的促销价",
+            "text": "帽子便宜$3，所以减。$9 − $3 = $6。"
+          },
+          {
+            "title": "求太阳镜的促销价",
+            "text": "太阳镜也便宜$3。从22往回数3：21，20，19。$22 − $3 = $19。"
+          },
+          {
+            "title": "把促销价加起来",
+            "text": "用进位加法。$19 + $6 = $25。"
+          },
+          {
+            "title": "检查",
+            "text": "促销前：$9 + $22 = $31。每件少$3，共少$6。$31 − $6 = $25。"
+          }
+        ],
+        "answerCheck": "促销期间买这2件共要$25。"
+      }
+    }
   },
   {
     "id": 67,
@@ -293,34 +1989,234 @@
     "question": "A pen and a pencil cost $9. 2 similar pens cost $8. How much does the pencil cost?",
     "answer": "$5",
     "model": "money-units",
-    "hint": "Write the known quantities, choose the operation signs, then check against $5.",
-    "sourcePage": 27
+    "hint": "Use the pens-only fact 1st: a matching pair costing $8 tells you a single pen's price, and the pencil is the leftover of $9.",
+    "sourcePage": 27,
+    "questionZh": "一支钢笔和一支铅笔共 $9。2 支相同的钢笔共 $8。一支铅笔多少钱？",
+    "hintZh": "先用只讲笔的那句话：一对相同的笔卖 $8，可以求出 1 支笔的价钱，铅笔就是 $9 里剩下的部分。",
+    "solution": {
+      "en": {
+        "strategy": "Find the price of 1 pen, then take it from $9.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 2 bars. Bar 1 is a pen and a pencil: $9. Bar 2 is 2 pens: $8."
+          },
+          {
+            "title": "Find 1 pen",
+            "text": "The 2 pens are the same, so divide. $8 ÷ 2 = $4."
+          },
+          {
+            "title": "Find the pencil",
+            "text": "The pen and pencil cost $9. Take away the pen's price. $9 − $4 = $5."
+          },
+          {
+            "title": "Check",
+            "text": "$4 + $5 = $9. 2 × $4 = $8. Both facts match."
+          }
+        ],
+        "answerCheck": "The pencil costs $5."
+      },
+      "zh-Hans": {
+        "strategy": "先求1支钢笔的价钱，再从$9里减去。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画2条线段。第1条是钢笔和铅笔：$9。第2条是2支钢笔：$8。"
+          },
+          {
+            "title": "求1支钢笔",
+            "text": "2支钢笔一样，所以除。$8 ÷ 2 = $4。"
+          },
+          {
+            "title": "求铅笔",
+            "text": "钢笔和铅笔共$9。减去钢笔的价钱。$9 − $4 = $5。"
+          },
+          {
+            "title": "检查",
+            "text": "$4 + $5 = $9。2 × $4 = $8。2个条件都符合。"
+          }
+        ],
+        "answerCheck": "1支铅笔$5。"
+      }
+    }
   },
   {
     "id": 68,
     "topic": "Money",
-    "question": "A book costs $5, a pencil costs $2 and a pencil box costs $8. Jill needs $3 more to buy all the items. How much money does she have now?",
+    "question": "A book costs $5, a pencil costs $2 and a pencil box costs $8. Jill wants to buy all the items but she needs $3 more. How much money does Jill have now?",
     "answer": "$12",
     "model": "money-units",
-    "hint": "Write the known quantities, choose the operation signs, then check against $12.",
-    "sourcePage": 27
+    "hint": "Add the 3 prices into a bill, then read the wording carefully — needing more money means her purse sits below that bill, not above it.",
+    "sourcePage": 27,
+    "questionZh": "1本书$5，1支铅笔$2，1个铅笔盒$8。吉尔想买下所有这些东西，但她还差$3。吉尔现在有多少钱？",
+    "hintZh": "先把 3 样东西的价钱加成总价，再注意题目的说法：还差钱说明她的钱比总价少，而不是多。",
+    "solution": {
+      "en": {
+        "strategy": "Add the 3 prices, then take away the $3 Jill still needs.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar for the book $5, pencil $2 and pencil box $8. Draw Jill's money $3 shorter."
+          },
+          {
+            "title": "Find the cost of all",
+            "text": "Add the 3 prices. Use number bonds. $2 + $8 = $10. $10 + $5 = $15."
+          },
+          {
+            "title": "Find Jill's money",
+            "text": "She needs $3 more, so she has less than $15. Count back 3: 14, 13, 12. $15 − $3 = $12."
+          },
+          {
+            "title": "Check",
+            "text": "Jill's $12 + $3 = $15. That buys all 3 items. Correct."
+          }
+        ],
+        "answerCheck": "Jill has $12 now."
+      },
+      "zh-Hans": {
+        "strategy": "先把3个价钱加起来，再减去吉尔还差的$3。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画1条线段表示书$5、铅笔$2和铅笔盒$8。吉尔的钱画短$3。"
+          },
+          {
+            "title": "求总价",
+            "text": "把3个价钱加起来。用数的分合。$2 + $8 = $10。$10 + $5 = $15。"
+          },
+          {
+            "title": "求吉尔的钱",
+            "text": "她还差$3，所以比$15少。往回数3：14，13，12。$15 − $3 = $12。"
+          },
+          {
+            "title": "检查",
+            "text": "吉尔的$12 + $3 = $15。正好能买下3样东西。正确。"
+          }
+        ],
+        "answerCheck": "吉尔现在有$12。"
+      }
+    }
   },
   {
     "id": 69,
     "topic": "Money",
-    "question": "Mary bought 5 mangoes for $10. How much would 9 mangoes cost?",
+    "question": "Mary bought 5 mangoes for $10. How much would it cost to buy 9 mangoes?",
     "answer": "$18",
     "model": "money-units",
-    "hint": "Write the known quantities, choose the operation signs, then check against $18.",
-    "sourcePage": 27
+    "hint": "5 mangoes for $10 tells you the price of a single mango — divide before you scale up to 9.",
+    "sourcePage": 27,
+    "questionZh": "玛丽花$10买了5个芒果。买9个芒果要多少钱？",
+    "hintZh": "$10 买 5 个芒果，先除出 1 个芒果的价钱，再乘以 9。",
+    "solution": {
+      "en": {
+        "strategy": "Find the cost of 1 mango, then multiply by 9.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 9 equal boxes for 9 mangoes. 5 of them cost $10."
+          },
+          {
+            "title": "Find 1 mango",
+            "text": "5 mangoes cost $10. Divide to find 1 mango. $10 ÷ 5 = $2, because 2 × 5 = 10."
+          },
+          {
+            "title": "Find 9 mangoes",
+            "text": "9 mangoes cost 9 lots of $2, so multiply. 9 × $2 = $18."
+          },
+          {
+            "title": "Check",
+            "text": "$18 ÷ 9 = $2 for each mango. 5 × $2 = $10. That matches the question."
+          }
+        ],
+        "answerCheck": "It would cost $18 to buy 9 mangoes."
+      },
+      "zh-Hans": {
+        "strategy": "先求1个芒果的价钱，再乘9。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画9个同样的格子表示9个芒果。其中5个共$10。"
+          },
+          {
+            "title": "求1个芒果",
+            "text": "5个芒果$10。用除法求1个。$10 ÷ 5 = $2，因为2 × 5 = 10。"
+          },
+          {
+            "title": "求9个芒果",
+            "text": "9个芒果是9个$2，所以乘。9 × $2 = $18。"
+          },
+          {
+            "title": "检查",
+            "text": "$18 ÷ 9 = $2，每个$2。5 × $2 = $10。和题目相符。"
+          }
+        ],
+        "answerCheck": "买9个芒果要$18。"
+      }
+    }
   },
   {
     "id": 70,
     "topic": "Money",
-    "question": "A book cost $8. Betty bought 5 books and paid with $50. Her change was in $2 notes only. How many $2 notes did she receive?",
+    "question": "A book cost $8. Betty bought 5 such books and gave the cashier a $50 note. The cashier gave her the change in $2 notes only. How many $2 notes did she receive in change?",
     "answer": "5",
     "model": "money-units",
-    "hint": "Write the known quantities, choose the operation signs, then check against 5.",
-    "sourcePage": 28
+    "hint": "Multiply to price the books, subtract that from what she handed the cashier, then see how many $2 fit into the change.",
+    "sourcePage": 28,
+    "questionZh": "每本书$8。贝蒂买了5本这样的书，给了收银员1张$50的钞票。收银员找给她的零钱全是$2的钞票。她收到了多少张$2的钞票？",
+    "hintZh": "先乘出这些书的总价，用她付出的钱减去它得到找零，再看找零里能装下多少张 $2。",
+    "solution": {
+      "en": {
+        "strategy": "Find the cost of 5 books, find the change, then count the $2 notes.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar for $50. Mark 5 books of $8 and the change."
+          },
+          {
+            "title": "Find the cost of the books",
+            "text": "5 books at $8 each, so multiply. 5 × $8 = $40."
+          },
+          {
+            "title": "Find the change",
+            "text": "The change is what is left of $50. Use subtracting without regrouping. $50 − $40 = $10."
+          },
+          {
+            "title": "Count the $2 notes",
+            "text": "Divide $10 into $2 notes. 10 ÷ 2 = 5, because 5 notes of $2 make $10."
+          },
+          {
+            "title": "Check",
+            "text": "5 × $2 = $10 change. $40 + $10 = $50. That is the note she gave."
+          }
+        ],
+        "answerCheck": "She received 5 $2 notes in change."
+      },
+      "zh-Hans": {
+        "strategy": "先求5本书的价钱，再求找回的零钱，最后数$2钞票的张数。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画1条线段表示$50。标出5本书，每本$8，还有零钱。"
+          },
+          {
+            "title": "求书的价钱",
+            "text": "5本书，每本$8，所以乘。5 × $8 = $40。"
+          },
+          {
+            "title": "求零钱",
+            "text": "零钱是$50剩下的部分。用不退位减法。$50 − $40 = $10。"
+          },
+          {
+            "title": "数$2钞票",
+            "text": "把$10换成$2的钞票。10 ÷ 2 = 5，因为5张$2是$10。"
+          },
+          {
+            "title": "检查",
+            "text": "5 × $2 = $10零钱。$40 + $10 = $50。正好是她给的钞票。"
+          }
+        ],
+        "answerCheck": "贝蒂收到了5张$2的钞票。"
+      }
+    }
   }
 ]

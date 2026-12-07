@@ -5,7 +5,63 @@
     "question": "Tom has 18 oranges. Mary has 17 oranges. How many oranges do they have altogether?",
     "answer": "35",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Nobody loses oranges in this story, so Tom's 18 and Mary's 17 go into a single pile and get added.",
+    "questionZh": "汤姆有18个橙子。玛丽有17个橙子。他们一共有多少个橙子？",
+    "hintZh": "这个故事里没有人失去橙子，所以把汤姆的 18 个和玛丽的 17 个合成一堆相加。",
+    "solution": {
+      "en": {
+        "strategy": "Add Tom's oranges and Mary's oranges to find the total.",
+        "steps": [
+          {
+            "title": "Know what to do",
+            "text": "We want the total for both children. So we add. 18 + 17 = ?"
+          },
+          {
+            "title": "Split the numbers",
+            "text": "Use number bonds to make 10. 18 = 15 + 3. 17 = 10 + 7."
+          },
+          {
+            "title": "Make 10",
+            "text": "3 and 7 go together well. 3 + 7 = 10."
+          },
+          {
+            "title": "Add the rest",
+            "text": "Add the other parts. 15 + 10 = 25. Then add the 10 we made. 10 + 25 = 35."
+          },
+          {
+            "title": "Check",
+            "text": "Take Mary's oranges away from the total. 35 − 17 = 18. That is Tom's oranges."
+          }
+        ],
+        "answerCheck": "They have 35 oranges altogether."
+      },
+      "zh-Hans": {
+        "strategy": "把汤姆的橙子和玛丽的橙子加起来，求总数。",
+        "steps": [
+          {
+            "title": "想想怎么做",
+            "text": "要求2个人一共有多少，所以用加法。18 + 17 = ？"
+          },
+          {
+            "title": "拆数",
+            "text": "用数的分解来凑10。18 = 15 + 3。17 = 10 + 7。"
+          },
+          {
+            "title": "凑10",
+            "text": "3和7正好凑成10。3 + 7 = 10。"
+          },
+          {
+            "title": "加剩下的",
+            "text": "把其他部分加起来。15 + 10 = 25。再加上凑成的10。10 + 25 = 35。"
+          },
+          {
+            "title": "检查",
+            "text": "从总数里减去玛丽的橙子。35 − 17 = 18。正好是汤姆的橙子。"
+          }
+        ],
+        "answerCheck": "他们一共有35个橙子。"
+      }
+    }
   },
   {
     "id": 2,
@@ -13,7 +69,63 @@
     "question": "Peter has 24 stickers. Jane has 9 stickers more than him. How many stickers do they have altogether?",
     "answer": "57",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Jane's amount is not given directly: build it from Peter's 24 plus the extra 9, then combine both children's stickers.",
+    "questionZh": "彼得有24张贴纸。简比他多9张贴纸。他们一共有多少张贴纸？",
+    "hintZh": "简的数量没有直接给出：先用彼得的 24 张加上多出的 9 张，再把 2 人的贴纸合起来。",
+    "solution": {
+      "en": {
+        "strategy": "Find Jane's stickers first, then add both children's stickers.",
+        "steps": [
+          {
+            "title": "Find Jane's stickers",
+            "text": "Jane has 9 more than Peter, so add 9. Count on 9 from 24 to 33. 24 + 9 = 33."
+          },
+          {
+            "title": "Split the numbers",
+            "text": "We want the total, so add 24 + 33. Use number bonds. 24 = 20 + 4. 33 = 30 + 3."
+          },
+          {
+            "title": "Add the ones",
+            "text": "Add the ones first. 4 + 3 = 7."
+          },
+          {
+            "title": "Add the tens",
+            "text": "Then add the tens. 20 + 30 = 50. Put them together. 7 + 50 = 57."
+          },
+          {
+            "title": "Check",
+            "text": "57 − 24 = 33, which is Jane's stickers. 33 − 24 = 9, so Jane has 9 more."
+          }
+        ],
+        "answerCheck": "They have 57 stickers altogether."
+      },
+      "zh-Hans": {
+        "strategy": "先求简的贴纸，再把2个人的贴纸加起来。",
+        "steps": [
+          {
+            "title": "求简的贴纸",
+            "text": "简比彼得多9张，所以加9。从24往后数9个，数到33。24 + 9 = 33。"
+          },
+          {
+            "title": "拆数",
+            "text": "要求一共多少，所以算24 + 33。用数的分解。24 = 20 + 4。33 = 30 + 3。"
+          },
+          {
+            "title": "加个位数",
+            "text": "先加个位数。4 + 3 = 7。"
+          },
+          {
+            "title": "加整十数",
+            "text": "再加整十数。20 + 30 = 50。合起来。7 + 50 = 57。"
+          },
+          {
+            "title": "检查",
+            "text": "57 − 24 = 33，是简的贴纸。33 − 24 = 9，简正好多9张。"
+          }
+        ],
+        "answerCheck": "他们一共有57张贴纸。"
+      }
+    }
   },
   {
     "id": 3,
@@ -21,7 +133,63 @@
     "question": "Mr Adam has some eggs. He sells 24 eggs in the morning and 10 eggs in the afternoon. He has 25 eggs left. How many eggs does he have at first?",
     "answer": "59",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Work backwards. The starting pile is made of the 24 sold in the morning, the 10 sold in the afternoon and the 25 still unsold.",
+    "questionZh": "亚当先生有一些鸡蛋。他早上卖了24个，下午卖了10个，还剩25个。开始时他有多少个鸡蛋？",
+    "hintZh": "倒过来想。一开始的鸡蛋数由上午卖掉的 24 个、下午卖掉的 10 个和还剩的 25 个组成。",
+    "solution": {
+      "en": {
+        "strategy": "Find how many eggs he sold, then add the eggs left.",
+        "steps": [
+          {
+            "title": "Find the eggs sold",
+            "text": "He sold eggs in the morning and the afternoon, so add. 24 + 10 = ?"
+          },
+          {
+            "title": "Use number bonds",
+            "text": "24 = 4 + 20. Add the tens first. 10 + 20 = 30. Then 30 + 4 = 34."
+          },
+          {
+            "title": "Think about the start",
+            "text": "At first he had the eggs sold and the eggs left. So add 34 + 25."
+          },
+          {
+            "title": "Count on",
+            "text": "Split 25 into 10, 10 and 5. Count on from 34: 44, 54, 59. So 34 + 25 = 59."
+          },
+          {
+            "title": "Check",
+            "text": "Start with 59. Take away 24, then 10. 59 − 24 = 35. 35 − 10 = 25 eggs left."
+          }
+        ],
+        "answerCheck": "He has 59 eggs at first."
+      },
+      "zh-Hans": {
+        "strategy": "先求他卖了多少个鸡蛋，再加上剩下的鸡蛋。",
+        "steps": [
+          {
+            "title": "求卖出的鸡蛋",
+            "text": "他早上和下午都卖了鸡蛋，所以用加法。24 + 10 = ？"
+          },
+          {
+            "title": "用数的分解",
+            "text": "24 = 4 + 20。先加整十数。10 + 20 = 30。再算30 + 4 = 34。"
+          },
+          {
+            "title": "想想开始时",
+            "text": "开始时的鸡蛋 = 卖出的 + 剩下的。所以算34 + 25。"
+          },
+          {
+            "title": "往后数",
+            "text": "把25分成10、10和5。从34往后数：44、54、59。所以34 + 25 = 59。"
+          },
+          {
+            "title": "检查",
+            "text": "从59开始，减去24，再减去10。59 − 24 = 35。35 − 10 = 25，正好剩25个。"
+          }
+        ],
+        "answerCheck": "开始时他有59个鸡蛋。"
+      }
+    }
   },
   {
     "id": 4,
@@ -29,7 +197,63 @@
     "question": "There are 8 boys and 6 girls in class A and 12 students in class B. How many students are there in the 2 classes?",
     "answer": "26",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Class A's size is not handed to you as a single number — add its boys and its girls, then bring in class B's 12 students.",
+    "questionZh": "A班有8名男生和6名女生，B班有12名学生。2个班一共有多少名学生？",
+    "hintZh": "A 班的人数没有直接给出——先把 8 个男生和 6 个女生相加，再加上 B 班的 12 人。",
+    "solution": {
+      "en": {
+        "strategy": "Find the students in class A, then add the students in class B.",
+        "steps": [
+          {
+            "title": "Find class A",
+            "text": "Class A has boys and girls, so add. 8 + 6 = ?"
+          },
+          {
+            "title": "Make 10",
+            "text": "Split 6 into 2 and 4. 8 + 2 = 10. Then 10 + 4 = 14."
+          },
+          {
+            "title": "Split the numbers",
+            "text": "We want both classes, so add 12 + 14. 12 = 10 + 2. 14 = 10 + 4."
+          },
+          {
+            "title": "Add ones and tens",
+            "text": "Ones: 2 + 4 = 6. Tens: 10 + 10 = 20. Together: 6 + 20 = 26."
+          },
+          {
+            "title": "Check",
+            "text": "Take away class B. 26 − 12 = 14. That is 8 boys + 6 girls in class A."
+          }
+        ],
+        "answerCheck": "There are 26 students in the 2 classes."
+      },
+      "zh-Hans": {
+        "strategy": "先求A班的学生，再加上B班的学生。",
+        "steps": [
+          {
+            "title": "求A班人数",
+            "text": "A班有男生和女生，所以用加法。8 + 6 = ？"
+          },
+          {
+            "title": "凑10",
+            "text": "把6分成2和4。8 + 2 = 10。再算10 + 4 = 14。"
+          },
+          {
+            "title": "拆数",
+            "text": "要求2个班一共多少人，所以算12 + 14。12 = 10 + 2。14 = 10 + 4。"
+          },
+          {
+            "title": "加个位和整十",
+            "text": "个位数：2 + 4 = 6。整十数：10 + 10 = 20。合起来：6 + 20 = 26。"
+          },
+          {
+            "title": "检查",
+            "text": "减去B班人数。26 − 12 = 14。正好是A班的8名男生加6名女生。"
+          }
+        ],
+        "answerCheck": "2个班一共有26名学生。"
+      }
+    }
   },
   {
     "id": 5,
@@ -37,7 +261,63 @@
     "question": "Peter has some paperclips. He uses 15 of them and gives 6 paperclips to his sister. He has 17 paperclips left. How many paperclips does he have at first?",
     "answer": "38",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Rebuild the starting amount: the 15 used, the 6 given to his sister and the 17 remaining were all part of it.",
+    "questionZh": "彼得有一些回形针。他用了15个，并给了妹妹6个，还剩17个。开始时他有多少个回形针？",
+    "hintZh": "还原一开始的数量：用掉的 15 个、送给妹妹的 6 个和剩下的 17 个原本都属于它。",
+    "solution": {
+      "en": {
+        "strategy": "Find the paperclips he used and gave away, then add the paperclips left.",
+        "steps": [
+          {
+            "title": "Find the paperclips gone",
+            "text": "He used 15 and gave away 6. Both are gone, so add. 15 + 6 = 21."
+          },
+          {
+            "title": "Think about the start",
+            "text": "At first he had the paperclips gone and the paperclips left. So add 21 + 17."
+          },
+          {
+            "title": "Split the numbers",
+            "text": "Use number bonds. 21 = 20 + 1. 17 = 10 + 7."
+          },
+          {
+            "title": "Add ones and tens",
+            "text": "Ones: 1 + 7 = 8. Tens: 20 + 10 = 30. Together: 8 + 30 = 38."
+          },
+          {
+            "title": "Check",
+            "text": "Start with 38. Take away 15, then 6. 38 − 15 = 23. 23 − 6 = 17 left."
+          }
+        ],
+        "answerCheck": "He has 38 paperclips at first."
+      },
+      "zh-Hans": {
+        "strategy": "先求用掉和送出的回形针，再加上剩下的回形针。",
+        "steps": [
+          {
+            "title": "求少掉的回形针",
+            "text": "他用了15个，又给了6个。这些都没有了，所以相加。15 + 6 = 21。"
+          },
+          {
+            "title": "想想开始时",
+            "text": "开始时的回形针 = 少掉的 + 剩下的。所以算21 + 17。"
+          },
+          {
+            "title": "拆数",
+            "text": "用数的分解。21 = 20 + 1。17 = 10 + 7。"
+          },
+          {
+            "title": "加个位和整十",
+            "text": "个位数：1 + 7 = 8。整十数：20 + 10 = 30。合起来：8 + 30 = 38。"
+          },
+          {
+            "title": "检查",
+            "text": "从38开始，减去15，再减去6。38 − 15 = 23。23 − 6 = 17，正好剩17个。"
+          }
+        ],
+        "answerCheck": "开始时他有38个回形针。"
+      }
+    }
   },
   {
     "id": 6,
@@ -45,7 +325,63 @@
     "question": "Tom has 28 balloons. Jim has 23 balloons more than him. How many balloons do they have altogether?",
     "answer": "79",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Work out Jim's balloons before anything else — he holds Tom's 28 plus another 23. Only then put the 2 boys' balloons together.",
+    "questionZh": "汤姆有28个气球。吉姆比他多23个气球。他们一共有多少个气球？",
+    "hintZh": "先求出吉姆的气球：他有汤姆的 28 个再加 23 个。之后才把 2 个男孩的气球合起来。",
+    "solution": {
+      "en": {
+        "strategy": "Find Jim's balloons first, then add both boys' balloons.",
+        "steps": [
+          {
+            "title": "Draw the balloons",
+            "text": "Tom has 28 balloons: 10, 10 and 8. Jim has the same, plus 23 more."
+          },
+          {
+            "title": "Find Jim's balloons",
+            "text": "Jim has 23 more, so add. Count on from 28: 38, 48, 51. 28 + 20 + 3 = 51."
+          },
+          {
+            "title": "Split the numbers",
+            "text": "We want the total, so add 28 + 51. 28 = 20 + 8. 51 = 50 + 1."
+          },
+          {
+            "title": "Add ones and tens",
+            "text": "Ones: 8 + 1 = 9. Tens: 20 + 50 = 70. Together: 9 + 70 = 79."
+          },
+          {
+            "title": "Check",
+            "text": "79 − 28 = 51, which is Jim's balloons. 51 − 28 = 23, so Jim has 23 more."
+          }
+        ],
+        "answerCheck": "They have 79 balloons altogether."
+      },
+      "zh-Hans": {
+        "strategy": "先求吉姆的气球，再把2个人的气球加起来。",
+        "steps": [
+          {
+            "title": "画气球",
+            "text": "汤姆有28个气球：10、10和8。吉姆有同样多，还多23个。"
+          },
+          {
+            "title": "求吉姆的气球",
+            "text": "吉姆多23个，所以用加法。从28往后数：38、48、51。28 + 20 + 3 = 51。"
+          },
+          {
+            "title": "拆数",
+            "text": "要求一共多少，所以算28 + 51。28 = 20 + 8。51 = 50 + 1。"
+          },
+          {
+            "title": "加个位和整十",
+            "text": "个位数：8 + 1 = 9。整十数：20 + 50 = 70。合起来：9 + 70 = 79。"
+          },
+          {
+            "title": "检查",
+            "text": "79 − 28 = 51，是吉姆的气球。51 − 28 = 23，吉姆正好多23个。"
+          }
+        ],
+        "answerCheck": "他们一共有79个气球。"
+      }
+    }
   },
   {
     "id": 7,
@@ -53,7 +389,63 @@
     "question": "Ann has some apples. She sells 28 apples and has 15 apples left. How many apples does she have at first?",
     "answer": "43",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "The apples Ann sold were part of her starting count too, so join the 28 sold back onto the 15 still with her.",
+    "questionZh": "安有一些苹果。她卖出28个苹果后还剩15个。开始时她有多少个苹果？",
+    "hintZh": "安卖掉的苹果原本也属于她一开始的总数，所以把卖掉的 28 个加回还剩的 15 个。",
+    "solution": {
+      "en": {
+        "strategy": "Add the apples sold and the apples left to find the start.",
+        "steps": [
+          {
+            "title": "Think about the start",
+            "text": "At first she had the sold apples and the left apples. So add 28 + 15."
+          },
+          {
+            "title": "Split the numbers",
+            "text": "Use number bonds to make 10. 28 = 23 + 5. 15 = 10 + 5."
+          },
+          {
+            "title": "Make 10",
+            "text": "5 and 5 go together well. 5 + 5 = 10."
+          },
+          {
+            "title": "Add the rest",
+            "text": "Add the other parts. 23 + 10 = 33. Then add the 10. 10 + 33 = 43."
+          },
+          {
+            "title": "Check",
+            "text": "She sells 28 apples. 43 − 28 = 15. She has 15 left, which is correct."
+          }
+        ],
+        "answerCheck": "She has 43 apples at first."
+      },
+      "zh-Hans": {
+        "strategy": "把卖出的苹果和剩下的苹果加起来，求开始时的苹果。",
+        "steps": [
+          {
+            "title": "想想开始时",
+            "text": "开始时的苹果 = 卖出的 + 剩下的。所以算28 + 15。"
+          },
+          {
+            "title": "拆数",
+            "text": "用数的分解来凑10。28 = 23 + 5。15 = 10 + 5。"
+          },
+          {
+            "title": "凑10",
+            "text": "5和5正好凑成10。5 + 5 = 10。"
+          },
+          {
+            "title": "加剩下的",
+            "text": "把其他部分加起来。23 + 10 = 33。再加上凑成的10。10 + 33 = 43。"
+          },
+          {
+            "title": "检查",
+            "text": "她卖出28个。43 − 28 = 15。正好剩15个，正确。"
+          }
+        ],
+        "answerCheck": "开始时她有43个苹果。"
+      }
+    }
   },
   {
     "id": 8,
@@ -61,7 +453,63 @@
     "question": "John buys 21 yellow paperclips and 10 more green paperclips than yellow paperclips. Sean buys 15 paperclips more than John. How many paperclips does Sean buy?",
     "answer": "67",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "3 stages hide in here: green clips are 10 more than the 21 yellow ones, John's total is both colours together, and Sean sits 15 above that total.",
+    "questionZh": "约翰买了21个黄色回形针，绿色回形针比黄色回形针多10个。肖恩比约翰多买15个回形针。肖恩买了多少个回形针？",
+    "hintZh": "这里藏着 3 个步骤：绿色回形针比黄色的 21 个多 10 个，约翰的总数是 2 种颜色相加，而肖恩比这个总数还多 15 个。",
+    "solution": {
+      "en": {
+        "strategy": "Find John's green paperclips, then John's total, then Sean's paperclips.",
+        "steps": [
+          {
+            "title": "Find the green paperclips",
+            "text": "There are 10 more green than yellow, so add. Count on 10 from 21. 21 + 10 = 31."
+          },
+          {
+            "title": "Find John's total",
+            "text": "John buys yellow and green, so add 21 + 31. Ones: 1 + 1 = 2. Tens: 20 + 30 = 50. Together: 52."
+          },
+          {
+            "title": "Find Sean's paperclips",
+            "text": "Sean buys 15 more than John, so add 52 + 15. 52 = 50 + 2. 15 = 10 + 5."
+          },
+          {
+            "title": "Add ones and tens",
+            "text": "Ones: 2 + 5 = 7. Tens: 50 + 10 = 60. Together: 7 + 60 = 67."
+          },
+          {
+            "title": "Check",
+            "text": "67 − 15 = 52, which is John's total. 52 − 21 = 31 green paperclips."
+          }
+        ],
+        "answerCheck": "Sean buys 67 paperclips."
+      },
+      "zh-Hans": {
+        "strategy": "先求约翰的绿色回形针，再求约翰一共的，最后求肖恩的。",
+        "steps": [
+          {
+            "title": "求绿色回形针",
+            "text": "绿色比黄色多10个，所以用加法。从21往后数10个。21 + 10 = 31。"
+          },
+          {
+            "title": "求约翰一共买的",
+            "text": "约翰买了黄色和绿色，所以算21 + 31。个位数：1 + 1 = 2。整十数：20 + 30 = 50。合起来是52。"
+          },
+          {
+            "title": "求肖恩买的",
+            "text": "肖恩比约翰多买15个，所以算52 + 15。52 = 50 + 2。15 = 10 + 5。"
+          },
+          {
+            "title": "加个位和整十",
+            "text": "个位数：2 + 5 = 7。整十数：50 + 10 = 60。合起来：7 + 60 = 67。"
+          },
+          {
+            "title": "检查",
+            "text": "67 − 15 = 52，是约翰一共买的。52 − 21 = 31，正好是绿色的。"
+          }
+        ],
+        "answerCheck": "肖恩买了67个回形针。"
+      }
+    }
   },
   {
     "id": 9,
@@ -69,7 +517,63 @@
     "question": "There are 11 green balls in a basket. Peter puts 15 orange balls and 21 purple balls into the basket. How many balls are there in the basket altogether?",
     "answer": "47",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "The basket only grows: begin from the 11 already inside it and add each colour Peter drops in.",
+    "questionZh": "篮子里有11个绿球。彼得又把15个橙球和21个紫球放进篮子里。篮子里一共有多少个球？",
+    "hintZh": "篮子里的球只增不减：从原有的 11 个绿球开始，把彼得放进去的每种颜色都加上。",
+    "solution": {
+      "en": {
+        "strategy": "Find the balls Peter puts in, then add the green balls.",
+        "steps": [
+          {
+            "title": "Find the balls put in",
+            "text": "Peter puts in orange and purple balls, so add 15 + 21. 15 = 10 + 5. 21 = 20 + 1."
+          },
+          {
+            "title": "Add ones and tens",
+            "text": "Ones: 5 + 1 = 6. Tens: 10 + 20 = 30. Together: 6 + 30 = 36."
+          },
+          {
+            "title": "Add the green balls",
+            "text": "11 green balls were already there, so add 36 + 11. 36 = 30 + 6. 11 = 10 + 1."
+          },
+          {
+            "title": "Add ones and tens",
+            "text": "Ones: 6 + 1 = 7. Tens: 30 + 10 = 40. Together: 7 + 40 = 47."
+          },
+          {
+            "title": "Check",
+            "text": "Take away the green balls. 47 − 11 = 36. That is 15 orange + 21 purple."
+          }
+        ],
+        "answerCheck": "There are 47 balls in the basket altogether."
+      },
+      "zh-Hans": {
+        "strategy": "先求彼得放进去的球，再加上绿球。",
+        "steps": [
+          {
+            "title": "求放进去的球",
+            "text": "彼得放进橙球和紫球，所以算15 + 21。15 = 10 + 5。21 = 20 + 1。"
+          },
+          {
+            "title": "加个位和整十",
+            "text": "个位数：5 + 1 = 6。整十数：10 + 20 = 30。合起来：6 + 30 = 36。"
+          },
+          {
+            "title": "加上绿球",
+            "text": "篮子里原来有11个绿球，所以算36 + 11。36 = 30 + 6。11 = 10 + 1。"
+          },
+          {
+            "title": "加个位和整十",
+            "text": "个位数：6 + 1 = 7。整十数：30 + 10 = 40。合起来：7 + 40 = 47。"
+          },
+          {
+            "title": "检查",
+            "text": "减去绿球。47 − 11 = 36。正好是15个橙球加21个紫球。"
+          }
+        ],
+        "answerCheck": "篮子里一共有47个球。"
+      }
+    }
   },
   {
     "id": 10,
@@ -77,7 +581,63 @@
     "question": "A florist sells 26 orchids, 32 carnations and 18 roses. How many flowers does she sell altogether?",
     "answer": "76",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "All 3 kinds of bloom count as sales, so the orchids, carnations and roses belong in the same sum.",
+    "questionZh": "一位花店老板卖出26枝兰花、32枝康乃馨和18枝玫瑰。她一共卖出多少枝花？",
+    "hintZh": "3 种花都算卖出，所以兰花、康乃馨和玫瑰要放在同一个加法里。",
+    "solution": {
+      "en": {
+        "strategy": "Add the orchids and carnations, then add the roses.",
+        "steps": [
+          {
+            "title": "Add 2 types first",
+            "text": "Add the orchids and carnations. 26 = 20 + 6. 32 = 30 + 2."
+          },
+          {
+            "title": "Add ones and tens",
+            "text": "Ones: 6 + 2 = 8. Tens: 20 + 30 = 50. Together: 8 + 50 = 58."
+          },
+          {
+            "title": "Add the roses",
+            "text": "She also sells 18 roses, so add 58 + 18. 58 = 56 + 2. 18 = 10 + 8."
+          },
+          {
+            "title": "Make 10",
+            "text": "2 + 8 = 10. Then 56 + 10 = 66. Add the 10 we made. 10 + 66 = 76."
+          },
+          {
+            "title": "Check",
+            "text": "76 − 18 = 58. 58 − 32 = 26, which is the orchids."
+          }
+        ],
+        "answerCheck": "She sells 76 flowers altogether."
+      },
+      "zh-Hans": {
+        "strategy": "先把兰花和康乃馨加起来，再加上玫瑰。",
+        "steps": [
+          {
+            "title": "先加2种花",
+            "text": "把兰花和康乃馨加起来。26 = 20 + 6。32 = 30 + 2。"
+          },
+          {
+            "title": "加个位和整十",
+            "text": "个位数：6 + 2 = 8。整十数：20 + 30 = 50。合起来：8 + 50 = 58。"
+          },
+          {
+            "title": "加上玫瑰",
+            "text": "她还卖了18枝玫瑰，所以算58 + 18。58 = 56 + 2。18 = 10 + 8。"
+          },
+          {
+            "title": "凑10",
+            "text": "2 + 8 = 10。再算56 + 10 = 66。加上凑成的10。10 + 66 = 76。"
+          },
+          {
+            "title": "检查",
+            "text": "76 − 18 = 58。58 − 32 = 26，正好是兰花的枝数。"
+          }
+        ],
+        "answerCheck": "她一共卖出76枝花。"
+      }
+    }
   },
   {
     "id": 11,
@@ -85,7 +645,63 @@
     "question": "There are 9 apples in a basket. Another 12 red apples and 16 green apples are put into the basket. How many apples are there altogether?",
     "answer": "37",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Do not forget the 9 apples sitting in the basket before the red and green apples arrive; all 3 groups belong in the total.",
+    "questionZh": "篮子里有9个苹果。又往篮子里放入12个红苹果和16个绿苹果。一共有多少个苹果？",
+    "hintZh": "别忘了红苹果和绿苹果放进去之前，篮子里已经有 9 个；3 组都要算进总数。",
+    "solution": {
+      "en": {
+        "strategy": "Find the apples put in, then add the 9 apples already there.",
+        "steps": [
+          {
+            "title": "Find the apples put in",
+            "text": "Red and green apples are put in, so add 12 + 16. 12 = 10 + 2. 16 = 10 + 6."
+          },
+          {
+            "title": "Add ones and tens",
+            "text": "Ones: 2 + 6 = 8. Tens: 10 + 10 = 20. Together: 8 + 20 = 28."
+          },
+          {
+            "title": "Add the 9 apples",
+            "text": "9 apples were already there, so add 28 + 9. Split 28 into 27 and 1."
+          },
+          {
+            "title": "Make 10",
+            "text": "1 + 9 = 10. Then 10 + 27 = 37."
+          },
+          {
+            "title": "Check",
+            "text": "37 − 9 = 28. 28 − 16 = 12, which is the red apples."
+          }
+        ],
+        "answerCheck": "There are 37 apples altogether."
+      },
+      "zh-Hans": {
+        "strategy": "先求放进去的苹果，再加上原来的9个苹果。",
+        "steps": [
+          {
+            "title": "求放进去的苹果",
+            "text": "放进红苹果和绿苹果，所以算12 + 16。12 = 10 + 2。16 = 10 + 6。"
+          },
+          {
+            "title": "加个位和整十",
+            "text": "个位数：2 + 6 = 8。整十数：10 + 10 = 20。合起来：8 + 20 = 28。"
+          },
+          {
+            "title": "加上原来的9个",
+            "text": "篮子里原来有9个，所以算28 + 9。把28分成27和1。"
+          },
+          {
+            "title": "凑10",
+            "text": "1 + 9 = 10。再算10 + 27 = 37。"
+          },
+          {
+            "title": "检查",
+            "text": "37 − 9 = 28。28 − 16 = 12，正好是红苹果的个数。"
+          }
+        ],
+        "answerCheck": "一共有37个苹果。"
+      }
+    }
   },
   {
     "id": 12,
@@ -93,7 +709,63 @@
     "question": "Jack sells 24 charity tickets. He sells 17 charity tickets fewer than Mary. How many charity tickets do they sell altogether?",
     "answer": "65",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Mind the direction: Mary sold more, so her count is Jack's 24 raised by 17. Add the pair only after that.",
+    "questionZh": "杰克卖出24张慈善票券。他比玛丽少卖17张慈善票券。他们一共卖出多少张慈善票券？",
+    "hintZh": "注意方向：玛丽卖得更多，所以她的数量是杰克的 24 张再加 17 张。之后才把 2 人相加。",
+    "solution": {
+      "en": {
+        "strategy": "Find Mary's tickets first, then add both children's tickets.",
+        "steps": [
+          {
+            "title": "Think about Mary",
+            "text": "Jack sells 17 fewer than Mary. So Mary sells 17 more than Jack. Add 24 + 17."
+          },
+          {
+            "title": "Find Mary's tickets",
+            "text": "24 = 21 + 3. 17 = 10 + 7. Make 10: 3 + 7 = 10. 21 + 10 = 31. 10 + 31 = 41."
+          },
+          {
+            "title": "Split the numbers",
+            "text": "We want the total, so add 41 + 24. 41 = 40 + 1. 24 = 20 + 4."
+          },
+          {
+            "title": "Add ones and tens",
+            "text": "Ones: 1 + 4 = 5. Tens: 40 + 20 = 60. Together: 5 + 60 = 65."
+          },
+          {
+            "title": "Check",
+            "text": "41 − 24 = 17, so Jack sells 17 fewer. 65 − 41 = 24 for Jack."
+          }
+        ],
+        "answerCheck": "They sell 65 charity tickets altogether."
+      },
+      "zh-Hans": {
+        "strategy": "先求玛丽卖的票，再把2个人卖的票加起来。",
+        "steps": [
+          {
+            "title": "想想玛丽",
+            "text": "杰克比玛丽少卖17张，所以玛丽比杰克多卖17张。算24 + 17。"
+          },
+          {
+            "title": "求玛丽卖的票",
+            "text": "24 = 21 + 3。17 = 10 + 7。凑10：3 + 7 = 10。21 + 10 = 31。10 + 31 = 41。"
+          },
+          {
+            "title": "拆数",
+            "text": "要求一共多少，所以算41 + 24。41 = 40 + 1。24 = 20 + 4。"
+          },
+          {
+            "title": "加个位和整十",
+            "text": "个位数：1 + 4 = 5。整十数：40 + 20 = 60。合起来：5 + 60 = 65。"
+          },
+          {
+            "title": "检查",
+            "text": "41 − 24 = 17，杰克正好少卖17张。65 − 41 = 24，是杰克卖的。"
+          }
+        ],
+        "answerCheck": "他们一共卖出65张慈善票券。"
+      }
+    }
   },
   {
     "id": 13,
@@ -101,7 +773,63 @@
     "question": "A shirt costs $41. 1 pair of pants costs $12 more than the shirt. How much do the shirt and the pair of pants cost altogether?",
     "answer": "94",
     "model": "money-units",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Price the pants against the shirt, $41 plus $12. The question then wants both garments added.",
+    "questionZh": "一件衬衫售价$41。1条裤子比这件衬衫贵$12。这件衬衫和这条裤子一共多少钱？",
+    "hintZh": "先以衬衫为基准算裤子的价钱，$41 加 $12。然后题目要的是 2 件衣物的价钱相加。",
+    "solution": {
+      "en": {
+        "strategy": "Find the cost of the pants first, then add the shirt.",
+        "steps": [
+          {
+            "title": "Find the pants",
+            "text": "The pants cost $12 more than the shirt, so add. 41 + 12 = ?"
+          },
+          {
+            "title": "Use number bonds",
+            "text": "41 = 40 + 1. 12 = 10 + 2. Ones: 1 + 2 = 3. Tens: 40 + 10 = 50. So the pants cost $53."
+          },
+          {
+            "title": "Split the numbers",
+            "text": "We want the total cost, so add 53 + 41. 53 = 50 + 3. 41 = 40 + 1."
+          },
+          {
+            "title": "Add ones and tens",
+            "text": "Ones: 3 + 1 = 4. Tens: 50 + 40 = 90. Together: 4 + 90 = 94."
+          },
+          {
+            "title": "Check",
+            "text": "$94 − $41 = $53 for the pants. $53 − $41 = $12, so the pants cost $12 more."
+          }
+        ],
+        "answerCheck": "The shirt and the pair of pants cost $94 altogether."
+      },
+      "zh-Hans": {
+        "strategy": "先求裤子的价钱，再加上衬衫的价钱。",
+        "steps": [
+          {
+            "title": "求裤子的价钱",
+            "text": "裤子比衬衫贵$12，所以用加法。41 + 12 = ？"
+          },
+          {
+            "title": "用数的分解",
+            "text": "41 = 40 + 1。12 = 10 + 2。个位数：1 + 2 = 3。整十数：40 + 10 = 50。所以裤子$53。"
+          },
+          {
+            "title": "拆数",
+            "text": "要求一共多少钱，所以算53 + 41。53 = 50 + 3。41 = 40 + 1。"
+          },
+          {
+            "title": "加个位和整十",
+            "text": "个位数：3 + 1 = 4。整十数：50 + 40 = 90。合起来：4 + 90 = 94。"
+          },
+          {
+            "title": "检查",
+            "text": "$94 − $41 = $53，是裤子的价钱。$53 − $41 = $12，裤子正好贵$12。"
+          }
+        ],
+        "answerCheck": "这件衬衫和这条裤子一共$94。"
+      }
+    }
   },
   {
     "id": 14,
@@ -109,7 +837,63 @@
     "question": "1 magazine costs $5 more than 1 book. The magazine costs $9. What is the cost of 3 such books?",
     "answer": "12",
     "model": "money-units",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Undo the comparison to price a single book: take $5 off the magazine's $9. That price then repeats 3 times.",
+    "questionZh": "1本杂志的价格比1本书高$5。这本杂志售价$9。3本这样的书共多少钱？",
+    "hintZh": "反过来求 1 本书的价钱：用杂志的 $9 减去 $5。这个价钱再重复 3 次。",
+    "solution": {
+      "en": {
+        "strategy": "Find the cost of 1 book, then find the cost of 3 books.",
+        "steps": [
+          {
+            "title": "Draw the coins",
+            "text": "Draw 9 coins of $1 for the magazine. The magazine costs $5 more than the book."
+          },
+          {
+            "title": "Find 1 book",
+            "text": "So the book costs $5 less. Cross out 5 coins. $9 − $5 = $4."
+          },
+          {
+            "title": "Find 3 books",
+            "text": "Each book costs $4. Add $4 for each of the 3 books. $4 + $4 + $4 = $12."
+          },
+          {
+            "title": "Use times",
+            "text": "This is 3 groups of $4. 4 × 3 = 12."
+          },
+          {
+            "title": "Check",
+            "text": "$4 + $5 = $9, which is the magazine's price. $12 − $4 − $4 = $4, the last book."
+          }
+        ],
+        "answerCheck": "The cost of 3 such books is $12."
+      },
+      "zh-Hans": {
+        "strategy": "先求1本书的价钱，再求3本书的价钱。",
+        "steps": [
+          {
+            "title": "画硬币",
+            "text": "画9个$1硬币表示杂志。杂志比书贵$5。"
+          },
+          {
+            "title": "求1本书",
+            "text": "所以书便宜$5。划掉5个硬币。$9 − $5 = $4。"
+          },
+          {
+            "title": "求3本书",
+            "text": "每本书$4。3本书就加3个$4。$4 + $4 + $4 = $12。"
+          },
+          {
+            "title": "用乘法",
+            "text": "这是3组$4。4 × 3 = 12。"
+          },
+          {
+            "title": "检查",
+            "text": "$4 + $5 = $9，正好是杂志的价钱。$12 − $4 − $4 = $4，是第3本书。"
+          }
+        ],
+        "answerCheck": "3本这样的书共$12。"
+      }
+    }
   },
   {
     "id": 15,
@@ -117,7 +901,63 @@
     "question": "Jack has 26 balloons. Linda has 55 balloons. How many more balloons must Jack buy so that he will have the same number of balloons as Linda?",
     "answer": "29",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Jack is catching up, so ask how far short of Linda's 55 balloons his 26 leaves him — that shortfall is what he must buy.",
+    "questionZh": "杰克有26个气球。琳达有55个气球。杰克还要买多少个气球，才能和琳达拥有一样多的气球？",
+    "hintZh": "杰克要追上琳达，所以想一想他的 26 个离琳达的 55 个还差多少——差的部分就是他要买的。",
+    "solution": {
+      "en": {
+        "strategy": "Find the difference between Linda's and Jack's balloons.",
+        "steps": [
+          {
+            "title": "Know what to do",
+            "text": "Jack needs the balloons he is short of. Find the difference. 55 − 26 = ?"
+          },
+          {
+            "title": "Split the numbers",
+            "text": "Use number bonds. 55 = 45 + 10. 26 = 20 + 6."
+          },
+          {
+            "title": "Take away the ones",
+            "text": "We cannot take 6 from 5, so use the 10. 10 − 6 = 4."
+          },
+          {
+            "title": "Take away the tens",
+            "text": "Take the 20 from 45. 45 − 20 = 25. Put them together. 4 + 25 = 29."
+          },
+          {
+            "title": "Check",
+            "text": "Jack buys 29 more. 26 + 29 = 55. Now he has as many as Linda."
+          }
+        ],
+        "answerCheck": "Jack must buy 29 more balloons."
+      },
+      "zh-Hans": {
+        "strategy": "求琳达和杰克的气球相差多少。",
+        "steps": [
+          {
+            "title": "想想怎么做",
+            "text": "杰克要补上比琳达少的气球。求相差多少。55 − 26 = ？"
+          },
+          {
+            "title": "拆数",
+            "text": "用数的分解。55 = 45 + 10。26 = 20 + 6。"
+          },
+          {
+            "title": "减个位数",
+            "text": "5不够减6，所以用10来减。10 − 6 = 4。"
+          },
+          {
+            "title": "减整十数",
+            "text": "从45里减去20。45 − 20 = 25。合起来。4 + 25 = 29。"
+          },
+          {
+            "title": "检查",
+            "text": "杰克再买29个。26 + 29 = 55。现在他和琳达一样多。"
+          }
+        ],
+        "answerCheck": "杰克还要买29个气球。"
+      }
+    }
   },
   {
     "id": 16,
@@ -125,7 +965,63 @@
     "question": "When a number is subtracted from another, the answer is 12. If the bigger number is 17, what is the smaller number?",
     "answer": "5",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "The gap of 12 sits between the 2 numbers, so peel that gap off the bigger number, 17, to land on the smaller.",
+    "questionZh": "一个数减去另一个数，差是12。如果较大的数是17，较小的数是多少？",
+    "hintZh": "12 是这 2 个数之间的差距，所以从较大的数 17 里去掉这个差距，就得到较小的数。",
+    "solution": {
+      "en": {
+        "strategy": "Take the answer 12 away from the bigger number 17.",
+        "steps": [
+          {
+            "title": "Think about it",
+            "text": "The bigger number is 17. Taking the smaller number away leaves 12. So take 12 from 17."
+          },
+          {
+            "title": "Split the numbers",
+            "text": "Use number bonds. 17 = 10 + 7. 12 = 10 + 2."
+          },
+          {
+            "title": "Take away",
+            "text": "Take ones from ones. 7 − 2 = 5. Take tens from tens. 10 − 10 = 0."
+          },
+          {
+            "title": "Put together",
+            "text": "Add what is left. 5 + 0 = 5."
+          },
+          {
+            "title": "Check",
+            "text": "17 − 5 = 12, which is the answer in the question."
+          }
+        ],
+        "answerCheck": "The smaller number is 5."
+      },
+      "zh-Hans": {
+        "strategy": "用较大的数17减去差12。",
+        "steps": [
+          {
+            "title": "想一想",
+            "text": "较大的数是17。减去较小的数后剩12。所以用17减12。"
+          },
+          {
+            "title": "拆数",
+            "text": "用数的分解。17 = 10 + 7。12 = 10 + 2。"
+          },
+          {
+            "title": "相减",
+            "text": "个位减个位。7 − 2 = 5。整十减整十。10 − 10 = 0。"
+          },
+          {
+            "title": "合起来",
+            "text": "把剩下的加起来。5 + 0 = 5。"
+          },
+          {
+            "title": "检查",
+            "text": "17 − 5 = 12，正好是题目中的差。"
+          }
+        ],
+        "answerCheck": "较小的数是5。"
+      }
+    }
   },
   {
     "id": 17,
@@ -133,7 +1029,55 @@
     "question": "Mr Cook buys 17 tickets for a concert. He gives 5 tickets to his friends and uses the rest of the tickets to take his family to the concert. How many people are there in Mr Cook's family?",
     "answer": "12",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "The tickets he keeps are the family's seats, so remove the 5 gifts from the 17 bought, counting 1 ticket per person.",
+    "questionZh": "库克先生买了17张音乐会门票。他给朋友5张，其余门票用来带家人去听音乐会。库克先生家里有多少人？",
+    "hintZh": "他留下的票就是家人的座位，所以从买的 17 张里去掉送出的 5 张，每人 1 张票。",
+    "solution": {
+      "en": {
+        "strategy": "Find the tickets left, because each family member uses 1 ticket.",
+        "steps": [
+          {
+            "title": "Find the tickets left",
+            "text": "He gives 5 tickets away, so take away. 17 − 5 = ?"
+          },
+          {
+            "title": "Use number bonds",
+            "text": "17 = 10 + 7. Take 5 from the 7. 7 − 5 = 2. Then 10 + 2 = 12."
+          },
+          {
+            "title": "Match tickets to people",
+            "text": "Each person in his family needs 1 ticket. 12 tickets means 12 people."
+          },
+          {
+            "title": "Check",
+            "text": "12 tickets for the family + 5 for friends = 17. That is all the tickets."
+          }
+        ],
+        "answerCheck": "There are 12 people in Mr Cook's family."
+      },
+      "zh-Hans": {
+        "strategy": "求剩下的门票，因为每位家人用1张门票。",
+        "steps": [
+          {
+            "title": "求剩下的门票",
+            "text": "他送出5张，所以用减法。17 − 5 = ？"
+          },
+          {
+            "title": "用数的分解",
+            "text": "17 = 10 + 7。从7里减5。7 − 5 = 2。再算10 + 2 = 12。"
+          },
+          {
+            "title": "门票对应人数",
+            "text": "每位家人要1张门票。12张门票就是12人。"
+          },
+          {
+            "title": "检查",
+            "text": "家人12张 + 朋友5张 = 17张。正好是全部门票。"
+          }
+        ],
+        "answerCheck": "库克先生家里有12人。"
+      }
+    }
   },
   {
     "id": 18,
@@ -141,7 +1085,63 @@
     "question": "Alice has 23 stamps. She gives her mother 15 stamps. How many stamps does she have in the end?",
     "answer": "8",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Stamps leave Alice's collection here, so the 15 she hands over come off her 23.",
+    "questionZh": "爱丽丝有23枚邮票。她给妈妈15枚邮票。最后她有多少枚邮票？",
+    "hintZh": "邮票从爱丽丝的收藏里减少，所以送出的 15 张要从她的 23 张里减掉。",
+    "solution": {
+      "en": {
+        "strategy": "Take the stamps she gives away from the stamps she has.",
+        "steps": [
+          {
+            "title": "Know what to do",
+            "text": "She gives stamps away, so she has fewer. Take away. 23 − 15 = ?"
+          },
+          {
+            "title": "Split the numbers",
+            "text": "Use number bonds. 23 = 13 + 10. 15 = 10 + 5."
+          },
+          {
+            "title": "Take away",
+            "text": "We cannot take 5 from 3, so use the 10. 10 − 5 = 5. Then 13 − 10 = 3."
+          },
+          {
+            "title": "Put together",
+            "text": "Add what is left. 5 + 3 = 8."
+          },
+          {
+            "title": "Check",
+            "text": "Give the 15 stamps back. 8 + 15 = 23, which is what she had."
+          }
+        ],
+        "answerCheck": "She has 8 stamps in the end."
+      },
+      "zh-Hans": {
+        "strategy": "用她原有的邮票减去送出的邮票。",
+        "steps": [
+          {
+            "title": "想想怎么做",
+            "text": "她送出邮票，所以变少了。用减法。23 − 15 = ？"
+          },
+          {
+            "title": "拆数",
+            "text": "用数的分解。23 = 13 + 10。15 = 10 + 5。"
+          },
+          {
+            "title": "相减",
+            "text": "3不够减5，所以用10来减。10 − 5 = 5。再算13 − 10 = 3。"
+          },
+          {
+            "title": "合起来",
+            "text": "把剩下的加起来。5 + 3 = 8。"
+          },
+          {
+            "title": "检查",
+            "text": "把15枚还回去。8 + 15 = 23，正好是她原有的。"
+          }
+        ],
+        "answerCheck": "最后她有8枚邮票。"
+      }
+    }
   },
   {
     "id": 19,
@@ -149,7 +1149,63 @@
     "question": "13 more than a number is 38. What is the number?",
     "answer": "25",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Treat it as a small puzzle: a hidden number grew by 13 and reached 38, so undo that growth.",
+    "questionZh": "一个数加上13等于38。这个数是多少？",
+    "hintZh": "把它当成一个小谜题：某个隐藏的数增加 13 后变成 38，所以要把这次增加倒回去。",
+    "solution": {
+      "en": {
+        "strategy": "Take 13 away from 38 to find the number.",
+        "steps": [
+          {
+            "title": "Think about it",
+            "text": "The number and 13 more make 38. So take 13 away from 38."
+          },
+          {
+            "title": "Split the numbers",
+            "text": "Use number bonds. 38 = 30 + 8. 13 = 10 + 3."
+          },
+          {
+            "title": "Take away",
+            "text": "Take ones from ones. 8 − 3 = 5. Take tens from tens. 30 − 10 = 20."
+          },
+          {
+            "title": "Put together",
+            "text": "Add what is left. 5 + 20 = 25."
+          },
+          {
+            "title": "Check",
+            "text": "13 more than 25 is 25 + 13 = 38, which is correct."
+          }
+        ],
+        "answerCheck": "The number is 25."
+      },
+      "zh-Hans": {
+        "strategy": "用38减去13，求这个数。",
+        "steps": [
+          {
+            "title": "想一想",
+            "text": "这个数加上13等于38。所以用38减13。"
+          },
+          {
+            "title": "拆数",
+            "text": "用数的分解。38 = 30 + 8。13 = 10 + 3。"
+          },
+          {
+            "title": "相减",
+            "text": "个位减个位。8 − 3 = 5。整十减整十。30 − 10 = 20。"
+          },
+          {
+            "title": "合起来",
+            "text": "把剩下的加起来。5 + 20 = 25。"
+          },
+          {
+            "title": "检查",
+            "text": "25加上13：25 + 13 = 38，正确。"
+          }
+        ],
+        "answerCheck": "这个数是25。"
+      }
+    }
   },
   {
     "id": 20,
@@ -157,7 +1213,63 @@
     "question": "There are 72 people at a party. 20 of them are children and the rest are adults. How many more adults than children are there?",
     "answer": "32",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "You cannot compare until you know the adults, so lift the 20 children out of the 72 guests, then measure that group against the children.",
+    "questionZh": "一次聚会上有72人。其中20人是儿童，其余是成人。成人比儿童多多少人？",
+    "hintZh": "不知道大人的人数就无法比较，所以先从 72 人里去掉 20 个小孩，再把大人和小孩比较。",
+    "solution": {
+      "en": {
+        "strategy": "Find the number of adults, then compare adults with children.",
+        "steps": [
+          {
+            "title": "Find the adults",
+            "text": "The people who are not children are adults. So take away. 72 − 20 = ?"
+          },
+          {
+            "title": "Use number bonds",
+            "text": "72 = 2 + 70. 70 − 20 = 50. Then 50 + 2 = 52 adults."
+          },
+          {
+            "title": "Compare",
+            "text": "To find how many more, take away the smaller number. 52 − 20 = ?"
+          },
+          {
+            "title": "Use number bonds",
+            "text": "52 = 2 + 50. 50 − 20 = 30. Then 30 + 2 = 32."
+          },
+          {
+            "title": "Check",
+            "text": "20 children + 52 adults = 72 people. 20 + 32 = 52, so 32 more adults."
+          }
+        ],
+        "answerCheck": "There are 32 more adults than children."
+      },
+      "zh-Hans": {
+        "strategy": "先求成人的人数，再和儿童比较。",
+        "steps": [
+          {
+            "title": "求成人人数",
+            "text": "不是儿童的就是成人，所以用减法。72 − 20 = ？"
+          },
+          {
+            "title": "用数的分解",
+            "text": "72 = 2 + 70。70 − 20 = 50。再算50 + 2 = 52，有52名成人。"
+          },
+          {
+            "title": "比较",
+            "text": "求多多少，就用大数减小数。52 − 20 = ？"
+          },
+          {
+            "title": "用数的分解",
+            "text": "52 = 2 + 50。50 − 20 = 30。再算30 + 2 = 32。"
+          },
+          {
+            "title": "检查",
+            "text": "20名儿童 + 52名成人 = 72人。20 + 32 = 52，成人正好多32人。"
+          }
+        ],
+        "answerCheck": "成人比儿童多32人。"
+      }
+    }
   },
   {
     "id": 21,
@@ -165,7 +1277,63 @@
     "question": "There are 38 soldiers in a field. 15 of them wear green uniforms and the rest wear brown uniforms. How many more soldiers wear brown uniforms than green uniforms?",
     "answer": "8",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "The brown-uniform group is unknown, so take the green-uniform soldiers out of the whole field, and only then find the gap between the 2 groups.",
+    "questionZh": "一片场地上有38名士兵。其中15人穿绿色制服，其余人穿棕色制服。穿棕色制服的士兵比穿绿色制服的士兵多多少人？",
+    "hintZh": "穿棕色制服的人数未知，所以先从全部士兵中减去穿绿色制服的，再求这 2 组之间的差距。",
+    "solution": {
+      "en": {
+        "strategy": "Find the soldiers in brown, then compare brown with green.",
+        "steps": [
+          {
+            "title": "Find the brown uniforms",
+            "text": "The rest wear brown, so take away the green. 38 − 15 = ?"
+          },
+          {
+            "title": "Use number bonds",
+            "text": "38 = 30 + 8. 15 = 10 + 5. 8 − 5 = 3. 30 − 10 = 20. 3 + 20 = 23."
+          },
+          {
+            "title": "Compare",
+            "text": "To find how many more, take away the smaller number. 23 − 15 = ?"
+          },
+          {
+            "title": "Use number bonds",
+            "text": "23 = 13 + 10. 15 = 10 + 5. 10 − 5 = 5. 13 − 10 = 3. 5 + 3 = 8."
+          },
+          {
+            "title": "Check",
+            "text": "15 green + 23 brown = 38 soldiers. 15 + 8 = 23, so 8 more wear brown."
+          }
+        ],
+        "answerCheck": "8 more soldiers wear brown uniforms than green uniforms."
+      },
+      "zh-Hans": {
+        "strategy": "先求穿棕色制服的人数，再和穿绿色制服的比较。",
+        "steps": [
+          {
+            "title": "求穿棕色的人数",
+            "text": "其余的人穿棕色，所以减去穿绿色的。38 − 15 = ？"
+          },
+          {
+            "title": "用数的分解",
+            "text": "38 = 30 + 8。15 = 10 + 5。8 − 5 = 3。30 − 10 = 20。3 + 20 = 23。"
+          },
+          {
+            "title": "比较",
+            "text": "求多多少，就用大数减小数。23 − 15 = ？"
+          },
+          {
+            "title": "用数的分解",
+            "text": "23 = 13 + 10。15 = 10 + 5。10 − 5 = 5。13 − 10 = 3。5 + 3 = 8。"
+          },
+          {
+            "title": "检查",
+            "text": "穿绿色15人 + 穿棕色23人 = 38人。15 + 8 = 23，正好多8人。"
+          }
+        ],
+        "answerCheck": "穿棕色制服的士兵比穿绿色制服的多8人。"
+      }
+    }
   },
   {
     "id": 22,
@@ -173,7 +1341,63 @@
     "question": "When 2 numbers are added together, the answer is 30. If 1 of the numbers is 12, what is the other number?",
     "answer": "18",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Adding can be undone: the total of 30 already holds the 12 inside it, so remove that part to expose its partner.",
+    "questionZh": "2个数相加等于30。如果其中1个数是12，另一个数是多少？",
+    "hintZh": "加法可以倒过来：总数 30 里已经包含了 12，把这部分拿走就露出另一个数。",
+    "solution": {
+      "en": {
+        "strategy": "Write a number sentence, then take 12 away from 30.",
+        "steps": [
+          {
+            "title": "Write the number sentence",
+            "text": "12 and a missing number add up to 30. 12 + ? = 30."
+          },
+          {
+            "title": "Think about it",
+            "text": "To find the missing part, take the known part from the total. 30 − 12 = ?"
+          },
+          {
+            "title": "Split the numbers",
+            "text": "Use number bonds. 30 = 20 + 10. 12 = 10 + 2."
+          },
+          {
+            "title": "Take away",
+            "text": "10 − 2 = 8. 20 − 10 = 10. Add what is left. 8 + 10 = 18."
+          },
+          {
+            "title": "Check",
+            "text": "Put 18 back. 12 + 18 = 30, which is correct."
+          }
+        ],
+        "answerCheck": "The other number is 18."
+      },
+      "zh-Hans": {
+        "strategy": "先写出算式，再用30减去12。",
+        "steps": [
+          {
+            "title": "写出算式",
+            "text": "12加上某个数等于30。12 + ？ = 30。"
+          },
+          {
+            "title": "想一想",
+            "text": "要求不知道的部分，就用总数减去知道的部分。30 − 12 = ？"
+          },
+          {
+            "title": "拆数",
+            "text": "用数的分解。30 = 20 + 10。12 = 10 + 2。"
+          },
+          {
+            "title": "相减",
+            "text": "10 − 2 = 8。20 − 10 = 10。把剩下的加起来。8 + 10 = 18。"
+          },
+          {
+            "title": "检查",
+            "text": "把18放回去。12 + 18 = 30，正确。"
+          }
+        ],
+        "answerCheck": "另外那个数是18。"
+      }
+    }
   },
   {
     "id": 23,
@@ -181,7 +1405,63 @@
     "question": "A watch and a clock cost $68 at a sale. The watch costs $39. How much more does the watch cost than the clock?",
     "answer": "10",
     "model": "money-units",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "The clock's price hides inside the $68 pair — subtract the watch's $39 to uncover it, then compare the 2 prices.",
+    "questionZh": "促销时，一块手表和一座时钟共售$68。手表售价$39。手表比时钟贵多少钱？",
+    "hintZh": "钟的价钱藏在 $68 的总价里——减去手表的 $39 就能求出，然后比较这 2 件的价钱。",
+    "solution": {
+      "en": {
+        "strategy": "Find the cost of the clock, then compare the watch with the clock.",
+        "steps": [
+          {
+            "title": "Find the clock",
+            "text": "Both cost $68, so take away the watch. 68 − 39 = ?"
+          },
+          {
+            "title": "Use number bonds",
+            "text": "68 = 58 + 10. 39 = 30 + 9. 10 − 9 = 1. 58 − 30 = 28. 1 + 28 = 29."
+          },
+          {
+            "title": "Compare",
+            "text": "To find how much more, take away the smaller cost. 39 − 29 = ?"
+          },
+          {
+            "title": "Use number bonds",
+            "text": "39 = 19 + 20. 29 = 19 + 10. 20 − 10 = 10. 19 − 19 = 0. 10 + 0 = 10."
+          },
+          {
+            "title": "Check",
+            "text": "$39 + $29 = $68, which is the total. $29 + $10 = $39 for the watch."
+          }
+        ],
+        "answerCheck": "The watch costs $10 more than the clock."
+      },
+      "zh-Hans": {
+        "strategy": "先求时钟的价钱，再比较手表和时钟。",
+        "steps": [
+          {
+            "title": "求时钟的价钱",
+            "text": "2样共$68，所以减去手表的价钱。68 − 39 = ？"
+          },
+          {
+            "title": "用数的分解",
+            "text": "68 = 58 + 10。39 = 30 + 9。10 − 9 = 1。58 − 30 = 28。1 + 28 = 29。"
+          },
+          {
+            "title": "比较",
+            "text": "求贵多少，就用大数减小数。39 − 29 = ？"
+          },
+          {
+            "title": "用数的分解",
+            "text": "39 = 19 + 20。29 = 19 + 10。20 − 10 = 10。19 − 19 = 0。10 + 0 = 10。"
+          },
+          {
+            "title": "检查",
+            "text": "$39 + $29 = $68，正好是总价。$29 + $10 = $39，是手表的价钱。"
+          }
+        ],
+        "answerCheck": "手表比时钟贵$10。"
+      }
+    }
   },
   {
     "id": 24,
@@ -189,7 +1469,63 @@
     "question": "Jim has $80. Linda has $36. How much more money does Jim have than Linda?",
     "answer": "44",
     "model": "money-units",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "A 'how much more' question wants a difference: set Jim's $80 beside Linda's $36 and subtract the smaller amount.",
+    "questionZh": "吉姆有$80。琳达有$36。吉姆比琳达多多少钱？",
+    "hintZh": "「多多少」问的是差额：把吉姆的 $80 和琳达的 $36 摆在一起，减去较小的金额。",
+    "solution": {
+      "en": {
+        "strategy": "Take Linda's money away from Jim's money to find the difference.",
+        "steps": [
+          {
+            "title": "Know what to do",
+            "text": "To find how much more, take away the smaller amount. 80 − 36 = ?"
+          },
+          {
+            "title": "Split the numbers",
+            "text": "Use number bonds. 80 = 70 + 10. 36 = 30 + 6."
+          },
+          {
+            "title": "Take away the ones",
+            "text": "We cannot take 6 from 0, so use the 10. 10 − 6 = 4."
+          },
+          {
+            "title": "Take away the tens",
+            "text": "70 − 30 = 40. Put them together. 4 + 40 = 44."
+          },
+          {
+            "title": "Check",
+            "text": "Give Linda $44 more. $36 + $44 = $80. That is Jim's money."
+          }
+        ],
+        "answerCheck": "Jim has $44 more than Linda."
+      },
+      "zh-Hans": {
+        "strategy": "用吉姆的钱减去琳达的钱，求相差多少。",
+        "steps": [
+          {
+            "title": "想想怎么做",
+            "text": "求多多少，就用大数减小数。80 − 36 = ？"
+          },
+          {
+            "title": "拆数",
+            "text": "用数的分解。80 = 70 + 10。36 = 30 + 6。"
+          },
+          {
+            "title": "减个位数",
+            "text": "0不够减6，所以用10来减。10 − 6 = 4。"
+          },
+          {
+            "title": "减整十数",
+            "text": "70 − 30 = 40。合起来。4 + 40 = 44。"
+          },
+          {
+            "title": "检查",
+            "text": "给琳达再加$44。$36 + $44 = $80。正好是吉姆的钱。"
+          }
+        ],
+        "answerCheck": "吉姆比琳达多$44。"
+      }
+    }
   },
   {
     "id": 25,
@@ -197,7 +1533,63 @@
     "question": "Mary buys a toaster for $38. She gives the cashier $50. How much change does she get?",
     "answer": "12",
     "model": "money-units",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Change is whatever survives of the $50 once the shop keeps the toaster's $38 price.",
+    "questionZh": "玛丽花$38买了烤面包机。她给收银员$50。她能找回多少钱？",
+    "hintZh": "找零就是 $50 中付掉烤面包机的 $38 之后剩下的部分。",
+    "solution": {
+      "en": {
+        "strategy": "Take the price of the toaster away from the money she gives.",
+        "steps": [
+          {
+            "title": "Know what to do",
+            "text": "Change is the money left after paying. So take away. 50 − 38 = ?"
+          },
+          {
+            "title": "Split the numbers",
+            "text": "Use number bonds. 50 = 40 + 10. 38 = 30 + 8."
+          },
+          {
+            "title": "Take away the ones",
+            "text": "We cannot take 8 from 0, so use the 10. 10 − 8 = 2."
+          },
+          {
+            "title": "Take away the tens",
+            "text": "40 − 30 = 10. Put them together. 2 + 10 = 12."
+          },
+          {
+            "title": "Check",
+            "text": "The toaster and the change make what she gave. $38 + $12 = $50."
+          }
+        ],
+        "answerCheck": "She gets $12 in change."
+      },
+      "zh-Hans": {
+        "strategy": "用她给的钱减去烤面包机的价钱。",
+        "steps": [
+          {
+            "title": "想想怎么做",
+            "text": "找回的钱是付款后剩下的钱。所以用减法。50 − 38 = ？"
+          },
+          {
+            "title": "拆数",
+            "text": "用数的分解。50 = 40 + 10。38 = 30 + 8。"
+          },
+          {
+            "title": "减个位数",
+            "text": "0不够减8，所以用10来减。10 − 8 = 2。"
+          },
+          {
+            "title": "减整十数",
+            "text": "40 − 30 = 10。合起来。2 + 10 = 12。"
+          },
+          {
+            "title": "检查",
+            "text": "烤面包机的价钱加找回的钱等于她给的钱。$38 + $12 = $50。"
+          }
+        ],
+        "answerCheck": "她能找回$12。"
+      }
+    }
   },
   {
     "id": 26,
@@ -205,7 +1597,63 @@
     "question": "Tim has $95. He spends $26 and saves the rest of his money. How much does he save?",
     "answer": "69",
     "model": "money-units",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Savings are just the leftover, so the $26 Tim spent has to come off his $95.",
+    "questionZh": "蒂姆有$95。他花了$26，其余的钱存起来。他存了多少钱？",
+    "hintZh": "存下的就是剩余部分，所以蒂姆花掉的 $26 要从他的 $95 里减掉。",
+    "solution": {
+      "en": {
+        "strategy": "Take the money Tim spends away from the money he has.",
+        "steps": [
+          {
+            "title": "Know what to do",
+            "text": "He saves the money he does not spend. So take away. 95 − 26 = ?"
+          },
+          {
+            "title": "Split the numbers",
+            "text": "Use number bonds. 95 = 89 + 6. 26 = 20 + 6."
+          },
+          {
+            "title": "Take away the 6s",
+            "text": "Both numbers have a 6, so take 6 from 6. 6 − 6 = 0."
+          },
+          {
+            "title": "Take away the rest",
+            "text": "89 − 20 = 69. Put them together. 0 + 69 = 69."
+          },
+          {
+            "title": "Check",
+            "text": "Money spent + money saved = all his money. $26 + $69 = $95."
+          }
+        ],
+        "answerCheck": "He saves $69."
+      },
+      "zh-Hans": {
+        "strategy": "用蒂姆的钱减去他花掉的钱。",
+        "steps": [
+          {
+            "title": "想想怎么做",
+            "text": "没花掉的钱就存起来，所以用减法。95 − 26 = ？"
+          },
+          {
+            "title": "拆数",
+            "text": "用数的分解。95 = 89 + 6。26 = 20 + 6。"
+          },
+          {
+            "title": "先减6",
+            "text": "2个数都有6，所以6减6。6 − 6 = 0。"
+          },
+          {
+            "title": "减剩下的",
+            "text": "89 − 20 = 69。合起来。0 + 69 = 69。"
+          },
+          {
+            "title": "检查",
+            "text": "花掉的钱 + 存起来的钱 = 全部的钱。$26 + $69 = $95。"
+          }
+        ],
+        "answerCheck": "他存了$69。"
+      }
+    }
   },
   {
     "id": 27,
@@ -213,7 +1661,55 @@
     "question": "There are 8 boy scouts in a group. Each boy scout has 3 badges. How many badges do they have altogether?",
     "answer": "24",
     "model": "unit-bar",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Every scout wears the same 3 badges, so that group of badges repeats across all 8 scouts — a multiplication, not an addition of unequal parts.",
+    "questionZh": "一组中有8名童子军。每名童子军有3枚徽章。他们一共有多少枚徽章？",
+    "hintZh": "每个童军都有同样的 3 枚徽章，所以这一组徽章要在 8 个童军身上重复——用乘法，而不是把不相等的部分相加。",
+    "solution": {
+      "en": {
+        "strategy": "Add 3 badges for each of the 8 boy scouts.",
+        "steps": [
+          {
+            "title": "Draw it",
+            "text": "Draw 8 boy scouts. Draw 3 badges under each scout."
+          },
+          {
+            "title": "Add the groups",
+            "text": "Each scout has 3, so add 3 for each scout. 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 = 24."
+          },
+          {
+            "title": "Use times",
+            "text": "This is 8 groups of 3. 8 × 3 = 24."
+          },
+          {
+            "title": "Check",
+            "text": "Count the badges row by row. There are 3 rows of 8. 8 + 8 + 8 = 24."
+          }
+        ],
+        "answerCheck": "They have 24 badges altogether."
+      },
+      "zh-Hans": {
+        "strategy": "8名童子军每人3枚徽章，把它们加起来。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画8名童子军。每名下面画3枚徽章。"
+          },
+          {
+            "title": "把每组加起来",
+            "text": "每名有3枚，所以每名加3。3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 = 24。"
+          },
+          {
+            "title": "用乘法",
+            "text": "这是8组3。8 × 3 = 24。"
+          },
+          {
+            "title": "检查",
+            "text": "按行数徽章。有3行，每行8枚。8 + 8 + 8 = 24。"
+          }
+        ],
+        "answerCheck": "他们一共有24枚徽章。"
+      }
+    }
   },
   {
     "id": 28,
@@ -221,7 +1717,63 @@
     "question": "Peter drinks 2 glasses of milk each day. How many glasses of milk does he drink in 1 week?",
     "answer": "14",
     "model": "unit-bar",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Turn the week into days before you calculate: a week runs for 7 days, and Peter repeats his 2 glasses on every single day.",
+    "questionZh": "彼得每天喝2杯牛奶。他在1周内喝多少杯牛奶？",
+    "hintZh": "先把「1 周」换成天数：1 周有 7 天，而彼得每天都重复喝 2 杯。",
+    "solution": {
+      "en": {
+        "strategy": "Find the days in 1 week, then add 2 glasses for each day.",
+        "steps": [
+          {
+            "title": "Find the days",
+            "text": "1 week has 7 days, from Monday to Sunday."
+          },
+          {
+            "title": "Draw a table",
+            "text": "Write the 7 days. Draw 2 glasses next to each day."
+          },
+          {
+            "title": "Add the glasses",
+            "text": "He drinks 2 each day, so add 2 for each day. 2 + 2 + 2 + 2 + 2 + 2 + 2 = 14."
+          },
+          {
+            "title": "Use times",
+            "text": "This is 7 groups of 2. 7 × 2 = 14."
+          },
+          {
+            "title": "Check",
+            "text": "Count the glasses in the table in 2s: 2, 4, 6, 8, 10, 12, 14."
+          }
+        ],
+        "answerCheck": "He drinks 14 glasses of milk in 1 week."
+      },
+      "zh-Hans": {
+        "strategy": "先求1周有几天，再每天加2杯。",
+        "steps": [
+          {
+            "title": "求天数",
+            "text": "1周有7天，从星期一到星期日。"
+          },
+          {
+            "title": "画表格",
+            "text": "写出这7天。每天旁边画2杯牛奶。"
+          },
+          {
+            "title": "把杯数加起来",
+            "text": "他每天喝2杯，所以每天加2。2 + 2 + 2 + 2 + 2 + 2 + 2 = 14。"
+          },
+          {
+            "title": "用乘法",
+            "text": "这是7组2。7 × 2 = 14。"
+          },
+          {
+            "title": "检查",
+            "text": "在表格里2杯2杯地数：2、4、6、8、10、12、14。"
+          }
+        ],
+        "answerCheck": "他在1周内喝14杯牛奶。"
+      }
+    }
   },
   {
     "id": 29,
@@ -229,7 +1781,55 @@
     "question": "Alice puts 8 stamps on every page of her stamp album. There are 5 pages in her album. How many stamps does she have altogether?",
     "answer": "40",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Each page carries an equal group of 8 stamps, so scale that group up by the 5 pages in the album.",
+    "questionZh": "爱丽丝在集邮册的每一页上放8枚邮票。她的集邮册有5页。她一共有多少枚邮票？",
+    "hintZh": "每一页都是相同的 8 枚一组，所以把这一组按册子里的 5 页放大。",
+    "solution": {
+      "en": {
+        "strategy": "Add 8 stamps for each of the 5 pages.",
+        "steps": [
+          {
+            "title": "Draw it",
+            "text": "Draw 5 pages. Draw 8 stamps on each page."
+          },
+          {
+            "title": "Add the groups",
+            "text": "Each page has 8, so add 8 for each page. 8 + 8 + 8 + 8 + 8 = 40."
+          },
+          {
+            "title": "Use times",
+            "text": "This is 5 groups of 8. 5 × 8 = 40."
+          },
+          {
+            "title": "Check",
+            "text": "Share 40 stamps equally on 5 pages. 40 ÷ 5 = 8 on each page."
+          }
+        ],
+        "answerCheck": "She has 40 stamps altogether."
+      },
+      "zh-Hans": {
+        "strategy": "5页每页8枚邮票，把它们加起来。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画5页。每页画8枚邮票。"
+          },
+          {
+            "title": "把每组加起来",
+            "text": "每页有8枚，所以每页加8。8 + 8 + 8 + 8 + 8 = 40。"
+          },
+          {
+            "title": "用乘法",
+            "text": "这是5组8。5 × 8 = 40。"
+          },
+          {
+            "title": "检查",
+            "text": "把40枚平均放在5页上。40 ÷ 5 = 8，每页8枚。"
+          }
+        ],
+        "answerCheck": "她一共有40枚邮票。"
+      }
+    }
   },
   {
     "id": 30,
@@ -237,7 +1837,55 @@
     "question": "There are 6 flowers in a bouquet. Betty buys 3 such bouquets. How many flowers does she buy altogether?",
     "answer": "18",
     "model": "bar-change",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Betty buys identical bundles, so take the 6 flowers in 1 bouquet and repeat that bundle 3 times.",
+    "questionZh": "一束花有6朵。贝蒂买了3束这样的花。她一共买了多少朵花？",
+    "hintZh": "贝蒂买的是一样的花束，所以把 1 束里的 6 朵重复 3 次。",
+    "solution": {
+      "en": {
+        "strategy": "Add 6 flowers for each of the 3 bouquets.",
+        "steps": [
+          {
+            "title": "Draw it",
+            "text": "Draw 3 bouquets. Draw 6 flowers in each bouquet."
+          },
+          {
+            "title": "Add the groups",
+            "text": "Each bouquet has 6, so add 6 for each bouquet. 6 + 6 + 6 = 18."
+          },
+          {
+            "title": "Use times",
+            "text": "This is 3 groups of 6. 3 × 6 = 18."
+          },
+          {
+            "title": "Check",
+            "text": "Share 18 flowers equally into 3 bouquets. 18 ÷ 3 = 6 in each."
+          }
+        ],
+        "answerCheck": "She buys 18 flowers altogether."
+      },
+      "zh-Hans": {
+        "strategy": "3束花每束6朵，把它们加起来。",
+        "steps": [
+          {
+            "title": "画图",
+            "text": "画3束花。每束画6朵。"
+          },
+          {
+            "title": "把每组加起来",
+            "text": "每束有6朵，所以每束加6。6 + 6 + 6 = 18。"
+          },
+          {
+            "title": "用乘法",
+            "text": "这是3组6。3 × 6 = 18。"
+          },
+          {
+            "title": "检查",
+            "text": "把18朵平均分成3束。18 ÷ 3 = 6，每束6朵。"
+          }
+        ],
+        "answerCheck": "她一共买了18朵花。"
+      }
+    }
   },
   {
     "id": 31,
@@ -245,7 +1893,55 @@
     "question": "Mrs Wood bakes 18 cakes. She puts them equally into 3 boxes. How many cakes are there in each box?",
     "answer": "6",
     "model": "unit-bar",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Sharing equally means splitting, not taking away: cut the 18 cakes into 3 matching portions.",
+    "questionZh": "伍德太太烤了18个蛋糕。她把它们平均放进3个盒子里。每个盒子里有多少个蛋糕？",
+    "hintZh": "平均分是分割而不是减法：把 18 个蛋糕切成 3 等份。",
+    "solution": {
+      "en": {
+        "strategy": "Share 18 cakes equally into 3 boxes.",
+        "steps": [
+          {
+            "title": "Know what to do",
+            "text": "She puts 18 cakes equally into 3 boxes. Equal sharing means divide."
+          },
+          {
+            "title": "Draw the groups",
+            "text": "Draw 3 boxes. Put 1 cake in each box at a time. Stop when all 18 are used."
+          },
+          {
+            "title": "Count 1 box",
+            "text": "Each box has 6 cakes. So 18 ÷ 3 = 6."
+          },
+          {
+            "title": "Check",
+            "text": "3 boxes of 6 cakes. 6 + 6 + 6 = 18. That is all the cakes."
+          }
+        ],
+        "answerCheck": "There are 6 cakes in each box."
+      },
+      "zh-Hans": {
+        "strategy": "把18个蛋糕平均放进3个盒子里。",
+        "steps": [
+          {
+            "title": "想想怎么做",
+            "text": "她把18个蛋糕平均放进3个盒子。平均分就用除法。"
+          },
+          {
+            "title": "画图分组",
+            "text": "画3个盒子。每次往每个盒子放1个蛋糕。直到18个都放完。"
+          },
+          {
+            "title": "数1个盒子",
+            "text": "每个盒子有6个蛋糕。所以18 ÷ 3 = 6。"
+          },
+          {
+            "title": "检查",
+            "text": "3个盒子，每个6个。6 + 6 + 6 = 18。正好是全部蛋糕。"
+          }
+        ],
+        "answerCheck": "每个盒子里有6个蛋糕。"
+      }
+    }
   },
   {
     "id": 32,
@@ -253,7 +1949,55 @@
     "question": "Andrew reads 4 pages of a book each day. How many days will he take to finish reading a 32-page book?",
     "answer": "8",
     "model": "unit-bar",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Ask how many groups of 4 pages fit inside the 32 pages, because each group is a day of reading.",
+    "questionZh": "安德鲁每天读4页书。他读完一本32页的书需要多少天？",
+    "hintZh": "想一想 32 页里能装下多少组 4 页，因为每一组就是 1 天的阅读量。",
+    "solution": {
+      "en": {
+        "strategy": "Put the 32 pages into groups of 4, because he reads 4 pages a day.",
+        "steps": [
+          {
+            "title": "Know what to do",
+            "text": "He reads 4 pages each day. So 1 group of 4 pages is 1 day."
+          },
+          {
+            "title": "Draw the groups",
+            "text": "Draw 32 pages. Circle 4 pages at a time. Each circle is 1 day."
+          },
+          {
+            "title": "Count the groups",
+            "text": "There are 8 circles. So 32 ÷ 4 = 8 days."
+          },
+          {
+            "title": "Check",
+            "text": "8 days of 4 pages. 8 × 4 = 32. That is the whole book."
+          }
+        ],
+        "answerCheck": "He will take 8 days to finish reading a 32-page book."
+      },
+      "zh-Hans": {
+        "strategy": "他每天读4页，所以把32页按每4页分成1组。",
+        "steps": [
+          {
+            "title": "想想怎么做",
+            "text": "他每天读4页。所以4页1组就是1天。"
+          },
+          {
+            "title": "画图分组",
+            "text": "画32页。每次圈出4页。每个圈是1天。"
+          },
+          {
+            "title": "数组数",
+            "text": "一共有8个圈。所以32 ÷ 4 = 8，需要8天。"
+          },
+          {
+            "title": "检查",
+            "text": "8天，每天4页。8 × 4 = 32。正好读完整本书。"
+          }
+        ],
+        "answerCheck": "他读完32页的书需要8天。"
+      }
+    }
   },
   {
     "id": 33,
@@ -261,7 +2005,55 @@
     "question": "Mr Cook buys 12 eggs. He puts them equally into 4 bags. How many eggs are there in each bag?",
     "answer": "3",
     "model": "unit-bar",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "The eggs are spread out evenly, so the 12 must break into 4 equal shares, with a share for each bag.",
+    "questionZh": "库克先生买了12个鸡蛋。他把它们平均装进4个袋子里。每个袋子里有多少个鸡蛋？",
+    "hintZh": "鸡蛋是平均放进去的，所以 12 个要分成 4 等份，每个袋子放 1 份。",
+    "solution": {
+      "en": {
+        "strategy": "Share 12 eggs equally into 4 bags.",
+        "steps": [
+          {
+            "title": "Know what to do",
+            "text": "He puts 12 eggs equally into 4 bags. Equal sharing means divide."
+          },
+          {
+            "title": "Draw the groups",
+            "text": "Draw 4 bags. Put 1 egg in each bag at a time. Stop when all 12 are used."
+          },
+          {
+            "title": "Count 1 bag",
+            "text": "Each bag has 3 eggs. So 12 ÷ 4 = 3."
+          },
+          {
+            "title": "Check",
+            "text": "4 bags of 3 eggs. 3 + 3 + 3 + 3 = 12. That is all the eggs."
+          }
+        ],
+        "answerCheck": "There are 3 eggs in each bag."
+      },
+      "zh-Hans": {
+        "strategy": "把12个鸡蛋平均装进4个袋子里。",
+        "steps": [
+          {
+            "title": "想想怎么做",
+            "text": "他把12个鸡蛋平均装进4个袋子。平均分就用除法。"
+          },
+          {
+            "title": "画图分组",
+            "text": "画4个袋子。每次往每个袋子放1个鸡蛋。直到12个都放完。"
+          },
+          {
+            "title": "数1个袋子",
+            "text": "每个袋子有3个鸡蛋。所以12 ÷ 4 = 3。"
+          },
+          {
+            "title": "检查",
+            "text": "4个袋子，每个3个。3 + 3 + 3 + 3 = 12。正好是全部鸡蛋。"
+          }
+        ],
+        "answerCheck": "每个袋子里有3个鸡蛋。"
+      }
+    }
   },
   {
     "id": 34,
@@ -269,6 +2061,54 @@
     "question": "1 packet of tomatoes costs $2. Mrs Fay has $10. How many packets of tomatoes can she buy with all her money?",
     "answer": "5",
     "model": "money-units",
-    "hint": "Write an equation using the Arabic numerals in the story. Then check the quantity the question asks for."
+    "hint": "Count how many $2 chunks her $10 can be broken into; each chunk pays for a packet.",
+    "questionZh": "1包番茄售价$2。费伊太太有$10。她把所有的钱都用来买番茄，能买多少包？",
+    "hintZh": "数一数她的 $10 能分成多少个 $2；每一份正好买 1 包。",
+    "solution": {
+      "en": {
+        "strategy": "Find how many groups of $2 are in $10.",
+        "steps": [
+          {
+            "title": "Draw the coins",
+            "text": "$10 is 10 coins of $1. Draw 10 coins."
+          },
+          {
+            "title": "Circle each packet",
+            "text": "1 packet costs $2. So circle 2 coins for each packet."
+          },
+          {
+            "title": "Count the packets",
+            "text": "There are 5 circles. So $10 ÷ $2 = 5 packets."
+          },
+          {
+            "title": "Check",
+            "text": "5 packets cost $2 + $2 + $2 + $2 + $2 = $10. That is all her money."
+          }
+        ],
+        "answerCheck": "She can buy 5 packets of tomatoes with all her money."
+      },
+      "zh-Hans": {
+        "strategy": "求$10里有几个$2。",
+        "steps": [
+          {
+            "title": "画硬币",
+            "text": "$10就是10个$1硬币。画10个硬币。"
+          },
+          {
+            "title": "圈出每包",
+            "text": "1包要$2。所以每2个硬币圈成1包。"
+          },
+          {
+            "title": "数包数",
+            "text": "一共有5个圈。所以$10 ÷ $2 = 5包。"
+          },
+          {
+            "title": "检查",
+            "text": "5包要$2 + $2 + $2 + $2 + $2 = $10。正好用完她的钱。"
+          }
+        ],
+        "answerCheck": "她能买5包番茄。"
+      }
+    }
   }
 ]

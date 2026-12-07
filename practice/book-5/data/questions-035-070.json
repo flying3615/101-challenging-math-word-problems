@@ -88,7 +88,7 @@
   {
     "id": 36,
     "topic": "Area of shaded regions",
-    "question": "ACEH is a rectangle. Its length is 5 times its breadth, and its length is 30 cm. BC is 12 cm. D is the midpoint of CE and G is the midpoint of HF. In the diagram, segments BD and BG form 2 unshaded triangles, BCD and BFG. Find the total area of the shaded portions.",
+    "question": "ACEH is a rectangle. Its length is 5 times its breadth. The length is 30 cm. D is the midpoint of CE and G is the midpoint of HF. Find the total area of the shaded portions. In the figure, AC is the top side and HE is the bottom side. B is on AC with BC = 12 cm, and F is on HE directly below B (BF is perpendicular to HE). Lines BG and BD cut off 2 unshaded triangles, BFG and BCD; the rest of the rectangle (ABGH and BDEF) is shaded.",
     "answer": "135 cm2",
     "model": "geometry",
     "hint": "Find the rectangle's breadth from its length-to-breadth relationship. Find the area of the whole rectangle, then subtract the areas of triangles BCD and BFG.",
@@ -154,7 +154,7 @@
         "answerCheck": "答案：阴影部分总面积是135 cm2。"
       }
     },
-    "questionZh": "ACEH是一个长方形。它的长是宽的5倍，长为30 cm。BC为12 cm。D是CE的中点，G是HF的中点。在图中，线段BD和BG形成2个未阴影三角形BCD和BFG。求阴影部分的总面积。",
+    "questionZh": "长方形ACEH的长是宽的5倍，长是30 cm。D是CE的中点，G是HF的中点。求阴影部分的总面积。图中，AC是上边，HE是下边。B在AC上，BC = 12 cm；F在HE上，在B的正下方（BF垂直于HE）。线段BG和BD分出2个空白三角形BFG和BCD；长方形的其余部分（ABGH和BDEF）是阴影。",
     "hintZh": "根据长与宽的关系求长方形的宽。求整个长方形的面积，再减去三角形BCD和BFG的面积。",
     "answerVisual": {
       "sourcePdfPage": 62,
@@ -240,7 +240,7 @@
         "answerCheck": "答案：每袋有80 g面粉。"
       }
     },
-    "questionZh": "Baker太太买了一些面粉。她用其中的1/4烤了6个樱桃派，其余的平均装入9个袋子。2个相同袋子中的面粉比1个樱桃派中的面粉多250 g。如果改为把全部面粉装入25个袋子，每个袋子中有多少面粉？",
+    "questionZh": "贝克太太买了一些面粉。她用其中的1/4烤了6个樱桃派，其余的平均装入9个袋子。2个相同袋子中的面粉比1个樱桃派中的面粉多250 g。如果改为把全部面粉装入25个袋子，每个袋子中有多少面粉？",
     "hintZh": "把1个派和2个袋子中的面粉分别表示为原有面粉的分数。它们的差额就是250 g。",
     "answerVisual": {
       "sourcePdfPage": 62,
@@ -424,7 +424,7 @@
   {
     "id": 40,
     "topic": "Areas in a composite figure",
-    "question": "In rectangle ABEG, the ratio of the shaded area to the unshaded area is 5 : 3, and the rectangle's area is 152 cm2. The area of triangle BCE is to the area of triangle AGF as 3 : 2. Triangle CDE has area 1/4 of the area of rectangle ABEG. Find the difference between the total shaded area and the total unshaded area of the figure.",
+    "question": "The ratio of the area of the shaded to the unshaded portions in rectangle ABEG is 5 : 3. The ratio of the area of triangle BCE to triangle AGF is 3 : 2. The area of rectangle ABEG is 152 cm2. The area of triangle CDE is 1/4 the area of rectangle ABEG. Find the difference between the area of the shaded portions and the unshaded portions of the figure. In the figure, F is on GE, D is on GE extended beyond E, and C is on BD. Inside the rectangle, ABEF is shaded and triangle AGF is unshaded. Outside the rectangle, triangle BCE is shaded and triangle CDE is unshaded.",
     "answer": "85.5 cm2",
     "model": "geometry",
     "hint": "Use the 5 : 3 split to find the shaded and unshaded areas inside the rectangle. Then use the triangle-area ratio and add the appropriate outside triangles.",
@@ -490,7 +490,7 @@
         "answerCheck": "答案：阴影总面积与未阴影总面积相差85.5 cm2。"
       }
     },
-    "questionZh": "在长方形ABEG中，阴影面积与未阴影面积之比是5 : 3，且该长方形的面积是152 cm2。三角形BCE的面积与三角形AGF的面积之比是3 : 2。三角形CDE的面积是长方形ABEG面积的1/4。求图形中阴影总面积与未阴影总面积的差。",
+    "questionZh": "长方形ABEG中，阴影部分与空白部分的面积比是5 : 3。三角形BCE与三角形AGF的面积比是3 : 2。长方形ABEG的面积是152 cm2。三角形CDE的面积是长方形ABEG面积的1/4。求整个图形中阴影部分与空白部分的面积差。图中，F在GE上，D在GE向E外的延长线上，C在BD上。长方形内，ABEF是阴影，三角形AGF是空白。长方形外，三角形BCE是阴影，三角形CDE是空白。",
     "hintZh": "利用5 : 3的分配求长方形内的阴影和未阴影面积。然后利用三角形面积之比，加上相应的外部三角形面积。",
     "answerVisual": {
       "sourcePdfPage": 63,
@@ -546,14 +546,14 @@
         "steps": [
           {
             "title": "找出多买的东西",
-            "text": "Sharon比Aaron多买了1本书和2把尺子。"
+            "text": "沙伦比亚伦多买了1本书和2把尺子。"
           },
           {
             "title": "求多付的钱",
             "text": "多付的钱就是多买的东西的价钱。$61 − $40.30 = $20.70，是1本书 + 2把尺子。"
           },
           {
-            "title": "从Aaron的东西中减去",
+            "title": "从亚伦的东西中减去",
             "text": "2本书 + 3把尺子减去1本书 + 2把尺子，剩下1本书 + 1把尺子。"
           },
           {
@@ -562,14 +562,14 @@
           },
           {
             "title": "检查",
-            "text": "尺子：$20.70 − $19.60 = $1.10。书：$18.50。Aaron：$37.00 + $3.30 = $40.30。Sharon：$55.50 + $5.50 = $61，正确。"
+            "text": "尺子：$20.70 − $19.60 = $1.10。书：$18.50。亚伦：$37.00 + $3.30 = $40.30。沙伦：$55.50 + $5.50 = $61，正确。"
           }
         ],
         "answerCheck": "答案：1本书和1把尺子共$19.60。"
       }
     },
-    "questionZh": "Aaron以$40.30买了2本相同的书和3把相同的尺子。Sharon以$61买了3本这样的书和5把这样的尺子。1本书和1把尺子的总价是多少？",
-    "hintZh": "用Sharon的购买总价减去Aaron的购买总价，得到1本书和2把尺子的价格。再把这个结果与Aaron的总价比较。",
+    "questionZh": "亚伦以$40.30买了2本相同的书和3把相同的尺子。莎伦以$61买了3本这样的书和5把这样的尺子。1本书和1把尺子的总价是多少？",
+    "hintZh": "用莎伦的购买总价减去亚伦的购买总价，得到1本书和2把尺子的价格。再把这个结果与亚伦的总价比较。",
     "answerVisual": {
       "sourcePdfPage": 64,
       "sourceMethod": "Printed solution uses aligned purchase bars: subtracting the purchases isolates one book and two rulers, then subtracts that bundle from Aaron’s purchase.",
@@ -666,7 +666,7 @@
   {
     "id": 43,
     "topic": "Area of a shaded rectangle",
-    "question": "A rectangle has length-to-breadth ratio 7 : 3 and perimeter 280 cm. A diagonal is drawn from the top-left corner to the midpoint of the bottom side, leaving 1 unshaded triangle. What is the area of the shaded portion?",
+    "question": "The ratio of the length to the breadth of the rectangle is 7 : 3. The perimeter of the rectangle is 280 cm. What is the area of the shaded portion? In the figure, a line joins the top-left corner of the rectangle to the midpoint of the bottom side. The triangle to the left of this line is unshaded; the rest of the rectangle is shaded.",
     "answer": "3087 cm2",
     "model": "geometry",
     "hint": "Use the perimeter to find the value of 1 ratio unit and hence both rectangle dimensions. Then subtract the midpoint triangle from the rectangle.",
@@ -732,7 +732,7 @@
         "answerCheck": "答案：阴影部分面积是3087 cm2。"
       }
     },
-    "questionZh": "一个长方形的长与宽之比是7 : 3，周长为280 cm。从左上角向底边的中点画一条对角线，留下1个未阴影三角形。阴影部分的面积是多少？",
+    "questionZh": "长方形的长与宽的比是7 : 3，周长是280 cm。阴影部分的面积是多少？图中，用线段连接长方形的左上角和下边的中点。这条线左边的三角形是空白，长方形的其余部分是阴影。",
     "hintZh": "利用周长求1个比的单位的值，从而求出长方形的长和宽。然后从长方形中减去以中点为顶点的三角形面积。",
     "answerVisual": {
       "sourcePdfPage": 64,
@@ -752,7 +752,7 @@
   {
     "id": 44,
     "topic": "Area of shaded regions",
-    "question": "In the figure, GF is 2/5 of BG, JG is 2/5 of AF, GF is 3/5 of HF, EC is 1/2 of FC, and FC = AF. AFC is a straight line. AF = 18 cm, BG = 12 cm, and ED = 10 cm. Find the total area of the shaded portions.",
+    "question": "In the figure, GF is 2/5 of BG and JG is 2/5 of AF. GF is 3/5 of HF and EC is 1/2 of FC. FC = AF. AFC is a straight line. Find the total area of the shaded portions. The figure shows AF = 18 cm, BG = 12 cm and ED = 10 cm. B is directly above F, with BF perpendicular to AFC; G and H are on BF, with H above G. J is on AB and JG is perpendicular to BF, so the unshaded triangle BGJ has a right angle at G. H is joined to C. E is on FC and D is directly below E, with ED perpendicular to FC. The shaded parts are the part of triangle ABF below JG, triangle HFC and triangle ECD.",
     "answer": "225 cm2",
     "model": "geometry",
     "hint": "Use the fractional relationships to find GF, JG, HF and EC. Work out the areas of the component triangles before combining shaded and unshaded parts.",
@@ -818,7 +818,7 @@
         "answerCheck": "答案：阴影部分总面积是225 cm2。"
       }
     },
-    "questionZh": "在图中，GF是BG的2/5，JG是AF的2/5，GF是HF的3/5，EC是FC的1/2，且FC = AF。AFC是一条直线。AF = 18 cm，BG = 12 cm，ED = 10 cm。求阴影部分的总面积。",
+    "questionZh": "在下图中，GF是BG的2/5，JG是AF的2/5。GF是HF的3/5，EC是FC的1/2。FC = AF。A、F、C在同一直线上。求阴影部分的总面积。图中标出AF = 18 cm，BG = 12 cm，ED = 10 cm。B在F的正上方，BF垂直于AFC；G和H在BF上，H在G的上方。J在AB上，JG垂直于BF，所以空白三角形BGJ在G处是直角。H与C相连。E在FC上，D在E的正下方，ED垂直于FC。阴影部分是：三角形ABF在JG下方的部分、三角形HFC和三角形ECD。",
     "hintZh": "利用这些分数关系求GF、JG、HF和EC。先求各组成三角形的面积，再合并阴影和未阴影部分。",
     "answerVisual": {
       "sourcePdfPage": 65,
@@ -960,30 +960,30 @@
         "steps": [
           {
             "title": "求新的差",
-            "text": "Alex少了$16，Josephine多了$16。所以差多了$32，变成$80 + $32 = $112。"
+            "text": "亚历克斯少了$16，约瑟芬多了$16。所以差多了$32，变成$80 + $32 = $112。"
           },
           {
             "title": "求1份",
-            "text": "给钱后Josephine : Alex = 3 : 1。差是2份 = $112，所以1份 = $56。"
+            "text": "给钱后约瑟芬:亚历克斯= 3 : 1。差是2份 = $112，所以1份 = $56。"
           },
           {
             "title": "求给钱后的数量",
-            "text": "Alex有1份 = $56。Josephine有3 × $56 = $168。"
+            "text": "亚历克斯有1份 = $56。约瑟芬有3 × $56 = $168。"
           },
           {
             "title": "倒推原来的钱",
-            "text": "Josephine得到$16，所以原来有$168 − $16 = $152。Alex给出$16，所以原来有$56 + $16 = $72。"
+            "text": "约瑟芬得到$16，所以原来有$168 − $16 = $152。亚历克斯给出$16，所以原来有$56 + $16 = $72。"
           },
           {
             "title": "检查",
             "text": "$152 − $72 = $80。给钱后：$168和$56，$168 = 3 × $56，正确。"
           }
         ],
-        "answerCheck": "答案：Josephine有$152；Alex有$72。"
+        "answerCheck": "答案：约瑟芬有$152；亚历克斯有$72。"
       }
     },
-    "questionZh": "Josephine的钱比Alex多$80。如果Alex给Josephine $16，Josephine的钱将是Alex的3倍。他们最初各有多少钱？",
-    "hintZh": "在$16转账后，保留原来的$80差额，同时考虑Alex少了$16以及Josephine多了$16。",
+    "questionZh": "约瑟芬的钱比亚历克斯多$80。如果亚历克斯给约瑟芬 $16，约瑟芬的钱将是亚历克斯的3倍。他们最初各有多少钱？",
+    "hintZh": "在$16转账后，保留原来的$80差额，同时考虑亚历克斯少了$16以及约瑟芬多了$16。",
     "answerVisual": {
       "sourcePdfPage": 65,
       "sourceMethod": "Printed solution adjusts the original difference for the transfer, uses the resulting 3:1 bar, and reverses the transfer.",
@@ -1143,10 +1143,10 @@
             "text": "$4800的2/5 = $1920。$2760 + $1920 = $4680，正确。"
           }
         ],
-        "answerCheck": "答案：Clarence的工资是$4800。"
+        "answerCheck": "答案：克拉伦斯的工资是$4800。"
       }
     },
-    "questionZh": "Clarence在星期一取出其储蓄的25%。他花了$720买一台电视机、$163买一台收音机，剩下的$37买一个时钟。第二天，他把工资的2/5存入银行。此后他的银行余额变为$4680。求Clarence的工资。",
+    "questionZh": "克拉伦斯在星期一取出其储蓄的25%。他花了$720买1台电视机、$163买1台收音机，剩下的$37买1个时钟。次日，他把工资的2/5存入银行。此后他的银行余额变为$4680。求克拉伦斯的工资。",
     "hintZh": "把3笔购买金额相加，得到原有储蓄的25%。求取款后的余额，再求从工资中存入的金额。",
     "answerVisual": {
       "sourcePdfPage": 66,
@@ -1202,11 +1202,11 @@
         "steps": [
           {
             "title": "求父亲现在的年龄",
-            "text": "去年James 7岁，所以父亲是4 × 7 = 28岁。现在父亲29岁。"
+            "text": "去年詹姆斯7岁，所以父亲是4 × 7 = 28岁。现在父亲29岁。"
           },
           {
             "title": "求现在的年龄和",
-            "text": "James 8岁，父亲29岁。所以年龄和是8 + 29 = 37岁。"
+            "text": "詹姆斯8岁，父亲29岁。所以年龄和是8 + 29 = 37岁。"
           },
           {
             "title": "求还差多少",
@@ -1218,13 +1218,13 @@
           },
           {
             "title": "检查",
-            "text": "7年后，James 15岁，父亲36岁。15 + 36 = 51，正确。"
+            "text": "7年后，詹姆斯15岁，父亲36岁。15 + 36 = 51，正确。"
           }
         ],
-        "answerCheck": "答案：再过7年，James和父亲的年龄和是51。"
+        "answerCheck": "答案：再过7年，詹姆斯和父亲的年龄和是51。"
       }
     },
-    "questionZh": "James今年8岁。去年，他父亲的年龄是James年龄的4倍。再过多少年，他们的年龄和将达到51？",
+    "questionZh": "詹姆斯今年8岁。去年，他父亲的年龄是詹姆斯年龄的4倍。再过多少年，他们的年龄和将达到51？",
     "hintZh": "先求父亲去年的年龄，再求他们目前的年龄和。他们的年龄和每年增加2。",
     "answerVisual": {
       "sourcePdfPage": 66,
@@ -1276,19 +1276,19 @@
         "answerCheck": "The checked refrigerator price before the sale is $3862.50."
       },
       "zh-Hans": {
-        "strategy": "先用Joan付的总额求出Anna的促销价，再倒推20%的折扣。",
+        "strategy": "先用琼付的总额求出安娜的促销价，再倒推20%的折扣。",
         "steps": [
           {
-            "title": "求Joan付的总额",
-            "text": "Joan付了首付和12期月供。$399 + 12 × $250 = $3399。"
+            "title": "求琼付的总额",
+            "text": "琼付了首付和12期月供。$399 + 12 × $250 = $3399。"
           },
           {
-            "title": "求Anna的促销价",
-            "text": "Joan多付10%，所以$3399是Anna价格的110%。1% = $30.90，所以100% = $3090。"
+            "title": "求安娜的促销价",
+            "text": "琼多付10%，所以$3399是安娜价格的110%。1% = $30.90，所以100% = $3090。"
           },
           {
-            "title": "求Anna付了百分之几",
-            "text": "Anna打了20%的折扣，所以她付了100% − 20% = 80%。"
+            "title": "求安娜付了百分之几",
+            "text": "安娜打了20%的折扣，所以她付了100% − 20% = 80%。"
           },
           {
             "title": "求促销前的价格",
@@ -1296,14 +1296,14 @@
           },
           {
             "title": "检查",
-            "text": "$3862.50的80% = $3090。$3090的110% = $3399，等于Joan付的总额，正确。"
+            "text": "$3862.50的80% = $3090。$3090的110% = $3399，等于琼付的总额，正确。"
           }
         ],
         "answerCheck": "答案：冰箱的折扣前价格是$3862.50。"
       }
     },
-    "questionZh": "Anna在促销期间以20%的折扣一次性付清冰箱款。Joan支付了$399的首付款和12期每期$250的月供。Joan支付的总额比Anna的促销价高10%。这台冰箱促销前的价格是多少？",
-    "hintZh": "求Joan支付的总额。通过10%的增加倒推Anna的促销价，再还原20%的折扣。",
+    "questionZh": "安娜在促销期间以20%的折扣全额付清冰箱款。琼支付了$399的首付款和12期每期$250的月供。琼支付的总额比安娜的促销价高10%。这台冰箱促销前的价格是多少？",
+    "hintZh": "求琼支付的总额。通过10%的增加倒推安娜的促销价，再还原20%的折扣。",
     "answerVisual": {
       "sourcePdfPage": 67,
       "sourceMethod": "Printed solution totals Joan’s instalments, treats that as 110% of the sale price, then reverses the 20% sale discount.",
@@ -1369,27 +1369,27 @@
             "text": "两人买的是同样的2件东西。$18 + $12 = $30。"
           },
           {
-            "title": "求Jessica的钱",
-            "text": "$30是Jessica钱数的2/3。所以1/3是$15，她原来有3 × $15 = $45。"
+            "title": "求杰西卡的钱",
+            "text": "$30是杰西卡钱数的2/3。所以1/3是$15，她原来有3 × $15 = $45。"
           },
           {
-            "title": "求Don的钱",
-            "text": "$30是Don钱数的1/5。所以他原来有5 × $30 = $150。"
+            "title": "求唐的钱",
+            "text": "$30是唐钱数的1/5。所以他原来有5 × $30 = $150。"
           },
           {
             "title": "求相差多少",
-            "text": "$150 − $45 = $105。所以Don多$105。"
+            "text": "$150 − $45 = $105。所以唐多$105。"
           },
           {
             "title": "检查",
             "text": "$30是$45的2/3。$30是$150的1/5。都正确。"
           }
         ],
-        "answerCheck": "答案：Don原来比Jessica多$105。"
+        "answerCheck": "答案：唐原来比杰西卡多$105。"
       }
     },
-    "questionZh": "Jessica把她的钱的2/3花在一本书和一个玩具上。Don把他的钱的1/5花在同样的物品上。这本书的价格是$18，玩具的价格少$6。起初Don比Jessica多多少钱？",
-    "hintZh": "先求书和玩具的总价。把这个相同的价格分别看作Jessica钱的2/3和Don钱的1/5。",
+    "questionZh": "杰西卡把她的钱的2/3花在1本书和1个玩具上。唐把他的钱的1/5花在同样的物品上。这本书的价格是$18，玩具的价格少$6。起初唐比杰西卡多多少钱？",
+    "hintZh": "先求书和玩具的总价。把这个相同的价格分别看作杰西卡钱的2/3和唐钱的1/5。",
     "answerVisual": {
       "sourcePdfPage": 67,
       "sourceMethod": "Printed solution finds the common item cost, then uses differently scaled fraction bars for Jessica’s two-thirds and Don’s one-fifth shares.",
@@ -2041,7 +2041,7 @@
             "text": "曼迪有90 + 40 = 130颗。140 + 130 + 90 = 360，糖果总数不变，正确。"
           }
         ],
-        "answerCheck": "最后 Jake 和 Ann 的糖果比是 14 : 9。"
+        "answerCheck": "最后杰克和安的糖果比是 14 : 9。"
       }
     },
     "questionZh": "杰克、曼迪和安有360颗糖果，数量比为4 : 3 : 5。杰克将自己糖果的1/3给了曼迪，安将自己糖果的40%给了杰克。最后杰克的糖果数与安的糖果数之比是多少？",
@@ -2064,7 +2064,7 @@
   {
     "id": 60,
     "topic": "Area ratio in a figure",
-    "question": "A figure is made of 2 rectangles and 3 similar triangles. The outer rectangle is 26 m by 19 m. The small rectangle is 4 m from each vertical side and 2 m from each horizontal side of the outer rectangle. PQ : BC = 5 : 3. Express the area of the shaded portion as a ratio of the area of the small rectangle.",
+    "question": "The figure is made up of 2 rectangles and 3 similar triangles. The ratio of PQ to BC is 5 : 3. Express, as a ratio, the area of the shaded portion to the area of the small rectangle. In the figure, the big rectangle is 26 m by 19 m. The small rectangle is inside it, 4 m from each side edge and 2 m from the top and bottom edges. P and Q are the top-left and bottom-left corners of the small rectangle. The 3 equal unshaded triangles point down from the top side of the small rectangle, side by side across its whole width. B is the bottom tip of the 1st triangle, A is directly above B on the top side, and C is directly below B on the bottom side. The rest of the small rectangle is shaded.",
     "answer": "4 : 5",
     "model": "geometry",
     "hint": "Find the dimensions of the small rectangle. Use PQ : BC to find the height of each of the 3 similar triangles, then compare their total area with the rectangle.",
@@ -2130,7 +2130,7 @@
         "answerCheck": "阴影部分和小长方形面积的比是 4 : 5。"
       }
     },
-    "questionZh": "一个图形由2个长方形和3个相似三角形组成。外部长方形长26 m、宽19 m。小长方形距外部长方形的每条竖直边4 m，距每条水平边2 m。PQ : BC = 5 : 3。将阴影部分的面积表示为小长方形面积的比。",
+    "questionZh": "这个图形由2个长方形和3个相似三角形组成。PQ与BC的长度比是5 : 3。求阴影部分的面积与小长方形面积的比。图中，大长方形长26 m、宽19 m。小长方形在大长方形里面，离左右两边各4 m，离上下两边各2 m。P和Q是小长方形的左上角和左下角。3个相同的空白三角形从小长方形的上边向下凹进，并排占满整条上边。B是第1个三角形最下面的顶点，A在B的正上方（在上边上），C在B的正下方（在下边上）。小长方形的其余部分是阴影。",
     "hintZh": "求出小长方形的尺寸。利用PQ : BC求出3个相似三角形中每个三角形的高，再将它们的总面积与长方形的面积进行比较。",
     "answerVisual": {
       "sourcePdfPage": 70,
@@ -2720,7 +2720,7 @@
   {
     "id": 68,
     "topic": "Angles in quadrilaterals",
-    "question": "In the diagram, ABCD is a parallelogram and CDEF is a trapezium. DA = AC = CB. DC is parallel to AB and EF. Angle EDF is 37°, angle FDC is 32°, and angle ACB is 44°. Find angle x, angle y and angle z.",
+    "question": "In the figure below, not drawn to scale, ABCD is a parallelogram and CDEF is a trapezium. Find angle x, angle y and angle z. The figure shows: DA = AC = CB; DC is parallel to AB and to EF; angle EDF = 37°, angle FDC = 32° and angle ACB = 44°. Angle x is angle CAB, angle y is angle ADC and angle z is angle DEF.",
     "answer": "x = 68°; y = 68°; z = 111°",
     "model": "geometry",
     "hint": "Use the equal sides to identify isosceles triangles and use alternate angles on the parallel lines. Then apply the 180° angle sum in a triangle.",
@@ -2778,7 +2778,7 @@
         "answerCheck": "x = 68°；y = 68°；z = 111°。"
       }
     },
-    "questionZh": "在图中，ABCD是平行四边形，CDEF是梯形。DA = AC = CB。DC与AB及EF平行。∠EDF = 37°，∠FDC = 32°，且∠ACB = 44°。求角x、角y和角z。",
+    "questionZh": "在下图中（不按比例），ABCD是平行四边形，CDEF是梯形。求∠x、∠y和∠z。图中：DA = AC = CB；DC与AB平行，也与EF平行；∠EDF = 37°，∠FDC = 32°，∠ACB = 44°。∠x是∠CAB，∠y是∠ADC，∠z是∠DEF。",
     "hintZh": "利用相等的边确定等腰三角形，并利用平行线中的内错角。然后应用三角形内角和为180°。",
     "answerVisual": {
       "sourcePdfPage": 73,
@@ -2942,7 +2942,7 @@
         "answerCheck": "答案：(a) 300个松饼；(b) $138.60。"
       }
     },
-    "questionZh": "Mrs Cox做了一些松饼。她留下15%，将20%捐给慈善机构，并把10%送给邻居。她卖掉了剩下松饼的3/5，把余下的给了孩子们。她的孩子们得到了66个松饼。(a) Mrs Cox一共做了多少个松饼？(b) 如果每个售出的松饼售价为$1.40，她一共收了多少钱？",
+    "questionZh": "考克斯太太做了一些松饼。她留下15%，将20%捐给慈善机构，并把10%送给邻居。她卖掉了剩下松饼的3/5，把余下的给了孩子们。她的孩子们得到了66个松饼。(a) 考克斯太太一共做了多少个松饼？(b) 如果每个售出的松饼售价为$1.40，她一共收了多少钱？",
     "hintZh": "先求3次赠送后剩下的百分比。剩下部分中，孩子们得到2/5；利用他们得到的66个松饼求原来的总数。",
     "answerVisual": {
       "sourcePdfPage": 73,

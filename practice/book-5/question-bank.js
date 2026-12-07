@@ -2,7 +2,7 @@ window.QUESTION_BANK = [
   {
     "id": 1,
     "topic": "Four Operations",
-    "question": "In a game for 24 groups, the average number of children was 16. When 1 more group of children joined the game, the average number of children became 18. The boys and girls who joined were in the ratio 5 : 6. If there were 220 boys at 1st, how many more boys than girls were there in the end?",
+    "question": "In a game for 24 groups, the average number of children was 16. When 1 more group of children was formed to join in the game, the average number of children became 18. The number of boys to girls who had just joined in the game was in the ratio 5 : 6. If there were 220 boys at first, how many more boys than girls were there in the end?",
     "answer": "50 more boys",
     "model": "unit-bar",
     "hint": "Find the totals for 24 and 25 groups. Split the new group's children into 5 boy-units and 6 girl-units, then compare the final totals.",
@@ -68,7 +68,7 @@ window.QUESTION_BANK = [
         "answerCheck": "最后男生比女生多50人。"
       }
     },
-    "questionZh": "在一场有24个小组参加的比赛中，平均每组有16名儿童。又有1个儿童小组加入比赛后，平均每组儿童人数变为18。新加入的男生和女生人数之比为5 : 6。若1st时有220名男生，最后男生比女生多多少名？",
+    "questionZh": "一场游戏有24个小组参加，平均每组有16名儿童。又组成了1个儿童小组加入游戏后，平均每组儿童人数变为18。刚加入游戏的男生与女生人数之比为5 : 6。如果起初有220名男生，最后男生比女生多多少名？",
     "hintZh": "分别求24个小组和25个小组的总人数。把新小组的儿童按5个男生单位和6个女生单位分开，再比较最后的总人数。",
     "answerVisual": {
       "sourcePdfPage": 48,
@@ -166,7 +166,7 @@ window.QUESTION_BANK = [
   {
     "id": 3,
     "topic": "Four Operations",
-    "question": "A florist arranges some orchids in bouquets of 20 and some roses in bouquets of 10. She sells each orchid bouquet for $25 and each rose bouquet for $30. She earns $390 altogether. If she sells 4 times as many orchid bouquets as rose bouquets, how many flowers does she sell altogether?",
+    "question": "A florist arranges some orchids in bouquets of 20 and some roses in bouquets of 10. She sells each orchid bouquet for $25 and each rose bouquet for $30. She earns a total of $390. If she sells 4 times as many orchid bouquets as rose bouquets, how many flowers does she sell altogether?",
     "answer": "270 flowers",
     "model": "money-units",
     "hint": "Make 1 set from 4 orchid bouquets and 1 rose bouquet. Find the money and number of flowers in each set.",
@@ -232,7 +232,7 @@ window.QUESTION_BANK = [
         "answerCheck": "总共卖出270枝花。"
       }
     },
-    "questionZh": "一位花店老板把一些兰花每20枝扎成一束，把一些玫瑰每10枝扎成一束。每束兰花卖$25，每束玫瑰卖$30。她总共赚了$390。如果她卖出的兰花束数是玫瑰束数的4倍，她总共卖出了多少枝花？",
+    "questionZh": "有位花店老板把一些兰花每20枝扎成一束，把一些玫瑰每10枝扎成一束。每束兰花卖$25，每束玫瑰卖$30。她一共赚了$390。如果她卖出的兰花束数是玫瑰束数的4倍，她一共卖出了多少枝花？",
     "hintZh": "把4束兰花和1束玫瑰组成1组。求每组的收入和花的数量。",
     "answerVisual": {
       "sourcePdfPage": 48,
@@ -252,7 +252,7 @@ window.QUESTION_BANK = [
   {
     "id": 4,
     "topic": "Four Operations",
-    "question": "Ken and Ivan had some sweets. After Ken gave away 5/7 of his sweets, he had 2/3 as many sweets as Ivan. Ivan then gave away 120 sweets and he had 1/4 as many sweets as Ken. How many sweets did each of them have at 1st?",
+    "question": "Ken and Ivan had some sweets. After Ken gave away 5/7 of his sweets, he had 2/3 as many sweets as Ivan. Ivan then gave away 120 sweets and he had 1/4 as many sweets as Ken. How many sweets did each of them have at first?",
     "answer": "Ivan: 144 sweets; Ken: 336 sweets",
     "model": "bar-change",
     "hint": "Use the 1st condition to relate Ken's remaining 2 parts to Ivan's 3 parts. Then use Ivan's 120-sweet change and the 1:4 comparison.",
@@ -288,19 +288,19 @@ window.QUESTION_BANK = [
         "answerCheck": "Ivan: 144 sweets; Ken: 336 sweets"
       },
       "zh-Hans": {
-        "strategy": "用单位把Ken和Ivan的糖果联系起来，再倒推出原来的数量。",
+        "strategy": "用单位把肯和伊万的糖果联系起来，再倒推出原来的数量。",
         "steps": [
           {
-            "title": "Ken送出后比较",
-            "text": "Ken留下自己糖果的2/7，这等于Ivan的2/3。所以Ken : Ivan = 2 : 3。"
+            "title": "肯送出后比较",
+            "text": "肯留下自己糖果的2/7，这等于伊万的2/3。所以肯:伊万= 2 : 3。"
           },
           {
             "title": "设单位",
-            "text": "后面要用到Ken的1/4。所以把2 : 3写成4 : 6。Ken有4个单位，Ivan有6个单位。"
+            "text": "后面要用到肯的1/4。所以把2 : 3写成4 : 6。肯有4个单位，伊万有6个单位。"
           },
           {
-            "title": "用Ivan送出的120颗",
-            "text": "送出120颗后，Ivan有4个单位的1/4，也就是1个单位。所以120颗是6 − 1 = 5个单位。"
+            "title": "用伊万送出的120颗",
+            "text": "送出120颗后，伊万有4个单位的1/4，也就是1个单位。所以120颗是6 − 1 = 5个单位。"
           },
           {
             "title": "求1个单位",
@@ -308,18 +308,18 @@ window.QUESTION_BANK = [
           },
           {
             "title": "倒推原来的数量",
-            "text": "Ivan：6 × 24 = 144颗。Ken留下4 × 24 = 96颗，这是他糖果的2/7。所以Ken原来有96 ÷ 2 × 7 = 336颗。"
+            "text": "伊万：6 × 24 = 144颗。肯留下4 × 24 = 96颗，这是他糖果的2/7。所以肯原来有96 ÷ 2 × 7 = 336颗。"
           },
           {
             "title": "检查",
-            "text": "336的2/7是96，96是144的2/3。Ivan剩下144 − 120 = 24颗，24是96的1/4，正确。"
+            "text": "336的2/7是96，96是144的2/3。伊万剩下144 − 120 = 24颗，24是96的1/4，正确。"
           }
         ],
-        "answerCheck": "Ivan原有144颗糖果；Ken原有336颗糖果。"
+        "answerCheck": "伊万原有144颗糖果；肯原有336颗糖果。"
       }
     },
-    "questionZh": "Ken和Ivan各有一些糖果。Ken送出自己糖果的5/7后，他的糖果数量是Ivan的2/3。随后Ivan送出120颗糖果，他的糖果数量变为Ken的1/4。两人1st时各有多少颗糖果？",
-    "hintZh": "利用第1个条件，将Ken剩下的2份与Ivan的3份建立关系。再利用Ivan送出的120颗糖果和1:4的比较关系。",
+    "questionZh": "肯和艾凡各有一些糖果。肯送出自己糖果的5/7后，他的糖果数量是艾凡的2/3。接着艾凡送出120颗糖果，这时他的糖果数量是肯的1/4。他们起初各有多少颗糖果？",
+    "hintZh": "利用第1个条件，把肯剩下的2份与艾凡的3份联系起来。再利用艾凡送出的120颗糖果和1:4的比较关系。",
     "answerVisual": {
       "sourcePdfPage": 49,
       "sourceMethod": "Printed method: use a before/after bar model. Represent Ken's retained 2/7 with 4 units, so his original is 14 units; match Ivan's original to 6 units and later 1 unit, making the 120 loss five units. Canonical discrepancy: none; canonical narrates the same unit conversion.",
@@ -338,7 +338,7 @@ window.QUESTION_BANK = [
   {
     "id": 5,
     "topic": "Four Operations",
-    "question": "Hotel A and Hotel B had 6500 guests altogether. After 3/4 of the guests in Hotel A and 3/5 of the guests in Hotel B checked out, there were 260 more guests in Hotel B than in Hotel A. How many guests did Hotel A have at 1st?",
+    "question": "Hotel A and Hotel B had a total of 6500 guests. After 3/4 of the guests in Hotel A and 3/5 of the guests in Hotel B checked out, there were 260 more guests in Hotel B than in Hotel A. How many guests did Hotel A have at first?",
     "answer": "3600 guests",
     "model": "bar-change",
     "hint": "Model the remaining guests as 1/4 of Hotel A and 2/5 of Hotel B. Use the 260 difference, then the original total.",
@@ -401,10 +401,10 @@ window.QUESTION_BANK = [
             "text": "酒店B原来有6500 − 3600 = 2900名。酒店A剩900名，酒店B剩1160名。1160 − 900 = 260，正确。"
           }
         ],
-        "answerCheck": "Hotel A开始时有3600名住客。"
+        "answerCheck": "酒店A开始时有3600名住客。"
       }
     },
-    "questionZh": "酒店A和酒店B共有6500名住客。酒店A的3/4住客和酒店B的3/5住客退房后，酒店B比酒店A多260名住客。酒店A在1st时有多少名住客？",
+    "questionZh": "酒店A和酒店B一共有6500名住客。酒店A的3/4住客和酒店B的3/5住客退房后，酒店B比酒店A多260名住客。酒店A起初有多少名住客？",
     "hintZh": "把剩余住客人数表示为酒店A原人数的1/4和酒店B原人数的2/5。利用260的人数差，再利用原来的总人数。",
     "answerVisual": {
       "sourcePdfPage": 49,
@@ -424,7 +424,7 @@ window.QUESTION_BANK = [
   {
     "id": 6,
     "topic": "Four Operations",
-    "question": "There were 900 sweets in 3 boxes, A, B and C. 18 sweets were transferred from A to B and 5 sweets were transferred from B to C. Then 1/3 of the sweets in C were transferred to A. There was an equal number of sweets in all 3 boxes. How many sweets were there in each box at 1st?",
+    "question": "There were 900 sweets in 3 boxes, A, B and C. 18 sweets were transferred from A to B and 5 sweets were transferred from B to C. 1/3 of the sweets in C were then transferred to A. There was then an equal number of sweets in all 3 boxes. How many sweets were there in each box at first?",
     "answer": "Box A: 168 sweets; Box B: 287 sweets; Box C: 445 sweets",
     "model": "bar-change",
     "hint": "Start with the equal final amount in each box. Reverse the transfer from C to A, then reverse the 2 earlier transfers.",
@@ -482,7 +482,7 @@ window.QUESTION_BANK = [
         "answerCheck": "开始时A盒有168颗糖果；B盒有287颗糖果；C盒有445颗糖果。"
       }
     },
-    "questionZh": "A、B和C这3个盒子里共有900颗糖果。18颗糖果从A转到B，5颗糖果从B转到C。然后，C中糖果的1/3转到A。最后3个盒子里的糖果数量相等。各盒子在1st时各有多少颗糖果？",
+    "questionZh": "A、B、C这3个盒子里一共有900颗糖果。先从A拿18颗糖果放进B，再从B拿5颗糖果放进C。然后把C中1/3的糖果放进A。这时3个盒子里的糖果数量相等。每个盒子起初各有多少颗糖果？",
     "hintZh": "从每个盒子最后相等的糖果数量开始倒推。先倒推从C转到A的糖果，再倒推前面2次转移。",
     "answerVisual": {
       "sourcePdfPage": 50,
@@ -502,7 +502,7 @@ window.QUESTION_BANK = [
   {
     "id": 7,
     "topic": "Four Operations",
-    "question": "Some boys and girls took part in a competition. 2/5 of the competitors were boys. 1/3 of the boys were disqualified. If there were 135 competitors at 1st, how many more girls than boys were left?",
+    "question": "Some boys and girls took part in a competition. 2/5 of the competitors were boys. 1/3 of the boys were disqualified from the competition. If there were 135 competitors at first, how many more girls than boys were left?",
     "answer": "45 more girls",
     "model": "fraction-of-remainder",
     "hint": "Find the original boys and girls. Only 2/3 of the boys remain; compare that with the unchanged number of girls.",
@@ -560,7 +560,7 @@ window.QUESTION_BANK = [
         "answerCheck": "剩下的女生比男生多45人。"
       }
     },
-    "questionZh": "一些男生和女生参加了一场比赛。参赛者中有2/5是男生。男生中有1/3被取消资格。如果1st时有135名参赛者，最后女生比男生多多少名？",
+    "questionZh": "一些男生和女生参加一场比赛。参赛者中有2/5是男生。男生中有1/3被取消了比赛资格。如果起初有135名参赛者，剩下的女生比男生多多少名？",
     "hintZh": "先求原来男生和女生的人数。只有男生的2/3留下来；把这个数与未改变的女生人数比较。",
     "answerVisual": {
       "sourcePdfPage": 50,
@@ -643,10 +643,10 @@ window.QUESTION_BANK = [
             "text": "1个袋子有180 ÷ 10 = 18个。3个容器有180 ÷ 4 = 45个。18 + 45 = 63，正确。"
           }
         ],
-        "answerCheck": "Mrs Walker有180个柠檬。"
+        "answerCheck": "沃克太太有180个柠檬。"
       }
     },
-    "questionZh": "Walker太太有一些柠檬。她将1/2的柠檬平均放入5个袋子，将另外1/2的柠檬平均放入6个容器。1个袋子和3个容器中总共有63个柠檬。Walker太太有多少个柠檬？",
+    "questionZh": "沃克太太有一些柠檬。她把1/2的柠檬平均放进5个袋子，把另外1/2平均放进6个容器。1个袋子和3个容器里一共有63个柠檬。沃克太太有多少个柠檬？",
     "hintZh": "把1个袋子和3个容器中的柠檬表示为总数的分数，再利用它们合起来的63个柠檬。",
     "answerVisual": {
       "sourcePdfPage": 50,
@@ -702,15 +702,15 @@ window.QUESTION_BANK = [
         "answerCheck": "2 packs of biscuits"
       },
       "zh-Hans": {
-        "strategy": "先求两人现在各有多少块饼干，再求Betty要买几包。",
+        "strategy": "先求两人现在各有多少块饼干，再求贝蒂要买几包。",
         "steps": [
           {
             "title": "写出原来的数量",
-            "text": "Andy : Betty = 2 : 5。所以设Andy有2x块，Betty有5x块。"
+            "text": "安迪:贝蒂= 2 : 5。所以设安迪有2x块，贝蒂有5x块。"
           },
           {
             "title": "写出新的比",
-            "text": "Andy买了24块，所以有2x + 24块。Betty的数量不变。所以(2x + 24) : 5x = 16 : 10 = 8 : 5。"
+            "text": "安迪买了24块，所以有2x + 24块。贝蒂的数量不变。所以(2x + 24) : 5x = 16 : 10 = 8 : 5。"
           },
           {
             "title": "求x",
@@ -718,22 +718,22 @@ window.QUESTION_BANK = [
           },
           {
             "title": "求现在的数量",
-            "text": "Andy有2 × 4 + 24 = 32块。Betty有5 × 4 = 20块。"
+            "text": "安迪有2 × 4 + 24 = 32块。贝蒂有5 × 4 = 20块。"
           },
           {
             "title": "求包数",
-            "text": "Betty还要32 − 20 = 12块才和Andy一样多。12 ÷ 6 = 2包。"
+            "text": "贝蒂还要32 − 20 = 12块才和安迪一样多。12 ÷ 6 = 2包。"
           },
           {
             "title": "检查",
-            "text": "原来Andy有8块，Betty有20块，8 : 20 = 2 : 5。之后32 : 20 = 16 : 10。Betty买后有20 + 12 = 32块，和Andy一样多，正确。"
+            "text": "原来安迪有8块，贝蒂有20块，8 : 20 = 2 : 5。之后32 : 20 = 16 : 10。贝蒂买后有20 + 12 = 32块，和安迪一样多，正确。"
           }
         ],
-        "answerCheck": "Betty需要买2包饼干。"
+        "answerCheck": "贝蒂需要买2包饼干。"
       }
     },
-    "questionZh": "Andy和Betty的饼干数量之比是2 : 5。Andy又买了24块饼干后，这个比变为16 : 10。如果每包有6块饼干，Betty还要买多少包饼干，最后两人的饼干数量才会相同？",
-    "hintZh": "利用24块额外的饼干比较这2个比，求出Betty的饼干数量。然后求Betty还需要多少块饼干，并换算成包数。",
+    "questionZh": "安迪和贝蒂的饼干数量之比是2 : 5。安迪又买了24块饼干后，这个比变为16 : 10。如果每包有6块饼干，贝蒂要买多少包饼干，最后他们的饼干数量才会相同？",
+    "hintZh": "利用安迪多买的24块饼干比较这2个比，求出贝蒂的饼干数量。然后求贝蒂还需要多少块饼干，再换算成包数。",
     "answerVisual": {
       "sourcePdfPage": 51,
       "sourceMethod": "Printed method: align the two ratios at Betty's 10 parts: 2:5 becomes 4:10 and the later ratio is 16:10. Andy's 24-biscuit gain spans 12 parts; Betty's catch-up is the remaining 6 parts, then packs of 6. Canonical discrepancy: canonical uses algebra rather than the printed aligned-ratio bar model.",
@@ -752,7 +752,7 @@ window.QUESTION_BANK = [
   {
     "id": 10,
     "topic": "Four Operations",
-    "question": "Megan and Olivia had some money. They made a donation of $100 together. Megan donated 1/5 of her money. After donating $24, Olivia found that she had $32 more than Megan. What was the sum of money both of them had at 1st?",
+    "question": "Megan and Olivia had some money. They made a donation of $100 together. Megan donated 1/5 of her money. After donating $24, Olivia found that she had $32 more than Megan. What was the sum of money both of them had at first?",
     "answer": "$740",
     "model": "money-units",
     "hint": "Olivia donated $24, so find Megan's donation from the $100 total. Use Megan's 1/5 donation to model the money she had left.",
@@ -791,20 +791,20 @@ window.QUESTION_BANK = [
         "strategy": "先求两人原来各有多少钱，再把2个数加起来。",
         "steps": [
           {
-            "title": "求Megan捐的钱",
-            "text": "两人一共捐了$100，Olivia捐了$24。所以Megan捐了$100 − $24 = $76。"
+            "title": "求梅根捐的钱",
+            "text": "两人一共捐了$100，奥利维娅捐了$24。所以梅根捐了$100 − $24 = $76。"
           },
           {
-            "title": "求Megan原来的钱",
-            "text": "$76是Megan钱数的1/5。所以Megan原来有$76 × 5 = $380。"
+            "title": "求梅根原来的钱",
+            "text": "$76是梅根钱数的1/5。所以梅根原来有$76 × 5 = $380。"
           },
           {
-            "title": "求Megan捐后的钱",
-            "text": "Megan捐出$76。所以她还剩$380 − $76 = $304。"
+            "title": "求梅根捐后的钱",
+            "text": "梅根捐出$76。所以她还剩$380 − $76 = $304。"
           },
           {
-            "title": "求Olivia原来的钱",
-            "text": "捐款后Olivia比Megan多$32：$304 + $32 = $336。加回她捐的$24：$336 + $24 = $360。"
+            "title": "求奥利维娅原来的钱",
+            "text": "捐款后奥利维娅比梅根多$32：$304 + $32 = $336。加回她捐的$24：$336 + $24 = $360。"
           },
           {
             "title": "把2个数相加",
@@ -812,14 +812,14 @@ window.QUESTION_BANK = [
           },
           {
             "title": "检查",
-            "text": "$380的1/5是$76，$76 + $24 = $100。Olivia剩$336，比$304多$32，正确。"
+            "text": "$380的1/5是$76，$76 + $24 = $100。奥利维娅剩$336，比$304多$32，正确。"
           }
         ],
         "answerCheck": "2人开始时共有$740。"
       }
     },
-    "questionZh": "Megan和Olivia有一些钱。两人一起捐了$100。Megan捐出了自己钱数的1/5。Olivia捐出$24后，发现自己比Megan多$32。两人在1st时共有多少钱？",
-    "hintZh": "Olivia捐出了$24，因此可由总数$100求出Megan的捐款。利用Megan捐出1/5的钱来表示她剩下的钱。",
+    "questionZh": "梅根和奥利维亚有一些钱。她们一起捐了$100。梅根捐出了自己钱数的1/5。奥利维亚捐出$24后，发现自己比梅根多$32。她们起初一共有多少钱？",
+    "hintZh": "奥利维亚捐了$24，所以可以由总数$100求出梅根捐了多少。再利用梅根捐出1/5的钱，表示她剩下的钱。",
     "answerVisual": {
       "sourcePdfPage": 51,
       "sourceMethod": "Printed method: a donation bar identifies Megan's one donated unit from the joint $100 after removing Olivia's $24. Use the post-donation $32 offset to assemble the original total as nine such units plus the two fixed adjustments. Canonical discrepancy: canonical separately reconstructs each person's starting amount; the printed method totals by units and offsets.",
@@ -838,7 +838,7 @@ window.QUESTION_BANK = [
   {
     "id": 11,
     "topic": "Four Operations",
-    "question": "Mrs Benjamin baked some butter cookies and chocolate chip cookies in the ratio 7 : 3. After giving away 24 butter cookies, the ratio of butter cookies to chocolate chip cookies was 11 : 6. She then packed the remaining cookies into bags of 4 without mixing them. How many bags of cookies of each type did she have?",
+    "question": "Mrs Benjamin baked some butter cookies and chocolate chip cookies in the ratio 7 : 3. After giving away 24 butter cookies, the ratio of butter cookies to chocolate chip cookies was 11 : 6. She then packed the rest of the cookies into bags of 4 without mixing them. How many bags of cookies of each type did she have?",
     "answer": "22 bags of butter cookies; 12 bags of chocolate chip cookies",
     "model": "bar-change",
     "hint": "Make the chocolate-chip parts in both ratios equal. The drop in butter-cookie parts represents the 24 cookies given away.",
@@ -896,8 +896,8 @@ window.QUESTION_BANK = [
         "answerCheck": "有22袋黄油曲奇和12袋巧克力曲奇。"
       }
     },
-    "questionZh": "Benjamin太太烤了一些黄油曲奇和巧克力碎片曲奇，数量之比为7 : 3。送出24块黄油曲奇后，黄油曲奇与巧克力碎片曲奇的数量之比变为11 : 6。随后，她把剩下的曲奇分开装入每袋4块的袋子中。每种曲奇各有多少袋？",
-    "hintZh": "使两个比中巧克力碎片曲奇的份数相等。黄油曲奇份数减少的部分代表送出的24块曲奇。",
+    "questionZh": "本杰明太太烤了一些黄油曲奇和巧克力碎片曲奇，数量之比为7 : 3。送出24块黄油曲奇后，黄油曲奇与巧克力碎片曲奇的数量之比变为11 : 6。然后她把剩下的曲奇每4块装1袋，2种曲奇不混装。每种曲奇各有多少袋？",
+    "hintZh": "使2个比中巧克力碎片曲奇的份数相等。黄油曲奇减少的份数代表送出的24块曲奇。",
     "answerVisual": {
       "sourcePdfPage": 52,
       "sourceMethod": "Printed method: double 7:3 to 14:6 so the unchanged chocolate-chip count matches the later 11:6 ratio. The 3 butter-cookie units removed equal 24; use the remaining 11 and 6 units before packaging by fours. Canonical discrepancy: none.",
@@ -1002,7 +1002,7 @@ window.QUESTION_BANK = [
   {
     "id": 13,
     "topic": "Four Operations",
-    "question": "There were 900 oranges and apples in a box. When 7/9 of the oranges and 2/3 of the apples were taken out, there was an equal number of oranges and apples left. How many more oranges than apples were there at 1st?",
+    "question": "There were 900 oranges and apples in a box. When 7/9 of the oranges and 2/3 of the apples were taken out from the box, there was an equal number of oranges and apples left. How many more oranges than apples were there at first?",
     "answer": "180 more oranges",
     "model": "fraction-of-remainder",
     "hint": "The remaining oranges are 2/9 of the original oranges and the remaining apples are 1/3 of the original apples. Make these equal.",
@@ -1060,8 +1060,8 @@ window.QUESTION_BANK = [
         "answerCheck": "开始时橙子比苹果多180个。"
       }
     },
-    "questionZh": "一个盒子里共有900个橙子和苹果。取出橙子的7/9和苹果的2/3后，剩下的橙子和苹果数量相等。1st时橙子比苹果多多少个？",
-    "hintZh": "剩下的橙子是原来橙子的2/9，剩下的苹果是原来苹果的1/3。令这两个数量相等。",
+    "questionZh": "盒子里一共有900个橙子和苹果。从盒子里取出橙子的7/9和苹果的2/3后，剩下的橙子和苹果数量相等。起初橙子比苹果多多少个？",
+    "hintZh": "剩下的橙子是原来橙子的2/9，剩下的苹果是原来苹果的1/3。让这2个数量相等。",
     "answerVisual": {
       "sourcePdfPage": 52,
       "sourceMethod": "Printed method: convert the equal leftovers to 2/9 of oranges and 1/3 = 2/6 of apples, so a 9-unit orange bar and 6-unit apple bar share equal retained pieces. The combined original total is 15 units. Canonical discrepancy: canonical simplifies to a 3:2 ratio and five parts; the printed diagram retains the 15-unit scale.",
@@ -1252,7 +1252,7 @@ window.QUESTION_BANK = [
   {
     "id": 16,
     "topic": "Four Operations",
-    "question": "The ratio of oranges to papayas in a basket is 3 : 5. After 1/4 of the oranges and 1/2 of the papayas are eaten, there are 16 more papayas than oranges. How many fruit of each type are there in the basket at 1st?",
+    "question": "The ratio of the number of oranges to papayas in a basket is 3 : 5. After 1/4 of the oranges and 1/2 of the papayas are eaten, there are 16 more papayas than oranges in the basket. How many fruit of each type are there in the basket at first?",
     "answer": "192 oranges; 320 papayas",
     "model": "fraction-of-remainder",
     "hint": "Scale the 3:5 ratio so the remaining fractions, 3/4 and 1/2, give whole comparable units. Use the 16-fruit difference.",
@@ -1318,7 +1318,7 @@ window.QUESTION_BANK = [
         "answerCheck": "开始时有192个橙子和320个木瓜。"
       }
     },
-    "questionZh": "一个篮子里橙子与木瓜的数量之比为3 : 5。吃掉橙子的1/4和木瓜的1/2后，木瓜比橙子多16个。篮子在1st时每种水果各有多少个？",
+    "questionZh": "篮子里橙子与木瓜的数量之比是3 : 5。吃掉橙子的1/4和木瓜的1/2后，篮子里的木瓜比橙子多16个。篮子里起初每种水果各有多少个？",
     "hintZh": "把3:5的比放大，使剩下的分数3/4和1/2能得到可比较的整数单位。利用16个水果的差。",
     "answerVisual": {
       "sourcePdfPage": 53,
@@ -1338,7 +1338,7 @@ window.QUESTION_BANK = [
   {
     "id": 17,
     "topic": "Four Operations",
-    "question": "Terence and Cynthia had some balloons in the ratio 5 : 9. When 15 of Terence's balloons burst, the ratio of Terence's to Cynthia's balloons was 10 : 27. How many balloons did each of them have at 1st?",
+    "question": "Terence and Cynthia had some balloons in the ratio 5 : 9. When 15 of Terence's balloons burst, the ratio of Terence's to Cynthia's balloons was 10 : 27. How many balloons did each of them have at first?",
     "answer": "Terence: 45 balloons; Cynthia: 81 balloons",
     "model": "bar-change",
     "hint": "Make Cynthia's 9 parts and 27 parts comparable. The difference in Terence's matching parts is the 15 balloons that burst.",
@@ -1374,19 +1374,19 @@ window.QUESTION_BANK = [
         "answerCheck": "Terence: 45 balloons; Cynthia: 81 balloons"
       },
       "zh-Hans": {
-        "strategy": "用不变的Cynthia的气球数把2个比联系起来。",
+        "strategy": "用不变的辛西娅的气球数把2个比联系起来。",
         "steps": [
           {
             "title": "写出原来的数量",
-            "text": "Terence : Cynthia = 5 : 9。所以设Terence有5x个，Cynthia有9x个。"
+            "text": "特伦斯:辛西娅= 5 : 9。所以设特伦斯有5x个，辛西娅有9x个。"
           },
           {
             "title": "求新比中的1份",
-            "text": "Cynthia的气球不变，所以9x是新比中的27份。新比中1份 = 9x ÷ 27 = x/3。"
+            "text": "辛西娅的气球不变，所以9x是新比中的27份。新比中1份 = 9x ÷ 27 = x/3。"
           },
           {
-            "title": "用2种方法表示Terence",
-            "text": "爆破后Terence有10份 = 10x/3。他也有5x − 15个。所以5x − 15 = 10x/3。"
+            "title": "用2种方法表示特伦斯",
+            "text": "爆破后特伦斯有10份 = 10x/3。他也有5x − 15个。所以5x − 15 = 10x/3。"
           },
           {
             "title": "求x",
@@ -1394,18 +1394,18 @@ window.QUESTION_BANK = [
           },
           {
             "title": "求原来的数量",
-            "text": "Terence：5 × 9 = 45个。Cynthia：9 × 9 = 81个。"
+            "text": "特伦斯：5 × 9 = 45个。辛西娅：9 × 9 = 81个。"
           },
           {
             "title": "检查",
-            "text": "45 : 81 = 5 : 9。爆破15个后，Terence有30个。30 : 81 = 10 : 27，正确。"
+            "text": "45 : 81 = 5 : 9。爆破15个后，特伦斯有30个。30 : 81 = 10 : 27，正确。"
           }
         ],
-        "answerCheck": "Terence开始时有45个气球；Cynthia开始时有81个气球。"
+        "answerCheck": "特伦斯开始时有45个气球；辛西娅开始时有81个气球。"
       }
     },
-    "questionZh": "Terence和Cynthia的气球数量之比为5 : 9。Terence有15个气球爆破后，Terence与Cynthia的气球数量之比变为10 : 27。两人在1st时各有多少个气球？",
-    "hintZh": "使Cynthia的9份和27份可以比较。Terence对应份数的差就是爆破的15个气球。",
+    "questionZh": "特伦斯和辛西娅的气球数量之比是5 : 9。特伦斯有15个气球爆了以后，特伦斯与辛西娅的气球数量之比变为10 : 27。他们起初各有多少个气球？",
+    "hintZh": "让辛西娅的9份和27份可以比较。特伦斯对应份数的差就是爆掉的15个气球。",
     "answerVisual": {
       "sourcePdfPage": 54,
       "sourceMethod": "Printed method: scale 5:9 to 15:27 so Cynthia's amount matches the later 10:27 ratio. Terence's five-unit reduction is the 15 burst balloons; use that unit scale on the matched initial bars. Canonical discrepancy: none.",
@@ -1424,7 +1424,7 @@ window.QUESTION_BANK = [
   {
     "id": 18,
     "topic": "Four Operations",
-    "question": "Mr Willis had some oranges and pears. 60% of them were oranges. 70% of the pears and 40% of the oranges were sold. 240 fruit were not sold. How many fruit did Mr Willis have at 1st?",
+    "question": "Mr Willis had some oranges and pears. 60% of them were oranges. 70% of the pears and 40% of the oranges were sold. 240 fruit were not sold. How many fruit did Mr Willis have at first?",
     "answer": "500 fruit",
     "model": "fraction-of-remainder",
     "hint": "Find what percentage of each fruit type remained, then combine those portions using the 60%:40% original split.",
@@ -1482,7 +1482,7 @@ window.QUESTION_BANK = [
         "answerCheck": "检验：500的60%是300个橙子，40%是200个梨。剩下60%的300个橙子和30%的200个梨，即180 + 60 = 240。答案：500个水果。"
       }
     },
-    "questionZh": "威利斯先生有一些橙子和梨。其中60%是橙子。梨的70%和橙子的40%被卖掉了。还有240个水果没有卖出。威利斯先生最初（1st）有多少个水果？",
+    "questionZh": "威利斯先生有一些橙子和梨。其中60%是橙子。梨的70%和橙子的40%卖掉了。有240个水果没有卖出。威利斯先生起初有多少个水果？",
     "hintZh": "求每种水果剩下的百分比，然后根据原先60%:40%的比例合并这些部分。",
     "answerVisual": {
       "sourcePdfPage": 54,
@@ -1565,7 +1565,7 @@ window.QUESTION_BANK = [
             "text": "乔尔有84颗，安森有60颗。给了以后，乔尔有48颗，安森有96颗。96是48的2倍，正确。"
           }
         ],
-        "answerCheck": "检验：开始时Joel有84颗，Anson有60颗。转移36颗后是48颗和96颗，96是48的2倍。答案：144颗弹珠。"
+        "answerCheck": "检验：开始时乔尔有84颗，安森有60颗。转移36颗后是48颗和96颗，96是48的2倍。答案：144颗弹珠。"
       }
     },
     "questionZh": "乔尔和安森有一些弹珠，数量比为7 : 5。如果乔尔给安森36颗弹珠，安森的弹珠数量将是乔尔的2倍。他们一共有多少颗弹珠？",
@@ -1588,7 +1588,7 @@ window.QUESTION_BANK = [
   {
     "id": 20,
     "topic": "Four Operations",
-    "question": "There were 750 shirts in a box. 20% were pink and 18% were green. The remaining shirts were either yellow or black. If there were 85 more black shirts than yellow shirts, what was the total number of black and green shirts in the box?",
+    "question": "There were 750 shirts in a box. 20% of them were pink and 18% were green. The remaining shirts were either yellow or black. If there were 85 more black shirts than yellow shirts, what was the total number of black and green shirts in the box?",
     "answer": "410 black and green shirts",
     "model": "unit-bar",
     "hint": "First remove the pink and green shirts. Split the remaining yellow-and-black total into 2 quantities with a difference of 85.",
@@ -1646,7 +1646,7 @@ window.QUESTION_BANK = [
         "answerCheck": "检验：黄色有465 − 275 = 190件，275 − 190 = 85。答案：黑色和绿色衬衫共410件。"
       }
     },
-    "questionZh": "盒子里有750件衬衫。20%是粉红色，18%是绿色。其余的是黄色或黑色。如果黑色衬衫比黄色衬衫多85件，盒子里黑色和绿色衬衫一共有多少件？",
+    "questionZh": "盒子里有750件衬衫。其中20%是粉红色，18%是绿色。其余的衬衫是黄色或黑色。如果黑色衬衫比黄色衬衫多85件，盒子里黑色和绿色衬衫一共有多少件？",
     "hintZh": "先扣除粉红色和绿色衬衫。将剩下的黄色和黑色衬衫总数分成2个数量，它们相差85件。",
     "answerVisual": {
       "sourcePdfPage": 55,
@@ -1885,7 +1885,7 @@ window.QUESTION_BANK = [
             "text": "30是6的5倍，3是6的1/2。菲利普比弗朗西斯少30 − 3 = 27枚，正确。"
           }
         ],
-        "answerCheck": "检验：Francis有30枚，Philip有3枚，相差27枚。钱数为$6.00 + $1.50 + $6.00 = $13.50。答案：$13.50。"
+        "answerCheck": "检验：弗朗西斯有30枚，菲利普有3枚，相差27枚。钱数为$6.00 + $1.50 + $6.00 = $13.50。答案：$13.50。"
       }
     },
     "questionZh": "弗朗西斯、菲利普和杰米分别拥有面值为$0.20、$0.50和$1的硬币。弗朗西斯的硬币数量是杰米的5倍。菲利普的硬币数量是杰米的1/2。菲利普的硬币比弗朗西斯少27枚。他们总共有多少钱？",
@@ -1986,7 +1986,7 @@ window.QUESTION_BANK = [
   {
     "id": 25,
     "topic": "Four Operations",
-    "question": "Juliana and Patrick had some marbles. If Juliana gave Patrick 20 marbles, both would have an equal number of marbles. If Patrick gave Juliana 20 marbles, Juliana would have 3 times as many marbles as Patrick. Find the number of marbles that each had at 1st.",
+    "question": "Juliana and Patrick had some marbles. If Juliana gave Patrick 20 marbles, both of them would have an equal number of marbles. If Patrick gave Juliana 20 marbles, Juliana would have 3 times as many marbles as Patrick. Find the number of marbles that each of them had.",
     "answer": "Juliana: 100 marbles; Patrick: 60 marbles",
     "model": "bar-change",
     "hint": "The 1st transfer shows the original difference. Use the reversed transfer to form the 3:1 comparison, then solve with 20-marble units.",
@@ -2049,10 +2049,10 @@ window.QUESTION_BANK = [
             "text": "第1种：100 − 20 = 80，60 + 20 = 80，相等。第2种：120和40，120 = 3 × 40，正确。"
           }
         ],
-        "answerCheck": "检验：100 − 20 = 60 + 20 = 80。另一次转移后，100 + 20 = 120，60 − 20 = 40，120是40的3倍。答案：Juliana有100颗；Patrick有60颗弹珠。"
+        "answerCheck": "检验：100 − 20 = 60 + 20 = 80。另一次转移后，100 + 20 = 120，60 − 20 = 40，120是40的3倍。答案：朱莉安娜有100颗；帕特里克有60颗弹珠。"
       }
     },
-    "questionZh": "朱莉安娜和帕特里克有一些弹珠。如果朱莉安娜给帕特里克20颗弹珠，两人的弹珠数量就会相等。如果帕特里克给朱莉安娜20颗弹珠，朱莉安娜的弹珠数量将是帕特里克的3倍。求他们最初（1st）各有多少颗弹珠。",
+    "questionZh": "朱莉安娜和帕特里克有一些弹珠。如果朱莉安娜给帕特里克20颗弹珠，他们的弹珠数量就相等。如果帕特里克给朱莉安娜20颗弹珠，朱莉安娜的弹珠数量就是帕特里克的3倍。求他们各有多少颗弹珠。",
     "hintZh": "第1次转移表明原来相差多少。利用反向转移建立3:1的比较关系，再以20颗弹珠为单位求解。",
     "answerVisual": {
       "sourcePdfPage": 56,
@@ -2072,7 +2072,7 @@ window.QUESTION_BANK = [
   {
     "id": 26,
     "topic": "Four Operations",
-    "question": "On Sunday, Mrs Campbell baked some cookies and put all of them into a box. She then took out 2/5 of them. Of these, 15 were given away and the remaining 23 were eaten. On Monday, she baked another tray of cookies and put 3/4 of them into the same box. There were then 183 cookies in the box altogether. How many cookies did Mrs Campbell bake on Monday?",
+    "question": "On Sunday, Mrs Campbell baked some cookies and put all of them into a box. She then took out 2/5 of them. Of these, 15 were given away and the remaining 23 were eaten. On Monday, she baked another tray of cookies. She put 3/4 of them into the same box. There were now 183 cookies in the box altogether. How many cookies did Mrs Campbell bake on Monday?",
     "answer": "168 cookies",
     "model": "fraction-of-remainder",
     "hint": "The 15 given away and 23 eaten make the 2/5 removed on Sunday. Find what stayed in the box, then find the Monday amount from its 3/4 portion.",
@@ -2138,7 +2138,7 @@ window.QUESTION_BANK = [
         "answerCheck": "检验：95的2/5 = 38，剩下57。168的3/4 = 126，57 + 126 = 183。答案：168块饼干。"
       }
     },
-    "questionZh": "星期日，坎贝尔太太烤了一些饼干，并把所有饼干放进一个盒子。随后她取出了其中的2/5。取出的饼干中，15块送人了，其余23块被吃掉了。星期一，她又烤了一盘饼干，并将其中的3/4放入同一个盒子。此时盒子里总共有183块饼干。坎贝尔太太星期一烤了多少块饼干？",
+    "questionZh": "星期日，坎贝尔太太烤了一些饼干，把它们全部放进1个盒子。然后她取出其中的2/5。取出的饼干中，15块送给别人，其余23块被吃掉了。星期一，她又烤了1盘饼干。她把其中的3/4放进原来那个盒子。现在盒子里一共有183块饼干。坎贝尔太太星期一烤了多少块饼干？",
     "hintZh": "送人的15块和吃掉的23块构成星期日取出的2/5。求盒中留下的数量，再根据星期一放入的3/4求出星期一烤的总数。",
     "answerVisual": {
       "sourcePdfPage": 57,
@@ -2158,7 +2158,7 @@ window.QUESTION_BANK = [
   {
     "id": 27,
     "topic": "Four Operations",
-    "question": "A bag of sweets was shared among Bob, Nancy, Lucy and Nicholas. Bob had 2 times as many sweets as Nancy. Lucy had 1/2 the total number of sweets that Bob and Nancy had. Nicholas had 90 sweets, which was 3 times as many sweets as Lucy had. How many sweets were there in the bag?",
+    "question": "A bag of sweets was shared among Bob, Nancy, Lucy and Nicholas. Bob had 2 times as many sweets as Nancy. The number of sweets that Lucy had was 1/2 the total number of sweets that Bob and Nancy had. Nicholas had 90 sweets which was 3 times as many sweets as what Lucy had. How many sweets were there in the bag?",
     "answer": "180 sweets",
     "model": "unit-bar",
     "hint": "Use Nicholas's sweets to find Lucy's. Then let Nancy be 1 unit, Bob be 2 units, and match Lucy to 1/2 of their combined amount.",
@@ -2213,10 +2213,10 @@ window.QUESTION_BANK = [
             "text": "40是20的2倍。30是60的1/2。90是30的3倍。都正确。"
           }
         ],
-        "answerCheck": "检验：Bob的40颗是Nancy的20颗的2倍，Lucy的30颗是40 + 20的一半。答案：180颗糖果。"
+        "answerCheck": "检验：鲍勃的40颗是南希的20颗的2倍，露西的30颗是40 + 20的一半。答案：180颗糖果。"
       }
     },
-    "questionZh": "一袋糖果由鲍勃、南希、露西和尼古拉斯分得。鲍勃的糖果数量是南希的2倍。露西的糖果数量是鲍勃和南希糖果总数的1/2。尼古拉斯有90颗糖果，是露西糖果数量的3倍。这袋糖果共有多少颗？",
+    "questionZh": "鲍勃、南希、露西和尼古拉斯分1袋糖果。鲍勃的糖果是南希的2倍。露西的糖果数量是鲍勃和南希糖果总数的1/2。尼古拉斯有90颗糖果，是露西的3倍。这袋糖果一共有多少颗？",
     "hintZh": "利用尼古拉斯的糖果数求出露西的糖果数。然后设南希为1个单位、鲍勃为2个单位，并使露西的数量对应于他们合计数量的1/2。",
     "answerVisual": {
       "sourcePdfPage": 57,
@@ -2236,7 +2236,7 @@ window.QUESTION_BANK = [
   {
     "id": 28,
     "topic": "Four Operations",
-    "question": "Sandra, Ted and Justina had 377 coins altogether. Sandra gave Justina 15 coins and Ted received 13 coins from Justina. In the end, the ratio of Sandra's coins to Ted's coins was 4 : 3, and the ratio of Sandra's coins to Justina's coins was 3 : 2. How many coins did each have at 1st?",
+    "question": "Sandra, Ted and Justina had a total of 377 coins. Sandra gave Justina 15 coins and Ted received 13 coins from Justina. In the end, the ratio of the number of coins that Sandra and Ted had was 4 : 3 respectively and the ratio of the number of coins that Sandra and Justina had was 3 : 2 respectively. How many coins did each of them have at first?",
     "answer": "Sandra: 171 coins; Ted: 104 coins; Justina: 102 coins",
     "model": "bar-change",
     "hint": "Combine the 4:3 and 3:2 final ratios using a common Sandra value. Use the unchanged total of 377, then reverse both transfers.",
@@ -2299,11 +2299,11 @@ window.QUESTION_BANK = [
             "text": "171 + 104 + 102 = 377。最后156 : 117 = 4 : 3，156 : 104 = 3 : 2，正确。"
           }
         ],
-        "answerCheck": "检验：171 + 104 + 102 = 377。转移后Sandra有156枚，Ted有117枚，Justina有104枚，156:117 = 4:3，156:104 = 3:2。答案：Sandra有171枚；Ted有104枚；Justina有102枚硬币。"
+        "answerCheck": "检验：171 + 104 + 102 = 377。转移后桑德拉有156枚，泰德有117枚，贾斯蒂娜有104枚，156:117 = 4:3，156:104 = 3:2。答案：桑德拉有171枚；泰德有104枚；贾斯蒂娜有102枚硬币。"
       }
     },
-    "questionZh": "桑德拉、泰德和贾斯蒂娜一共有377枚硬币。桑德拉给了贾斯蒂娜15枚硬币，泰德从贾斯蒂娜那里得到了13枚硬币。最后，桑德拉与泰德的硬币数量之比为4 : 3，桑德拉与贾斯蒂娜的硬币数量之比为3 : 2。他们最初（1st）各有多少枚硬币？",
-    "hintZh": "用桑德拉的共同数值合并最后的4:3和3:2比例。利用不变的总数377，再倒推这两次转移。",
+    "questionZh": "桑德拉、泰德和贾斯蒂娜一共有377枚硬币。桑德拉给了贾斯蒂娜15枚硬币，泰德从贾斯蒂娜那里得到13枚硬币。最后，桑德拉与泰德的硬币数量之比是4 : 3，桑德拉与贾斯蒂娜的硬币数量之比是3 : 2。他们起初各有多少枚硬币？",
+    "hintZh": "以桑德拉为共同的量，把最后的4:3和3:2合并成1个比。利用不变的总数377，再倒推这2次转移。",
     "answerVisual": {
       "sourcePdfPage": 58,
       "sourceMethod": "Printed solution expands the two final ratios to Sandra:Ted:Justina = 12:9:8, uses the unchanged total, and reverses both transfers. No discrepancy noted.",
@@ -2322,7 +2322,7 @@ window.QUESTION_BANK = [
   {
     "id": 29,
     "topic": "Four Operations",
-    "question": "A farm had some cows and goats. 1/5 of the cows and 3/11 of the goats were sold. There was an equal number of cows and goats left. If there were 704 cows and goats left, how many animals were on the farm at 1st?",
+    "question": "A farm had some cows and goats. 1/5 of the cows and 3/11 of the goats were sold. There was an equal number of cows and goats left. If there were 704 cows and goats left, how many animals were on the farm at first?",
     "answer": "924 animals",
     "model": "fraction-of-remainder",
     "hint": "Split the 704 remaining animals equally between cows and goats. Those equal amounts are 4/5 of the cows and 8/11 of the goats.",
@@ -2380,8 +2380,8 @@ window.QUESTION_BANK = [
         "answerCheck": "检验：440的4/5 = 352，484的8/11 = 352，352 + 352 = 704。答案：924头动物。"
       }
     },
-    "questionZh": "一个农场有一些奶牛和山羊。卖出了奶牛的1/5和山羊的3/11后，剩下的奶牛和山羊数量相等。如果剩下704头奶牛和山羊，农场最初（1st）有多少头动物？",
-    "hintZh": "把剩下的704头动物平均分为奶牛和山羊。这两个相等的数量分别是原来奶牛的4/5和原来山羊的8/11。",
+    "questionZh": "有个农场养了一些奶牛和山羊。卖掉了奶牛的1/5和山羊的3/11。剩下的奶牛和山羊数量相等。如果剩下的奶牛和山羊一共有704头，农场起初有多少头动物？",
+    "hintZh": "把剩下的704头动物平均分成奶牛和山羊。这2个相等的数量分别是原来奶牛的4/5和原来山羊的8/11。",
     "answerVisual": {
       "sourcePdfPage": 58,
       "sourceMethod": "Printed solution halves the equal 704-animal remainder, then uses separate fifths and elevenths bars to reverse the cows’ and goats’ sales. No discrepancy noted.",
@@ -2478,7 +2478,7 @@ window.QUESTION_BANK = [
   {
     "id": 31,
     "topic": "Four Operations",
-    "question": "Peter was given a crate of cups. He sold all the cups. Each cup was sold at $8.90. For every set of 5 cups purchased by a customer, 1 cup was given free. The number of sets of 5 cups sold was 2 times the number of cups sold singly. He collected $1174.80 altogether. How many cups were there in the crate at 1st?",
+    "question": "Peter was given a crate of cups. He sold all the cups. Each cup was sold at $8.90. For every set of 5 cups purchased by a customer, 1 cup was given free. The number of sets of 5 cups sold was 2 times the number of cups sold singly. He collected $1174.80 altogether. How many cups were there in the crate at first?",
     "answer": "156 cups",
     "model": "money-units",
     "hint": "A set charges for 5 cups but contains 6 cups. Treat the remaining 1/3 as single cups, and use the total money to find the number of such groups.",
@@ -2544,7 +2544,7 @@ window.QUESTION_BANK = [
         "answerCheck": "156个杯子"
       }
     },
-    "questionZh": "Peter得到了一箱杯子并卖掉全部杯子。每个杯子售价$8.90。顾客每购买5个杯子，就免费得到1个杯子。按5个一组售出的套装数量是单独售出杯子数量的2倍。他一共收了$1174.80。箱子最初有多少个杯子？",
+    "questionZh": "彼得得到1箱杯子，他把杯子全部卖掉了。每个杯子卖$8.90。顾客每买1组5个杯子，就免费送1个杯子。按5个一组卖出的组数是单个卖出杯子数的2倍。他一共收到$1174.80。箱子里起初有多少个杯子？",
     "hintZh": "一组杯子按5个收费，但实际包含6个杯子。把剩下的1/3视为单独出售的杯子，并利用总收入求出这类组的数量。",
     "answerVisual": {
       "sourcePdfPage": 59,
@@ -2564,7 +2564,7 @@ window.QUESTION_BANK = [
   {
     "id": 32,
     "topic": "Four Operations",
-    "question": "Samantha, Jerry, Mandy and Tim scored an average of 68.75 points for a game. Tim's score was 2/3 of Mandy's score, Mandy's score was 1/2 of Jerry's score, and Samantha's score was 1/4 of Jerry's score. What was the average score of Mandy and Samantha?",
+    "question": "Samantha, Jerry, Mandy and Tim scored an average of 68.75 points for a game. Tim's score was 2/3 of Mandy's score and Mandy's score was 1/2 of Jerry's score. Samantha's score was 1/4 of Jerry's score. What was the average score of Mandy and Samantha?",
     "answer": "49.5 points",
     "model": "unit-bar",
     "hint": "Convert the average to the 4 players' total score. Express every score as a fraction of Jerry's score, then find Mandy and Samantha.",
@@ -2627,10 +2627,10 @@ window.QUESTION_BANK = [
             "text": "蒂姆：66的2/3 = 44分。132 + 66 + 44 + 33 = 275，275 ÷ 4 = 68.75，正确。"
           }
         ],
-        "answerCheck": "检验：Tim得44分，是Mandy的66分的2/3；132 + 66 + 44 + 33 = 275。答案：49.5分。"
+        "answerCheck": "检验：蒂姆得44分，是曼迪的66分的2/3；132 + 66 + 44 + 33 = 275。答案：49.5分。"
       }
     },
-    "questionZh": "萨曼莎、杰瑞、曼迪和蒂姆在一场比赛中的平均得分为68.75分。蒂姆的得分是曼迪得分的2/3，曼迪的得分是杰瑞得分的1/2，萨曼莎的得分是杰瑞得分的1/4。曼迪和萨曼莎的平均得分是多少？",
+    "questionZh": "萨曼莎、杰瑞、曼迪和蒂姆在一场游戏中的平均得分是68.75分。蒂姆的得分是曼迪的2/3，曼迪的得分是杰瑞的1/2。萨曼莎的得分是杰瑞的1/4。曼迪和萨曼莎的平均得分是多少？",
     "hintZh": "把平均分换算成4名参赛者的总分。把每个人的得分表示为杰瑞得分的分数，再求出曼迪和萨曼莎的得分。",
     "answerVisual": {
       "sourcePdfPage": 60,
@@ -2650,7 +2650,7 @@ window.QUESTION_BANK = [
   {
     "id": 33,
     "topic": "Four Operations",
-    "question": "Jane, Alice and Peter had a sum of money. After Jane spent 1/4 of her money, Alice spent $80 of hers, and Peter spent 1/2 of his money, they had an equal amount of money left. If they had $1008 altogether in the end, how much did each have at 1st?",
+    "question": "Jane, Alice and Peter had a sum of money. After Jane spent 1/4 of her money, Alice spent $80 of hers and Peter spent 1/2 of his money, they had an equal amount of money left. If they had a total of $1008 in the end, how much did each of them have at first?",
     "answer": "Jane: $448; Alice: $416; Peter: $672",
     "model": "money-units",
     "hint": "Divide the final $1008 into 3 equal remainders. Work backwards for each person using the fraction spent or the $80 spent.",
@@ -2705,10 +2705,10 @@ window.QUESTION_BANK = [
             "text": "$448的3/4 = $336。$416 − $80 = $336。$672的1/2 = $336。3人相等，$336 × 3 = $1008，正确。"
           }
         ],
-        "answerCheck": "检验：$448的3/4 = $336；$416 − $80 = $336；$672的1/2 = $336。答案：Jane有$448；Alice有$416；Peter有$672。"
+        "answerCheck": "检验：$448的3/4 = $336；$416 − $80 = $336；$672的1/2 = $336。答案：简有$448；爱丽丝有$416；彼得有$672。"
       }
     },
-    "questionZh": "简、爱丽丝和彼得有一笔钱。简花掉自己钱的1/4、爱丽丝花掉$80、彼得花掉自己钱的1/2后，他们剩下的钱数相等。如果最后他们一共有$1008，他们最初（1st）各有多少钱？",
+    "questionZh": "简、爱丽丝和彼得有一些钱。简花掉自己钱的1/4，爱丽丝花掉$80，彼得花掉自己钱的1/2后，他们剩下的钱一样多。如果最后他们一共有$1008，他们起初各有多少钱？",
     "hintZh": "将最后的$1008平均分成3份相等的剩余金额。根据每个人花掉的分数或$80，分别倒推。",
     "answerVisual": {
       "sourcePdfPage": 60,
@@ -2728,7 +2728,7 @@ window.QUESTION_BANK = [
   {
     "id": 34,
     "topic": "Measurement",
-    "question": "A tank measures 20 cm by 15 cm by 30 cm. Pump A and Pump B release water in the ratio 3 : 2. Together, the pumps fill 1/2 litre of water in 2 minutes. How long will it take Pump B alone to fill the tank completely with water?",
+    "question": "A tank measures 20 cm by 15 cm by 30 cm. Pump A and Pump B release amounts of water in the ratio 3 : 2 respectively. The 2 pumps can fill a tank with 1/2 litre of water in 2 minutes. How long will it take Pump B alone to fill the tank completely with water?",
     "answer": "90 minutes",
     "model": "geometry",
     "hint": "Find the tank's volume in cubic centimetres and the combined flow per minute. Split that flow in the 3:2 ratio, then use Pump B's rate.",
@@ -2760,7 +2760,7 @@ window.QUESTION_BANK = [
         "answerCheck": "Check: in 90 minutes, Pump B fills 90 × 1/10 = 9 litres, which is 9000 cm³. Answer: 90 minutes."
       },
       "zh-Hans": {
-        "strategy": "先求水箱的容积和Pump B的速度，再求时间。",
+        "strategy": "先求水箱的容积和泵B的速度，再求时间。",
         "steps": [
           {
             "title": "求水箱的容积",
@@ -2771,23 +2771,23 @@ window.QUESTION_BANK = [
             "text": "两台泵2分钟注入1/2 litre。所以每分钟注入1/2 ÷ 2 = 1/4 litre。"
           },
           {
-            "title": "求Pump B的速度",
-            "text": "按3 : 2分，Pump B占5份中的2份。2/5 × 1/4 = 每分钟1/10 litre。"
+            "title": "求泵B的速度",
+            "text": "按3 : 2分，泵B占5份中的2份。2/5 × 1/4 = 每分钟1/10 litre。"
           },
           {
             "title": "求时间",
-            "text": "Pump B每分钟注入1/10 litre。9 litres需要9 × 10 = 90分钟。"
+            "text": "泵B每分钟注入1/10 litre。9 litres需要9 × 10 = 90分钟。"
           },
           {
             "title": "检查",
-            "text": "Pump A每分钟注入3/20 litre，3/20 + 1/10 = 1/4。90分钟内，Pump B注入90 ÷ 10 = 9 litres，正确。"
+            "text": "泵A每分钟注入3/20 litre，3/20 + 1/10 = 1/4。90分钟内，泵B注入90 ÷ 10 = 9 litres，正确。"
           }
         ],
-        "answerCheck": "检验：90分钟内Pump B注入90 × 1/10 = 9 litres，即9000 cm³。答案：90分钟。"
+        "answerCheck": "检验：90分钟内泵B注入90 × 1/10 = 9 litres，即9000 cm³。答案：90分钟。"
       }
     },
-    "questionZh": "一个水箱的尺寸为20 cm × 15 cm × 30 cm。Pump A和Pump B的出水量之比为3 : 2。两台泵一起注入1/2 litre的水需要2分钟。Pump B单独把水箱完全注满需要多长时间？",
-    "hintZh": "求水箱的体积（单位为立方厘米）以及每分钟的合并流量。按3:2分配该流量，然后利用Pump B的流速。",
+    "questionZh": "有个水箱的尺寸是20 cm × 15 cm × 30 cm。泵A和泵B的出水量之比是3 : 2。2台泵一起在2分钟内能往水箱里注入1/2升水。泵B单独把水箱注满需要多长时间？",
+    "hintZh": "求水箱的体积（单位为立方厘米）以及每分钟的合并流量。按3:2分配该流量，然后利用泵B的流速。",
     "answerVisual": {
       "sourcePdfPage": 61,
       "sourceMethod": "Printed solution converts half a litre to 500 cm³, derives the combined per-minute flow, splits it in the 3:2 pump ratio, then compares Pump B’s rate with the tank volume. No discrepancy noted.",
@@ -2892,7 +2892,7 @@ window.QUESTION_BANK = [
   {
     "id": 36,
     "topic": "Measurement",
-    "question": "ACEH is a rectangle. Its length is 5 times its breadth, and its length is 30 cm. BC is 12 cm. D is the midpoint of CE and G is the midpoint of HF. In the diagram, segments BD and BG form 2 unshaded triangles, BCD and BFG. Find the total area of the shaded portions.",
+    "question": "ACEH is a rectangle. Its length is 5 times its breadth. The length is 30 cm. D is the midpoint of CE and G is the midpoint of HF. Find the total area of the shaded portions. In the figure, AC is the top side and HE is the bottom side. B is on AC with BC = 12 cm, and F is on HE directly below B (BF is perpendicular to HE). Lines BG and BD cut off 2 unshaded triangles, BFG and BCD; the rest of the rectangle (ABGH and BDEF) is shaded.",
     "answer": "135 cm2",
     "model": "geometry",
     "hint": "Find the rectangle's breadth from its length-to-breadth relationship. Find the area of the whole rectangle, then subtract the areas of triangles BCD and BFG.",
@@ -2958,7 +2958,7 @@ window.QUESTION_BANK = [
         "answerCheck": "答案：阴影部分总面积是135 cm2。"
       }
     },
-    "questionZh": "ACEH是一个长方形。它的长是宽的5倍，长为30 cm。BC为12 cm。D是CE的中点，G是HF的中点。在图中，线段BD和BG形成2个未阴影三角形BCD和BFG。求阴影部分的总面积。",
+    "questionZh": "长方形ACEH的长是宽的5倍，长是30 cm。D是CE的中点，G是HF的中点。求阴影部分的总面积。图中，AC是上边，HE是下边。B在AC上，BC = 12 cm；F在HE上，在B的正下方（BF垂直于HE）。线段BG和BD分出2个空白三角形BFG和BCD；长方形的其余部分（ABGH和BDEF）是阴影。",
     "hintZh": "根据长与宽的关系求长方形的宽。求整个长方形的面积，再减去三角形BCD和BFG的面积。",
     "answerVisual": {
       "sourcePdfPage": 62,
@@ -3044,7 +3044,7 @@ window.QUESTION_BANK = [
         "answerCheck": "答案：每袋有80 g面粉。"
       }
     },
-    "questionZh": "Baker太太买了一些面粉。她用其中的1/4烤了6个樱桃派，其余的平均装入9个袋子。2个相同袋子中的面粉比1个樱桃派中的面粉多250 g。如果改为把全部面粉装入25个袋子，每个袋子中有多少面粉？",
+    "questionZh": "贝克太太买了一些面粉。她用其中的1/4烤了6个樱桃派，其余的平均装入9个袋子。2个相同袋子中的面粉比1个樱桃派中的面粉多250 g。如果改为把全部面粉装入25个袋子，每个袋子中有多少面粉？",
     "hintZh": "把1个派和2个袋子中的面粉分别表示为原有面粉的分数。它们的差额就是250 g。",
     "answerVisual": {
       "sourcePdfPage": 62,
@@ -3228,7 +3228,7 @@ window.QUESTION_BANK = [
   {
     "id": 40,
     "topic": "Measurement",
-    "question": "In rectangle ABEG, the ratio of the shaded area to the unshaded area is 5 : 3, and the rectangle's area is 152 cm2. The area of triangle BCE is to the area of triangle AGF as 3 : 2. Triangle CDE has area 1/4 of the area of rectangle ABEG. Find the difference between the total shaded area and the total unshaded area of the figure.",
+    "question": "The ratio of the area of the shaded to the unshaded portions in rectangle ABEG is 5 : 3. The ratio of the area of triangle BCE to triangle AGF is 3 : 2. The area of rectangle ABEG is 152 cm2. The area of triangle CDE is 1/4 the area of rectangle ABEG. Find the difference between the area of the shaded portions and the unshaded portions of the figure. In the figure, F is on GE, D is on GE extended beyond E, and C is on BD. Inside the rectangle, ABEF is shaded and triangle AGF is unshaded. Outside the rectangle, triangle BCE is shaded and triangle CDE is unshaded.",
     "answer": "85.5 cm2",
     "model": "geometry",
     "hint": "Use the 5 : 3 split to find the shaded and unshaded areas inside the rectangle. Then use the triangle-area ratio and add the appropriate outside triangles.",
@@ -3294,7 +3294,7 @@ window.QUESTION_BANK = [
         "answerCheck": "答案：阴影总面积与未阴影总面积相差85.5 cm2。"
       }
     },
-    "questionZh": "在长方形ABEG中，阴影面积与未阴影面积之比是5 : 3，且该长方形的面积是152 cm2。三角形BCE的面积与三角形AGF的面积之比是3 : 2。三角形CDE的面积是长方形ABEG面积的1/4。求图形中阴影总面积与未阴影总面积的差。",
+    "questionZh": "长方形ABEG中，阴影部分与空白部分的面积比是5 : 3。三角形BCE与三角形AGF的面积比是3 : 2。长方形ABEG的面积是152 cm2。三角形CDE的面积是长方形ABEG面积的1/4。求整个图形中阴影部分与空白部分的面积差。图中，F在GE上，D在GE向E外的延长线上，C在BD上。长方形内，ABEF是阴影，三角形AGF是空白。长方形外，三角形BCE是阴影，三角形CDE是空白。",
     "hintZh": "利用5 : 3的分配求长方形内的阴影和未阴影面积。然后利用三角形面积之比，加上相应的外部三角形面积。",
     "answerVisual": {
       "sourcePdfPage": 63,
@@ -3350,14 +3350,14 @@ window.QUESTION_BANK = [
         "steps": [
           {
             "title": "找出多买的东西",
-            "text": "Sharon比Aaron多买了1本书和2把尺子。"
+            "text": "沙伦比亚伦多买了1本书和2把尺子。"
           },
           {
             "title": "求多付的钱",
             "text": "多付的钱就是多买的东西的价钱。$61 − $40.30 = $20.70，是1本书 + 2把尺子。"
           },
           {
-            "title": "从Aaron的东西中减去",
+            "title": "从亚伦的东西中减去",
             "text": "2本书 + 3把尺子减去1本书 + 2把尺子，剩下1本书 + 1把尺子。"
           },
           {
@@ -3366,14 +3366,14 @@ window.QUESTION_BANK = [
           },
           {
             "title": "检查",
-            "text": "尺子：$20.70 − $19.60 = $1.10。书：$18.50。Aaron：$37.00 + $3.30 = $40.30。Sharon：$55.50 + $5.50 = $61，正确。"
+            "text": "尺子：$20.70 − $19.60 = $1.10。书：$18.50。亚伦：$37.00 + $3.30 = $40.30。沙伦：$55.50 + $5.50 = $61，正确。"
           }
         ],
         "answerCheck": "答案：1本书和1把尺子共$19.60。"
       }
     },
-    "questionZh": "Aaron以$40.30买了2本相同的书和3把相同的尺子。Sharon以$61买了3本这样的书和5把这样的尺子。1本书和1把尺子的总价是多少？",
-    "hintZh": "用Sharon的购买总价减去Aaron的购买总价，得到1本书和2把尺子的价格。再把这个结果与Aaron的总价比较。",
+    "questionZh": "亚伦以$40.30买了2本相同的书和3把相同的尺子。莎伦以$61买了3本这样的书和5把这样的尺子。1本书和1把尺子的总价是多少？",
+    "hintZh": "用莎伦的购买总价减去亚伦的购买总价，得到1本书和2把尺子的价格。再把这个结果与亚伦的总价比较。",
     "answerVisual": {
       "sourcePdfPage": 64,
       "sourceMethod": "Printed solution uses aligned purchase bars: subtracting the purchases isolates one book and two rulers, then subtracts that bundle from Aaron’s purchase.",
@@ -3470,7 +3470,7 @@ window.QUESTION_BANK = [
   {
     "id": 43,
     "topic": "Measurement",
-    "question": "A rectangle has length-to-breadth ratio 7 : 3 and perimeter 280 cm. A diagonal is drawn from the top-left corner to the midpoint of the bottom side, leaving 1 unshaded triangle. What is the area of the shaded portion?",
+    "question": "The ratio of the length to the breadth of the rectangle is 7 : 3. The perimeter of the rectangle is 280 cm. What is the area of the shaded portion? In the figure, a line joins the top-left corner of the rectangle to the midpoint of the bottom side. The triangle to the left of this line is unshaded; the rest of the rectangle is shaded.",
     "answer": "3087 cm2",
     "model": "geometry",
     "hint": "Use the perimeter to find the value of 1 ratio unit and hence both rectangle dimensions. Then subtract the midpoint triangle from the rectangle.",
@@ -3536,7 +3536,7 @@ window.QUESTION_BANK = [
         "answerCheck": "答案：阴影部分面积是3087 cm2。"
       }
     },
-    "questionZh": "一个长方形的长与宽之比是7 : 3，周长为280 cm。从左上角向底边的中点画一条对角线，留下1个未阴影三角形。阴影部分的面积是多少？",
+    "questionZh": "长方形的长与宽的比是7 : 3，周长是280 cm。阴影部分的面积是多少？图中，用线段连接长方形的左上角和下边的中点。这条线左边的三角形是空白，长方形的其余部分是阴影。",
     "hintZh": "利用周长求1个比的单位的值，从而求出长方形的长和宽。然后从长方形中减去以中点为顶点的三角形面积。",
     "answerVisual": {
       "sourcePdfPage": 64,
@@ -3556,7 +3556,7 @@ window.QUESTION_BANK = [
   {
     "id": 44,
     "topic": "Measurement",
-    "question": "In the figure, GF is 2/5 of BG, JG is 2/5 of AF, GF is 3/5 of HF, EC is 1/2 of FC, and FC = AF. AFC is a straight line. AF = 18 cm, BG = 12 cm, and ED = 10 cm. Find the total area of the shaded portions.",
+    "question": "In the figure, GF is 2/5 of BG and JG is 2/5 of AF. GF is 3/5 of HF and EC is 1/2 of FC. FC = AF. AFC is a straight line. Find the total area of the shaded portions. The figure shows AF = 18 cm, BG = 12 cm and ED = 10 cm. B is directly above F, with BF perpendicular to AFC; G and H are on BF, with H above G. J is on AB and JG is perpendicular to BF, so the unshaded triangle BGJ has a right angle at G. H is joined to C. E is on FC and D is directly below E, with ED perpendicular to FC. The shaded parts are the part of triangle ABF below JG, triangle HFC and triangle ECD.",
     "answer": "225 cm2",
     "model": "geometry",
     "hint": "Use the fractional relationships to find GF, JG, HF and EC. Work out the areas of the component triangles before combining shaded and unshaded parts.",
@@ -3622,7 +3622,7 @@ window.QUESTION_BANK = [
         "answerCheck": "答案：阴影部分总面积是225 cm2。"
       }
     },
-    "questionZh": "在图中，GF是BG的2/5，JG是AF的2/5，GF是HF的3/5，EC是FC的1/2，且FC = AF。AFC是一条直线。AF = 18 cm，BG = 12 cm，ED = 10 cm。求阴影部分的总面积。",
+    "questionZh": "在下图中，GF是BG的2/5，JG是AF的2/5。GF是HF的3/5，EC是FC的1/2。FC = AF。A、F、C在同一直线上。求阴影部分的总面积。图中标出AF = 18 cm，BG = 12 cm，ED = 10 cm。B在F的正上方，BF垂直于AFC；G和H在BF上，H在G的上方。J在AB上，JG垂直于BF，所以空白三角形BGJ在G处是直角。H与C相连。E在FC上，D在E的正下方，ED垂直于FC。阴影部分是：三角形ABF在JG下方的部分、三角形HFC和三角形ECD。",
     "hintZh": "利用这些分数关系求GF、JG、HF和EC。先求各组成三角形的面积，再合并阴影和未阴影部分。",
     "answerVisual": {
       "sourcePdfPage": 65,
@@ -3764,30 +3764,30 @@ window.QUESTION_BANK = [
         "steps": [
           {
             "title": "求新的差",
-            "text": "Alex少了$16，Josephine多了$16。所以差多了$32，变成$80 + $32 = $112。"
+            "text": "亚历克斯少了$16，约瑟芬多了$16。所以差多了$32，变成$80 + $32 = $112。"
           },
           {
             "title": "求1份",
-            "text": "给钱后Josephine : Alex = 3 : 1。差是2份 = $112，所以1份 = $56。"
+            "text": "给钱后约瑟芬:亚历克斯= 3 : 1。差是2份 = $112，所以1份 = $56。"
           },
           {
             "title": "求给钱后的数量",
-            "text": "Alex有1份 = $56。Josephine有3 × $56 = $168。"
+            "text": "亚历克斯有1份 = $56。约瑟芬有3 × $56 = $168。"
           },
           {
             "title": "倒推原来的钱",
-            "text": "Josephine得到$16，所以原来有$168 − $16 = $152。Alex给出$16，所以原来有$56 + $16 = $72。"
+            "text": "约瑟芬得到$16，所以原来有$168 − $16 = $152。亚历克斯给出$16，所以原来有$56 + $16 = $72。"
           },
           {
             "title": "检查",
             "text": "$152 − $72 = $80。给钱后：$168和$56，$168 = 3 × $56，正确。"
           }
         ],
-        "answerCheck": "答案：Josephine有$152；Alex有$72。"
+        "answerCheck": "答案：约瑟芬有$152；亚历克斯有$72。"
       }
     },
-    "questionZh": "Josephine的钱比Alex多$80。如果Alex给Josephine $16，Josephine的钱将是Alex的3倍。他们最初各有多少钱？",
-    "hintZh": "在$16转账后，保留原来的$80差额，同时考虑Alex少了$16以及Josephine多了$16。",
+    "questionZh": "约瑟芬的钱比亚历克斯多$80。如果亚历克斯给约瑟芬 $16，约瑟芬的钱将是亚历克斯的3倍。他们最初各有多少钱？",
+    "hintZh": "在$16转账后，保留原来的$80差额，同时考虑亚历克斯少了$16以及约瑟芬多了$16。",
     "answerVisual": {
       "sourcePdfPage": 65,
       "sourceMethod": "Printed solution adjusts the original difference for the transfer, uses the resulting 3:1 bar, and reverses the transfer.",
@@ -3947,10 +3947,10 @@ window.QUESTION_BANK = [
             "text": "$4800的2/5 = $1920。$2760 + $1920 = $4680，正确。"
           }
         ],
-        "answerCheck": "答案：Clarence的工资是$4800。"
+        "answerCheck": "答案：克拉伦斯的工资是$4800。"
       }
     },
-    "questionZh": "Clarence在星期一取出其储蓄的25%。他花了$720买一台电视机、$163买一台收音机，剩下的$37买一个时钟。第二天，他把工资的2/5存入银行。此后他的银行余额变为$4680。求Clarence的工资。",
+    "questionZh": "克拉伦斯在星期一取出其储蓄的25%。他花了$720买1台电视机、$163买1台收音机，剩下的$37买1个时钟。次日，他把工资的2/5存入银行。此后他的银行余额变为$4680。求克拉伦斯的工资。",
     "hintZh": "把3笔购买金额相加，得到原有储蓄的25%。求取款后的余额，再求从工资中存入的金额。",
     "answerVisual": {
       "sourcePdfPage": 66,
@@ -4006,11 +4006,11 @@ window.QUESTION_BANK = [
         "steps": [
           {
             "title": "求父亲现在的年龄",
-            "text": "去年James 7岁，所以父亲是4 × 7 = 28岁。现在父亲29岁。"
+            "text": "去年詹姆斯7岁，所以父亲是4 × 7 = 28岁。现在父亲29岁。"
           },
           {
             "title": "求现在的年龄和",
-            "text": "James 8岁，父亲29岁。所以年龄和是8 + 29 = 37岁。"
+            "text": "詹姆斯8岁，父亲29岁。所以年龄和是8 + 29 = 37岁。"
           },
           {
             "title": "求还差多少",
@@ -4022,13 +4022,13 @@ window.QUESTION_BANK = [
           },
           {
             "title": "检查",
-            "text": "7年后，James 15岁，父亲36岁。15 + 36 = 51，正确。"
+            "text": "7年后，詹姆斯15岁，父亲36岁。15 + 36 = 51，正确。"
           }
         ],
-        "answerCheck": "答案：再过7年，James和父亲的年龄和是51。"
+        "answerCheck": "答案：再过7年，詹姆斯和父亲的年龄和是51。"
       }
     },
-    "questionZh": "James今年8岁。去年，他父亲的年龄是James年龄的4倍。再过多少年，他们的年龄和将达到51？",
+    "questionZh": "詹姆斯今年8岁。去年，他父亲的年龄是詹姆斯年龄的4倍。再过多少年，他们的年龄和将达到51？",
     "hintZh": "先求父亲去年的年龄，再求他们目前的年龄和。他们的年龄和每年增加2。",
     "answerVisual": {
       "sourcePdfPage": 66,
@@ -4080,19 +4080,19 @@ window.QUESTION_BANK = [
         "answerCheck": "The checked refrigerator price before the sale is $3862.50."
       },
       "zh-Hans": {
-        "strategy": "先用Joan付的总额求出Anna的促销价，再倒推20%的折扣。",
+        "strategy": "先用琼付的总额求出安娜的促销价，再倒推20%的折扣。",
         "steps": [
           {
-            "title": "求Joan付的总额",
-            "text": "Joan付了首付和12期月供。$399 + 12 × $250 = $3399。"
+            "title": "求琼付的总额",
+            "text": "琼付了首付和12期月供。$399 + 12 × $250 = $3399。"
           },
           {
-            "title": "求Anna的促销价",
-            "text": "Joan多付10%，所以$3399是Anna价格的110%。1% = $30.90，所以100% = $3090。"
+            "title": "求安娜的促销价",
+            "text": "琼多付10%，所以$3399是安娜价格的110%。1% = $30.90，所以100% = $3090。"
           },
           {
-            "title": "求Anna付了百分之几",
-            "text": "Anna打了20%的折扣，所以她付了100% − 20% = 80%。"
+            "title": "求安娜付了百分之几",
+            "text": "安娜打了20%的折扣，所以她付了100% − 20% = 80%。"
           },
           {
             "title": "求促销前的价格",
@@ -4100,14 +4100,14 @@ window.QUESTION_BANK = [
           },
           {
             "title": "检查",
-            "text": "$3862.50的80% = $3090。$3090的110% = $3399，等于Joan付的总额，正确。"
+            "text": "$3862.50的80% = $3090。$3090的110% = $3399，等于琼付的总额，正确。"
           }
         ],
         "answerCheck": "答案：冰箱的折扣前价格是$3862.50。"
       }
     },
-    "questionZh": "Anna在促销期间以20%的折扣一次性付清冰箱款。Joan支付了$399的首付款和12期每期$250的月供。Joan支付的总额比Anna的促销价高10%。这台冰箱促销前的价格是多少？",
-    "hintZh": "求Joan支付的总额。通过10%的增加倒推Anna的促销价，再还原20%的折扣。",
+    "questionZh": "安娜在促销期间以20%的折扣全额付清冰箱款。琼支付了$399的首付款和12期每期$250的月供。琼支付的总额比安娜的促销价高10%。这台冰箱促销前的价格是多少？",
+    "hintZh": "求琼支付的总额。通过10%的增加倒推安娜的促销价，再还原20%的折扣。",
     "answerVisual": {
       "sourcePdfPage": 67,
       "sourceMethod": "Printed solution totals Joan’s instalments, treats that as 110% of the sale price, then reverses the 20% sale discount.",
@@ -4173,27 +4173,27 @@ window.QUESTION_BANK = [
             "text": "两人买的是同样的2件东西。$18 + $12 = $30。"
           },
           {
-            "title": "求Jessica的钱",
-            "text": "$30是Jessica钱数的2/3。所以1/3是$15，她原来有3 × $15 = $45。"
+            "title": "求杰西卡的钱",
+            "text": "$30是杰西卡钱数的2/3。所以1/3是$15，她原来有3 × $15 = $45。"
           },
           {
-            "title": "求Don的钱",
-            "text": "$30是Don钱数的1/5。所以他原来有5 × $30 = $150。"
+            "title": "求唐的钱",
+            "text": "$30是唐钱数的1/5。所以他原来有5 × $30 = $150。"
           },
           {
             "title": "求相差多少",
-            "text": "$150 − $45 = $105。所以Don多$105。"
+            "text": "$150 − $45 = $105。所以唐多$105。"
           },
           {
             "title": "检查",
             "text": "$30是$45的2/3。$30是$150的1/5。都正确。"
           }
         ],
-        "answerCheck": "答案：Don原来比Jessica多$105。"
+        "answerCheck": "答案：唐原来比杰西卡多$105。"
       }
     },
-    "questionZh": "Jessica把她的钱的2/3花在一本书和一个玩具上。Don把他的钱的1/5花在同样的物品上。这本书的价格是$18，玩具的价格少$6。起初Don比Jessica多多少钱？",
-    "hintZh": "先求书和玩具的总价。把这个相同的价格分别看作Jessica钱的2/3和Don钱的1/5。",
+    "questionZh": "杰西卡把她的钱的2/3花在1本书和1个玩具上。唐把他的钱的1/5花在同样的物品上。这本书的价格是$18，玩具的价格少$6。起初唐比杰西卡多多少钱？",
+    "hintZh": "先求书和玩具的总价。把这个相同的价格分别看作杰西卡钱的2/3和唐钱的1/5。",
     "answerVisual": {
       "sourcePdfPage": 67,
       "sourceMethod": "Printed solution finds the common item cost, then uses differently scaled fraction bars for Jessica’s two-thirds and Don’s one-fifth shares.",
@@ -4845,7 +4845,7 @@ window.QUESTION_BANK = [
             "text": "曼迪有90 + 40 = 130颗。140 + 130 + 90 = 360，糖果总数不变，正确。"
           }
         ],
-        "answerCheck": "最后 Jake 和 Ann 的糖果比是 14 : 9。"
+        "answerCheck": "最后杰克和安的糖果比是 14 : 9。"
       }
     },
     "questionZh": "杰克、曼迪和安有360颗糖果，数量比为4 : 3 : 5。杰克将自己糖果的1/3给了曼迪，安将自己糖果的40%给了杰克。最后杰克的糖果数与安的糖果数之比是多少？",
@@ -4868,7 +4868,7 @@ window.QUESTION_BANK = [
   {
     "id": 60,
     "topic": "Ratio",
-    "question": "A figure is made of 2 rectangles and 3 similar triangles. The outer rectangle is 26 m by 19 m. The small rectangle is 4 m from each vertical side and 2 m from each horizontal side of the outer rectangle. PQ : BC = 5 : 3. Express the area of the shaded portion as a ratio of the area of the small rectangle.",
+    "question": "The figure is made up of 2 rectangles and 3 similar triangles. The ratio of PQ to BC is 5 : 3. Express, as a ratio, the area of the shaded portion to the area of the small rectangle. In the figure, the big rectangle is 26 m by 19 m. The small rectangle is inside it, 4 m from each side edge and 2 m from the top and bottom edges. P and Q are the top-left and bottom-left corners of the small rectangle. The 3 equal unshaded triangles point down from the top side of the small rectangle, side by side across its whole width. B is the bottom tip of the 1st triangle, A is directly above B on the top side, and C is directly below B on the bottom side. The rest of the small rectangle is shaded.",
     "answer": "4 : 5",
     "model": "geometry",
     "hint": "Find the dimensions of the small rectangle. Use PQ : BC to find the height of each of the 3 similar triangles, then compare their total area with the rectangle.",
@@ -4934,7 +4934,7 @@ window.QUESTION_BANK = [
         "answerCheck": "阴影部分和小长方形面积的比是 4 : 5。"
       }
     },
-    "questionZh": "一个图形由2个长方形和3个相似三角形组成。外部长方形长26 m、宽19 m。小长方形距外部长方形的每条竖直边4 m，距每条水平边2 m。PQ : BC = 5 : 3。将阴影部分的面积表示为小长方形面积的比。",
+    "questionZh": "这个图形由2个长方形和3个相似三角形组成。PQ与BC的长度比是5 : 3。求阴影部分的面积与小长方形面积的比。图中，大长方形长26 m、宽19 m。小长方形在大长方形里面，离左右两边各4 m，离上下两边各2 m。P和Q是小长方形的左上角和左下角。3个相同的空白三角形从小长方形的上边向下凹进，并排占满整条上边。B是第1个三角形最下面的顶点，A在B的正上方（在上边上），C在B的正下方（在下边上）。小长方形的其余部分是阴影。",
     "hintZh": "求出小长方形的尺寸。利用PQ : BC求出3个相似三角形中每个三角形的高，再将它们的总面积与长方形的面积进行比较。",
     "answerVisual": {
       "sourcePdfPage": 70,
@@ -5524,7 +5524,7 @@ window.QUESTION_BANK = [
   {
     "id": 68,
     "topic": "Geometry",
-    "question": "In the diagram, ABCD is a parallelogram and CDEF is a trapezium. DA = AC = CB. DC is parallel to AB and EF. Angle EDF is 37°, angle FDC is 32°, and angle ACB is 44°. Find angle x, angle y and angle z.",
+    "question": "In the figure below, not drawn to scale, ABCD is a parallelogram and CDEF is a trapezium. Find angle x, angle y and angle z. The figure shows: DA = AC = CB; DC is parallel to AB and to EF; angle EDF = 37°, angle FDC = 32° and angle ACB = 44°. Angle x is angle CAB, angle y is angle ADC and angle z is angle DEF.",
     "answer": "x = 68°; y = 68°; z = 111°",
     "model": "geometry",
     "hint": "Use the equal sides to identify isosceles triangles and use alternate angles on the parallel lines. Then apply the 180° angle sum in a triangle.",
@@ -5582,7 +5582,7 @@ window.QUESTION_BANK = [
         "answerCheck": "x = 68°；y = 68°；z = 111°。"
       }
     },
-    "questionZh": "在图中，ABCD是平行四边形，CDEF是梯形。DA = AC = CB。DC与AB及EF平行。∠EDF = 37°，∠FDC = 32°，且∠ACB = 44°。求角x、角y和角z。",
+    "questionZh": "在下图中（不按比例），ABCD是平行四边形，CDEF是梯形。求∠x、∠y和∠z。图中：DA = AC = CB；DC与AB平行，也与EF平行；∠EDF = 37°，∠FDC = 32°，∠ACB = 44°。∠x是∠CAB，∠y是∠ADC，∠z是∠DEF。",
     "hintZh": "利用相等的边确定等腰三角形，并利用平行线中的内错角。然后应用三角形内角和为180°。",
     "answerVisual": {
       "sourcePdfPage": 73,
@@ -5746,7 +5746,7 @@ window.QUESTION_BANK = [
         "answerCheck": "答案：(a) 300个松饼；(b) $138.60。"
       }
     },
-    "questionZh": "Mrs Cox做了一些松饼。她留下15%，将20%捐给慈善机构，并把10%送给邻居。她卖掉了剩下松饼的3/5，把余下的给了孩子们。她的孩子们得到了66个松饼。(a) Mrs Cox一共做了多少个松饼？(b) 如果每个售出的松饼售价为$1.40，她一共收了多少钱？",
+    "questionZh": "考克斯太太做了一些松饼。她留下15%，将20%捐给慈善机构，并把10%送给邻居。她卖掉了剩下松饼的3/5，把余下的给了孩子们。她的孩子们得到了66个松饼。(a) 考克斯太太一共做了多少个松饼？(b) 如果每个售出的松饼售价为$1.40，她一共收了多少钱？",
     "hintZh": "先求3次赠送后剩下的百分比。剩下部分中，孩子们得到2/5；利用他们得到的66个松饼求原来的总数。",
     "answerVisual": {
       "sourcePdfPage": 73,
@@ -5824,7 +5824,7 @@ window.QUESTION_BANK = [
         "answerCheck": "答案：(a) $1237.50；(b) $4150。"
       }
     },
-    "questionZh": "促销期间，电脑打40%折扣，电视机打20%折扣。Jenny在促销期间买了2台电脑和电视机，一共付了$5970。她买电脑付了$4980。(a) 电视机的原价是多少？(b) 每台电脑的原价是多少？",
+    "questionZh": "促销期间，电脑打40%折扣，电视机打20%折扣。珍妮在促销期间买了2台电脑和电视机，一共付了$5970。她买电脑付了$4980。(a) 电视机的原价是多少？(b) 每台电脑的原价是多少？",
     "hintZh": "用总付款减去电脑付款，求电视机的促销价。这是原价的80%；然后利用电脑促销价为原价的60%求1台电脑的原价。",
     "answerVisual": {
       "sourcePdfPage": 74,
@@ -5844,7 +5844,7 @@ window.QUESTION_BANK = [
   {
     "id": 72,
     "topic": "2-part: Four Operations",
-    "question": "There were 1518 boys and girls in the hall. When 2/3 of the boys and 1/5 of the girls left the hall, there were 2 times as many girls as boys who remained in the hall. (a) How many girls were there at 1st? (b) How many boys were there at 1st?",
+    "question": "There were 1518 boys and girls in the hall. When 2/3 of the boys and 1/5 of the girls left the hall, there were 2 times as many girls as boys who remained in the hall. (a) How many girls were there at first? (b) How many boys were there at first?",
     "answer": "(a) 690 girls; (b) 828 boys",
     "model": "unit-bar",
     "hint": "Show the boys' remaining 1/3 and the girls' remaining 4/5 as bars. The remaining girls are 2 times the remaining boys.",
@@ -5902,7 +5902,7 @@ window.QUESTION_BANK = [
         "answerCheck": "答案：(a) 690名女孩；(b) 828名男孩。"
       }
     },
-    "questionZh": "大厅里有1518名男孩和女孩。当2/3的男孩和1/5的女孩离开大厅后，留下的女孩人数是男孩人数的2倍。(a) 最初（第1次）有多少名女孩？(b) 最初（第1次）有多少名男孩？",
+    "questionZh": "大厅里有1518名男孩和女孩。2/3的男孩和1/5的女孩离开大厅后，留下的女孩人数是留下的男孩人数的2倍。(a) 最初有多少名女孩？(b) 最初有多少名男孩？",
     "hintZh": "把剩下的男孩人数表示为原来人数的1/3，把剩下的女孩人数表示为原来人数的4/5。剩下的女孩人数是剩下男孩人数的2倍。",
     "answerVisual": {
       "sourcePdfPage": 74,
@@ -5922,7 +5922,7 @@ window.QUESTION_BANK = [
   {
     "id": 73,
     "topic": "2-part: Four Operations",
-    "question": "There were 741 men and women in a room. When 5/7 of the men and 1/3 of the women left the room, there were 2 times as many women as men who remained in the room. (a) How many women were there in the room at 1st? (b) How many men were there in the room at 1st?",
+    "question": "There were 741 men and women in a room. When 5/7 of the men and 1/3 of the women left the room, there were 2 times as many women as men who remained in the room. (a) How many women were there in the room at first? (b) How many men were there in the room at first?",
     "answer": "(a) 342 women; (b) 399 men",
     "model": "unit-bar",
     "hint": "Represent the men remaining as 2/7 of their original number and the women remaining as 2/3 of theirs. Match those bars in a 2:1 final ratio.",
@@ -5980,7 +5980,7 @@ window.QUESTION_BANK = [
         "answerCheck": "答案：(a) 342名女士；(b) 399名男士。"
       }
     },
-    "questionZh": "房间里有741名男士和女士。当5/7的男士和1/3的女士离开房间后，留下的女士人数是男士人数的2倍。(a) 最初（第1次）房间里有多少名女士？(b) 最初（第1次）房间里有多少名男士？",
+    "questionZh": "房间里有741名男士和女士。5/7的男士和1/3的女士离开房间后，留下的女士人数是留下的男士人数的2倍。(a) 最初房间里有多少名女士？(b) 最初房间里有多少名男士？",
     "hintZh": "把剩下的男士人数表示为原来人数的2/7，把剩下的女士人数表示为原来人数的2/3。根据最后女士与男士2:1的比例对应这些线段图。",
     "answerVisual": {
       "sourcePdfPage": 75,
@@ -6032,34 +6032,34 @@ window.QUESTION_BANK = [
         "answerCheck": "(a) 84 marks; (b) 171 marks"
       },
       "zh-Hans": {
-        "strategy": "先把平均分变成总分，再求Zack的分数和Joel与Alvin的总分。",
+        "strategy": "先把平均分变成总分，再求扎克的分数和乔尔与阿尔文的总分。",
         "steps": [
           {
             "title": "把平均分变成总分",
-            "text": "平均分 × 人数 = 总分。5人：5 × 87 = 435。Joel、Zack、Alvin：3 × 85 = 255。"
+            "text": "平均分 × 人数 = 总分。5人：5 × 87 = 435。乔尔、扎克、阿尔文：3 × 85 = 255。"
           },
           {
-            "title": "求Linda和Adeline",
-            "text": "Linda和Adeline是不在255那组的2人。435 − 255 = 180。"
+            "title": "求琳达和阿德琳",
+            "text": "琳达和阿德琳是不在255那组的2人。435 − 255 = 180。"
           },
           {
-            "title": "求Zack的分数",
-            "text": "Linda、Adeline和Zack共3 × 88 = 264分。所以Zack = 264 − 180 = 84分。"
+            "title": "求扎克的分数",
+            "text": "琳达、阿德琳和扎克共3 × 88 = 264分。所以扎克= 264 − 180 = 84分。"
           },
           {
-            "title": "求Joel和Alvin",
-            "text": "Joel、Zack和Alvin共255分。所以Joel + Alvin = 255 − 84 = 171分。"
+            "title": "求乔尔和阿尔文",
+            "text": "乔尔、扎克和阿尔文共255分。所以乔尔+阿尔文= 255 − 84 = 171分。"
           },
           {
             "title": "检查",
-            "text": "Linda和Adeline各90分。171 + 84 + 90 + 90 = 435，435 ÷ 5 = 87，正确。"
+            "text": "琳达和阿德琳各90分。171 + 84 + 90 + 90 = 435，435 ÷ 5 = 87，正确。"
           }
         ],
         "answerCheck": "答案：(a) 84分；(b) 171分。"
       }
     },
-    "questionZh": "Joel、Zack、Alvin、Linda和Adeline在一次数学测验中的平均分是87。Joel、Zack和Alvin的平均分是85。Linda、Adeline和Zack的平均分是88。Linda和Adeline的分数相同。(a) Zack得了多少分？(b) 求Joel和Alvin的总分。",
-    "hintZh": "把每个平均分换算成总分。先用5人的总分和3人的总分求Linda和Adeline的总分，再利用另一个3人的总分。",
+    "questionZh": "乔尔、扎克、阿尔文、琳达和阿德琳在一次数学测验中的平均分是87。乔尔、扎克和阿尔文的平均分是85。琳达、阿德琳和扎克的平均分是88。琳达和阿德琳的分数相同。(a)扎克得了多少分？(b) 求乔尔和阿尔文的总分。",
+    "hintZh": "把每个平均分换算成总分。先用5人的总分和3人的总分求琳达和阿德琳的总分，再利用另一个3人的总分。",
     "answerVisual": {
       "sourcePdfPage": 75,
       "sourceMethod": "Printed method: convert the three averages into group totals; subtract the Joel–Zack–Alvin total from the five-person total to isolate Linda plus Adeline, then remove that shared total from the Linda–Adeline–Zack total and from the Joel–Zack–Alvin total.",
@@ -6126,7 +6126,7 @@ window.QUESTION_BANK = [
           },
           {
             "title": "求二月用到几段",
-            "text": "$7.50 = $2.20 + $2.50 + $2.80。所以Tom付了前3段。"
+            "text": "$7.50 = $2.20 + $2.50 + $2.80。所以汤姆付了前3段。"
           },
           {
             "title": "求二月最多用电",
@@ -6144,7 +6144,7 @@ window.QUESTION_BANK = [
         "answerCheck": "答案：(a) $10.50；(b) 7090单位。"
       }
     },
-    "questionZh": "电费收费标准如下：第1个1000单位或以下，$2.20；下一个1000单位或以下，$2.50；再下一个1000单位或以下，$2.80；再下一个1000单位或以下，$3.00。Tom家的电表在一月初读数为1045单位，到一月底读数为4090单位。(a) 他在一月底需要付多少钱？(b) Tom在二月底付了$7.50。二月底电表读数最多可能是多少单位？",
+    "questionZh": "电费收费标准如下：第1个1000单位或以下，$2.20；下一个1000单位或以下，$2.50；再下一个1000单位或以下，$2.80；再下一个1000单位或以下，$3.00。汤姆家的电表在一月初读数为1045单位，到一月底读数为4090单位。(a) 他在一月底需要付多少钱？(b)汤姆在二月底付了$7.50。二月底电表读数最多可能是多少单位？",
     "hintZh": "第1步，先用一月的两个读数相减。对每个完整的1000单位区间以及最后不足该单位数的区间分别收费；再用相反过程反推二月。",
     "answerVisual": {
       "sourcePdfPage": 75,
@@ -6164,7 +6164,7 @@ window.QUESTION_BANK = [
   {
     "id": 76,
     "topic": "2-part: Four Operations",
-    "question": "1/2 of the sweets in box A were equivalent to 3/8 of the sweets in box B. 240 sweets from box B were taken out and box A then had 3 times as many sweets as box B. (a) What was the total number of sweets in the 2 boxes at 1st? (b) How many sweets would have to be taken out from box A so that there would be 1/4 as many sweets in box A as in box B?",
+    "question": "1/2 of the sweets in box A were equivalent to 3/8 of the sweets in box B. 240 sweets from box B were taken out and box A then had 3 times as many sweets as box B. (a) What was the total number of sweets in the 2 boxes at first? (b) How many sweets would have to be taken out from box A so that there would be 1/4 as many sweets in box A as in box B?",
     "answer": "(a) 560 sweets; (b) 220 sweets",
     "model": "bar-change",
     "hint": "Use the equivalent fractions to make a 6-unit bar for box A and an 8-unit bar for box B. The 240 removed shows the size of a unit.",
@@ -6230,7 +6230,7 @@ window.QUESTION_BANK = [
         "answerCheck": "答案：(a) 560颗糖；(b) 220颗糖。"
       }
     },
-    "questionZh": "A箱中糖果的1/2等于B箱中糖果的3/8。从B箱取出240颗糖果后，A箱中的糖果数是B箱中的3倍。(a) 最初（第1次）2个箱子里一共有多少颗糖果？(b) 要使A箱中的糖果数为B箱中的1/4，应从A箱取出多少颗糖果？",
+    "questionZh": "A箱中糖果的1/2等于B箱中糖果的3/8。从B箱取出240颗糖果后，A箱中的糖果数是B箱的3倍。(a) 最初2个箱子里一共有多少颗糖果？(b) 要使A箱中的糖果数是B箱的1/4，应从A箱取出多少颗糖果？",
     "hintZh": "利用相等的分数，把A箱画成6份、B箱画成8份的线段图。取出的240颗糖果表示每份的大小。",
     "answerVisual": {
       "sourcePdfPage": 76,
@@ -6250,7 +6250,7 @@ window.QUESTION_BANK = [
   {
     "id": 77,
     "topic": "2-part: Four Operations",
-    "question": "There were 156 men and women at a party. 1/6 of the men and 24 women left the party. There was then an equal number of men and women at the party. (a) How many men were at the party at 1st? (b) How many women were at the party at 1st?",
+    "question": "There were 156 men and women at a party. 1/6 of the men and 24 women left the party. There was then an equal number of men and women at the party. (a) How many men were at the party at first? (b) How many women were at the party at first?",
     "answer": "(a) 72 men; (b) 84 women",
     "model": "unit-bar",
     "hint": "The men remaining are 5/6 of the original men. Make their remaining bar equal to the women's bar after 24 have left.",
@@ -6308,7 +6308,7 @@ window.QUESTION_BANK = [
         "answerCheck": "答案：(a) 72名男士；(b) 84名女士。"
       }
     },
-    "questionZh": "聚会上有156名男士和女士。1/6的男士和24名女士离开了聚会。此时聚会上男士和女士的人数相等。(a) 最初（第1次）聚会上有多少名男士？(b) 最初（第1次）聚会上有多少名女士？",
+    "questionZh": "聚会上有156名男士和女士。1/6的男士和24名女士离开了聚会。这时聚会上男士和女士的人数相等。(a) 最初聚会上有多少名男士？(b) 最初聚会上有多少名女士？",
     "hintZh": "剩下的男士人数是原来男士人数的5/6。把这条线段与24名女士离开后剩下女士的人数线段画成相等。",
     "answerVisual": {
       "sourcePdfPage": 76,
@@ -6454,11 +6454,11 @@ window.QUESTION_BANK = [
         "steps": [
           {
             "title": "求套数",
-            "text": "Linda：4套。Benjamin：2 × 4 = 8套。Kelly：8 + 9 = 17套。"
+            "text": "琳达：4套。本杰明：2 × 4 = 8套。凯莉：8 + 9 = 17套。"
           },
           {
             "title": "求每人付的钱",
-            "text": "不同套数有不同价格。Linda：4 × $15.50 = $62。Benjamin：8 × $13 = $104。Kelly：17 × $12 = $204。"
+            "text": "不同套数有不同价格。琳达：4 × $15.50 = $62。本杰明：8 × $13 = $104。凯莉：17 × $12 = $204。"
           },
           {
             "title": "求单独买的总价",
@@ -6477,11 +6477,11 @@ window.QUESTION_BANK = [
             "text": "4在1-5，8在6-15，17在16-25，29超过25。$232 + $138 = $370，正确。"
           }
         ],
-        "answerCheck": "答案：(a) Benjamin：$104；Linda：$62；Kelly：$204；(b) $138。"
+        "answerCheck": "答案：(a)本杰明：$104；琳达：$62；凯莉：$204；(b) $138。"
       }
     },
-    "questionZh": "贺卡的价格如下：1-5套，每套$15.50；6-15套，每套$13；16-25套，每套$12；超过25套，每套$8。Linda买了4套，Benjamin买的套数是她的2倍，Kelly比Benjamin多买9套。(a) 他们每人分别付了多少钱？(b) 如果他们一起购买贺卡，可以节省多少钱？",
-    "hintZh": "先求Benjamin和Kelly购买的套数，再为每次单独购买选择正确的价格档次。将他们分别购买的总价与合并购买的价格比较。",
+    "questionZh": "贺卡的价格如下：1-5套，每套$15.50；6-15套，每套$13；16-25套，每套$12；超过25套，每套$8。琳达买了4套，本杰明买的套数是她的2倍，凯莉比本杰明多买9套。(a) 他们每人分别付了多少钱？(b) 如果他们一起购买贺卡，可以节省多少钱？",
+    "hintZh": "先求本杰明和凯莉购买的套数，再为每次单独购买选择正确的价格档次。将他们分别购买的总价与合并购买的价格比较。",
     "answerVisual": {
       "sourcePdfPage": 77,
       "sourceMethod": "Printed method: draw Linda, Benjamin, and Kelly as four, eight, and seventeen equal set bars; apply each separate-purchase price tier, total the separate costs, then compare against the more-than-25-sets tier for all 29 sets together.",
@@ -6536,7 +6536,7 @@ window.QUESTION_BANK = [
         "steps": [
           {
             "title": "求妹妹的年龄",
-            "text": "妹妹是Eugene 15岁的3/5。15 ÷ 5 × 3 = 9岁。"
+            "text": "妹妹是尤金15岁的3/5。15 ÷ 5 × 3 = 9岁。"
           },
           {
             "title": "求母亲的年龄",
@@ -6548,17 +6548,17 @@ window.QUESTION_BANK = [
           },
           {
             "title": "求母亲是他2倍的时候",
-            "text": "年龄差一直是27。母亲是Eugene的2倍时，Eugene是27岁。27 − 15 = 12年。"
+            "text": "年龄差一直是27。母亲是尤金的2倍时，尤金是27岁。27 − 15 = 12年。"
           },
           {
             "title": "检查",
-            "text": "12年后，Eugene 27岁，母亲54岁。54 = 2 × 27，正确。"
+            "text": "12年后，尤金27岁，母亲54岁。54 = 2 × 27，正确。"
           }
         ],
         "answerCheck": "答案：(a) 大27岁；(b) 12年后。"
       }
     },
-    "questionZh": "Eugene今年15岁。他的妹妹年龄是他的3/5。妹妹与母亲的年龄比是3 : 14。(a) Eugene的母亲比他大多少岁？(b) 再过多少年，Eugene的母亲的年龄会是他的2倍？",
+    "questionZh": "尤金今年15岁。他的妹妹年龄是他的3/5。妹妹与母亲的年龄比是3 : 14。(a)尤金的母亲比他大多少岁？(b) 再过多少年，尤金的母亲的年龄会是他的2倍？",
     "hintZh": "先求妹妹的年龄，再利用3:14的比例求母亲现在的年龄。两人的年龄差保持不变。",
     "answerVisual": {
       "sourcePdfPage": 78,
@@ -6700,7 +6700,7 @@ window.QUESTION_BANK = [
         "answerCheck": "(a) $136; (b) 7/9 of her money"
       },
       "zh-Hans": {
-        "strategy": "先求Lydia原来的钱，再求她存的钱。",
+        "strategy": "先求莉迪亚原来的钱，再求她存的钱。",
         "steps": [
           {
             "title": "求花掉的钱",
@@ -6730,7 +6730,7 @@ window.QUESTION_BANK = [
         "answerCheck": "答案：(a) $136；(b) 她的钱的7/9。"
       }
     },
-    "questionZh": "Lydia在商店花掉了她的钱的1/3，把余下钱的1/6给了母亲，并把其余部分存起来。她买了2个手提包，每个$74，还买了价值$56的钱包。(a) Lydia存的钱比花掉的钱多多少？(b) 如果Lydia再存$136，她存下的钱会是原有钱数的几分之几？",
+    "questionZh": "莉迪亚在商店花掉了她的钱的1/3，把余下钱的1/6给了母亲，并把其余部分存起来。她买了2个手提包，每个$74，还买了价值$56的钱包。(a)莉迪亚存的钱比花掉的钱多多少？(b) 如果莉迪亚再存$136，她存下的钱会是原有钱数的几分之几？",
     "hintZh": "手提包和钱包的价格给出了花掉的钱数。画出花掉的1/3的线段图，再把余下的2/3分成给母亲的钱和储蓄。",
     "answerVisual": {
       "sourcePdfPage": 79,
@@ -6782,11 +6782,11 @@ window.QUESTION_BANK = [
         "answerCheck": "(a) $6480; (b) 200%"
       },
       "zh-Hans": {
-        "strategy": "先用Felicia的钱求出工资的1个单位，再求工资并比较。",
+        "strategy": "先用费利西娅的钱求出工资的1个单位，再求工资并比较。",
         "steps": [
           {
             "title": "求女儿们的钱",
-            "text": "Felicia占6份中的3份，是$1080。所以1份 = $360，6份 = $2160。"
+            "text": "费利西娅占6份中的3份，是$1080。所以1份 = $360，6份 = $2160。"
           },
           {
             "title": "把工资分成单位",
@@ -6808,8 +6808,8 @@ window.QUESTION_BANK = [
         "answerCheck": "（a）$6480；（b）200%。"
       }
     },
-    "questionZh": "Samuel花掉了工资的1/2，并把余下部分的1/3给了妻子。他的女儿Beatrice、Felicia和Joyce按1 : 3 : 2的比例分剩下的钱。Felicia得到$1080。(a) Samuel的工资是多少？(b) Samuel花的钱比给妻子的钱多百分之几？",
-    "hintZh": "利用Felicia所占的3份求女儿们分得的总额。这笔总额是在Samuel花钱并给妻子钱后剩下的部分。",
+    "questionZh": "塞缪尔花掉了工资的1/2，并把余下部分的1/3给了妻子。他的女儿比阿特丽斯、费利西娅和乔伊斯按1 : 3 : 2的比例分剩下的钱。费利西娅得到$1080。(a)塞缪尔的工资是多少？(b)塞缪尔花的钱比给妻子的钱多百分之几？",
+    "hintZh": "利用费利西娅所占的3份求女儿们分得的总额。这笔总额是在塞缪尔花钱并给妻子钱后剩下的部分。",
     "answerVisual": {
       "sourcePdfPage": 79,
       "sourceMethod": "Printed method: use the daughters’ 1:3:2 allocation to identify their combined amount, then draw salary as six units split into three spent units, one wife unit, and two daughters units. For the percentage comparison, the printed solution divides the spending-versus-wife difference by the full salary.",
@@ -6894,7 +6894,7 @@ window.QUESTION_BANK = [
         "answerCheck": "答案：(a) $2665；(b) $2285。"
       }
     },
-    "questionZh": "Tom在一月花了$1650，这是他当月工资的40%。他把剩下的钱存起来。二月，他的工资增加了20%，并且他的储蓄比一月多$190。(a) 他在二月存了多少钱？(b) 他在二月花了多少钱？",
+    "questionZh": "汤姆在一月花了$1650，这是他当月工资的40%。他把剩下的钱存起来。二月，他的工资增加了20%，并且他的储蓄比一月多$190。(a) 他在二月存了多少钱？(b) 他在二月花了多少钱？",
     "hintZh": "利用一月的花费求完整的一月工资和储蓄。把工资增加20%，再利用储蓄增加这一条件。",
     "answerVisual": {
       "sourcePdfPage": 80,
@@ -7032,7 +7032,7 @@ window.QUESTION_BANK = [
         "answerCheck": "Check: (a) $6; (b) $40"
       },
       "zh-Hans": {
-        "strategy": "比较2种买法，求出1件T恤的价格，再求Cleo的钱。",
+        "strategy": "比较2种买法，求出1件T恤的价格，再求克莱奥的钱。",
         "steps": [
           {
             "title": "写出第1种买法",
@@ -7048,7 +7048,7 @@ window.QUESTION_BANK = [
           },
           {
             "title": "回答两问",
-            "text": "2件T恤是2 × $3 = $6。Cleo有7 × $3 + $19 = $40。"
+            "text": "2件T恤是2 × $3 = $6。克莱奥有7 × $3 + $19 = $40。"
           },
           {
             "title": "检查",
@@ -7058,7 +7058,7 @@ window.QUESTION_BANK = [
         "answerCheck": "验算：(a) $6；(b) $40"
       }
     },
-    "questionZh": "Cleo想买16件价格相同的T恤，但还差$8。如果她改买7件这样的T恤，则会剩下$19。(a) 2件这样的T恤要多少钱？(b) Cleo有多少钱？",
+    "questionZh": "克莱奥想买16件价格相同的T恤，但还差$8。如果她改买7件这样的T恤，则会剩下$19。(a) 2件这样的T恤要多少钱？(b)克莱奥有多少钱？",
     "hintZh": "比较买16件和买7件T恤的情况。相差的9件T恤的费用，正好对应还差的$8和剩下的$19。",
     "answerVisual": {
       "sourcePdfPage": 81,
@@ -7110,7 +7110,7 @@ window.QUESTION_BANK = [
         "answerCheck": "Check: (a) $98; (b) $70"
       },
       "zh-Hans": {
-        "strategy": "先求弟弟得到的钱，再倒推出Cindy原来的钱。",
+        "strategy": "先求弟弟得到的钱，再倒推出辛迪原来的钱。",
         "steps": [
           {
             "title": "求弟弟的钱",
@@ -7121,7 +7121,7 @@ window.QUESTION_BANK = [
             "text": "$84是余款的6/11。所以1/11是$14，余款是11 × $14 = $154。"
           },
           {
-            "title": "求Cindy原来的钱",
+            "title": "求辛迪原来的钱",
             "text": "食物和交通用了1/7 + 1/3 = 10/21。所以$154是11/21。1/21是$14，全部是$294。"
           },
           {
@@ -7136,8 +7136,8 @@ window.QUESTION_BANK = [
         "answerCheck": "验算：(a) $98；(b) $70"
       }
     },
-    "questionZh": "Cindy把她的钱的1/7花在食物上，把1/3花在交通上。她把余款的6/11给了弟弟，其余的钱存起来。她弟弟把这些钱全花在一块手表和3本相同的书上，两者的价格比为5 : 2。如果每本书的价格是$8，(a) Cindy在交通上花了多少钱？(b) Cindy存了多少钱？",
-    "hintZh": "利用5 : 2的价格比求Cindy给弟弟的钱。这笔钱是她花在食物和交通后余款的6/11。",
+    "questionZh": "辛迪把她的钱的1/7花在食物上，把1/3花在交通上。她把余款的6/11给了弟弟，其余的钱存起来。她弟弟把这些钱全花在一块手表和3本相同的书上，两者的价格比为5 : 2。如果每本书的价格是$8，(a)辛迪在交通上花了多少钱？(b)辛迪存了多少钱？",
+    "hintZh": "利用5 : 2的价格比求辛迪给弟弟的钱。这笔钱是她花在食物和交通后余款的6/11。",
     "answerVisual": {
       "sourcePdfPage": 81,
       "sourceMethod": "Printed solution: first use the watch-to-three-books ratio, then partition all money into 21 units: food 3, transport 7, brother 6, savings 5.",
@@ -7242,7 +7242,7 @@ window.QUESTION_BANK = [
   {
     "id": 89,
     "topic": "2-part: Measurement",
-    "question": "Agnes gave 3/7 of her money to charity and 5/14 to her son. Of the remainder, she spent $20 on a watch and $17 on a book. Her son spent $24 and saved the rest; the amount he spent and saved was in the ratio 3 : 7. (a) How much money had Agnes left in the end? (b) How much money did Agnes have at 1st?",
+    "question": "Agnes gave 3/7 of her money to charity and 5/14 to her son. Of the remainder, she spent $20 on a watch and $17 on a book. Her son spent $24 and saved the rest; the amount he spent and saved was in the ratio 3 : 7. (a) How much money had Agnes left in the end? (b) How much money did Agnes have at first?",
     "answer": "(a) $11; (b) $224",
     "model": "fraction-of-remainder",
     "hint": "Use the son's $24 as 3 ratio units to find the amount Agnes gave him. Then relate it to 5/14 of her starting money.",
@@ -7274,14 +7274,14 @@ window.QUESTION_BANK = [
         "answerCheck": "Check: (a) $11; (b) $224"
       },
       "zh-Hans": {
-        "strategy": "先求儿子的钱，再求Agnes原来的钱和最后剩下的钱。",
+        "strategy": "先求儿子的钱，再求阿格妮丝原来的钱和最后剩下的钱。",
         "steps": [
           {
             "title": "求儿子的钱",
             "text": "他花了$24，是3份。所以1份 = $8，他存了7 × $8 = $56。他得到$24 + $56 = $80。"
           },
           {
-            "title": "求Agnes原来的钱",
+            "title": "求阿格妮丝原来的钱",
             "text": "$80是她的钱的5/14。所以1/14是$16，她原来有14 × $16 = $224。"
           },
           {
@@ -7300,8 +7300,8 @@ window.QUESTION_BANK = [
         "answerCheck": "验算：(a) $11；(b) $224"
       }
     },
-    "questionZh": "Agnes把她的钱的3/7捐给慈善机构，把5/14给了儿子。她用余款中的$20买了一块手表，用$17买了一本书。她儿子花了$24，其余的钱存起来；他花掉的钱与存下的钱的比为3 : 7。(a) Agnes最后剩下多少钱？(b) Agnes起初有多少钱？",
-    "hintZh": "把儿子花的$24看作3个比值单位，求出Agnes给儿子的金额。再将这笔金额与她起初钱数的5/14联系起来。",
+    "questionZh": "阿格尼丝把她的钱的3/7捐给慈善机构，把5/14给了儿子。她用余下的钱花$20买了1块手表，花$17买了1本书。她儿子花了$24，其余的钱存起来；他花掉的钱与存下的钱的比是3 : 7。(a) 阿格尼丝最后剩下多少钱？(b) 阿格尼丝起初有多少钱？",
+    "hintZh": "把儿子花的$24看作3份，求出阿格尼丝给儿子的钱。再把这笔钱和她起初钱数的5/14联系起来。",
     "answerVisual": {
       "sourcePdfPage": 82,
       "sourceMethod": "Printed solution: convert charity and son's fractions to fourteenths; use the son's 3:7 spent-saving bar before subtracting the two purchases.",
@@ -7356,7 +7356,7 @@ window.QUESTION_BANK = [
         "answerCheck": "Check: (a) $450; (b) $195"
       },
       "zh-Hans": {
-        "strategy": "从旱冰鞋倒推出Wise太太的钱，再求项链的价格。",
+        "strategy": "从旱冰鞋倒推出怀斯太太的钱，再求项链的价格。",
         "steps": [
           {
             "title": "求儿子的钱",
@@ -7386,7 +7386,7 @@ window.QUESTION_BANK = [
         "answerCheck": "验算：(a) $450；(b) $195"
       }
     },
-    "questionZh": "Wise太太在商店花了她的钱的1/3。她买了一块价值$180的手表和一条项链。随后，她把余款的2/5给了儿子，儿子把其中的1/2花在一双价值$150的旱冰鞋上。(a) Wise太太还剩多少钱？(b) Wise太太买项链花了多少钱？",
+    "questionZh": "怀斯太太在商店花了她的钱的1/3。她买了一块价值$180的手表和一条项链。随后，她把余款的2/5给了儿子，儿子把其中的1/2花在一双价值$150的旱冰鞋上。(a)怀斯太太还剩多少钱？(b)怀斯太太买项链花了多少钱？",
     "hintZh": "旱冰鞋的价格可以求出她给儿子的总金额。这笔金额是购物后余款的2/5。",
     "answerVisual": {
       "sourcePdfPage": 83,
@@ -7406,7 +7406,7 @@ window.QUESTION_BANK = [
   {
     "id": 91,
     "topic": "2-part: Measurement",
-    "question": "Mark, Andrew and Dick shared a sum of money. Mark had $480 more than Andrew. Dick had 3 times as much as Mark. When Dick used $600, the total amount Dick and Andrew had was $1500. (a) How much did each boy have at 1st? (b) How much did the boys have altogether?",
+    "question": "Mark, Andrew and Dick shared a sum of money. Mark had $480 more than Andrew. Dick had 3 times as much as Mark. When Dick used $600, the total amount Dick and Andrew had was $1500. (a) How much did each boy have at first? (b) How much did the boys have altogether?",
     "answer": "(a) Andrew: $165; Mark: $645; Dick: $1935; (b) $2745",
     "model": "unit-bar",
     "hint": "1st find Dick and Andrew's original combined amount. Represent Andrew as 1 unit, Mark as 1 unit plus $480, and Dick as 3 Mark units.",
@@ -7442,23 +7442,23 @@ window.QUESTION_BANK = [
         "answerCheck": "Check: (a) Andrew: $165; Mark: $645; Dick: $1935; (b) $2745"
       },
       "zh-Hans": {
-        "strategy": "设Andrew有$x，再用Dick和Andrew的总钱数求x。",
+        "strategy": "设安德鲁有$x，再用迪克和安德鲁的总钱数求x。",
         "steps": [
           {
-            "title": "倒推Dick用掉的钱",
-            "text": "Dick用掉$600后，两人共$1500。所以之前两人共有$1500 + $600 = $2100。"
+            "title": "倒推迪克用掉的钱",
+            "text": "迪克用掉$600后，两人共$1500。所以之前两人共有$1500 + $600 = $2100。"
           },
           {
             "title": "用x表示每人的钱",
-            "text": "Andrew = $x。Mark = $x + $480。Dick = 3 × ($x + $480) = $3x + $1440。"
+            "text": "安德鲁= $x。马克= $x + $480。迪克= 3 × ($x + $480) = $3x + $1440。"
           },
           {
             "title": "列方程",
-            "text": "Dick + Andrew = $2100。所以3x + 1440 + x = 2100，得4x = 660。"
+            "text": "迪克+安德鲁= $2100。所以3x + 1440 + x = 2100，得4x = 660。"
           },
           {
             "title": "求每人的钱",
-            "text": "x = 660 ÷ 4 = 165。Andrew $165，Mark $165 + $480 = $645，Dick 3 × $645 = $1935。"
+            "text": "x = 660 ÷ 4 = 165。安德鲁$165，马克$165 + $480 = $645，迪克3 × $645 = $1935。"
           },
           {
             "title": "求总数",
@@ -7469,11 +7469,11 @@ window.QUESTION_BANK = [
             "text": "$645 − $165 = $480，$1935 = 3 × $645。$1935 − $600 + $165 = $1500，正确。"
           }
         ],
-        "answerCheck": "验算：(a) Andrew: $165；Mark: $645；Dick: $1935；(b) $2745"
+        "answerCheck": "验算：(a)安德鲁: $165；马克: $645；迪克: $1935；(b) $2745"
       }
     },
-    "questionZh": "Mark、Andrew和Dick分一笔钱。Mark比Andrew多$480。Dick的钱是Mark的3倍。Dick用掉$600后，Dick和Andrew的钱合起来是$1500。(a) 起初每个男孩各有多少钱？(b) 他们总共有多少钱？",
-    "hintZh": "先求Dick和Andrew起初的钱合起来是多少。把Andrew的钱表示为1个单位，Mark的钱表示为1个单位加$480，Dick的钱则为Mark的3倍。",
+    "questionZh": "马克、安德鲁和迪克分一笔钱。马克比安德鲁多$480。迪克的钱是马克的3倍。迪克用掉$600后，迪克和安德鲁的钱合起来是$1500。(a) 起初每个男孩各有多少钱？(b) 3个男孩一共有多少钱？",
+    "hintZh": "先求迪克和安德鲁起初的钱合起来是多少。把安德鲁的钱看作1个单位，马克的钱是1个单位加$480，迪克的钱是马克的3倍。",
     "answerVisual": {
       "sourcePdfPage": 83,
       "sourceMethod": "Printed solution: restore the $600, then stack Andrew as one unit, Mark as that unit plus $480, and Dick as three Mark bars.",
@@ -7492,7 +7492,7 @@ window.QUESTION_BANK = [
   {
     "id": 92,
     "topic": "2-part: Measurement",
-    "question": "Ryan and Sally shared some money. When Ryan gave Sally 1/3 of his money, Sally had 4 times as much money as him. Together they had $297. (a) How much did each have at 1st? (b) How much more did Sally have than Ryan in the end?",
+    "question": "Ryan and Sally shared some money. When Ryan gave Sally 1/3 of his money, Sally had 4 times as much money as him. Together they had $297. (a) How much did each have at first? (b) How much more did Sally have than Ryan in the end?",
     "answer": "(a) Ryan: $89.10; Sally: $207.90; (b) $178.20",
     "model": "bar-change",
     "hint": "After Ryan gives 1/3 away, show his remaining 2/3 as 1 unit and Sally's final amount as 4 equal units. Their total is unchanged.",
@@ -7528,38 +7528,38 @@ window.QUESTION_BANK = [
         "answerCheck": "Check: (a) Ryan: $89.10; Sally: $207.90; (b) $178.20"
       },
       "zh-Hans": {
-        "strategy": "先求Ryan最后的钱，再倒推出原来的钱。",
+        "strategy": "先求瑞安最后的钱，再倒推出原来的钱。",
         "steps": [
           {
             "title": "写出最后的数量",
-            "text": "最后Sally是Ryan的4倍。设Ryan有1个单位，Sally有4个单位。"
+            "text": "最后萨莉是瑞安的4倍。设瑞安有1个单位，萨莉有4个单位。"
           },
           {
             "title": "求1个单位",
             "text": "给钱不改变总数$297。5个单位 = $297，所以1个单位 = $59.40。"
           },
           {
-            "title": "求Ryan原来的钱",
-            "text": "Ryan留下自己钱的2/3，是$59.40。1/3是$29.70，所以他原来有$89.10。"
+            "title": "求瑞安原来的钱",
+            "text": "瑞安留下自己钱的2/3，是$59.40。1/3是$29.70，所以他原来有$89.10。"
           },
           {
-            "title": "求Sally原来的钱",
-            "text": "$297中其余的是Sally的。$297 − $89.10 = $207.90。"
+            "title": "求萨莉原来的钱",
+            "text": "$297中其余的是萨莉的。$297 − $89.10 = $207.90。"
           },
           {
             "title": "求最后相差多少",
-            "text": "Sally有4 × $59.40 = $237.60。$237.60 − $59.40 = $178.20。"
+            "text": "萨莉有4 × $59.40 = $237.60。$237.60 − $59.40 = $178.20。"
           },
           {
             "title": "检查",
-            "text": "Ryan给出$29.70。$207.90 + $29.70 = $237.60，等于4 × $59.40，正确。"
+            "text": "瑞安给出$29.70。$207.90 + $29.70 = $237.60，等于4 × $59.40，正确。"
           }
         ],
-        "answerCheck": "验算：(a) Ryan: $89.10；Sally: $207.90；(b) $178.20"
+        "answerCheck": "验算：(a)瑞安: $89.10；萨莉: $207.90；(b) $178.20"
       }
     },
-    "questionZh": "Ryan和Sally分一些钱。Ryan给Sally他的钱的1/3后，Sally的钱是Ryan的4倍。他们两人共有$297。(a) 起初两人各有多少钱？(b) 最后Sally比Ryan多多少钱？",
-    "hintZh": "Ryan给出1/3后，把他余下的钱的2/3表示为1个单位，把Sally最后的钱表示为4个相等的单位。他们的钱总数不变。",
+    "questionZh": "瑞安和萨莉分一些钱。瑞安把他的钱的1/3给萨莉后，萨莉的钱是瑞安的4倍。他们一共有$297。(a) 起初2人各有多少钱？(b) 最后萨莉比瑞安多多少钱？",
+    "hintZh": "瑞安给出1/3后，把他剩下的2/3看作1个单位，萨莉最后的钱就是4个相等的单位。2人的钱的总数不变。",
     "answerVisual": {
       "sourcePdfPage": 84,
       "sourceMethod": "Printed solution: use a 3-unit Ryan and 7-unit Sally starting split, move one Ryan unit, then match the final 2-unit to 8-unit 4:1 relation under the unchanged $297 total.",
@@ -7578,7 +7578,7 @@ window.QUESTION_BANK = [
   {
     "id": 93,
     "topic": "2-part: Measurement",
-    "question": "Carol spent 30% of her money on 3 blouses and 2 skirts costing $288 altogether. Each blouse cost 2/5 as much as a skirt. (a) How much money did she have at 1st? (b) How much more did a skirt cost than a blouse?",
+    "question": "Carol spent 30% of her money on 3 blouses and 2 skirts costing $288 altogether. Each blouse cost 2/5 as much as a skirt. (a) How much money did she have at first? (b) How much more did a skirt cost than a blouse?",
     "answer": "(a) $960; (b) $54",
     "model": "money-units",
     "hint": "Represent 1 blouse as 2 units and 1 skirt as 5 units. The 3 blouses and 2 skirts form 16 units worth $288.",
@@ -7614,7 +7614,7 @@ window.QUESTION_BANK = [
         "answerCheck": "Check: (a) $960; (b) $54"
       },
       "zh-Hans": {
-        "strategy": "先求1个单位的价钱，再求价格和Carol的钱。",
+        "strategy": "先求1个单位的价钱，再求价格和卡罗尔的钱。",
         "steps": [
           {
             "title": "设价格单位",
@@ -7629,7 +7629,7 @@ window.QUESTION_BANK = [
             "text": "16个单位是$288，所以1个单位 = $18。衬衫：2 × $18 = $36。裙子：5 × $18 = $90。"
           },
           {
-            "title": "求Carol的钱",
+            "title": "求卡罗尔的钱",
             "text": "$288是她的钱的30%。所以10%是$96，100%是$960。"
           },
           {
@@ -7644,7 +7644,7 @@ window.QUESTION_BANK = [
         "answerCheck": "验算：(a) $960；(b) $54"
       }
     },
-    "questionZh": "Carol把她的钱的30%花在3件女式衬衫和2条裙子上，共花了$288。每件女式衬衫的价格是每条裙子的2/5。(a) Carol起初有多少钱？(b) 一条裙子比一件女式衬衫贵多少钱？",
+    "questionZh": "卡罗尔用她的钱的30%买了3件女式衬衫和2条裙子，一共花了$288。每件衬衫的价钱是每条裙子的2/5。(a) 卡罗尔起初有多少钱？(b) 1条裙子比1件衬衫贵多少钱？",
     "hintZh": "把1件女式衬衫表示为2个单位，把1条裙子表示为5个单位。3件女式衬衫和2条裙子共16个单位，价值$288。",
     "answerVisual": {
       "sourcePdfPage": 84,
@@ -7730,7 +7730,7 @@ window.QUESTION_BANK = [
         "answerCheck": "验算：(a) 5120 m²；(b) 2560 m²"
       }
     },
-    "questionZh": "Crawford先生有一块土地。其中60%用来建房。余下土地的1/4用来建花园。花园的周长是96 m，长是32 m。(a) 求这块土地原来的面积。(b) 建房所用面积比花园面积大多少？",
+    "questionZh": "克劳福德先生有一块土地。其中60%用来建房。余下土地的1/4用来建花园。花园的周长是96 m，长是32 m。(a) 求这块土地原来的面积。(b) 建房所用面积比花园面积大多少？",
     "hintZh": "利用长方形的周长求花园的宽和面积。房屋建成后剩下40%的土地，花园占其中的1/4。",
     "answerVisual": {
       "sourcePdfPage": 85,
@@ -7782,14 +7782,14 @@ window.QUESTION_BANK = [
         "answerCheck": "Check: (a) $4; (b) 3 pens"
       },
       "zh-Hans": {
-        "strategy": "先用铅笔的价格求出Joanne的钱，再求钢笔的价格和支数。",
+        "strategy": "先用铅笔的价格求出乔安妮的钱，再求钢笔的价格和支数。",
         "steps": [
           {
             "title": "求铅笔的价格",
             "text": "10支铅笔$24。所以1支 = $24 ÷ 10 = $2.40。"
           },
           {
-            "title": "求Joanne的钱",
+            "title": "求乔安妮的钱",
             "text": "她的钱正好买15支铅笔。15 × $2.40 = $36。"
           },
           {
@@ -7808,7 +7808,7 @@ window.QUESTION_BANK = [
         "answerCheck": "验算：(a) $4；(b) 3 支钢笔"
       }
     },
-    "questionZh": "Joanne的钱足够买15支铅笔或9支钢笔。她买了10支铅笔，花了$24，再用余下的钱买了一些钢笔。(a) 每支钢笔多少钱？(b) 她买了多少支钢笔？",
+    "questionZh": "乔安妮的钱足够买15支铅笔或9支钢笔。她买了10支铅笔，花了$24，再用余下的钱买了一些钢笔。(a) 每支钢笔多少钱？(b) 她买了多少支钢笔？",
     "hintZh": "这$24是购买10支铅笔所花的钱，可以求出1支铅笔的价格。利用15支铅笔的总价等于9支钢笔的总价这一条件。",
     "answerVisual": {
       "sourcePdfPage": 85,
@@ -7946,34 +7946,34 @@ window.QUESTION_BANK = [
         "answerCheck": "Check: (a) $60; (b) $30"
       },
       "zh-Hans": {
-        "strategy": "用相差的$30求出Shawn和Jeffrey的钱，再求Tony的钱。",
+        "strategy": "用相差的$30求出肖恩和杰弗里的钱，再求托尼的钱。",
         "steps": [
           {
             "title": "求相差多少",
-            "text": "Shawn多得$30就和Jeffrey一样多。所以Jeffrey比Shawn多$30。"
+            "text": "肖恩多得$30就和杰弗里一样多。所以杰弗里比肖恩多$30。"
           },
           {
             "title": "变成2个相等的数",
             "text": "从总数$150中去掉多出的$30。$150 − $30 = $120是2个相等的数。"
           },
           {
-            "title": "求Shawn和Jeffrey",
-            "text": "Shawn = $120 ÷ 2 = $60。Jeffrey = $60 + $30 = $90。"
+            "title": "求肖恩和杰弗里",
+            "text": "肖恩= $120 ÷ 2 = $60。杰弗里= $60 + $30 = $90。"
           },
           {
-            "title": "求Tony",
-            "text": "得到$30后，Shawn有$90。Tony有它的1/3：$90 ÷ 3 = $30。"
+            "title": "求托尼",
+            "text": "得到$30后，肖恩有$90。托尼有它的1/3：$90 ÷ 3 = $30。"
           },
           {
             "title": "检查",
-            "text": "$60 + $90 = $150。$60 + $30 = $90，等于Jeffrey。$30是$90的1/3，正确。"
+            "text": "$60 + $90 = $150。$60 + $30 = $90，等于杰弗里。$30是$90的1/3，正确。"
           }
         ],
         "answerCheck": "验算：(a) $60；(b) $30"
       }
     },
-    "questionZh": "Shawn、Jeffrey和Tony有一些钱。Shawn和Jeffrey合起来有$150。如果Shawn从母亲那里多得到$30，他的钱就会和Jeffrey一样多，而Tony的钱是Shawn的钱的1/3。(a) Shawn有多少钱？(b) Tony有多少钱？",
-    "hintZh": "Shawn多得到的$30说明Shawn和Jeffrey的钱相差多少。根据他们共有的$150求出他们2人原有的钱，再利用Shawn增加后的金额求Tony的钱。",
+    "questionZh": "肖恩、杰弗里和托尼有一些钱。肖恩和杰弗里合起来有$150。如果肖恩从母亲那里多得到$30，他的钱就会和杰弗里一样多，而托尼的钱是肖恩的钱的1/3。(a)肖恩有多少钱？(b)托尼有多少钱？",
+    "hintZh": "肖恩多得到的$30说明肖恩和杰弗里的钱相差多少。根据他们共有的$150求出他们2人原有的钱，再利用肖恩增加后的金额求托尼的钱。",
     "answerVisual": {
       "sourcePdfPage": 86,
       "sourceMethod": "Printed solution: the $30 gift is the Shawn–Jeffrey difference; then Tony is one of three equal units of Shawn's amount after the gift.",
@@ -8058,7 +8058,7 @@ window.QUESTION_BANK = [
         "answerCheck": "验算：(a) 20 words per minute；(b) 30 words per minute"
       }
     },
-    "questionZh": "Andrew打完8组相同的笔记用了3小时。如果他的打字速度提高到每分钟60个单词，他能提前2小时打完同样的笔记。(a) Andrew原来的打字速度是多少？(b) 如果他想在2.5小时内打完10组这样的笔记，他每分钟需要打多少个单词？",
+    "questionZh": "安德鲁打完8组相同的笔记用了3小时。如果他的打字速度提高到每分钟60个单词，他能提前2小时打完同样的笔记。(a)安德鲁原来的打字速度是多少？(b) 如果他想在2.5小时内打完10组这样的笔记，他每分钟需要打多少个单词？",
     "hintZh": "以每分钟60个单词的速度打1小时，求8组笔记的总词数。将这个总词数除以3小时，求原来的速度，再换算到10组笔记。",
     "answerVisual": {
       "sourcePdfPage": 87,
@@ -8144,7 +8144,7 @@ window.QUESTION_BANK = [
         "answerCheck": "验算：(a) 63,504 cm³；(b) 9 分钟"
       }
     },
-    "questionZh": "一个长方体水箱的宽是长的1/4。长与高的比是7 : 3。当水箱装有1/4的水时，水位高9 cm。(a) 求水箱的容量。(b) 一个水龙头以每分钟7 litres的流量注水，注满水箱需要多长时间？将答案四舍五入到最接近的分钟。",
+    "questionZh": "长方体水箱的宽是长的1/4。长与高的比是7 : 3。水箱装到1/4满时，水位高9 cm。(a) 求水箱的容量。(b) 水龙头每分钟流出7升水，注满水箱需要多长时间？（答案四舍五入到最接近的分钟）",
     "hintZh": "9 cm的水位是水箱高度的1/4。利用长与高7 : 3的比，再将长的1/4作为宽。",
     "answerVisual": {
       "sourcePdfPage": 87,
@@ -8274,7 +8274,7 @@ window.QUESTION_BANK = [
         "answerCheck": "Check: (a) $1360; (b) $1632"
       },
       "zh-Hans": {
-        "strategy": "先求冰箱的价格和Sylvia的钱，再求电视机的价格。",
+        "strategy": "先求冰箱的价格和西尔维娅的钱，再求电视机的价格。",
         "steps": [
           {
             "title": "求冰箱价格",
@@ -8300,8 +8300,8 @@ window.QUESTION_BANK = [
         "answerCheck": "验算：(a) $1360；(b) $1632"
       }
     },
-    "questionZh": "一台冰箱的原价是$1700。Sylvia以20%的折扣买下它后，还剩下她的钱的4/5。随后，她把余下的钱的30%花在一台电视机上。(a) 折扣后冰箱的价格是多少？(b) Sylvia买电视机花了多少钱？",
-    "hintZh": "先求$1700的80%，即折扣后的价格。买冰箱后Sylvia还剩下她的钱的4/5，据此倒推她余下多少钱，再求其中的30%。",
+    "questionZh": "一台冰箱的原价是$1700。西尔维娅以20%的折扣买下它后，还剩下她的钱的4/5。随后，她把余下的钱的30%花在一台电视机上。(a) 折扣后冰箱的价格是多少？(b)西尔维娅买电视机花了多少钱？",
+    "hintZh": "先求$1700的80%，即折扣后的价格。买冰箱后西尔维娅还剩下她的钱的4/5，据此倒推她余下多少钱，再求其中的30%。",
     "answerVisual": {
       "sourcePdfPage": 88,
       "sourceMethod": "Printed solution: find the paid 80% of the $1700 refrigerator price, then use one spent and four left money units before taking 30% of the remainder for television.",

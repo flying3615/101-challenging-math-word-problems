@@ -60,7 +60,7 @@
         "answerCheck": "答案：(a) $1237.50；(b) $4150。"
       }
     },
-    "questionZh": "促销期间，电脑打40%折扣，电视机打20%折扣。Jenny在促销期间买了2台电脑和电视机，一共付了$5970。她买电脑付了$4980。(a) 电视机的原价是多少？(b) 每台电脑的原价是多少？",
+    "questionZh": "促销期间，电脑打40%折扣，电视机打20%折扣。珍妮在促销期间买了2台电脑和电视机，一共付了$5970。她买电脑付了$4980。(a) 电视机的原价是多少？(b) 每台电脑的原价是多少？",
     "hintZh": "用总付款减去电脑付款，求电视机的促销价。这是原价的80%；然后利用电脑促销价为原价的60%求1台电脑的原价。",
     "answerVisual": {
       "sourcePdfPage": 74,
@@ -80,7 +80,7 @@
   {
     "id": 72,
     "topic": "Fractions: boys and girls leaving",
-    "question": "There were 1518 boys and girls in the hall. When 2/3 of the boys and 1/5 of the girls left the hall, there were 2 times as many girls as boys who remained in the hall. (a) How many girls were there at 1st? (b) How many boys were there at 1st?",
+    "question": "There were 1518 boys and girls in the hall. When 2/3 of the boys and 1/5 of the girls left the hall, there were 2 times as many girls as boys who remained in the hall. (a) How many girls were there at first? (b) How many boys were there at first?",
     "answer": "(a) 690 girls; (b) 828 boys",
     "model": "unit-bar",
     "hint": "Show the boys' remaining 1/3 and the girls' remaining 4/5 as bars. The remaining girls are 2 times the remaining boys.",
@@ -138,7 +138,7 @@
         "answerCheck": "答案：(a) 690名女孩；(b) 828名男孩。"
       }
     },
-    "questionZh": "大厅里有1518名男孩和女孩。当2/3的男孩和1/5的女孩离开大厅后，留下的女孩人数是男孩人数的2倍。(a) 最初（第1次）有多少名女孩？(b) 最初（第1次）有多少名男孩？",
+    "questionZh": "大厅里有1518名男孩和女孩。2/3的男孩和1/5的女孩离开大厅后，留下的女孩人数是留下的男孩人数的2倍。(a) 最初有多少名女孩？(b) 最初有多少名男孩？",
     "hintZh": "把剩下的男孩人数表示为原来人数的1/3，把剩下的女孩人数表示为原来人数的4/5。剩下的女孩人数是剩下男孩人数的2倍。",
     "answerVisual": {
       "sourcePdfPage": 74,
@@ -158,7 +158,7 @@
   {
     "id": 73,
     "topic": "Fractions: men and women leaving",
-    "question": "There were 741 men and women in a room. When 5/7 of the men and 1/3 of the women left the room, there were 2 times as many women as men who remained in the room. (a) How many women were there in the room at 1st? (b) How many men were there in the room at 1st?",
+    "question": "There were 741 men and women in a room. When 5/7 of the men and 1/3 of the women left the room, there were 2 times as many women as men who remained in the room. (a) How many women were there in the room at first? (b) How many men were there in the room at first?",
     "answer": "(a) 342 women; (b) 399 men",
     "model": "unit-bar",
     "hint": "Represent the men remaining as 2/7 of their original number and the women remaining as 2/3 of theirs. Match those bars in a 2:1 final ratio.",
@@ -216,7 +216,7 @@
         "answerCheck": "答案：(a) 342名女士；(b) 399名男士。"
       }
     },
-    "questionZh": "房间里有741名男士和女士。当5/7的男士和1/3的女士离开房间后，留下的女士人数是男士人数的2倍。(a) 最初（第1次）房间里有多少名女士？(b) 最初（第1次）房间里有多少名男士？",
+    "questionZh": "房间里有741名男士和女士。5/7的男士和1/3的女士离开房间后，留下的女士人数是留下的男士人数的2倍。(a) 最初房间里有多少名女士？(b) 最初房间里有多少名男士？",
     "hintZh": "把剩下的男士人数表示为原来人数的2/7，把剩下的女士人数表示为原来人数的2/3。根据最后女士与男士2:1的比例对应这些线段图。",
     "answerVisual": {
       "sourcePdfPage": 75,
@@ -268,34 +268,34 @@
         "answerCheck": "(a) 84 marks; (b) 171 marks"
       },
       "zh-Hans": {
-        "strategy": "先把平均分变成总分，再求Zack的分数和Joel与Alvin的总分。",
+        "strategy": "先把平均分变成总分，再求扎克的分数和乔尔与阿尔文的总分。",
         "steps": [
           {
             "title": "把平均分变成总分",
-            "text": "平均分 × 人数 = 总分。5人：5 × 87 = 435。Joel、Zack、Alvin：3 × 85 = 255。"
+            "text": "平均分 × 人数 = 总分。5人：5 × 87 = 435。乔尔、扎克、阿尔文：3 × 85 = 255。"
           },
           {
-            "title": "求Linda和Adeline",
-            "text": "Linda和Adeline是不在255那组的2人。435 − 255 = 180。"
+            "title": "求琳达和阿德琳",
+            "text": "琳达和阿德琳是不在255那组的2人。435 − 255 = 180。"
           },
           {
-            "title": "求Zack的分数",
-            "text": "Linda、Adeline和Zack共3 × 88 = 264分。所以Zack = 264 − 180 = 84分。"
+            "title": "求扎克的分数",
+            "text": "琳达、阿德琳和扎克共3 × 88 = 264分。所以扎克= 264 − 180 = 84分。"
           },
           {
-            "title": "求Joel和Alvin",
-            "text": "Joel、Zack和Alvin共255分。所以Joel + Alvin = 255 − 84 = 171分。"
+            "title": "求乔尔和阿尔文",
+            "text": "乔尔、扎克和阿尔文共255分。所以乔尔+阿尔文= 255 − 84 = 171分。"
           },
           {
             "title": "检查",
-            "text": "Linda和Adeline各90分。171 + 84 + 90 + 90 = 435，435 ÷ 5 = 87，正确。"
+            "text": "琳达和阿德琳各90分。171 + 84 + 90 + 90 = 435，435 ÷ 5 = 87，正确。"
           }
         ],
         "answerCheck": "答案：(a) 84分；(b) 171分。"
       }
     },
-    "questionZh": "Joel、Zack、Alvin、Linda和Adeline在一次数学测验中的平均分是87。Joel、Zack和Alvin的平均分是85。Linda、Adeline和Zack的平均分是88。Linda和Adeline的分数相同。(a) Zack得了多少分？(b) 求Joel和Alvin的总分。",
-    "hintZh": "把每个平均分换算成总分。先用5人的总分和3人的总分求Linda和Adeline的总分，再利用另一个3人的总分。",
+    "questionZh": "乔尔、扎克、阿尔文、琳达和阿德琳在一次数学测验中的平均分是87。乔尔、扎克和阿尔文的平均分是85。琳达、阿德琳和扎克的平均分是88。琳达和阿德琳的分数相同。(a)扎克得了多少分？(b) 求乔尔和阿尔文的总分。",
+    "hintZh": "把每个平均分换算成总分。先用5人的总分和3人的总分求琳达和阿德琳的总分，再利用另一个3人的总分。",
     "answerVisual": {
       "sourcePdfPage": 75,
       "sourceMethod": "Printed method: convert the three averages into group totals; subtract the Joel–Zack–Alvin total from the five-person total to isolate Linda plus Adeline, then remove that shared total from the Linda–Adeline–Zack total and from the Joel–Zack–Alvin total.",
@@ -362,7 +362,7 @@
           },
           {
             "title": "求二月用到几段",
-            "text": "$7.50 = $2.20 + $2.50 + $2.80。所以Tom付了前3段。"
+            "text": "$7.50 = $2.20 + $2.50 + $2.80。所以汤姆付了前3段。"
           },
           {
             "title": "求二月最多用电",
@@ -380,7 +380,7 @@
         "answerCheck": "答案：(a) $10.50；(b) 7090单位。"
       }
     },
-    "questionZh": "电费收费标准如下：第1个1000单位或以下，$2.20；下一个1000单位或以下，$2.50；再下一个1000单位或以下，$2.80；再下一个1000单位或以下，$3.00。Tom家的电表在一月初读数为1045单位，到一月底读数为4090单位。(a) 他在一月底需要付多少钱？(b) Tom在二月底付了$7.50。二月底电表读数最多可能是多少单位？",
+    "questionZh": "电费收费标准如下：第1个1000单位或以下，$2.20；下一个1000单位或以下，$2.50；再下一个1000单位或以下，$2.80；再下一个1000单位或以下，$3.00。汤姆家的电表在一月初读数为1045单位，到一月底读数为4090单位。(a) 他在一月底需要付多少钱？(b)汤姆在二月底付了$7.50。二月底电表读数最多可能是多少单位？",
     "hintZh": "第1步，先用一月的两个读数相减。对每个完整的1000单位区间以及最后不足该单位数的区间分别收费；再用相反过程反推二月。",
     "answerVisual": {
       "sourcePdfPage": 75,
@@ -400,7 +400,7 @@
   {
     "id": 76,
     "topic": "Fractions: sweets in 2 boxes",
-    "question": "1/2 of the sweets in box A were equivalent to 3/8 of the sweets in box B. 240 sweets from box B were taken out and box A then had 3 times as many sweets as box B. (a) What was the total number of sweets in the 2 boxes at 1st? (b) How many sweets would have to be taken out from box A so that there would be 1/4 as many sweets in box A as in box B?",
+    "question": "1/2 of the sweets in box A were equivalent to 3/8 of the sweets in box B. 240 sweets from box B were taken out and box A then had 3 times as many sweets as box B. (a) What was the total number of sweets in the 2 boxes at first? (b) How many sweets would have to be taken out from box A so that there would be 1/4 as many sweets in box A as in box B?",
     "answer": "(a) 560 sweets; (b) 220 sweets",
     "model": "bar-change",
     "hint": "Use the equivalent fractions to make a 6-unit bar for box A and an 8-unit bar for box B. The 240 removed shows the size of a unit.",
@@ -466,7 +466,7 @@
         "answerCheck": "答案：(a) 560颗糖；(b) 220颗糖。"
       }
     },
-    "questionZh": "A箱中糖果的1/2等于B箱中糖果的3/8。从B箱取出240颗糖果后，A箱中的糖果数是B箱中的3倍。(a) 最初（第1次）2个箱子里一共有多少颗糖果？(b) 要使A箱中的糖果数为B箱中的1/4，应从A箱取出多少颗糖果？",
+    "questionZh": "A箱中糖果的1/2等于B箱中糖果的3/8。从B箱取出240颗糖果后，A箱中的糖果数是B箱的3倍。(a) 最初2个箱子里一共有多少颗糖果？(b) 要使A箱中的糖果数是B箱的1/4，应从A箱取出多少颗糖果？",
     "hintZh": "利用相等的分数，把A箱画成6份、B箱画成8份的线段图。取出的240颗糖果表示每份的大小。",
     "answerVisual": {
       "sourcePdfPage": 76,
@@ -486,7 +486,7 @@
   {
     "id": 77,
     "topic": "Fractions: party guests leaving",
-    "question": "There were 156 men and women at a party. 1/6 of the men and 24 women left the party. There was then an equal number of men and women at the party. (a) How many men were at the party at 1st? (b) How many women were at the party at 1st?",
+    "question": "There were 156 men and women at a party. 1/6 of the men and 24 women left the party. There was then an equal number of men and women at the party. (a) How many men were at the party at first? (b) How many women were at the party at first?",
     "answer": "(a) 72 men; (b) 84 women",
     "model": "unit-bar",
     "hint": "The men remaining are 5/6 of the original men. Make their remaining bar equal to the women's bar after 24 have left.",
@@ -544,7 +544,7 @@
         "answerCheck": "答案：(a) 72名男士；(b) 84名女士。"
       }
     },
-    "questionZh": "聚会上有156名男士和女士。1/6的男士和24名女士离开了聚会。此时聚会上男士和女士的人数相等。(a) 最初（第1次）聚会上有多少名男士？(b) 最初（第1次）聚会上有多少名女士？",
+    "questionZh": "聚会上有156名男士和女士。1/6的男士和24名女士离开了聚会。这时聚会上男士和女士的人数相等。(a) 最初聚会上有多少名男士？(b) 最初聚会上有多少名女士？",
     "hintZh": "剩下的男士人数是原来男士人数的5/6。把这条线段与24名女士离开后剩下女士的人数线段画成相等。",
     "answerVisual": {
       "sourcePdfPage": 76,
@@ -690,11 +690,11 @@
         "steps": [
           {
             "title": "求套数",
-            "text": "Linda：4套。Benjamin：2 × 4 = 8套。Kelly：8 + 9 = 17套。"
+            "text": "琳达：4套。本杰明：2 × 4 = 8套。凯莉：8 + 9 = 17套。"
           },
           {
             "title": "求每人付的钱",
-            "text": "不同套数有不同价格。Linda：4 × $15.50 = $62。Benjamin：8 × $13 = $104。Kelly：17 × $12 = $204。"
+            "text": "不同套数有不同价格。琳达：4 × $15.50 = $62。本杰明：8 × $13 = $104。凯莉：17 × $12 = $204。"
           },
           {
             "title": "求单独买的总价",
@@ -713,11 +713,11 @@
             "text": "4在1-5，8在6-15，17在16-25，29超过25。$232 + $138 = $370，正确。"
           }
         ],
-        "answerCheck": "答案：(a) Benjamin：$104；Linda：$62；Kelly：$204；(b) $138。"
+        "answerCheck": "答案：(a)本杰明：$104；琳达：$62；凯莉：$204；(b) $138。"
       }
     },
-    "questionZh": "贺卡的价格如下：1-5套，每套$15.50；6-15套，每套$13；16-25套，每套$12；超过25套，每套$8。Linda买了4套，Benjamin买的套数是她的2倍，Kelly比Benjamin多买9套。(a) 他们每人分别付了多少钱？(b) 如果他们一起购买贺卡，可以节省多少钱？",
-    "hintZh": "先求Benjamin和Kelly购买的套数，再为每次单独购买选择正确的价格档次。将他们分别购买的总价与合并购买的价格比较。",
+    "questionZh": "贺卡的价格如下：1-5套，每套$15.50；6-15套，每套$13；16-25套，每套$12；超过25套，每套$8。琳达买了4套，本杰明买的套数是她的2倍，凯莉比本杰明多买9套。(a) 他们每人分别付了多少钱？(b) 如果他们一起购买贺卡，可以节省多少钱？",
+    "hintZh": "先求本杰明和凯莉购买的套数，再为每次单独购买选择正确的价格档次。将他们分别购买的总价与合并购买的价格比较。",
     "answerVisual": {
       "sourcePdfPage": 77,
       "sourceMethod": "Printed method: draw Linda, Benjamin, and Kelly as four, eight, and seventeen equal set bars; apply each separate-purchase price tier, total the separate costs, then compare against the more-than-25-sets tier for all 29 sets together.",
@@ -772,7 +772,7 @@
         "steps": [
           {
             "title": "求妹妹的年龄",
-            "text": "妹妹是Eugene 15岁的3/5。15 ÷ 5 × 3 = 9岁。"
+            "text": "妹妹是尤金15岁的3/5。15 ÷ 5 × 3 = 9岁。"
           },
           {
             "title": "求母亲的年龄",
@@ -784,17 +784,17 @@
           },
           {
             "title": "求母亲是他2倍的时候",
-            "text": "年龄差一直是27。母亲是Eugene的2倍时，Eugene是27岁。27 − 15 = 12年。"
+            "text": "年龄差一直是27。母亲是尤金的2倍时，尤金是27岁。27 − 15 = 12年。"
           },
           {
             "title": "检查",
-            "text": "12年后，Eugene 27岁，母亲54岁。54 = 2 × 27，正确。"
+            "text": "12年后，尤金27岁，母亲54岁。54 = 2 × 27，正确。"
           }
         ],
         "answerCheck": "答案：(a) 大27岁；(b) 12年后。"
       }
     },
-    "questionZh": "Eugene今年15岁。他的妹妹年龄是他的3/5。妹妹与母亲的年龄比是3 : 14。(a) Eugene的母亲比他大多少岁？(b) 再过多少年，Eugene的母亲的年龄会是他的2倍？",
+    "questionZh": "尤金今年15岁。他的妹妹年龄是他的3/5。妹妹与母亲的年龄比是3 : 14。(a)尤金的母亲比他大多少岁？(b) 再过多少年，尤金的母亲的年龄会是他的2倍？",
     "hintZh": "先求妹妹的年龄，再利用3:14的比例求母亲现在的年龄。两人的年龄差保持不变。",
     "answerVisual": {
       "sourcePdfPage": 78,
@@ -936,7 +936,7 @@
         "answerCheck": "(a) $136; (b) 7/9 of her money"
       },
       "zh-Hans": {
-        "strategy": "先求Lydia原来的钱，再求她存的钱。",
+        "strategy": "先求莉迪亚原来的钱，再求她存的钱。",
         "steps": [
           {
             "title": "求花掉的钱",
@@ -966,7 +966,7 @@
         "answerCheck": "答案：(a) $136；(b) 她的钱的7/9。"
       }
     },
-    "questionZh": "Lydia在商店花掉了她的钱的1/3，把余下钱的1/6给了母亲，并把其余部分存起来。她买了2个手提包，每个$74，还买了价值$56的钱包。(a) Lydia存的钱比花掉的钱多多少？(b) 如果Lydia再存$136，她存下的钱会是原有钱数的几分之几？",
+    "questionZh": "莉迪亚在商店花掉了她的钱的1/3，把余下钱的1/6给了母亲，并把其余部分存起来。她买了2个手提包，每个$74，还买了价值$56的钱包。(a)莉迪亚存的钱比花掉的钱多多少？(b) 如果莉迪亚再存$136，她存下的钱会是原有钱数的几分之几？",
     "hintZh": "手提包和钱包的价格给出了花掉的钱数。画出花掉的1/3的线段图，再把余下的2/3分成给母亲的钱和储蓄。",
     "answerVisual": {
       "sourcePdfPage": 79,
@@ -1018,11 +1018,11 @@
         "answerCheck": "(a) $6480; (b) 200%"
       },
       "zh-Hans": {
-        "strategy": "先用Felicia的钱求出工资的1个单位，再求工资并比较。",
+        "strategy": "先用费利西娅的钱求出工资的1个单位，再求工资并比较。",
         "steps": [
           {
             "title": "求女儿们的钱",
-            "text": "Felicia占6份中的3份，是$1080。所以1份 = $360，6份 = $2160。"
+            "text": "费利西娅占6份中的3份，是$1080。所以1份 = $360，6份 = $2160。"
           },
           {
             "title": "把工资分成单位",
@@ -1044,8 +1044,8 @@
         "answerCheck": "（a）$6480；（b）200%。"
       }
     },
-    "questionZh": "Samuel花掉了工资的1/2，并把余下部分的1/3给了妻子。他的女儿Beatrice、Felicia和Joyce按1 : 3 : 2的比例分剩下的钱。Felicia得到$1080。(a) Samuel的工资是多少？(b) Samuel花的钱比给妻子的钱多百分之几？",
-    "hintZh": "利用Felicia所占的3份求女儿们分得的总额。这笔总额是在Samuel花钱并给妻子钱后剩下的部分。",
+    "questionZh": "塞缪尔花掉了工资的1/2，并把余下部分的1/3给了妻子。他的女儿比阿特丽斯、费利西娅和乔伊斯按1 : 3 : 2的比例分剩下的钱。费利西娅得到$1080。(a)塞缪尔的工资是多少？(b)塞缪尔花的钱比给妻子的钱多百分之几？",
+    "hintZh": "利用费利西娅所占的3份求女儿们分得的总额。这笔总额是在塞缪尔花钱并给妻子钱后剩下的部分。",
     "answerVisual": {
       "sourcePdfPage": 79,
       "sourceMethod": "Printed method: use the daughters’ 1:3:2 allocation to identify their combined amount, then draw salary as six units split into three spent units, one wife unit, and two daughters units. For the percentage comparison, the printed solution divides the spending-versus-wife difference by the full salary.",
@@ -1130,7 +1130,7 @@
         "answerCheck": "答案：(a) $2665；(b) $2285。"
       }
     },
-    "questionZh": "Tom在一月花了$1650，这是他当月工资的40%。他把剩下的钱存起来。二月，他的工资增加了20%，并且他的储蓄比一月多$190。(a) 他在二月存了多少钱？(b) 他在二月花了多少钱？",
+    "questionZh": "汤姆在一月花了$1650，这是他当月工资的40%。他把剩下的钱存起来。二月，他的工资增加了20%，并且他的储蓄比一月多$190。(a) 他在二月存了多少钱？(b) 他在二月花了多少钱？",
     "hintZh": "利用一月的花费求完整的一月工资和储蓄。把工资增加20%，再利用储蓄增加这一条件。",
     "answerVisual": {
       "sourcePdfPage": 80,
@@ -1268,7 +1268,7 @@
         "answerCheck": "Check: (a) $6; (b) $40"
       },
       "zh-Hans": {
-        "strategy": "比较2种买法，求出1件T恤的价格，再求Cleo的钱。",
+        "strategy": "比较2种买法，求出1件T恤的价格，再求克莱奥的钱。",
         "steps": [
           {
             "title": "写出第1种买法",
@@ -1284,7 +1284,7 @@
           },
           {
             "title": "回答两问",
-            "text": "2件T恤是2 × $3 = $6。Cleo有7 × $3 + $19 = $40。"
+            "text": "2件T恤是2 × $3 = $6。克莱奥有7 × $3 + $19 = $40。"
           },
           {
             "title": "检查",
@@ -1294,7 +1294,7 @@
         "answerCheck": "验算：(a) $6；(b) $40"
       }
     },
-    "questionZh": "Cleo想买16件价格相同的T恤，但还差$8。如果她改买7件这样的T恤，则会剩下$19。(a) 2件这样的T恤要多少钱？(b) Cleo有多少钱？",
+    "questionZh": "克莱奥想买16件价格相同的T恤，但还差$8。如果她改买7件这样的T恤，则会剩下$19。(a) 2件这样的T恤要多少钱？(b)克莱奥有多少钱？",
     "hintZh": "比较买16件和买7件T恤的情况。相差的9件T恤的费用，正好对应还差的$8和剩下的$19。",
     "answerVisual": {
       "sourcePdfPage": 81,
@@ -1346,7 +1346,7 @@
         "answerCheck": "Check: (a) $98; (b) $70"
       },
       "zh-Hans": {
-        "strategy": "先求弟弟得到的钱，再倒推出Cindy原来的钱。",
+        "strategy": "先求弟弟得到的钱，再倒推出辛迪原来的钱。",
         "steps": [
           {
             "title": "求弟弟的钱",
@@ -1357,7 +1357,7 @@
             "text": "$84是余款的6/11。所以1/11是$14，余款是11 × $14 = $154。"
           },
           {
-            "title": "求Cindy原来的钱",
+            "title": "求辛迪原来的钱",
             "text": "食物和交通用了1/7 + 1/3 = 10/21。所以$154是11/21。1/21是$14，全部是$294。"
           },
           {
@@ -1372,8 +1372,8 @@
         "answerCheck": "验算：(a) $98；(b) $70"
       }
     },
-    "questionZh": "Cindy把她的钱的1/7花在食物上，把1/3花在交通上。她把余款的6/11给了弟弟，其余的钱存起来。她弟弟把这些钱全花在一块手表和3本相同的书上，两者的价格比为5 : 2。如果每本书的价格是$8，(a) Cindy在交通上花了多少钱？(b) Cindy存了多少钱？",
-    "hintZh": "利用5 : 2的价格比求Cindy给弟弟的钱。这笔钱是她花在食物和交通后余款的6/11。",
+    "questionZh": "辛迪把她的钱的1/7花在食物上，把1/3花在交通上。她把余款的6/11给了弟弟，其余的钱存起来。她弟弟把这些钱全花在一块手表和3本相同的书上，两者的价格比为5 : 2。如果每本书的价格是$8，(a)辛迪在交通上花了多少钱？(b)辛迪存了多少钱？",
+    "hintZh": "利用5 : 2的价格比求辛迪给弟弟的钱。这笔钱是她花在食物和交通后余款的6/11。",
     "answerVisual": {
       "sourcePdfPage": 81,
       "sourceMethod": "Printed solution: first use the watch-to-three-books ratio, then partition all money into 21 units: food 3, transport 7, brother 6, savings 5.",
@@ -1478,7 +1478,7 @@
   {
     "id": 89,
     "topic": "Fraction of remainder: charity and spending",
-    "question": "Agnes gave 3/7 of her money to charity and 5/14 to her son. Of the remainder, she spent $20 on a watch and $17 on a book. Her son spent $24 and saved the rest; the amount he spent and saved was in the ratio 3 : 7. (a) How much money had Agnes left in the end? (b) How much money did Agnes have at 1st?",
+    "question": "Agnes gave 3/7 of her money to charity and 5/14 to her son. Of the remainder, she spent $20 on a watch and $17 on a book. Her son spent $24 and saved the rest; the amount he spent and saved was in the ratio 3 : 7. (a) How much money had Agnes left in the end? (b) How much money did Agnes have at first?",
     "answer": "(a) $11; (b) $224",
     "model": "fraction-of-remainder",
     "hint": "Use the son's $24 as 3 ratio units to find the amount Agnes gave him. Then relate it to 5/14 of her starting money.",
@@ -1510,14 +1510,14 @@
         "answerCheck": "Check: (a) $11; (b) $224"
       },
       "zh-Hans": {
-        "strategy": "先求儿子的钱，再求Agnes原来的钱和最后剩下的钱。",
+        "strategy": "先求儿子的钱，再求阿格妮丝原来的钱和最后剩下的钱。",
         "steps": [
           {
             "title": "求儿子的钱",
             "text": "他花了$24，是3份。所以1份 = $8，他存了7 × $8 = $56。他得到$24 + $56 = $80。"
           },
           {
-            "title": "求Agnes原来的钱",
+            "title": "求阿格妮丝原来的钱",
             "text": "$80是她的钱的5/14。所以1/14是$16，她原来有14 × $16 = $224。"
           },
           {
@@ -1536,8 +1536,8 @@
         "answerCheck": "验算：(a) $11；(b) $224"
       }
     },
-    "questionZh": "Agnes把她的钱的3/7捐给慈善机构，把5/14给了儿子。她用余款中的$20买了一块手表，用$17买了一本书。她儿子花了$24，其余的钱存起来；他花掉的钱与存下的钱的比为3 : 7。(a) Agnes最后剩下多少钱？(b) Agnes起初有多少钱？",
-    "hintZh": "把儿子花的$24看作3个比值单位，求出Agnes给儿子的金额。再将这笔金额与她起初钱数的5/14联系起来。",
+    "questionZh": "阿格尼丝把她的钱的3/7捐给慈善机构，把5/14给了儿子。她用余下的钱花$20买了1块手表，花$17买了1本书。她儿子花了$24，其余的钱存起来；他花掉的钱与存下的钱的比是3 : 7。(a) 阿格尼丝最后剩下多少钱？(b) 阿格尼丝起初有多少钱？",
+    "hintZh": "把儿子花的$24看作3份，求出阿格尼丝给儿子的钱。再把这笔钱和她起初钱数的5/14联系起来。",
     "answerVisual": {
       "sourcePdfPage": 82,
       "sourceMethod": "Printed solution: convert charity and son's fractions to fourteenths; use the son's 3:7 spent-saving bar before subtracting the two purchases.",
@@ -1592,7 +1592,7 @@
         "answerCheck": "Check: (a) $450; (b) $195"
       },
       "zh-Hans": {
-        "strategy": "从旱冰鞋倒推出Wise太太的钱，再求项链的价格。",
+        "strategy": "从旱冰鞋倒推出怀斯太太的钱，再求项链的价格。",
         "steps": [
           {
             "title": "求儿子的钱",
@@ -1622,7 +1622,7 @@
         "answerCheck": "验算：(a) $450；(b) $195"
       }
     },
-    "questionZh": "Wise太太在商店花了她的钱的1/3。她买了一块价值$180的手表和一条项链。随后，她把余款的2/5给了儿子，儿子把其中的1/2花在一双价值$150的旱冰鞋上。(a) Wise太太还剩多少钱？(b) Wise太太买项链花了多少钱？",
+    "questionZh": "怀斯太太在商店花了她的钱的1/3。她买了一块价值$180的手表和一条项链。随后，她把余款的2/5给了儿子，儿子把其中的1/2花在一双价值$150的旱冰鞋上。(a)怀斯太太还剩多少钱？(b)怀斯太太买项链花了多少钱？",
     "hintZh": "旱冰鞋的价格可以求出她给儿子的总金额。这笔金额是购物后余款的2/5。",
     "answerVisual": {
       "sourcePdfPage": 83,
@@ -1642,7 +1642,7 @@
   {
     "id": 91,
     "topic": "Money sharing: 3 people",
-    "question": "Mark, Andrew and Dick shared a sum of money. Mark had $480 more than Andrew. Dick had 3 times as much as Mark. When Dick used $600, the total amount Dick and Andrew had was $1500. (a) How much did each boy have at 1st? (b) How much did the boys have altogether?",
+    "question": "Mark, Andrew and Dick shared a sum of money. Mark had $480 more than Andrew. Dick had 3 times as much as Mark. When Dick used $600, the total amount Dick and Andrew had was $1500. (a) How much did each boy have at first? (b) How much did the boys have altogether?",
     "answer": "(a) Andrew: $165; Mark: $645; Dick: $1935; (b) $2745",
     "model": "unit-bar",
     "hint": "1st find Dick and Andrew's original combined amount. Represent Andrew as 1 unit, Mark as 1 unit plus $480, and Dick as 3 Mark units.",
@@ -1678,23 +1678,23 @@
         "answerCheck": "Check: (a) Andrew: $165; Mark: $645; Dick: $1935; (b) $2745"
       },
       "zh-Hans": {
-        "strategy": "设Andrew有$x，再用Dick和Andrew的总钱数求x。",
+        "strategy": "设安德鲁有$x，再用迪克和安德鲁的总钱数求x。",
         "steps": [
           {
-            "title": "倒推Dick用掉的钱",
-            "text": "Dick用掉$600后，两人共$1500。所以之前两人共有$1500 + $600 = $2100。"
+            "title": "倒推迪克用掉的钱",
+            "text": "迪克用掉$600后，两人共$1500。所以之前两人共有$1500 + $600 = $2100。"
           },
           {
             "title": "用x表示每人的钱",
-            "text": "Andrew = $x。Mark = $x + $480。Dick = 3 × ($x + $480) = $3x + $1440。"
+            "text": "安德鲁= $x。马克= $x + $480。迪克= 3 × ($x + $480) = $3x + $1440。"
           },
           {
             "title": "列方程",
-            "text": "Dick + Andrew = $2100。所以3x + 1440 + x = 2100，得4x = 660。"
+            "text": "迪克+安德鲁= $2100。所以3x + 1440 + x = 2100，得4x = 660。"
           },
           {
             "title": "求每人的钱",
-            "text": "x = 660 ÷ 4 = 165。Andrew $165，Mark $165 + $480 = $645，Dick 3 × $645 = $1935。"
+            "text": "x = 660 ÷ 4 = 165。安德鲁$165，马克$165 + $480 = $645，迪克3 × $645 = $1935。"
           },
           {
             "title": "求总数",
@@ -1705,11 +1705,11 @@
             "text": "$645 − $165 = $480，$1935 = 3 × $645。$1935 − $600 + $165 = $1500，正确。"
           }
         ],
-        "answerCheck": "验算：(a) Andrew: $165；Mark: $645；Dick: $1935；(b) $2745"
+        "answerCheck": "验算：(a)安德鲁: $165；马克: $645；迪克: $1935；(b) $2745"
       }
     },
-    "questionZh": "Mark、Andrew和Dick分一笔钱。Mark比Andrew多$480。Dick的钱是Mark的3倍。Dick用掉$600后，Dick和Andrew的钱合起来是$1500。(a) 起初每个男孩各有多少钱？(b) 他们总共有多少钱？",
-    "hintZh": "先求Dick和Andrew起初的钱合起来是多少。把Andrew的钱表示为1个单位，Mark的钱表示为1个单位加$480，Dick的钱则为Mark的3倍。",
+    "questionZh": "马克、安德鲁和迪克分一笔钱。马克比安德鲁多$480。迪克的钱是马克的3倍。迪克用掉$600后，迪克和安德鲁的钱合起来是$1500。(a) 起初每个男孩各有多少钱？(b) 3个男孩一共有多少钱？",
+    "hintZh": "先求迪克和安德鲁起初的钱合起来是多少。把安德鲁的钱看作1个单位，马克的钱是1个单位加$480，迪克的钱是马克的3倍。",
     "answerVisual": {
       "sourcePdfPage": 83,
       "sourceMethod": "Printed solution: restore the $600, then stack Andrew as one unit, Mark as that unit plus $480, and Dick as three Mark bars.",
@@ -1728,7 +1728,7 @@
   {
     "id": 92,
     "topic": "Money transfer: 2 people",
-    "question": "Ryan and Sally shared some money. When Ryan gave Sally 1/3 of his money, Sally had 4 times as much money as him. Together they had $297. (a) How much did each have at 1st? (b) How much more did Sally have than Ryan in the end?",
+    "question": "Ryan and Sally shared some money. When Ryan gave Sally 1/3 of his money, Sally had 4 times as much money as him. Together they had $297. (a) How much did each have at first? (b) How much more did Sally have than Ryan in the end?",
     "answer": "(a) Ryan: $89.10; Sally: $207.90; (b) $178.20",
     "model": "bar-change",
     "hint": "After Ryan gives 1/3 away, show his remaining 2/3 as 1 unit and Sally's final amount as 4 equal units. Their total is unchanged.",
@@ -1764,38 +1764,38 @@
         "answerCheck": "Check: (a) Ryan: $89.10; Sally: $207.90; (b) $178.20"
       },
       "zh-Hans": {
-        "strategy": "先求Ryan最后的钱，再倒推出原来的钱。",
+        "strategy": "先求瑞安最后的钱，再倒推出原来的钱。",
         "steps": [
           {
             "title": "写出最后的数量",
-            "text": "最后Sally是Ryan的4倍。设Ryan有1个单位，Sally有4个单位。"
+            "text": "最后萨莉是瑞安的4倍。设瑞安有1个单位，萨莉有4个单位。"
           },
           {
             "title": "求1个单位",
             "text": "给钱不改变总数$297。5个单位 = $297，所以1个单位 = $59.40。"
           },
           {
-            "title": "求Ryan原来的钱",
-            "text": "Ryan留下自己钱的2/3，是$59.40。1/3是$29.70，所以他原来有$89.10。"
+            "title": "求瑞安原来的钱",
+            "text": "瑞安留下自己钱的2/3，是$59.40。1/3是$29.70，所以他原来有$89.10。"
           },
           {
-            "title": "求Sally原来的钱",
-            "text": "$297中其余的是Sally的。$297 − $89.10 = $207.90。"
+            "title": "求萨莉原来的钱",
+            "text": "$297中其余的是萨莉的。$297 − $89.10 = $207.90。"
           },
           {
             "title": "求最后相差多少",
-            "text": "Sally有4 × $59.40 = $237.60。$237.60 − $59.40 = $178.20。"
+            "text": "萨莉有4 × $59.40 = $237.60。$237.60 − $59.40 = $178.20。"
           },
           {
             "title": "检查",
-            "text": "Ryan给出$29.70。$207.90 + $29.70 = $237.60，等于4 × $59.40，正确。"
+            "text": "瑞安给出$29.70。$207.90 + $29.70 = $237.60，等于4 × $59.40，正确。"
           }
         ],
-        "answerCheck": "验算：(a) Ryan: $89.10；Sally: $207.90；(b) $178.20"
+        "answerCheck": "验算：(a)瑞安: $89.10；萨莉: $207.90；(b) $178.20"
       }
     },
-    "questionZh": "Ryan和Sally分一些钱。Ryan给Sally他的钱的1/3后，Sally的钱是Ryan的4倍。他们两人共有$297。(a) 起初两人各有多少钱？(b) 最后Sally比Ryan多多少钱？",
-    "hintZh": "Ryan给出1/3后，把他余下的钱的2/3表示为1个单位，把Sally最后的钱表示为4个相等的单位。他们的钱总数不变。",
+    "questionZh": "瑞安和萨莉分一些钱。瑞安把他的钱的1/3给萨莉后，萨莉的钱是瑞安的4倍。他们一共有$297。(a) 起初2人各有多少钱？(b) 最后萨莉比瑞安多多少钱？",
+    "hintZh": "瑞安给出1/3后，把他剩下的2/3看作1个单位，萨莉最后的钱就是4个相等的单位。2人的钱的总数不变。",
     "answerVisual": {
       "sourcePdfPage": 84,
       "sourceMethod": "Printed solution: use a 3-unit Ryan and 7-unit Sally starting split, move one Ryan unit, then match the final 2-unit to 8-unit 4:1 relation under the unchanged $297 total.",
@@ -1814,7 +1814,7 @@
   {
     "id": 93,
     "topic": "Money: blouses and skirts",
-    "question": "Carol spent 30% of her money on 3 blouses and 2 skirts costing $288 altogether. Each blouse cost 2/5 as much as a skirt. (a) How much money did she have at 1st? (b) How much more did a skirt cost than a blouse?",
+    "question": "Carol spent 30% of her money on 3 blouses and 2 skirts costing $288 altogether. Each blouse cost 2/5 as much as a skirt. (a) How much money did she have at first? (b) How much more did a skirt cost than a blouse?",
     "answer": "(a) $960; (b) $54",
     "model": "money-units",
     "hint": "Represent 1 blouse as 2 units and 1 skirt as 5 units. The 3 blouses and 2 skirts form 16 units worth $288.",
@@ -1850,7 +1850,7 @@
         "answerCheck": "Check: (a) $960; (b) $54"
       },
       "zh-Hans": {
-        "strategy": "先求1个单位的价钱，再求价格和Carol的钱。",
+        "strategy": "先求1个单位的价钱，再求价格和卡罗尔的钱。",
         "steps": [
           {
             "title": "设价格单位",
@@ -1865,7 +1865,7 @@
             "text": "16个单位是$288，所以1个单位 = $18。衬衫：2 × $18 = $36。裙子：5 × $18 = $90。"
           },
           {
-            "title": "求Carol的钱",
+            "title": "求卡罗尔的钱",
             "text": "$288是她的钱的30%。所以10%是$96，100%是$960。"
           },
           {
@@ -1880,7 +1880,7 @@
         "answerCheck": "验算：(a) $960；(b) $54"
       }
     },
-    "questionZh": "Carol把她的钱的30%花在3件女式衬衫和2条裙子上，共花了$288。每件女式衬衫的价格是每条裙子的2/5。(a) Carol起初有多少钱？(b) 一条裙子比一件女式衬衫贵多少钱？",
+    "questionZh": "卡罗尔用她的钱的30%买了3件女式衬衫和2条裙子，一共花了$288。每件衬衫的价钱是每条裙子的2/5。(a) 卡罗尔起初有多少钱？(b) 1条裙子比1件衬衫贵多少钱？",
     "hintZh": "把1件女式衬衫表示为2个单位，把1条裙子表示为5个单位。3件女式衬衫和2条裙子共16个单位，价值$288。",
     "answerVisual": {
       "sourcePdfPage": 84,
@@ -1966,7 +1966,7 @@
         "answerCheck": "验算：(a) 5120 m²；(b) 2560 m²"
       }
     },
-    "questionZh": "Crawford先生有一块土地。其中60%用来建房。余下土地的1/4用来建花园。花园的周长是96 m，长是32 m。(a) 求这块土地原来的面积。(b) 建房所用面积比花园面积大多少？",
+    "questionZh": "克劳福德先生有一块土地。其中60%用来建房。余下土地的1/4用来建花园。花园的周长是96 m，长是32 m。(a) 求这块土地原来的面积。(b) 建房所用面积比花园面积大多少？",
     "hintZh": "利用长方形的周长求花园的宽和面积。房屋建成后剩下40%的土地，花园占其中的1/4。",
     "answerVisual": {
       "sourcePdfPage": 85,
@@ -2018,14 +2018,14 @@
         "answerCheck": "Check: (a) $4; (b) 3 pens"
       },
       "zh-Hans": {
-        "strategy": "先用铅笔的价格求出Joanne的钱，再求钢笔的价格和支数。",
+        "strategy": "先用铅笔的价格求出乔安妮的钱，再求钢笔的价格和支数。",
         "steps": [
           {
             "title": "求铅笔的价格",
             "text": "10支铅笔$24。所以1支 = $24 ÷ 10 = $2.40。"
           },
           {
-            "title": "求Joanne的钱",
+            "title": "求乔安妮的钱",
             "text": "她的钱正好买15支铅笔。15 × $2.40 = $36。"
           },
           {
@@ -2044,7 +2044,7 @@
         "answerCheck": "验算：(a) $4；(b) 3 支钢笔"
       }
     },
-    "questionZh": "Joanne的钱足够买15支铅笔或9支钢笔。她买了10支铅笔，花了$24，再用余下的钱买了一些钢笔。(a) 每支钢笔多少钱？(b) 她买了多少支钢笔？",
+    "questionZh": "乔安妮的钱足够买15支铅笔或9支钢笔。她买了10支铅笔，花了$24，再用余下的钱买了一些钢笔。(a) 每支钢笔多少钱？(b) 她买了多少支钢笔？",
     "hintZh": "这$24是购买10支铅笔所花的钱，可以求出1支铅笔的价格。利用15支铅笔的总价等于9支钢笔的总价这一条件。",
     "answerVisual": {
       "sourcePdfPage": 85,
@@ -2182,34 +2182,34 @@
         "answerCheck": "Check: (a) $60; (b) $30"
       },
       "zh-Hans": {
-        "strategy": "用相差的$30求出Shawn和Jeffrey的钱，再求Tony的钱。",
+        "strategy": "用相差的$30求出肖恩和杰弗里的钱，再求托尼的钱。",
         "steps": [
           {
             "title": "求相差多少",
-            "text": "Shawn多得$30就和Jeffrey一样多。所以Jeffrey比Shawn多$30。"
+            "text": "肖恩多得$30就和杰弗里一样多。所以杰弗里比肖恩多$30。"
           },
           {
             "title": "变成2个相等的数",
             "text": "从总数$150中去掉多出的$30。$150 − $30 = $120是2个相等的数。"
           },
           {
-            "title": "求Shawn和Jeffrey",
-            "text": "Shawn = $120 ÷ 2 = $60。Jeffrey = $60 + $30 = $90。"
+            "title": "求肖恩和杰弗里",
+            "text": "肖恩= $120 ÷ 2 = $60。杰弗里= $60 + $30 = $90。"
           },
           {
-            "title": "求Tony",
-            "text": "得到$30后，Shawn有$90。Tony有它的1/3：$90 ÷ 3 = $30。"
+            "title": "求托尼",
+            "text": "得到$30后，肖恩有$90。托尼有它的1/3：$90 ÷ 3 = $30。"
           },
           {
             "title": "检查",
-            "text": "$60 + $90 = $150。$60 + $30 = $90，等于Jeffrey。$30是$90的1/3，正确。"
+            "text": "$60 + $90 = $150。$60 + $30 = $90，等于杰弗里。$30是$90的1/3，正确。"
           }
         ],
         "answerCheck": "验算：(a) $60；(b) $30"
       }
     },
-    "questionZh": "Shawn、Jeffrey和Tony有一些钱。Shawn和Jeffrey合起来有$150。如果Shawn从母亲那里多得到$30，他的钱就会和Jeffrey一样多，而Tony的钱是Shawn的钱的1/3。(a) Shawn有多少钱？(b) Tony有多少钱？",
-    "hintZh": "Shawn多得到的$30说明Shawn和Jeffrey的钱相差多少。根据他们共有的$150求出他们2人原有的钱，再利用Shawn增加后的金额求Tony的钱。",
+    "questionZh": "肖恩、杰弗里和托尼有一些钱。肖恩和杰弗里合起来有$150。如果肖恩从母亲那里多得到$30，他的钱就会和杰弗里一样多，而托尼的钱是肖恩的钱的1/3。(a)肖恩有多少钱？(b)托尼有多少钱？",
+    "hintZh": "肖恩多得到的$30说明肖恩和杰弗里的钱相差多少。根据他们共有的$150求出他们2人原有的钱，再利用肖恩增加后的金额求托尼的钱。",
     "answerVisual": {
       "sourcePdfPage": 86,
       "sourceMethod": "Printed solution: the $30 gift is the Shawn–Jeffrey difference; then Tony is one of three equal units of Shawn's amount after the gift.",
@@ -2294,7 +2294,7 @@
         "answerCheck": "验算：(a) 20 words per minute；(b) 30 words per minute"
       }
     },
-    "questionZh": "Andrew打完8组相同的笔记用了3小时。如果他的打字速度提高到每分钟60个单词，他能提前2小时打完同样的笔记。(a) Andrew原来的打字速度是多少？(b) 如果他想在2.5小时内打完10组这样的笔记，他每分钟需要打多少个单词？",
+    "questionZh": "安德鲁打完8组相同的笔记用了3小时。如果他的打字速度提高到每分钟60个单词，他能提前2小时打完同样的笔记。(a)安德鲁原来的打字速度是多少？(b) 如果他想在2.5小时内打完10组这样的笔记，他每分钟需要打多少个单词？",
     "hintZh": "以每分钟60个单词的速度打1小时，求8组笔记的总词数。将这个总词数除以3小时，求原来的速度，再换算到10组笔记。",
     "answerVisual": {
       "sourcePdfPage": 87,
@@ -2380,7 +2380,7 @@
         "answerCheck": "验算：(a) 63,504 cm³；(b) 9 分钟"
       }
     },
-    "questionZh": "一个长方体水箱的宽是长的1/4。长与高的比是7 : 3。当水箱装有1/4的水时，水位高9 cm。(a) 求水箱的容量。(b) 一个水龙头以每分钟7 litres的流量注水，注满水箱需要多长时间？将答案四舍五入到最接近的分钟。",
+    "questionZh": "长方体水箱的宽是长的1/4。长与高的比是7 : 3。水箱装到1/4满时，水位高9 cm。(a) 求水箱的容量。(b) 水龙头每分钟流出7升水，注满水箱需要多长时间？（答案四舍五入到最接近的分钟）",
     "hintZh": "9 cm的水位是水箱高度的1/4。利用长与高7 : 3的比，再将长的1/4作为宽。",
     "answerVisual": {
       "sourcePdfPage": 87,
@@ -2510,7 +2510,7 @@
         "answerCheck": "Check: (a) $1360; (b) $1632"
       },
       "zh-Hans": {
-        "strategy": "先求冰箱的价格和Sylvia的钱，再求电视机的价格。",
+        "strategy": "先求冰箱的价格和西尔维娅的钱，再求电视机的价格。",
         "steps": [
           {
             "title": "求冰箱价格",
@@ -2536,8 +2536,8 @@
         "answerCheck": "验算：(a) $1360；(b) $1632"
       }
     },
-    "questionZh": "一台冰箱的原价是$1700。Sylvia以20%的折扣买下它后，还剩下她的钱的4/5。随后，她把余下的钱的30%花在一台电视机上。(a) 折扣后冰箱的价格是多少？(b) Sylvia买电视机花了多少钱？",
-    "hintZh": "先求$1700的80%，即折扣后的价格。买冰箱后Sylvia还剩下她的钱的4/5，据此倒推她余下多少钱，再求其中的30%。",
+    "questionZh": "一台冰箱的原价是$1700。西尔维娅以20%的折扣买下它后，还剩下她的钱的4/5。随后，她把余下的钱的30%花在一台电视机上。(a) 折扣后冰箱的价格是多少？(b)西尔维娅买电视机花了多少钱？",
+    "hintZh": "先求$1700的80%，即折扣后的价格。买冰箱后西尔维娅还剩下她的钱的4/5，据此倒推她余下多少钱，再求其中的30%。",
     "answerVisual": {
       "sourcePdfPage": 88,
       "sourceMethod": "Printed solution: find the paid 80% of the $1700 refrigerator price, then use one spent and four left money units before taking 30% of the remainder for television.",

@@ -5,7 +5,63 @@
     "question": "Alan bought 3 m 70 cm of string. He used 1 m 90 cm and cut the remaining length into 6 equal strips. He used 4 strips. What was the length of string left in the end?",
     "answer": "60 cm",
     "model": "mass-bar",
-    "hint": "Convert each length to the same unit before calculating."
+    "hint": "Work in centimetres: subtract what he used, share the remainder among 6 strips, then count how many strips he did not use.",
+    "questionZh": "艾伦买了3 m 70 cm长的绳子。他用了1 m 90 cm，并把剩下的剪成6段等长的绳子。他用了其中4段。最后还剩多长的绳子？",
+    "hintZh": "全部换成厘米：先减去用掉的长度，再把剩下的平均分成 6 条，然后数一数还有几条没用。",
+    "solution": {
+      "en": {
+        "strategy": "Find the string after the 1st use, then the length of each strip, then the strips left.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw a bar for 3 m 70 cm. Mark 1 m 90 cm used. Split the rest into 6 equal strips."
+          },
+          {
+            "title": "Find the remaining string",
+            "text": "1 m = 100 cm, so work in cm. He used 190 cm of 370 cm, so subtract. 370 cm − 190 cm = 180 cm."
+          },
+          {
+            "title": "Find the length of each strip",
+            "text": "The 180 cm is cut into 6 equal strips, so divide. 180 cm ÷ 6 = 30 cm."
+          },
+          {
+            "title": "Find the string left",
+            "text": "He used 4 of the 6 strips, so 6 − 4 = 2 strips are left. 2 × 30 cm = 60 cm."
+          },
+          {
+            "title": "Check",
+            "text": "Add all the parts back: 190 cm + 4 × 30 cm + 60 cm = 370 cm. That is 3 m 70 cm, which is correct."
+          }
+        ],
+        "answerCheck": "60 cm of string was left in the end."
+      },
+      "zh-Hans": {
+        "strategy": "先求第1次用后剩下的绳子，再求每段的长，最后求剩下的段数。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1条线段表示3 m 70 cm。标出用掉的1 m 90 cm。把剩下的分成6段等长的绳子。"
+          },
+          {
+            "title": "求剩下的绳子",
+            "text": "1 m = 100 cm，所以用厘米来算。370 cm里用了190 cm，所以用减法。370 cm − 190 cm = 180 cm。"
+          },
+          {
+            "title": "求每段的长",
+            "text": "180 cm剪成6段等长的绳子，所以用除法。180 cm ÷ 6 = 30 cm。"
+          },
+          {
+            "title": "求剩下的绳子",
+            "text": "6段里用了4段，所以剩下6 − 4 = 2段。2 × 30 cm = 60 cm。"
+          },
+          {
+            "title": "检查",
+            "text": "把各部分加回去：190 cm + 4 × 30 cm + 60 cm = 370 cm。就是3 m 70 cm，正确。"
+          }
+        ],
+        "answerCheck": "最后还剩60 cm长的绳子。"
+      }
+    }
   },
   {
     "id": 72,
@@ -13,7 +69,63 @@
     "question": "Mrs Cole bought a cloth that was 3 m 50 cm long. She cut it into 5 equal pieces and used 3 such pieces. Find the length of cloth that she had left. (Express your answer in metres and centimetres.)",
     "answer": "1 m 40 cm",
     "model": "mass-bar",
-    "hint": "Convert each length to the same unit before calculating."
+    "hint": "Change 3 m 50 cm into centimetres and divide by 5, then multiply by the number of pieces still unused.",
+    "questionZh": "科尔太太买了一块长3 m 50 cm的布。她把它剪成5等份，用了其中3份。求她剩下的布长。（用米和厘米作答。）",
+    "hintZh": "先把 3 m 50 cm 换成厘米再除以 5，然后乘以没有用掉的份数。",
+    "solution": {
+      "en": {
+        "strategy": "Find the length of each piece, then the length of the pieces left.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw a bar for 3 m 50 cm. Split it into 5 equal pieces. Mark 3 pieces used and 2 left."
+          },
+          {
+            "title": "Change to centimetres",
+            "text": "1 m = 100 cm. So 3 m 50 cm = 300 cm + 50 cm = 350 cm."
+          },
+          {
+            "title": "Find the length of each piece",
+            "text": "The cloth is cut into 5 equal pieces, so divide. 350 cm ÷ 5 = 70 cm."
+          },
+          {
+            "title": "Find the cloth left",
+            "text": "She used 3 of the 5 pieces, so 5 − 3 = 2 pieces are left. 2 × 70 cm = 140 cm = 1 m 40 cm."
+          },
+          {
+            "title": "Check",
+            "text": "She used 3 × 70 cm = 210 cm. 210 cm + 140 cm = 350 cm, which is the whole cloth."
+          }
+        ],
+        "answerCheck": "She had 1 m 40 cm of cloth left."
+      },
+      "zh-Hans": {
+        "strategy": "先求每份布的长，再求剩下几份布的长。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1条线段表示3 m 50 cm。把它分成5等份。标出用了3份，剩下2份。"
+          },
+          {
+            "title": "换成厘米",
+            "text": "1 m = 100 cm。所以3 m 50 cm = 300 cm + 50 cm = 350 cm。"
+          },
+          {
+            "title": "求每份的长",
+            "text": "布被剪成5等份，所以用除法。350 cm ÷ 5 = 70 cm。"
+          },
+          {
+            "title": "求剩下的布",
+            "text": "5份里用了3份，所以剩下5 − 3 = 2份。2 × 70 cm = 140 cm = 1 m 40 cm。"
+          },
+          {
+            "title": "检查",
+            "text": "她用了3 × 70 cm = 210 cm。210 cm + 140 cm = 350 cm，正好是整块布。"
+          }
+        ],
+        "answerCheck": "她剩下1 m 40 cm的布。"
+      }
+    }
   },
   {
     "id": 73,
@@ -21,7 +133,63 @@
     "question": "Daniel travelled from his home to the beach. He cycled for 2 km 800 m and walked 1 km 950 m less than the distance he cycled. He then took a bus for the rest of the journey. If the distance from his house to the beach was 5 km, what was the distance Daniel travelled by bus? (Express your answer in kilometres and metres.)",
     "answer": "1 km 350 m",
     "model": "mass-bar",
-    "hint": "Convert each length to the same unit before calculating."
+    "hint": "The walk is 1 km 950 m shorter than the ride, so subtract to find it. Add the ride and the walk, then take that away from 5 km.",
+    "questionZh": "丹尼尔从家前往海滩。他骑自行车走了2 km 800 m，步行的路程比骑车少1 km 950 m，剩余路程乘巴士。如果他家到海滩的距离是5 km，丹尼尔乘巴士走了多远？（用千米和米作答。）",
+    "hintZh": "步行的距离比骑车的少 1 km 950 m，先减出来。把骑车和步行的距离相加，再从 5 km 里减掉。",
+    "solution": {
+      "en": {
+        "strategy": "Find the distance walked, then the distance cycled and walked, then the bus distance.",
+        "steps": [
+          {
+            "title": "Find the distance he walked",
+            "text": "1 km = 1000 m, so work in m. He walked 1950 m less than he cycled, so subtract. 2800 m − 1950 m = 850 m."
+          },
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar for the whole 5000 m. Split it into cycle 2800 m, walk 850 m and bus."
+          },
+          {
+            "title": "Find the distance cycled and walked",
+            "text": "Put the 2 parts together, so add. 2800 m + 850 m = 3650 m."
+          },
+          {
+            "title": "Find the distance by bus",
+            "text": "The bus covered the rest of the 5000 m, so subtract. 5000 m − 3650 m = 1350 m = 1 km 350 m."
+          },
+          {
+            "title": "Check",
+            "text": "2800 m + 850 m + 1350 m = 5000 m = 5 km. Also 2800 m − 850 m = 1950 m, which is correct."
+          }
+        ],
+        "answerCheck": "Daniel travelled 1 km 350 m by bus."
+      },
+      "zh-Hans": {
+        "strategy": "先求步行的路程，再求骑车和步行的总路程，最后求乘巴士的路程。",
+        "steps": [
+          {
+            "title": "求步行的路程",
+            "text": "1 km = 1000 m，所以用米来算。步行比骑车少1950 m，所以用减法。2800 m − 1950 m = 850 m。"
+          },
+          {
+            "title": "画线段图",
+            "text": "画1条线段表示全程5000 m。把它分成骑车2800 m、步行850 m和乘巴士3部分。"
+          },
+          {
+            "title": "求骑车和步行的总路程",
+            "text": "把2部分合起来，所以用加法。2800 m + 850 m = 3650 m。"
+          },
+          {
+            "title": "求乘巴士的路程",
+            "text": "巴士走的是5000 m剩下的部分，所以用减法。5000 m − 3650 m = 1350 m = 1 km 350 m。"
+          },
+          {
+            "title": "检查",
+            "text": "2800 m + 850 m + 1350 m = 5000 m = 5 km。而且2800 m − 850 m = 1950 m，正确。"
+          }
+        ],
+        "answerCheck": "丹尼尔乘巴士走了1 km 350 m。"
+      }
+    }
   },
   {
     "id": 74,
@@ -29,7 +197,63 @@
     "question": "There was 450 g of flour in bag A and 120 g less flour in bag B. Mrs Jackson used 670 g of flour for baking after mixing the 2 bags together. How much flour was left?",
     "answer": "110 g",
     "model": "mass-bar",
-    "hint": "Convert to the same mass unit, then use the change or equal groups in the story."
+    "hint": "Bag B holds 120 g less than bag A, so subtract before you add the 2 bags together, then take away the 670 g used for baking.",
+    "questionZh": "A袋里有450 g面粉，B袋里的面粉比A袋少120 g。杰克逊太太把2袋面粉混合后，用了670 g来烘焙。还剩多少面粉？",
+    "hintZh": "B 袋比 A 袋少 120 g，先减出 B 袋的面粉，再把两袋加起来，最后减去烘焙用掉的 670 g。",
+    "solution": {
+      "en": {
+        "strategy": "Find the flour in bag B, then the flour in both bags, then the flour left.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw a bar for bag A, 450 g. Draw bag B 120 g shorter. Below, show the 2 bags as used and left."
+          },
+          {
+            "title": "Find the flour in bag B",
+            "text": "Bag B has 120 g less than bag A, so subtract. 450 g − 120 g = 330 g."
+          },
+          {
+            "title": "Find the flour in both bags",
+            "text": "She mixed the 2 bags together, so add. 450 g + 330 g = 780 g."
+          },
+          {
+            "title": "Find the flour left",
+            "text": "She used 670 g of the 780 g, so subtract. 780 g − 670 g = 110 g."
+          },
+          {
+            "title": "Check",
+            "text": "670 g used + 110 g left = 780 g. That is 450 g + 330 g, which is correct."
+          }
+        ],
+        "answerCheck": "110 g of flour was left."
+      },
+      "zh-Hans": {
+        "strategy": "先求B袋的面粉，再求2袋面粉的总量，最后求剩下的面粉。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1条线段表示A袋450 g。B袋的线段短120 g。下面把2袋合起来，分成用掉和剩下2部分。"
+          },
+          {
+            "title": "求B袋的面粉",
+            "text": "B袋比A袋少120 g，所以用减法。450 g − 120 g = 330 g。"
+          },
+          {
+            "title": "求2袋面粉的总量",
+            "text": "她把2袋混合在一起，所以用加法。450 g + 330 g = 780 g。"
+          },
+          {
+            "title": "求剩下的面粉",
+            "text": "780 g里用了670 g，所以用减法。780 g − 670 g = 110 g。"
+          },
+          {
+            "title": "检查",
+            "text": "用掉670 g + 剩下110 g = 780 g。就是450 g + 330 g，正确。"
+          }
+        ],
+        "answerCheck": "还剩110 g面粉。"
+      }
+    }
   },
   {
     "id": 75,
@@ -37,7 +261,55 @@
     "question": "Mr Clement bought 16 sacks of soil. Each sack contained 9 kg of soil. He repacked the soil equally into bags, each weighing 3 kg. How many bags did he pack?",
     "answer": "48 bags",
     "model": "mass-bar",
-    "hint": "Convert to the same mass unit, then use the change or equal groups in the story."
+    "hint": "Find the soil in all the sacks by multiplying, then see how many 3 kg bags fit into that total.",
+    "questionZh": "克莱门特先生买了16袋土，每袋有9 kg土。他把土重新平均装进每袋3 kg的袋子里。他装了多少袋？",
+    "hintZh": "先乘出所有麻袋里泥土的总重，再看这个总重里能装多少个 3 kg 的袋子。",
+    "solution": {
+      "en": {
+        "strategy": "Find the mass of all the soil, then see how many 3 kg bags it fills.",
+        "steps": [
+          {
+            "title": "Think about the soil",
+            "text": "Repacking does not change the soil. So first find the mass of all the soil."
+          },
+          {
+            "title": "Find the mass of 16 sacks",
+            "text": "Each of the 16 sacks has 9 kg, so multiply. 16 × 9 kg = 144 kg."
+          },
+          {
+            "title": "Find the number of bags",
+            "text": "Each bag holds 3 kg, so divide the 144 kg by 3 kg. 144 kg ÷ 3 kg = 48."
+          },
+          {
+            "title": "Check",
+            "text": "48 bags × 3 kg = 144 kg. That is the same as 16 × 9 kg, which is correct."
+          }
+        ],
+        "answerCheck": "He packed 48 bags."
+      },
+      "zh-Hans": {
+        "strategy": "先求所有土的质量，再看能装满多少个3 kg的袋子。",
+        "steps": [
+          {
+            "title": "想一想土的质量",
+            "text": "重新装袋不会改变土的质量。所以先求所有土的质量。"
+          },
+          {
+            "title": "求16袋土的质量",
+            "text": "16袋土每袋9 kg，所以用乘法。16 × 9 kg = 144 kg。"
+          },
+          {
+            "title": "求袋子的数量",
+            "text": "每个袋子装3 kg，所以用144 kg除以3 kg。144 kg ÷ 3 kg = 48。"
+          },
+          {
+            "title": "检查",
+            "text": "48袋 × 3 kg = 144 kg。和16 × 9 kg相同，正确。"
+          }
+        ],
+        "answerCheck": "他装了48袋。"
+      }
+    }
   },
   {
     "id": 76,
@@ -45,7 +317,63 @@
     "question": "The mass of a container with a steel ball is 3800 g. When 3 more similar steel balls are added, the mass is 4700 g. What is the mass of the container?",
     "answer": "3500 g",
     "model": "mass-bar",
-    "hint": "Convert to the same mass unit, then use the change or equal groups in the story."
+    "hint": "The jump from 3800 g up to 4700 g is caused by 3 balls, so divide that difference to weigh a single ball.",
+    "questionZh": "一个装有钢球的容器质量为3800 g。再放入3个相同的钢球后，质量为4700 g。这个容器的质量是多少？",
+    "hintZh": "从 3800 g 增加到 4700 g 是因为多放了 3 个钢球，用这个差除以 3 就得到 1 个钢球的质量。",
+    "solution": {
+      "en": {
+        "strategy": "Find the mass of 3 balls, then of 1 ball, then take it away from 3800 g.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw a bar: container and 1 ball make 3800 g. Add 3 more balls to make 4700 g."
+          },
+          {
+            "title": "Find the mass of 3 steel balls",
+            "text": "The mass went up only because of the 3 balls, so subtract. 4700 g − 3800 g = 900 g."
+          },
+          {
+            "title": "Find the mass of 1 steel ball",
+            "text": "The 3 balls are the same, so divide. 900 g ÷ 3 = 300 g."
+          },
+          {
+            "title": "Find the mass of the container",
+            "text": "3800 g is the container and 1 ball, so take away the ball. 3800 g − 300 g = 3500 g."
+          },
+          {
+            "title": "Check",
+            "text": "Container and 4 balls: 3500 g + 4 × 300 g = 4700 g, which is correct."
+          }
+        ],
+        "answerCheck": "The mass of the container is 3500 g."
+      },
+      "zh-Hans": {
+        "strategy": "先求3个钢球的质量，再求1个钢球的质量，最后从3800 g里减去它。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1条线段：容器和1个钢球共3800 g。再加3个钢球，共4700 g。"
+          },
+          {
+            "title": "求3个钢球的质量",
+            "text": "质量增加只是因为放进了3个钢球，所以用减法。4700 g − 3800 g = 900 g。"
+          },
+          {
+            "title": "求1个钢球的质量",
+            "text": "3个钢球相同，所以用除法。900 g ÷ 3 = 300 g。"
+          },
+          {
+            "title": "求容器的质量",
+            "text": "3800 g是容器和1个钢球，所以减去钢球。3800 g − 300 g = 3500 g。"
+          },
+          {
+            "title": "检查",
+            "text": "容器和4个钢球：3500 g + 4 × 300 g = 4700 g，正确。"
+          }
+        ],
+        "answerCheck": "这个容器的质量是3500 g。"
+      }
+    }
   },
   {
     "id": 77,
@@ -53,7 +381,55 @@
     "question": "Mrs Cox bought 1 kg of flour. She used 480 g and packed the rest equally into 4 bags. How much flour was there in each bag?",
     "answer": "130 g",
     "model": "mass-bar",
-    "hint": "Convert to the same mass unit, then use the change or equal groups in the story."
+    "hint": "Convert the kilogram into grams, subtract what she used, then split the rest between 4 bags.",
+    "questionZh": "考克斯太太买了1 kg面粉。她用了480 g，把剩下的平均装进4个袋子。每个袋子里有多少面粉？",
+    "hintZh": "先把 1 kg 换成克，减去她用掉的部分，再把剩下的平均分成 4 袋。",
+    "solution": {
+      "en": {
+        "strategy": "Change 1 kg to grams, find the flour left, then share it among 4 bags.",
+        "steps": [
+          {
+            "title": "Change to grams",
+            "text": "1 kg = 1000 g. Draw a bar for 1000 g: 480 g used and 4 equal bags."
+          },
+          {
+            "title": "Find the flour packed in 4 bags",
+            "text": "She used 480 g of the 1000 g, so subtract. 1000 g − 480 g = 520 g."
+          },
+          {
+            "title": "Find the flour in each bag",
+            "text": "The 520 g is packed equally into 4 bags, so divide. 520 g ÷ 4 = 130 g."
+          },
+          {
+            "title": "Check",
+            "text": "4 × 130 g = 520 g. 520 g + 480 g = 1000 g = 1 kg, which is correct."
+          }
+        ],
+        "answerCheck": "There was 130 g of flour in each bag."
+      },
+      "zh-Hans": {
+        "strategy": "先把1 kg换成克，求出剩下的面粉，再平均分到4个袋子里。",
+        "steps": [
+          {
+            "title": "换成克",
+            "text": "1 kg = 1000 g。画1条线段表示1000 g：用掉480 g，剩下的分成4袋。"
+          },
+          {
+            "title": "求装进4个袋子的面粉",
+            "text": "1000 g里用了480 g，所以用减法。1000 g − 480 g = 520 g。"
+          },
+          {
+            "title": "求每个袋子的面粉",
+            "text": "520 g平均装进4个袋子，所以用除法。520 g ÷ 4 = 130 g。"
+          },
+          {
+            "title": "检查",
+            "text": "4 × 130 g = 520 g。520 g + 480 g = 1000 g = 1 kg，正确。"
+          }
+        ],
+        "answerCheck": "每个袋子里有130 g面粉。"
+      }
+    }
   },
   {
     "id": 78,
@@ -61,7 +437,63 @@
     "question": "The total mass of Edward and Ben is 93 kg. The total mass of Edward and Philip is 87 kg. Edward’s mass is 36 kg. What is the total mass of Ben and Philip?",
     "answer": "108 kg",
     "model": "mass-bar",
-    "hint": "Convert to the same mass unit, then use the change or equal groups in the story."
+    "hint": "Take Edward's mass out of each pair total to weigh Ben and Philip on their own, then add those results.",
+    "questionZh": "爱德华和本的总质量是93 kg。爱德华和菲利普的总质量是87 kg。爱德华的质量是36 kg。本和菲利普的总质量是多少？",
+    "hintZh": "从两个合计质量里各减去爱德华的质量，分别得到本和菲利普的质量，再把它们相加。",
+    "solution": {
+      "en": {
+        "strategy": "Find Ben's mass and Philip's mass, then add them.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 2 bars. 1 bar is Edward and Ben, 93 kg. The other is Edward and Philip, 87 kg."
+          },
+          {
+            "title": "Find Ben's mass",
+            "text": "Take Edward's 36 kg out of the 93 kg. 93 kg − 36 kg = 57 kg."
+          },
+          {
+            "title": "Find Philip's mass",
+            "text": "Take Edward's 36 kg out of the 87 kg. 87 kg − 36 kg = 51 kg."
+          },
+          {
+            "title": "Find the total mass of Ben and Philip",
+            "text": "Put the 2 masses together, so add. 57 kg + 51 kg = 108 kg."
+          },
+          {
+            "title": "Check",
+            "text": "36 kg + 57 kg = 93 kg. 36 kg + 51 kg = 87 kg. Both match the question."
+          }
+        ],
+        "answerCheck": "The total mass of Ben and Philip is 108 kg."
+      },
+      "zh-Hans": {
+        "strategy": "先求本的质量和菲利普的质量，再把它们相加。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画2条线段。1条是爱德华和本，共93 kg。另1条是爱德华和菲利普，共87 kg。"
+          },
+          {
+            "title": "求本的质量",
+            "text": "从93 kg里去掉爱德华的36 kg。93 kg − 36 kg = 57 kg。"
+          },
+          {
+            "title": "求菲利普的质量",
+            "text": "从87 kg里去掉爱德华的36 kg。87 kg − 36 kg = 51 kg。"
+          },
+          {
+            "title": "求本和菲利普的总质量",
+            "text": "把2个质量合起来，所以用加法。57 kg + 51 kg = 108 kg。"
+          },
+          {
+            "title": "检查",
+            "text": "36 kg + 57 kg = 93 kg，36 kg + 51 kg = 87 kg，和题目相符。"
+          }
+        ],
+        "answerCheck": "本和菲利普的总质量是108 kg。"
+      }
+    }
   },
   {
     "id": 79,
@@ -69,7 +501,55 @@
     "question": "A bottle contained 1 l 250 ml of water. A container had 4 l 180 ml of water. How much more water was there in the container than the bottle? (Express your answer in ml.)",
     "answer": "2930 ml",
     "model": "mass-bar",
-    "hint": "Keep every volume in ml before adding or subtracting."
+    "hint": "Write both amounts in millilitres, remembering a litre is 1000 ml, then subtract the smaller from the larger.",
+    "questionZh": "一个瓶子里有1 l 250 ml水。一个容器里有4 l 180 ml水。容器里的水比瓶子里多多少？（用ml作答。）",
+    "hintZh": "先把两个水量都换成毫升（1 l = 1000 ml），再用多的减去少的。",
+    "solution": {
+      "en": {
+        "strategy": "Change both amounts to ml, then subtract to find how much more.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw a long bar for the container, 4 l 180 ml. Draw a shorter bar for the bottle, 1 l 250 ml."
+          },
+          {
+            "title": "Change l to ml",
+            "text": "1 l = 1000 ml. So 4 l 180 ml = 4180 ml and 1 l 250 ml = 1250 ml."
+          },
+          {
+            "title": "Find the difference",
+            "text": "To find how much more, subtract. 4180 ml − 1250 ml = 2930 ml."
+          },
+          {
+            "title": "Check",
+            "text": "1250 ml + 2930 ml = 4180 ml, which is the water in the container."
+          }
+        ],
+        "answerCheck": "There was 2930 ml more water in the container than the bottle."
+      },
+      "zh-Hans": {
+        "strategy": "先把2个水量都换成ml，再相减求多出的部分。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1条长线段表示容器，4 l 180 ml。画1条短线段表示瓶子，1 l 250 ml。"
+          },
+          {
+            "title": "把l换成ml",
+            "text": "1 l = 1000 ml。所以4 l 180 ml = 4180 ml，1 l 250 ml = 1250 ml。"
+          },
+          {
+            "title": "求相差多少",
+            "text": "求多多少，用减法。4180 ml − 1250 ml = 2930 ml。"
+          },
+          {
+            "title": "检查",
+            "text": "1250 ml + 2930 ml = 4180 ml，正好是容器里的水。"
+          }
+        ],
+        "answerCheck": "容器里的水比瓶子里多2930 ml。"
+      }
+    }
   },
   {
     "id": 80,
@@ -77,15 +557,127 @@
     "question": "A flask contains 600 ml of water. A jug contains 150 ml more water than the flask. If a bottle contains 250 ml of water less than the flask, what is the total volume of water in the flask, jug and the bottle?",
     "answer": "1700 ml",
     "model": "mass-bar",
-    "hint": "Keep every volume in ml before adding or subtracting."
+    "hint": "The jug and the bottle are both measured against the flask: add 150 ml for the jug, subtract 250 ml for the bottle, then total all 3.",
+    "questionZh": "一个保温瓶里有600 ml水。一个水壶里的水比保温瓶多150 ml。如果一个瓶子里的水比保温瓶少250 ml，保温瓶、水壶和瓶子里的水总体积是多少？",
+    "hintZh": "水壶和瓶子都以烧瓶为基准：水壶多 150 ml，瓶子少 250 ml，先分别算出来，再把 3 个加起来。",
+    "solution": {
+      "en": {
+        "strategy": "Find the water in the jug and in the bottle, then add all 3.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw a bar for the flask, 600 ml. The jug bar is 150 ml longer. The bottle bar is 250 ml shorter."
+          },
+          {
+            "title": "Find the volume of the jug",
+            "text": "The jug has 150 ml more than the flask, so add. 600 ml + 150 ml = 750 ml."
+          },
+          {
+            "title": "Find the volume of the bottle",
+            "text": "The bottle has 250 ml less than the flask, so subtract. 600 ml − 250 ml = 350 ml."
+          },
+          {
+            "title": "Find the total volume",
+            "text": "Add the 3 amounts. 600 ml + 750 ml = 1350 ml. 1350 ml + 350 ml = 1700 ml."
+          },
+          {
+            "title": "Check",
+            "text": "Think of 3 flasks: 3 × 600 ml = 1800 ml. Add 150 ml and take away 250 ml: 1800 + 150 − 250 = 1700 ml."
+          }
+        ],
+        "answerCheck": "The total volume of water is 1700 ml."
+      },
+      "zh-Hans": {
+        "strategy": "先求水壶和瓶子里的水，再把3个水量相加。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1条线段表示保温瓶，600 ml。水壶的线段长150 ml。瓶子的线段短250 ml。"
+          },
+          {
+            "title": "求水壶里的水",
+            "text": "水壶比保温瓶多150 ml，所以用加法。600 ml + 150 ml = 750 ml。"
+          },
+          {
+            "title": "求瓶子里的水",
+            "text": "瓶子比保温瓶少250 ml，所以用减法。600 ml − 250 ml = 350 ml。"
+          },
+          {
+            "title": "求总体积",
+            "text": "把3个水量相加。600 ml + 750 ml = 1350 ml。1350 ml + 350 ml = 1700 ml。"
+          },
+          {
+            "title": "检查",
+            "text": "先看成3个保温瓶：3 × 600 ml = 1800 ml。加上150 ml，再减去250 ml：1800 + 150 − 250 = 1700 ml。"
+          }
+        ],
+        "answerCheck": "水的总体积是1700 ml。"
+      }
+    }
   },
   {
     "id": 81,
     "topic": "Volume",
-    "question": "Containers A, B and C are each filled to 1/2 their capacity with water. There is 890 ml of water in container A, 120 ml in container B and 345 ml in container C. If the 3 containers are completely filled, what is the total volume that the 3 containers can hold? (Express your answer in litres and millilitres.)",
+    "question": "Containers A, B and C are each filled to 1/2 their capacity with water. There is 890 ml of water in container A, 120 ml of water in container B and 345 ml of water in container C. If the 3 containers are completely filled, what is the total volume of water that the 3 containers can hold? (Express your answer in litres and millilitres.)",
     "answer": "2 l 710 ml",
     "model": "mass-bar",
-    "hint": "Keep every volume in ml before adding or subtracting."
+    "hint": "Each container is only 1/2 full, so add the 3 amounts and then double that total before changing it into litres and millilitres.",
+    "questionZh": "A、B、C这3个容器都装了1/2满的水。A容器里有890毫升水，B容器里有120毫升水，C容器里有345毫升水。如果把这3个容器都装满，它们一共能装多少水？（用升和毫升表示答案。）",
+    "hintZh": "每个容器都只装了容量的 1/2，所以先把 3 个水量加起来，再乘以 2，最后换成升和毫升。",
+    "solution": {
+      "en": {
+        "strategy": "Add the water in the 3 containers, then double it because each is only 1/2 full.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw a bar for each container. Shade the water part. The empty part is the same size."
+          },
+          {
+            "title": "Find the water when 1/2 full",
+            "text": "Add the 3 amounts. 890 ml + 120 ml = 1010 ml. 1010 ml + 345 ml = 1355 ml."
+          },
+          {
+            "title": "Find what the 3 containers hold",
+            "text": "Each container is 1/2 full, so it holds 2 times as much when full. 2 × 1355 ml = 2710 ml."
+          },
+          {
+            "title": "Change to litres and millilitres",
+            "text": "1 l = 1000 ml. So 2710 ml = 2000 ml + 710 ml = 2 l 710 ml."
+          },
+          {
+            "title": "Check",
+            "text": "Double each container: 1780 ml + 240 ml + 690 ml = 2710 ml, which is correct."
+          }
+        ],
+        "answerCheck": "The 3 containers can hold 2 l 710 ml in total."
+      },
+      "zh-Hans": {
+        "strategy": "先把3个容器里的水相加，因为每个只装了1/2，所以再乘2。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "每个容器画1条线段。涂出有水的部分。空的部分和它一样长。"
+          },
+          {
+            "title": "求装1/2满时的水",
+            "text": "把3个水量相加。890毫升 + 120毫升 = 1010毫升。1010毫升 + 345毫升 = 1355毫升。"
+          },
+          {
+            "title": "求3个容器能装多少水",
+            "text": "每个容器只装了1/2，所以装满是现在的2倍。2 × 1355毫升 = 2710毫升。"
+          },
+          {
+            "title": "换成升和毫升",
+            "text": "1升 = 1000毫升。所以2710毫升 = 2000毫升 + 710毫升 = 2升710毫升。"
+          },
+          {
+            "title": "检查",
+            "text": "每个容器都乘2：1780毫升 + 240毫升 + 690毫升 = 2710毫升，正确。"
+          }
+        ],
+        "answerCheck": "3个容器一共能装2升710毫升水。"
+      }
+    }
   },
   {
     "id": 82,
@@ -93,7 +685,55 @@
     "question": "An empty container was completely filled with water poured from 3 similar jugs. If 5 such jugs contained 400 ml of water, how much water was there in the container?",
     "answer": "240 ml",
     "model": "mass-bar",
-    "hint": "Keep every volume in ml before adding or subtracting."
+    "hint": "Divide 400 ml by 5 to fill a single jug, then scale up to the 3 jugs that filled the container.",
+    "questionZh": "用3个相同的水壶倒水，正好装满一个空容器。如果5个这样的水壶装有400 ml水，这个容器里有多少水？",
+    "hintZh": "用 400 ml 除以 5 求出 1 个水壶的水量，再乘以装满容器所用的 3 个水壶。",
+    "solution": {
+      "en": {
+        "strategy": "Find the water in 1 jug, then the water in 3 jugs.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 5 equal jug boxes for 400 ml. Below, draw the container as long as 3 jugs."
+          },
+          {
+            "title": "Find the capacity of each jug",
+            "text": "5 jugs hold 400 ml, so divide. 400 ml ÷ 5 = 80 ml."
+          },
+          {
+            "title": "Find the water in the container",
+            "text": "3 jugs filled the container, so multiply. 3 × 80 ml = 240 ml."
+          },
+          {
+            "title": "Check",
+            "text": "240 ml ÷ 3 = 80 ml in each jug. 5 × 80 ml = 400 ml, which is correct."
+          }
+        ],
+        "answerCheck": "There was 240 ml of water in the container."
+      },
+      "zh-Hans": {
+        "strategy": "先求1个水壶的水，再求3个水壶的水。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画5个相等的格子表示5个水壶，共400 ml。下面画容器，和3个水壶一样长。"
+          },
+          {
+            "title": "求每个水壶的容量",
+            "text": "5个水壶共400 ml，所以用除法。400 ml ÷ 5 = 80 ml。"
+          },
+          {
+            "title": "求容器里的水",
+            "text": "3个水壶装满容器，所以用乘法。3 × 80 ml = 240 ml。"
+          },
+          {
+            "title": "检查",
+            "text": "240 ml ÷ 3 = 80 ml，每个水壶80 ml。5 × 80 ml = 400 ml，正确。"
+          }
+        ],
+        "answerCheck": "这个容器里有240 ml水。"
+      }
+    }
   },
   {
     "id": 83,
@@ -101,7 +741,55 @@
     "question": "Mabel went for a jog last evening. She started jogging from her home at 6.40 pm and returned home 1 hour and 15 minutes later. What time did she return home?",
     "answer": "7.55 pm",
     "model": "mass-bar",
-    "hint": "Mark the start time and duration, then move forward or backward on a time line."
+    "hint": "Move forward the whole hour from 6.40 pm to reach 7.40 pm, then count on 15 minutes more.",
+    "questionZh": "梅布尔昨晚去慢跑。她在下午6:40从家出发，1小时15分钟后回到家。她几点回到家？",
+    "hintZh": "先从 6.40 pm 往后走整整 1 小时到 7.40 pm，再往后数 15 分钟。",
+    "solution": {
+      "en": {
+        "strategy": "Count on 1 hour from 6.40 pm, then count on 15 minutes more.",
+        "steps": [
+          {
+            "title": "Draw a time line",
+            "text": "Draw a line. Mark 6.40 pm at the start. Show a jump of 1 hour and a jump of 15 mins."
+          },
+          {
+            "title": "Add the hour",
+            "text": "1 hour after 6.40 pm is 7.40 pm. The minutes stay the same."
+          },
+          {
+            "title": "Add the minutes",
+            "text": "Count on 15 minutes from 7.40 pm. 40 + 15 = 55, so it is 7.55 pm."
+          },
+          {
+            "title": "Check",
+            "text": "Go back from 7.55 pm. 15 minutes back is 7.40 pm. 1 hour back is 6.40 pm, which is correct."
+          }
+        ],
+        "answerCheck": "She returned home at 7.55 pm."
+      },
+      "zh-Hans": {
+        "strategy": "从下午6:40先往后数1小时，再往后数15分钟。",
+        "steps": [
+          {
+            "title": "画时间线",
+            "text": "画1条线。起点标下午6:40。画出1小时和15分钟的2次跳跃。"
+          },
+          {
+            "title": "加上1小时",
+            "text": "下午6:40过1小时是下午7:40。分钟数不变。"
+          },
+          {
+            "title": "加上15分钟",
+            "text": "从下午7:40往后数15分钟。40 + 15 = 55，所以是下午7:55。"
+          },
+          {
+            "title": "检查",
+            "text": "从下午7:55往回数。往回15分钟是下午7:40。再往回1小时是下午6:40，正确。"
+          }
+        ],
+        "answerCheck": "她在下午7:55回到家。"
+      }
+    }
   },
   {
     "id": 84,
@@ -109,7 +797,63 @@
     "question": "Leon works in a fast food restaurant. He is paid $7 an hour. He works 5 hours a day on weekdays and 6 hours a day on weekends. If he works from Monday to Sunday, how much will he earn in a week?",
     "answer": "$259",
     "model": "mass-bar",
-    "hint": "Mark the start time and duration, then move forward or backward on a time line."
+    "hint": "Count the weekday hours and the weekend hours separately and add them, then multiply the hour total by $7.",
+    "questionZh": "利昂在一家快餐店工作。他每小时收入$7，工作日每天工作5小时，周末每天工作6小时。如果他从星期一工作到星期日，一周能赚多少钱？",
+    "hintZh": "先分别算出平日和周末的工作时数再相加，然后用总时数乘以 $7。",
+    "solution": {
+      "en": {
+        "strategy": "Find the hours Leon works in a week, then multiply by $7.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 7 boxes from Mon to Sun. Write 5 h on the 5 weekdays and 6 h on Sat and Sun."
+          },
+          {
+            "title": "Find the weekday hours",
+            "text": "He works 5 hours on each of 5 weekdays, so multiply. 5 × 5 = 25 hours."
+          },
+          {
+            "title": "Find the weekend hours",
+            "text": "He works 6 hours on each of 2 weekend days. 2 × 6 = 12 hours."
+          },
+          {
+            "title": "Find the money in a week",
+            "text": "Total hours: 25 + 12 = 37 hours. He gets $7 for each hour. 37 × $7 = $259."
+          },
+          {
+            "title": "Check",
+            "text": "Weekdays: 25 × $7 = $175. Weekend: 12 × $7 = $84. $175 + $84 = $259, which is correct."
+          }
+        ],
+        "answerCheck": "He will earn $259 in a week."
+      },
+      "zh-Hans": {
+        "strategy": "先求利昂一周工作的小时数，再乘$7。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画7个格子，从星期一到星期日。5个工作日写5小时，星期六和星期日写6小时。"
+          },
+          {
+            "title": "求工作日的小时数",
+            "text": "5个工作日每天5小时，所以用乘法。5 × 5 = 25小时。"
+          },
+          {
+            "title": "求周末的小时数",
+            "text": "周末2天每天6小时。2 × 6 = 12小时。"
+          },
+          {
+            "title": "求一周的收入",
+            "text": "总小时数：25 + 12 = 37小时。每小时$7。37 × $7 = $259。"
+          },
+          {
+            "title": "检查",
+            "text": "工作日：25 × $7 = $175。周末：12 × $7 = $84。$175 + $84 = $259，正确。"
+          }
+        ],
+        "answerCheck": "他一周能赚$259。"
+      }
+    }
   },
   {
     "id": 85,
@@ -117,7 +861,63 @@
     "question": "Mr Watson is 7 times as old as his son this year. His son was 4 years old last year. How old will his son be when Mr Watson is 60 years old?",
     "answer": "30 years old",
     "model": "mass-bar",
-    "hint": "Mark the start time and duration, then move forward or backward on a time line."
+    "hint": "Add a year to the son's age from last year, multiply to get Mr Watson's age now, and note that the gap between them never changes.",
+    "questionZh": "沃森先生今年的年龄是他儿子的7倍。他儿子去年4岁。沃森先生60岁时，他儿子将几岁？",
+    "hintZh": "先给去年的年龄加 1 年，得到儿子今年的年龄，再乘出沃森先生今年的年龄；两人的年龄差始终不变。",
+    "solution": {
+      "en": {
+        "strategy": "Find both ages now and the age gap, then use the gap when Mr Watson is 60.",
+        "steps": [
+          {
+            "title": "Find the son's age now",
+            "text": "He was 4 last year, so add 1 year. 4 + 1 = 5."
+          },
+          {
+            "title": "Find Mr Watson's age now",
+            "text": "He is 7 times as old as his son, so multiply. 7 × 5 = 35."
+          },
+          {
+            "title": "Find the age gap",
+            "text": "35 − 5 = 30. Both get 1 year older each year, so the gap is always 30 years."
+          },
+          {
+            "title": "Find the son's age then",
+            "text": "Mr Watson will be 60. The son is 30 years younger. 60 − 30 = 30."
+          },
+          {
+            "title": "Check",
+            "text": "From 35 to 60 is 25 years. The son will be 5 + 25 = 30, which is correct."
+          }
+        ],
+        "answerCheck": "His son will be 30 years old."
+      },
+      "zh-Hans": {
+        "strategy": "先求2人现在的年龄和年龄差，再用年龄差求沃森先生60岁时儿子的年龄。",
+        "steps": [
+          {
+            "title": "求儿子现在的年龄",
+            "text": "儿子去年4岁，所以加1岁。4 + 1 = 5。"
+          },
+          {
+            "title": "求沃森先生现在的年龄",
+            "text": "他的年龄是儿子的7倍，所以用乘法。7 × 5 = 35。"
+          },
+          {
+            "title": "求年龄差",
+            "text": "35 − 5 = 30。每过1年2人都大1岁，所以年龄差总是30岁。"
+          },
+          {
+            "title": "求那时儿子的年龄",
+            "text": "沃森先生将是60岁。儿子比他小30岁。60 − 30 = 30。"
+          },
+          {
+            "title": "检查",
+            "text": "从35岁到60岁要过25年。儿子将是5 + 25 = 30岁，正确。"
+          }
+        ],
+        "answerCheck": "他儿子将是30岁。"
+      }
+    }
   },
   {
     "id": 86,
@@ -125,23 +925,191 @@
     "question": "Sue is 3 times as old as Cassandra this year. Cassandra will be 20 years old next year. How old was Sue last year?",
     "answer": "56 years old",
     "model": "mass-bar",
-    "hint": "Mark the start time and duration, then move forward or backward on a time line."
+    "hint": "Cassandra's age next year is given, so step back a year before multiplying, then step back a year again for Sue.",
+    "questionZh": "苏今年的年龄是卡桑德拉的3倍。卡桑德拉明年将20岁。苏去年几岁？",
+    "hintZh": "题目给的是卡桑德拉明年的年龄，先退回 1 年求出她今年的年龄，乘完之后再为苏退回 1 年。",
+    "solution": {
+      "en": {
+        "strategy": "Find Cassandra's age now, then Sue's age now, then Sue's age last year.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 unit for Cassandra now. Add 1 year to reach 20. Draw 3 units for Sue now."
+          },
+          {
+            "title": "Find Cassandra's present age",
+            "text": "She will be 20 next year, so take away 1 year. 20 − 1 = 19."
+          },
+          {
+            "title": "Find Sue's present age",
+            "text": "Sue is 3 times as old as Cassandra, so multiply. 3 × 19 = 57."
+          },
+          {
+            "title": "Find Sue's age last year",
+            "text": "Last year was 1 year ago, so take away 1. 57 − 1 = 56."
+          },
+          {
+            "title": "Check",
+            "text": "Sue is 56 + 1 = 57 now, and 57 ÷ 3 = 19. Cassandra will be 19 + 1 = 20 next year."
+          }
+        ],
+        "answerCheck": "Sue was 56 years old last year."
+      },
+      "zh-Hans": {
+        "strategy": "先求卡桑德拉现在的年龄，再求苏现在的年龄，最后求苏去年的年龄。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "用1份表示卡桑德拉现在的年龄。再加1岁就是20岁。用3份表示苏现在的年龄。"
+          },
+          {
+            "title": "求卡桑德拉现在的年龄",
+            "text": "她明年20岁，所以减去1岁。20 − 1 = 19。"
+          },
+          {
+            "title": "求苏现在的年龄",
+            "text": "苏的年龄是卡桑德拉的3倍，所以用乘法。3 × 19 = 57。"
+          },
+          {
+            "title": "求苏去年的年龄",
+            "text": "去年是1年前，所以减去1。57 − 1 = 56。"
+          },
+          {
+            "title": "检查",
+            "text": "苏现在是56 + 1 = 57岁，57 ÷ 3 = 19。卡桑德拉明年是19 + 1 = 20岁，正确。"
+          }
+        ],
+        "answerCheck": "苏去年56岁。"
+      }
+    }
   },
   {
     "id": 87,
     "topic": "Area and Perimeter",
-    "question": "The figure below is made up of 3 squares overlapping each other. The square side lengths are 12 cm, 18 cm, and 32 cm. Find the perimeter of the figure.",
+    "question": "The figure is made up of 3 overlapping squares with sides 12 cm, 18 cm and 32 cm. Each smaller square overlaps the largest so that a corner of the 32 cm square sits at the centre of that smaller square. Find the perimeter of the figure.",
     "answer": "188 cm",
     "model": "geometry",
-    "hint": "Label the known lengths on a sketch. Choose perimeter or area before calculating."
+    "hint": "Add the perimeters of the 3 squares. Then subtract the perimeter of each overlap: a corner at the centre makes the overlap a square with a side of 1/2 the smaller square's side.",
+    "questionZh": "下图由 3 个相互重叠的正方形组成，边长分别为 12 cm、18 cm 和 32 cm。每个较小的正方形都与最大的正方形重叠，且 32 cm 正方形的一个角正好落在该较小正方形的中心。求该图形的周长。",
+    "hintZh": "先把 3 个正方形的周长加起来，再减去每个重叠部分的周长：角落在中心，所以重叠部分是边长为较小正方形一半的正方形。",
+    "solution": {
+      "en": {
+        "strategy": "Find the length of each part of the outline, then add all the outside edges.",
+        "steps": [
+          {
+            "title": "Find the overlaps AB and CD",
+            "text": "A corner of the big square sits at each small square's centre. So the overlap is 1/2 the side. AB = 12 cm ÷ 2 = 6 cm. CD = 18 cm ÷ 2 = 9 cm."
+          },
+          {
+            "title": "Find EF and GH",
+            "text": "The 18 cm square covers 9 cm of the big square's right side. EF = 32 cm − 9 cm = 23 cm. The 12 cm square covers 6 cm of its left side. GH = 32 cm − 6 cm = 26 cm."
+          },
+          {
+            "title": "Find BD",
+            "text": "BD is the top of the big square between the small squares. BD = 32 cm − 6 cm − 9 cm = 17 cm."
+          },
+          {
+            "title": "Add the outside edges",
+            "text": "Each small square shows 2 whole sides and 2 parts of 1/2 a side. Go around the figure and add every edge. 12 + 6 + 17 + 9 + 18 + 18 + 9 + 23 + 32 + 26 + 6 + 12 = 188 cm."
+          },
+          {
+            "title": "Check",
+            "text": "Add the 3 square perimeters: 48 + 72 + 128 = 248 cm. Each overlap hides lines as long as its own perimeter. 4 × 6 = 24 cm and 4 × 9 = 36 cm. 248 − 24 − 36 = 188 cm, which is correct."
+          }
+        ],
+        "answerCheck": "The perimeter of the figure is 188 cm."
+      },
+      "zh-Hans": {
+        "strategy": "先求外框每一部分的长，再把所有外边相加。",
+        "steps": [
+          {
+            "title": "求重叠部分AB和CD",
+            "text": "大正方形的1个角在小正方形的中心。所以重叠部分是小正方形边长的1/2。AB = 12 cm ÷ 2 = 6 cm。CD = 18 cm ÷ 2 = 9 cm。"
+          },
+          {
+            "title": "求EF和GH",
+            "text": "18 cm的正方形盖住了大正方形右边的9 cm。EF = 32 cm − 9 cm = 23 cm。12 cm的正方形盖住了左边的6 cm。GH = 32 cm − 6 cm = 26 cm。"
+          },
+          {
+            "title": "求BD",
+            "text": "BD是大正方形上边在2个小正方形之间的部分。BD = 32 cm − 6 cm − 9 cm = 17 cm。"
+          },
+          {
+            "title": "把外边相加",
+            "text": "每个小正方形露出2条整边和2条半边。沿着图形走一圈，把每条边相加：12 + 6 + 17 + 9 + 18 + 18 + 9 + 23 + 32 + 26 + 6 + 12 = 188 cm。"
+          },
+          {
+            "title": "检查",
+            "text": "3个正方形的周长相加：48 + 72 + 128 = 248 cm。每个重叠部分藏起的线和它自己的周长一样长。4 × 6 = 24 cm，4 × 9 = 36 cm。248 − 24 − 36 = 188 cm，正确。"
+          }
+        ],
+        "answerCheck": "这个图形的周长是188 cm。"
+      }
+    }
   },
   {
     "id": 88,
     "topic": "Area and Perimeter",
-    "question": "The figure below is made up of 2 similar squares and 4 similar rectangles. Each square has side length 15 cm, and the figure’s total height is 33 cm. Find the perimeter of the figure.",
+    "question": "The figure is made up of 4 similar rectangles in a row with 2 similar squares resting on top of them. Each square has a side of 15 cm, the 2 squares together span exactly 3 of the rectangles, and the figure is 33 cm tall. Find the perimeter of the figure.",
     "answer": "146 cm",
     "model": "geometry",
-    "hint": "Label the known lengths on a sketch. Choose perimeter or area before calculating."
+    "hint": "Share the 2 square sides across the 3 rectangles they cover to get a rectangle's width. A rectangle's height is whatever the squares leave of the 33 cm.",
+    "questionZh": "下图由排成一行的 4 个相同长方形和压在它们上面的 2 个相同正方形组成。每个正方形边长 15 cm，2 个正方形合起来正好盖住其中 3 个长方形，图形总高 33 cm。求该图形的周长。",
+    "hintZh": "把 2 个正方形的边长分摊到它们盖住的 3 个长方形上，就得到长方形的宽。长方形的高是 33 cm 里正方形之外剩下的部分。",
+    "solution": {
+      "en": {
+        "strategy": "Find a rectangle's height and width, then add all the outside edges.",
+        "steps": [
+          {
+            "title": "Find AB",
+            "text": "AB is a rectangle's height. The figure is 33 cm tall and the square on top is 15 cm. AB = 33 cm − 15 cm = 18 cm."
+          },
+          {
+            "title": "Find CD",
+            "text": "CD is under the 2 squares side by side. CD = 2 × 15 cm = 30 cm."
+          },
+          {
+            "title": "Find BC",
+            "text": "The 30 cm covers 3 equal rectangles, so divide. BC = 30 cm ÷ 3 = 10 cm. This is a rectangle's width."
+          },
+          {
+            "title": "Find the perimeter",
+            "text": "Go around: top 30 cm, square side 15 cm, step 10 cm, right side 18 cm. Then bottom 10 cm and 30 cm, and left side 33 cm. 30 + 15 + 10 + 18 + 10 + 30 + 33 = 146 cm."
+          },
+          {
+            "title": "Check",
+            "text": "The top parts 30 + 10 = 40 cm match the bottom. The right parts 15 + 18 = 33 cm match the left. 2 × 40 + 2 × 33 = 146 cm."
+          }
+        ],
+        "answerCheck": "The perimeter of the figure is 146 cm."
+      },
+      "zh-Hans": {
+        "strategy": "先求长方形的高和宽，再把所有外边相加。",
+        "steps": [
+          {
+            "title": "求AB",
+            "text": "AB是长方形的高。图形高33 cm，上面的正方形高15 cm。AB = 33 cm − 15 cm = 18 cm。"
+          },
+          {
+            "title": "求CD",
+            "text": "CD在并排的2个正方形下面。CD = 2 × 15 cm = 30 cm。"
+          },
+          {
+            "title": "求BC",
+            "text": "30 cm正好是3个相同长方形的宽，所以用除法。BC = 30 cm ÷ 3 = 10 cm。这是1个长方形的宽。"
+          },
+          {
+            "title": "求周长",
+            "text": "沿着图形走一圈：上边30 cm，正方形右边15 cm，台阶10 cm，右边18 cm。再是下边10 cm和30 cm，左边33 cm。30 + 15 + 10 + 18 + 10 + 30 + 33 = 146 cm。"
+          },
+          {
+            "title": "检查",
+            "text": "上面的边30 + 10 = 40 cm，和下边一样长。右边15 + 18 = 33 cm，和左边一样长。2 × 40 + 2 × 33 = 146 cm。"
+          }
+        ],
+        "answerCheck": "这个图形的周长是146 cm。"
+      }
+    }
   },
   {
     "id": 89,
@@ -149,7 +1117,63 @@
     "question": "The length of a field is 2 times its breadth. The perimeter of the field is 162 m. What is the length of the field?",
     "answer": "54 m",
     "model": "geometry",
-    "hint": "Label the known lengths on a sketch. Choose perimeter or area before calculating."
+    "hint": "A perimeter holds 2 lengths and 2 breadths. With the length worth 2 times a breadth, the 162 m covers 6 equal units.",
+    "questionZh": "一块田地的长是宽的2倍，周长是162 m。这块田地的长是多少？",
+    "hintZh": "周长包含 2 条长和 2 条宽。长是宽的 2 倍，所以 162 m 一共是 6 等份。",
+    "solution": {
+      "en": {
+        "strategy": "Count the perimeter in breadth units, find 1 unit, then find the length.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "The perimeter is 2 lengths + 2 breadths. Draw each length as 2 units and each breadth as 1 unit."
+          },
+          {
+            "title": "Count the units",
+            "text": "2 lengths are 2 × 2 = 4 units. 2 breadths are 2 units. So 6 units → 162 m."
+          },
+          {
+            "title": "Find the breadth",
+            "text": "1 unit is 1 breadth. 1 unit → 162 m ÷ 6 = 27 m."
+          },
+          {
+            "title": "Find the length",
+            "text": "The length is 2 units. 2 units → 2 × 27 m = 54 m."
+          },
+          {
+            "title": "Check",
+            "text": "54 m + 27 m + 54 m + 27 m = 162 m, which is the perimeter. 54 = 2 × 27 too."
+          }
+        ],
+        "answerCheck": "The length of the field is 54 m."
+      },
+      "zh-Hans": {
+        "strategy": "先把周长看成几份宽，求出1份，再求长。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "周长 = 2条长 + 2条宽。每条长画成2份，每条宽画成1份。"
+          },
+          {
+            "title": "数份数",
+            "text": "2条长是2 × 2 = 4份。2条宽是2份。所以6份 → 162 m。"
+          },
+          {
+            "title": "求宽",
+            "text": "1份就是1条宽。1份 → 162 m ÷ 6 = 27 m。"
+          },
+          {
+            "title": "求长",
+            "text": "长是2份。2份 → 2 × 27 m = 54 m。"
+          },
+          {
+            "title": "检查",
+            "text": "54 m + 27 m + 54 m + 27 m = 162 m，正好是周长。而且54 = 2 × 27。"
+          }
+        ],
+        "answerCheck": "这块田地的长是54 m。"
+      }
+    }
   },
   {
     "id": 90,
@@ -157,7 +1181,63 @@
     "question": "The figure below shows a field. The length of the field is 3 times its breadth. The length is 24 m. It costs $8 per metre to put a fence around the field. How much will it cost to fence the entire field?",
     "answer": "$512",
     "model": "geometry",
-    "hint": "Label the known lengths on a sketch. Choose perimeter or area before calculating."
+    "hint": "Divide the 24 m length by 3 to get the breadth, add up all 4 sides for the fence, then charge $8 for every metre of it.",
+    "questionZh": "下图是一块田地。田地的长是宽的3倍，长为24 m。围这块田地的篱笆每米花费$8。围住整块田地要花多少钱？",
+    "hintZh": "用 24 m 的长除以 3 得到宽，把 4 条边加起来就是围栏的总长，再按每米 $8 计费。",
+    "solution": {
+      "en": {
+        "strategy": "Find the breadth, then the perimeter, then the cost of the fence.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw the length as 3 units and the breadth as 1 unit. The length is 24 m."
+          },
+          {
+            "title": "Find the breadth",
+            "text": "3 units → 24 m. 1 unit → 24 m ÷ 3 = 8 m. So the breadth is 8 m."
+          },
+          {
+            "title": "Find the perimeter",
+            "text": "The fence goes all around: length + breadth + length + breadth. 24 m + 8 m + 24 m + 8 m = 64 m."
+          },
+          {
+            "title": "Find the cost",
+            "text": "Each metre costs $8, so multiply. 64 × $8 = $512."
+          },
+          {
+            "title": "Check",
+            "text": "$512 ÷ $8 = 64 m of fence. 2 × 24 m + 2 × 8 m = 64 m, which is correct."
+          }
+        ],
+        "answerCheck": "It will cost $512 to fence the entire field."
+      },
+      "zh-Hans": {
+        "strategy": "先求宽，再求周长，最后求篱笆的费用。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "把长画成3份，宽画成1份。长是24 m。"
+          },
+          {
+            "title": "求宽",
+            "text": "3份 → 24 m。1份 → 24 m ÷ 3 = 8 m。所以宽是8 m。"
+          },
+          {
+            "title": "求周长",
+            "text": "篱笆围一圈：长 + 宽 + 长 + 宽。24 m + 8 m + 24 m + 8 m = 64 m。"
+          },
+          {
+            "title": "求费用",
+            "text": "每米$8，所以用乘法。64 × $8 = $512。"
+          },
+          {
+            "title": "检查",
+            "text": "$512 ÷ $8 = 64 m篱笆。2 × 24 m + 2 × 8 m = 64 m，正确。"
+          }
+        ],
+        "answerCheck": "围住整块田地要花$512。"
+      }
+    }
   },
   {
     "id": 91,
@@ -165,15 +1245,127 @@
     "question": "What is the most number of squares with sides of 3 cm that can be cut out from a rectangle measuring 16 cm by 9 cm?",
     "answer": "15 squares",
     "model": "geometry",
-    "hint": "Label the known lengths on a sketch. Choose perimeter or area before calculating."
+    "hint": "Offcuts cannot be pieced back into squares, so count how many whole 3 cm steps fit along the 16 cm side and along the 9 cm side, then multiply.",
+    "questionZh": "一块16 cm乘9 cm的长方形，最多能剪出多少个边长为3 cm的正方形？",
+    "hintZh": "边角料不能拼成正方形，所以分别看 16 cm 的边和 9 cm 的边上各能放下多少个完整的 3 cm，再把两个数相乘。",
+    "solution": {
+      "en": {
+        "strategy": "Count the whole squares along each side, then multiply.",
+        "steps": [
+          {
+            "title": "Squares along the 16 cm side",
+            "text": "Each square needs 3 cm. 5 squares use 5 × 3 = 15 cm. The last 1 cm is too short."
+          },
+          {
+            "title": "Squares along the 9 cm side",
+            "text": "9 cm ÷ 3 cm = 3. So there are 3 rows of squares."
+          },
+          {
+            "title": "Why offcuts do not help",
+            "text": "The offcut is a strip only 1 cm wide. Pieces cannot be joined to make a square."
+          },
+          {
+            "title": "Find the number of squares",
+            "text": "There are 3 rows with 5 squares in each row. 3 × 5 = 15."
+          },
+          {
+            "title": "Check",
+            "text": "15 squares fill 15 cm by 9 cm. Only a 1 cm by 9 cm strip is left. It is too thin for a 3 cm square."
+          }
+        ],
+        "answerCheck": "15 squares can be cut out from the rectangle."
+      },
+      "zh-Hans": {
+        "strategy": "先数每条边能放几个整正方形，再相乘。",
+        "steps": [
+          {
+            "title": "沿16 cm的边",
+            "text": "每个正方形要3 cm。5个正方形用5 × 3 = 15 cm。最后1 cm太短。"
+          },
+          {
+            "title": "沿9 cm的边",
+            "text": "9 cm ÷ 3 cm = 3。所以有3行正方形。"
+          },
+          {
+            "title": "为什么边角料没用",
+            "text": "剩下的是只有1 cm宽的长条。碎块不能拼成正方形。"
+          },
+          {
+            "title": "求正方形的个数",
+            "text": "有3行，每行5个正方形。3 × 5 = 15。"
+          },
+          {
+            "title": "检查",
+            "text": "15个正方形占满15 cm乘9 cm。只剩下1 cm乘9 cm的长条，太窄，剪不出3 cm的正方形。"
+          }
+        ],
+        "answerCheck": "这个长方形最多能剪出15个正方形。"
+      }
+    }
   },
   {
     "id": 92,
     "topic": "Area and Perimeter",
-    "question": "The figure below is made up of 2 similar rectangles and a square. The total length is 43 cm and the height is 9 cm. Find the total area of the 2 rectangles.",
+    "question": "The figure below is made up of 2 similar rectangles and a square, placed side by side in a row with the square on the left. The total length is 43 cm and the height is 9 cm. Find the total area of the 2 rectangles.",
     "answer": "306 cm²",
     "model": "geometry",
-    "hint": "Label the known lengths on a sketch. Choose perimeter or area before calculating."
+    "hint": "The square's side must match the 9 cm height, so remove it from 43 cm and split what is left between the 2 rectangles.",
+    "questionZh": "下图由2个同样的长方形和1个正方形组成，它们并排成一行，正方形在最左边。总长是43厘米，高是9厘米。求2个长方形的总面积。",
+    "hintZh": "正方形的边长就等于 9 cm 的高，所以从 43 cm 里减掉它，再把余下的长度平均分给 2 个长方形。",
+    "solution": {
+      "en": {
+        "strategy": "Find the square's side, then the length of the 2 rectangles, then their area.",
+        "steps": [
+          {
+            "title": "Find the square's side",
+            "text": "The square's side is the same as the height. So it is 9 cm."
+          },
+          {
+            "title": "Find the length of the 2 rectangles",
+            "text": "Take the square out of the total length. 43 cm − 9 cm = 34 cm."
+          },
+          {
+            "title": "See the shape",
+            "text": "Together the 2 rectangles make 1 long rectangle, 34 cm by 9 cm."
+          },
+          {
+            "title": "Find the total area",
+            "text": "Area = length × height. 34 cm × 9 cm = 306 cm²."
+          },
+          {
+            "title": "Check",
+            "text": "Each rectangle is 34 ÷ 2 = 17 cm long. 9 + 17 + 17 = 43 cm. 2 × 17 × 9 = 306 cm²."
+          }
+        ],
+        "answerCheck": "The total area of the 2 rectangles is 306 cm²."
+      },
+      "zh-Hans": {
+        "strategy": "先求正方形的边长，再求2个长方形合起来的长，最后求面积。",
+        "steps": [
+          {
+            "title": "求正方形的边长",
+            "text": "正方形的边长和高一样。所以是9厘米。"
+          },
+          {
+            "title": "求2个长方形合起来的长",
+            "text": "从总长里去掉正方形。43厘米 − 9厘米 = 34厘米。"
+          },
+          {
+            "title": "看图形",
+            "text": "2个长方形合起来是1个长34厘米、宽9厘米的长方形。"
+          },
+          {
+            "title": "求总面积",
+            "text": "面积 = 长 × 高。34厘米 × 9厘米 = 306平方厘米。"
+          },
+          {
+            "title": "检查",
+            "text": "每个长方形长34 ÷ 2 = 17厘米。9 + 17 + 17 = 43厘米。2 × 17 × 9 = 306平方厘米。"
+          }
+        ],
+        "answerCheck": "2个长方形的总面积是306平方厘米。"
+      }
+    }
   },
   {
     "id": 93,
@@ -181,7 +1373,55 @@
     "question": "A wire is cut and bent to form 5 similar rectangles. The length of each rectangle is 2 times its breadth. The length of a rectangle is 24 cm. What is the original length of the wire?",
     "answer": "360 cm",
     "model": "geometry",
-    "hint": "Label the known lengths on a sketch. Choose perimeter or area before calculating."
+    "hint": "The breadth is the 24 cm length divided by 2. Find the wire needed around a single rectangle, then remember the wire made 5 of them.",
+    "questionZh": "一根铁丝被剪断并弯成5个相似的长方形。每个长方形的长是宽的2倍，长为24 cm。这根铁丝原来的长度是多少？",
+    "hintZh": "宽等于 24 cm 的长除以 2。先算出围成 1 个长方形所需的铁丝长度，再记得一共围了 5 个。",
+    "solution": {
+      "en": {
+        "strategy": "Find the perimeter of 1 rectangle, then the wire for 5 rectangles.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Perimeter = 2 lengths + 2 breadths. The length is 2 times the breadth. So 2 breadths make 1 length."
+          },
+          {
+            "title": "Find the perimeter of 1 rectangle",
+            "text": "So the perimeter is 3 lengths. 3 × 24 cm = 72 cm."
+          },
+          {
+            "title": "Find the length of the wire",
+            "text": "The wire made 5 such rectangles, so multiply. 5 × 72 cm = 360 cm."
+          },
+          {
+            "title": "Check",
+            "text": "The breadth is 24 cm ÷ 2 = 12 cm. 24 + 12 + 24 + 12 = 72 cm. 5 × 72 cm = 360 cm."
+          }
+        ],
+        "answerCheck": "The length of the wire is 360 cm."
+      },
+      "zh-Hans": {
+        "strategy": "先求1个长方形的周长，再求5个长方形用的铁丝。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "周长 = 2条长 + 2条宽。长是宽的2倍。所以2条宽等于1条长。"
+          },
+          {
+            "title": "求1个长方形的周长",
+            "text": "所以周长是3条长。3 × 24 cm = 72 cm。"
+          },
+          {
+            "title": "求铁丝的长",
+            "text": "铁丝做成了5个这样的长方形，所以用乘法。5 × 72 cm = 360 cm。"
+          },
+          {
+            "title": "检查",
+            "text": "宽是24 cm ÷ 2 = 12 cm。24 + 12 + 24 + 12 = 72 cm。5 × 72 cm = 360 cm。"
+          }
+        ],
+        "answerCheck": "这根铁丝原来长360 cm。"
+      }
+    }
   },
   {
     "id": 94,
@@ -189,7 +1429,63 @@
     "question": "A square with side 15 m and a rectangle measuring 18 m by 5 m are formed by using 1/2 a piece of wire. What is the length of the whole piece of wire?",
     "answer": "212 m",
     "model": "geometry",
-    "hint": "Label the known lengths on a sketch. Choose perimeter or area before calculating."
+    "hint": "Add the distance around the square to the distance around the rectangle. That total is only 1/2 the wire, so double it.",
+    "questionZh": "用一根铁丝的1/2做成了一个边长为15 m的正方形和一个18 m乘5 m的长方形。这整根铁丝的长度是多少？",
+    "hintZh": "把正方形一圈的长度和长方形一圈的长度相加。这个和只是整根铁丝的 1/2，所以还要再乘以 2。",
+    "solution": {
+      "en": {
+        "strategy": "Find both perimeters, add them, then double for the whole wire.",
+        "steps": [
+          {
+            "title": "Find the perimeter of the square",
+            "text": "A square has 4 equal sides. 4 × 15 m = 60 m."
+          },
+          {
+            "title": "Find the perimeter of the rectangle",
+            "text": "Add all 4 sides. 18 m + 5 m + 18 m + 5 m = 46 m."
+          },
+          {
+            "title": "Find 1/2 of the wire",
+            "text": "Both shapes use 1/2 of the wire, so add. 60 m + 46 m = 106 m."
+          },
+          {
+            "title": "Find the whole wire",
+            "text": "106 m is only 1/2 of the wire, so double it. 2 × 106 m = 212 m."
+          },
+          {
+            "title": "Check",
+            "text": "1/2 of 212 m is 212 ÷ 2 = 106 m. 106 m − 60 m = 46 m for the rectangle, which is correct."
+          }
+        ],
+        "answerCheck": "The length of the whole piece of wire is 212 m."
+      },
+      "zh-Hans": {
+        "strategy": "先求2个图形的周长，相加后再乘2得到整根铁丝。",
+        "steps": [
+          {
+            "title": "求正方形的周长",
+            "text": "正方形有4条相等的边。4 × 15 m = 60 m。"
+          },
+          {
+            "title": "求长方形的周长",
+            "text": "把4条边相加。18 m + 5 m + 18 m + 5 m = 46 m。"
+          },
+          {
+            "title": "求铁丝的1/2",
+            "text": "2个图形用了铁丝的1/2，所以相加。60 m + 46 m = 106 m。"
+          },
+          {
+            "title": "求整根铁丝",
+            "text": "106 m只是铁丝的1/2，所以乘2。2 × 106 m = 212 m。"
+          },
+          {
+            "title": "检查",
+            "text": "212 m的1/2是212 ÷ 2 = 106 m。106 m − 60 m = 46 m，正好是长方形的周长，正确。"
+          }
+        ],
+        "answerCheck": "这整根铁丝长212 m。"
+      }
+    }
   },
   {
     "id": 95,
@@ -197,15 +1493,119 @@
     "question": "A room measuring 12 m by 9 m is to be tiled. If it costs $6 per square metre to tile the room, what is the total cost of tiling the room?",
     "answer": "$648",
     "model": "geometry",
-    "hint": "Label the known lengths on a sketch. Choose perimeter or area before calculating."
+    "hint": "Tiling is priced by area, so multiply the 2 room measurements together before applying the rate of $6 per square metre.",
+    "questionZh": "一个12 m乘9 m的房间要铺瓷砖。如果铺瓷砖每平方米花费$6，铺完这个房间总共要花多少钱？",
+    "hintZh": "铺瓷砖按面积计价，先把房间的 2 个边长相乘求出面积，再按每平方米 $6 计算。",
+    "solution": {
+      "en": {
+        "strategy": "Find the area of the room, then multiply by $6.",
+        "steps": [
+          {
+            "title": "Know what to find",
+            "text": "Tiling covers the floor. So the cost depends on the area."
+          },
+          {
+            "title": "Find the area of the room",
+            "text": "Area = length × breadth. 12 m × 9 m = 108 m²."
+          },
+          {
+            "title": "Find the total cost",
+            "text": "Each square metre costs $6, so multiply. 108 × $6 = $648."
+          },
+          {
+            "title": "Check",
+            "text": "$648 ÷ $6 = 108 square metres. 108 = 12 × 9, which is correct."
+          }
+        ],
+        "answerCheck": "The total cost of tiling the room is $648."
+      },
+      "zh-Hans": {
+        "strategy": "先求房间的面积，再乘$6。",
+        "steps": [
+          {
+            "title": "想想要求什么",
+            "text": "瓷砖铺满地面。所以费用要看面积。"
+          },
+          {
+            "title": "求房间的面积",
+            "text": "面积 = 长 × 宽。12 m × 9 m = 108 m²。"
+          },
+          {
+            "title": "求总费用",
+            "text": "每平方米$6，所以用乘法。108 × $6 = $648。"
+          },
+          {
+            "title": "检查",
+            "text": "$648 ÷ $6 = 108平方米。108 = 12 × 9，正确。"
+          }
+        ],
+        "answerCheck": "铺完这个房间总共要花$648。"
+      }
+    }
   },
   {
     "id": 96,
     "topic": "Area and Perimeter",
-    "question": "After Jeffrey had given 90 sweets to Adeline, she had 270 sweets and he had 140 sweets. (a) How many sweets did Jeffrey have at 1st? (b) How many more sweets did Jeffrey have than Adeline at 1st?",
+    "question": "After Jeffrey had given 90 sweets to Adeline, she had 270 sweets and he had 140 sweets. (a) How many sweets did Jeffrey have at first? (b) How many more sweets did Jeffrey have than Adeline at first?",
     "answer": "(a) 230 sweets; (b) 50 sweets",
     "model": "geometry",
-    "hint": "Label the known lengths on a sketch. Choose perimeter or area before calculating."
+    "hint": "Rewind the gift: put the 90 sweets back onto Jeffrey's pile and take them off Adeline's, then compare the 2 starting piles.",
+    "questionZh": "杰弗里给了阿德琳90颗糖后，阿德琳有270颗糖，杰弗里有140颗糖。(a) 杰弗里原来有多少颗糖？(b) 原来杰弗里比阿德琳多多少颗糖？",
+    "hintZh": "把这次赠送倒回去：把 90 颗糖还给杰弗里，从阿德琳那里拿走，然后比较两人最初的糖数。",
+    "solution": {
+      "en": {
+        "strategy": "Undo the gift to find each person's sweets at first, then compare.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw Jeffrey's bar: 140 now, plus 90 given to Adeline. Draw Adeline's bar: 270 now, with 90 from Jeffrey."
+          },
+          {
+            "title": "Find Jeffrey's sweets at first",
+            "text": "He gave away 90 sweets, so add them back. 140 + 90 = 230."
+          },
+          {
+            "title": "Find Adeline's sweets at first",
+            "text": "She got 90 sweets from him, so take them away. 270 − 90 = 180."
+          },
+          {
+            "title": "Find the difference at first",
+            "text": "To find how many more, subtract. 230 − 180 = 50."
+          },
+          {
+            "title": "Check",
+            "text": "After the gift, Jeffrey has 230 − 90 = 140 and Adeline has 180 + 90 = 270. Both match the question."
+          }
+        ],
+        "answerCheck": "(a) Jeffrey had 230 sweets at first. (b) He had 50 more sweets than Adeline at first."
+      },
+      "zh-Hans": {
+        "strategy": "把送出的糖还回去，求2人原来的糖，再比较。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画杰弗里的线段：现在140颗，再加送给阿德琳的90颗。画阿德琳的线段：现在270颗，其中90颗来自杰弗里。"
+          },
+          {
+            "title": "求杰弗里原来的糖",
+            "text": "他送出了90颗，所以加回来。140 + 90 = 230。"
+          },
+          {
+            "title": "求阿德琳原来的糖",
+            "text": "她从杰弗里那里得到90颗，所以减去。270 − 90 = 180。"
+          },
+          {
+            "title": "求原来相差多少",
+            "text": "求多多少，用减法。230 − 180 = 50。"
+          },
+          {
+            "title": "检查",
+            "text": "送糖后，杰弗里有230 − 90 = 140颗，阿德琳有180 + 90 = 270颗。都和题目相符。"
+          }
+        ],
+        "answerCheck": "(a) 杰弗里原来有230颗糖。(b) 原来杰弗里比阿德琳多50颗糖。"
+      }
+    }
   },
   {
     "id": 97,
@@ -213,7 +1613,63 @@
     "question": "Sandra had $45.80. She spent all her money on a photo frame and 2 books. A book cost $3.80 less than the photo frame. (a) How much was a book? (b) How much was the photo frame?",
     "answer": "(a) $14; (b) $17.80",
     "model": "geometry",
-    "hint": "Solve part (a) first and use that result to check part (b)."
+    "hint": "If both books cost as much as the frame, the bill would rise by $3.80 for each of them; divide that raised total by 3 to price the frame.",
+    "questionZh": "桑德拉有$45.80。她把所有的钱都花在一个相框和2本书上。一本书比相框便宜$3.80。(a) 一本书多少钱？(b) 相框多少钱？",
+    "hintZh": "假设 2 本书都和相框一样贵，总额就要各加 $3.80；把加大后的总额除以 3 就得到相框的价钱。",
+    "solution": {
+      "en": {
+        "strategy": "Take away the extra $3.80 to get 3 equal units, find 1 book, then the frame.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 unit for each book. The frame is 1 unit and $3.80 more. All together they make $45.80."
+          },
+          {
+            "title": "Find the value of 3 units",
+            "text": "Take away the extra $3.80. Then 3 equal units are left. $45.80 − $3.80 = $42."
+          },
+          {
+            "title": "Find the cost of a book",
+            "text": "3 units → $42. 1 unit → $42 ÷ 3 = $14."
+          },
+          {
+            "title": "Find the cost of the photo frame",
+            "text": "The frame costs $3.80 more than a book, so add. $14 + $3.80 = $17.80."
+          },
+          {
+            "title": "Check",
+            "text": "$14 + $14 + $17.80 = $45.80, which is all her money. $17.80 − $14 = $3.80 too."
+          }
+        ],
+        "answerCheck": "(a) A book was $14. (b) The photo frame was $17.80."
+      },
+      "zh-Hans": {
+        "strategy": "先去掉多出的$3.80得到3个相等的单位，求出1本书，再求相框。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "每本书画1份。相框是1份再多$3.80。全部合起来是$45.80。"
+          },
+          {
+            "title": "求3份的钱",
+            "text": "去掉多出的$3.80，剩下3个相等的份。$45.80 − $3.80 = $42。"
+          },
+          {
+            "title": "求1本书的价钱",
+            "text": "3份 → $42。1份 → $42 ÷ 3 = $14。"
+          },
+          {
+            "title": "求相框的价钱",
+            "text": "相框比1本书贵$3.80，所以用加法。$14 + $3.80 = $17.80。"
+          },
+          {
+            "title": "检查",
+            "text": "$14 + $14 + $17.80 = $45.80，正好是她所有的钱。而且$17.80 − $14 = $3.80。"
+          }
+        ],
+        "answerCheck": "(a) 1本书$14。(b) 相框$17.80。"
+      }
+    }
   },
   {
     "id": 98,
@@ -221,7 +1677,71 @@
     "question": "210 children were grouped into 3 teams. If there were 4 times as many boys as girls in each team, (a) how many girls were there altogether? (b) how many boys were there altogether?",
     "answer": "(a) 42 girls; (b) 168 boys",
     "model": "geometry",
-    "hint": "Solve part (a) first and use that result to check part (b)."
+    "hint": "Split 210 among the 3 teams, then treat a team as 5 equal units because the boys make up 4 of them.",
+    "questionZh": "210个孩子被分成3个小组。如果每个小组中男孩的数量是女孩的4倍，(a) 一共有多少个女孩？(b) 一共有多少个男孩？",
+    "hintZh": "先把 210 平均分给 3 个队，再把每队看成 5 等份，因为男生占其中的 4 份。",
+    "solution": {
+      "en": {
+        "strategy": "Find the children in 1 team, then the girls in 1 team, then the totals.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Split 210 into 3 equal teams. In each team, draw 1 unit for girls and 4 units for boys."
+          },
+          {
+            "title": "Find the children in a team",
+            "text": "The 3 teams are equal, so divide. 210 ÷ 3 = 70."
+          },
+          {
+            "title": "Find the girls in a team",
+            "text": "Each team has 1 + 4 = 5 units. 5 units → 70. 1 unit → 70 ÷ 5 = 14 girls."
+          },
+          {
+            "title": "Find the total number of girls",
+            "text": "Each of the 3 teams has 14 girls. 3 × 14 = 42."
+          },
+          {
+            "title": "Find the total number of boys",
+            "text": "The rest of the children are boys. 210 − 42 = 168."
+          },
+          {
+            "title": "Check",
+            "text": "4 × 42 = 168, so there are 4 times as many boys. 42 + 168 = 210, which is correct."
+          }
+        ],
+        "answerCheck": "(a) There were 42 girls altogether. (b) There were 168 boys altogether."
+      },
+      "zh-Hans": {
+        "strategy": "先求1个小组的人数，再求1个小组的女孩，最后求总数。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "把210平均分成3个小组。每个小组里，女孩画1份，男孩画4份。"
+          },
+          {
+            "title": "求每个小组的人数",
+            "text": "3个小组人数相等，所以用除法。210 ÷ 3 = 70。"
+          },
+          {
+            "title": "求每个小组的女孩",
+            "text": "每个小组有1 + 4 = 5份。5份 → 70。1份 → 70 ÷ 5 = 14个女孩。"
+          },
+          {
+            "title": "求女孩总数",
+            "text": "3个小组每组14个女孩。3 × 14 = 42。"
+          },
+          {
+            "title": "求男孩总数",
+            "text": "其余的孩子都是男孩。210 − 42 = 168。"
+          },
+          {
+            "title": "检查",
+            "text": "4 × 42 = 168，男孩是女孩的4倍。42 + 168 = 210，正确。"
+          }
+        ],
+        "answerCheck": "(a) 一共有42个女孩。(b) 一共有168个男孩。"
+      }
+    }
   },
   {
     "id": 99,
@@ -229,7 +1749,71 @@
     "question": "455 cookies are shared equally among 2 girls and 3 boys. Each girl gets 2 times as many cookies as each boy. (a) How many cookies do the girls get altogether? (b) How many cookies do the boys get altogether?",
     "answer": "(a) 260 cookies; (b) 195 cookies",
     "model": "geometry",
-    "hint": "Solve part (a) first and use that result to check part (b)."
+    "hint": "Let a boy's share be a unit; a girl's is 2 units, so the 455 cookies split into 7 units altogether.",
+    "questionZh": "455块饼干分给2个女孩和3个男孩。每个女孩得到的饼干数是每个男孩的2倍。(a) 女孩一共得到多少块饼干？(b) 男孩一共得到多少块饼干？",
+    "hintZh": "把 1 个男孩分到的看作 1 份，每个女孩就是 2 份，所以 455 块饼干一共分成 7 份。",
+    "solution": {
+      "en": {
+        "strategy": "Count the units, find 1 unit, then find the girls' and boys' cookies.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 unit for each boy. Each girl gets 2 times as much, so draw 2 units for each girl."
+          },
+          {
+            "title": "Count the units",
+            "text": "2 girls are 2 × 2 = 4 units. 3 boys are 3 units. 4 + 3 = 7 units."
+          },
+          {
+            "title": "Find the cookies each boy gets",
+            "text": "7 units → 455. 1 unit → 455 ÷ 7 = 65."
+          },
+          {
+            "title": "Find the girls' cookies",
+            "text": "The girls have 4 units. 4 units → 4 × 65 = 260."
+          },
+          {
+            "title": "Find the boys' cookies",
+            "text": "The boys have 3 units. 3 units → 3 × 65 = 195."
+          },
+          {
+            "title": "Check",
+            "text": "260 + 195 = 455. Each girl gets 260 ÷ 2 = 130 = 2 × 65, which is correct."
+          }
+        ],
+        "answerCheck": "(a) The girls get 260 cookies altogether. (b) The boys get 195 cookies altogether."
+      },
+      "zh-Hans": {
+        "strategy": "先数份数，求出1份，再求女孩和男孩的饼干。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "每个男孩画1份。每个女孩得到的是男孩的2倍，所以每个女孩画2份。"
+          },
+          {
+            "title": "数份数",
+            "text": "2个女孩是2 × 2 = 4份。3个男孩是3份。4 + 3 = 7份。"
+          },
+          {
+            "title": "求每个男孩的饼干",
+            "text": "7份 → 455。1份 → 455 ÷ 7 = 65。"
+          },
+          {
+            "title": "求女孩的饼干",
+            "text": "女孩有4份。4份 → 4 × 65 = 260。"
+          },
+          {
+            "title": "求男孩的饼干",
+            "text": "男孩有3份。3份 → 3 × 65 = 195。"
+          },
+          {
+            "title": "检查",
+            "text": "260 + 195 = 455。每个女孩得到260 ÷ 2 = 130 = 2 × 65，正确。"
+          }
+        ],
+        "answerCheck": "(a) 女孩一共得到260块饼干。(b) 男孩一共得到195块饼干。"
+      }
+    }
   },
   {
     "id": 100,
@@ -237,7 +1821,63 @@
     "question": "There were 480 apples and oranges in a box. The number of oranges was 2 times the number of apples in the box. (a) How many apples were there? (b) How many oranges were there?",
     "answer": "(a) 160 apples; (b) 320 oranges",
     "model": "geometry",
-    "hint": "Solve part (a) first and use that result to check part (b)."
+    "hint": "Apples are the smaller group, so call them a unit and the oranges 2 units; 480 fills 3 units in total.",
+    "questionZh": "一个盒子里有480个苹果和橙子。橙子的数量是盒中苹果数量的2倍。(a) 有多少个苹果？(b) 有多少个橙子？",
+    "hintZh": "苹果是较少的那一组，把它看作 1 份，橙子就是 2 份；480 一共是 3 份。",
+    "solution": {
+      "en": {
+        "strategy": "Count the units, find 1 unit for the apples, then find the oranges.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 unit for the apples. Oranges are 2 times as many, so draw 2 units."
+          },
+          {
+            "title": "Count the units",
+            "text": "1 unit + 2 units = 3 units. 3 units → 480."
+          },
+          {
+            "title": "Find the number of apples",
+            "text": "1 unit → 480 ÷ 3 = 160. The apples are 1 unit, so there are 160."
+          },
+          {
+            "title": "Find the number of oranges",
+            "text": "The oranges are 2 units. 2 units → 2 × 160 = 320."
+          },
+          {
+            "title": "Check",
+            "text": "160 + 320 = 480 fruits. 320 = 2 × 160, which is correct."
+          }
+        ],
+        "answerCheck": "(a) There were 160 apples. (b) There were 320 oranges."
+      },
+      "zh-Hans": {
+        "strategy": "先数份数，求出苹果的1份，再求橙子。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "苹果画1份。橙子是苹果的2倍，所以画2份。"
+          },
+          {
+            "title": "数份数",
+            "text": "1份 + 2份 = 3份。3份 → 480。"
+          },
+          {
+            "title": "求苹果的数量",
+            "text": "1份 → 480 ÷ 3 = 160。苹果是1份，所以有160个。"
+          },
+          {
+            "title": "求橙子的数量",
+            "text": "橙子是2份。2份 → 2 × 160 = 320。"
+          },
+          {
+            "title": "检查",
+            "text": "160 + 320 = 480个水果。320 = 2 × 160，正确。"
+          }
+        ],
+        "answerCheck": "(a) 有160个苹果。(b) 有320个橙子。"
+      }
+    }
   },
   {
     "id": 101,
@@ -245,6 +1885,62 @@
     "question": "A rectangular plot of land measures 45 m by 9 m. A swimming pool with area 250 m² covers a portion of the land. A square grass patch with side 8 m covers another portion. What is the area of the land that is not covered by the swimming pool and grass patch?",
     "answer": "91 m²",
     "model": "geometry",
-    "hint": "Find each covered area, then subtract from the total area."
+    "hint": "Work out the whole plot's area, then the grass patch's area from its 8 m side, and take both covered pieces away.",
+    "questionZh": "一块长方形土地为45 m乘9 m。一个面积为250 m²的游泳池覆盖了其中一部分，一块边长为8 m的正方形草地覆盖了另一部分。没有被游泳池和草地覆盖的土地面积是多少？",
+    "hintZh": "先算出整块地的面积，再用 8 m 的边长算出草地的面积，然后把泳池和草地这两块都减掉。",
+    "solution": {
+      "en": {
+        "strategy": "Find the area of the plot and the grass patch, then take away both covered parts.",
+        "steps": [
+          {
+            "title": "Find the area of the plot",
+            "text": "The plot is a rectangle. Area = length × breadth. 45 m × 9 m = 405 m²."
+          },
+          {
+            "title": "Find the area of the grass patch",
+            "text": "The grass patch is a square with side 8 m. 8 m × 8 m = 64 m²."
+          },
+          {
+            "title": "Take away the swimming pool",
+            "text": "The pool covers 250 m² of the plot, so subtract. 405 m² − 250 m² = 155 m²."
+          },
+          {
+            "title": "Take away the grass patch",
+            "text": "The grass covers 64 m² more, so subtract again. 155 m² − 64 m² = 91 m²."
+          },
+          {
+            "title": "Check",
+            "text": "Add the 3 parts back: 91 m² + 250 m² + 64 m² = 405 m². That is the whole plot."
+          }
+        ],
+        "answerCheck": "91 m² of the land is not covered by the swimming pool and grass patch."
+      },
+      "zh-Hans": {
+        "strategy": "先求土地和草地的面积，再减去2块被覆盖的部分。",
+        "steps": [
+          {
+            "title": "求土地的面积",
+            "text": "土地是长方形。面积 = 长 × 宽。45 m × 9 m = 405 m²。"
+          },
+          {
+            "title": "求草地的面积",
+            "text": "草地是边长8 m的正方形。8 m × 8 m = 64 m²。"
+          },
+          {
+            "title": "减去游泳池",
+            "text": "游泳池覆盖了250 m²，所以用减法。405 m² − 250 m² = 155 m²。"
+          },
+          {
+            "title": "减去草地",
+            "text": "草地又覆盖了64 m²，所以再减。155 m² − 64 m² = 91 m²。"
+          },
+          {
+            "title": "检查",
+            "text": "把3部分加回去：91 m² + 250 m² + 64 m² = 405 m²。正好是整块土地。"
+          }
+        ],
+        "answerCheck": "没有被游泳池和草地覆盖的土地面积是91 m²。"
+      }
+    }
   }
 ]

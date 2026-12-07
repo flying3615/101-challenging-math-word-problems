@@ -5,7 +5,55 @@
     "question": "The sum of 3 numbers is 1305. The 1st number is 360. The 2nd number is 2 times the 1st number. What is the 3rd number?",
     "answer": "225",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Build the 2nd number from 360 before anything else, then take both known numbers away from 1305.",
+    "questionZh": "3个数的和是1305。第1个数是360。第2个数是第1个数的2倍。第3个数是多少？",
+    "hintZh": "先用 360 算出第 2 个数，再把这 2 个已知的数从 1305 中减去。",
+    "solution": {
+      "en": {
+        "strategy": "Find the 1st and 2nd numbers together, then take them away from 1305.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 bar for 1305. The 1st number is 1 part of 360. The 2nd number is 2 parts of 360. The 3rd number is the rest."
+          },
+          {
+            "title": "Find the 1st and 2nd numbers together",
+            "text": "1 part + 2 parts = 3 parts of 360. So 3 × 360 = 1080."
+          },
+          {
+            "title": "Find the 3rd number",
+            "text": "The 3rd number is what is left of 1305. 1305 − 1080 = 225."
+          },
+          {
+            "title": "Check",
+            "text": "The 2nd number is 2 × 360 = 720. 360 + 720 + 225 = 1305, which is correct."
+          }
+        ],
+        "answerCheck": "The 3rd number is 225."
+      },
+      "zh-Hans": {
+        "strategy": "先求第1个数和第2个数的和，再从1305中减去它。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1条线段表示1305。第1个数是1段360。第2个数是2段360。第3个数是剩下的部分。"
+          },
+          {
+            "title": "求第1个数和第2个数的和",
+            "text": "1段 + 2段 = 3段360。所以3 × 360 = 1080。"
+          },
+          {
+            "title": "求第3个数",
+            "text": "第3个数是1305剩下的部分。1305 − 1080 = 225。"
+          },
+          {
+            "title": "检查",
+            "text": "第2个数是2 × 360 = 720。360 + 720 + 225 = 1305，正确。"
+          }
+        ],
+        "answerCheck": "第3个数是225。"
+      }
+    }
   },
   {
     "id": 2,
@@ -13,7 +61,55 @@
     "question": "Mary had 129 apples. Tom had 127 more apples than Mary. Linda had 195 more apples than Tom. How many more apples did Linda have than Mary?",
     "answer": "322 apples",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Linda's lead over Mary is Tom's lead plus Linda's lead over Tom. Add the 2 gaps; you never need Linda's total.",
+    "questionZh": "玛丽有129个苹果。汤姆比玛丽多127个苹果。琳达比汤姆多195个苹果。琳达比玛丽多多少个苹果？",
+    "hintZh": "琳达比玛丽多的部分，等于汤姆多出的部分加上琳达比汤姆多的部分。把这 2 个差相加即可，完全不必算出琳达的总数。",
+    "solution": {
+      "en": {
+        "strategy": "Add Tom's extra apples over Mary and Linda's extra apples over Tom.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw a bar for Mary. Tom's bar is 127 longer. Linda's bar is 195 longer than Tom's."
+          },
+          {
+            "title": "Look at the gap",
+            "text": "Linda's bar is longer than Mary's by both extra pieces. They are 127 and 195."
+          },
+          {
+            "title": "Find how many more Linda had",
+            "text": "Add the 2 extra pieces. 127 + 195 = 322."
+          },
+          {
+            "title": "Check",
+            "text": "Tom had 129 + 127 = 256. Linda had 256 + 195 = 451. 451 − 129 = 322, which is correct."
+          }
+        ],
+        "answerCheck": "Linda had 322 more apples than Mary."
+      },
+      "zh-Hans": {
+        "strategy": "把汤姆比玛丽多的苹果和琳达比汤姆多的苹果加起来。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1条线段表示玛丽。汤姆的线段长127。琳达的线段比汤姆的长195。"
+          },
+          {
+            "title": "看相差的部分",
+            "text": "琳达的线段比玛丽的多出2段。它们是127和195。"
+          },
+          {
+            "title": "求琳达多多少",
+            "text": "把多出的2段加起来。127 + 195 = 322。"
+          },
+          {
+            "title": "检查",
+            "text": "汤姆有129 + 127 = 256个。琳达有256 + 195 = 451个。451 − 129 = 322，正确。"
+          }
+        ],
+        "answerCheck": "琳达比玛丽多322个苹果。"
+      }
+    }
   },
   {
     "id": 3,
@@ -21,15 +117,127 @@
     "question": "Jacob had 2 times as many marbles as Jerry. Kenny had 3 times as many marbles as Jacob. They had 846 marbles altogether. How many more marbles did Kenny have than Jerry?",
     "answer": "470 marbles",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Let Jerry be 1 unit; Jacob is 2 units and Kenny is 6 units, so 846 covers 9 units. The question asks only for the gap of 5 units.",
+    "questionZh": "雅各布的弹珠数是杰瑞的2倍。肯尼的弹珠数是雅各布的3倍。他们一共有846颗弹珠。肯尼比杰瑞多多少颗弹珠？",
+    "hintZh": "把杰瑞当作 1 份，雅各布是 2 份，肯尼是 6 份，846 就是 9 份。题目只问相差的 5 份。",
+    "solution": {
+      "en": {
+        "strategy": "Find 1 unit for Jerry, then find the 5 units Kenny has more than Jerry.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Jerry has 1 unit. Jacob has 2 times as many, so 2 units. Kenny has 3 times Jacob, so 3 × 2 = 6 units."
+          },
+          {
+            "title": "Count the units",
+            "text": "Altogether there are 1 + 2 + 6 = 9 units. 9 units → 846 marbles."
+          },
+          {
+            "title": "Find 1 unit",
+            "text": "Share 846 equally among the 9 units. 1 unit → 846 ÷ 9 = 94."
+          },
+          {
+            "title": "Compare Kenny and Jerry",
+            "text": "Kenny has 6 units and Jerry has 1 unit. The gap is 6 − 1 = 5 units. 5 × 94 = 470."
+          },
+          {
+            "title": "Check",
+            "text": "Jerry has 94. Jacob has 2 × 94 = 188. Kenny has 6 × 94 = 564. 94 + 188 + 564 = 846. 564 − 94 = 470, which is correct."
+          }
+        ],
+        "answerCheck": "Kenny had 470 more marbles than Jerry."
+      },
+      "zh-Hans": {
+        "strategy": "先求杰瑞的1份，再求肯尼比杰瑞多的5份。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "杰瑞是1份。雅各布是杰瑞的2倍，所以是2份。肯尼是雅各布的3倍，所以是3 × 2 = 6份。"
+          },
+          {
+            "title": "数份数",
+            "text": "一共有1 + 2 + 6 = 9份。9份 → 846颗弹珠。"
+          },
+          {
+            "title": "求1份",
+            "text": "把846平均分成9份。1份 → 846 ÷ 9 = 94。"
+          },
+          {
+            "title": "比较肯尼和杰瑞",
+            "text": "肯尼有6份，杰瑞有1份。相差6 − 1 = 5份。5 × 94 = 470。"
+          },
+          {
+            "title": "检查",
+            "text": "杰瑞有94颗。雅各布有2 × 94 = 188颗。肯尼有6 × 94 = 564颗。94 + 188 + 564 = 846。564 − 94 = 470，正确。"
+          }
+        ],
+        "answerCheck": "肯尼比杰瑞多470颗弹珠。"
+      }
+    }
   },
   {
     "id": 4,
     "topic": "The Four Operations of Whole Numbers",
-    "question": "There were 5 times as many strawberries as blueberries in a container. Joel ate 1/2 of the strawberries and 120 strawberries were left in the container. How many strawberries and blueberries were in the container at 1st?",
+    "question": "There were 5 times as many strawberries as blueberries in a container. Joel ate 1/2 of the number of strawberries and 120 strawberries were left in the container. How many strawberries and blueberries were in the container at first?",
     "answer": "288 strawberries and blueberries",
     "model": "bar-change",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "The 120 left are the uneaten 1/2, so double them to rebuild the strawberry bar. That bar holds 5 equal units, and the blueberry bar is 1 such unit.",
+    "questionZh": "盒子里草莓的数量是蓝莓的5倍。乔尔吃掉了草莓数量的1/2，盒子里还剩120颗草莓。盒子里原来一共有多少颗草莓和蓝莓？",
+    "hintZh": "剩下的 120 个是没被吃掉的 1/2，把它加倍就能还原草莓那条。草莓那条有 5 等份，蓝莓那条正好是其中 1 份。",
+    "solution": {
+      "en": {
+        "strategy": "Find all the strawberries, then the blueberries, then add them.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw a strawberry bar of 5 units. Draw a blueberry bar of 1 unit. Joel ate 1/2 of the strawberries."
+          },
+          {
+            "title": "Find all the strawberries",
+            "text": "120 strawberries were left, so 120 is the other 1/2. All the strawberries are 2 × 120 = 240."
+          },
+          {
+            "title": "Find the blueberries",
+            "text": "The strawberries are 5 units, so 5 units → 240. 1 unit → 240 ÷ 5 = 48 blueberries."
+          },
+          {
+            "title": "Find the total at first",
+            "text": "Add the blueberries and the strawberries. 48 + 240 = 288."
+          },
+          {
+            "title": "Check",
+            "text": "5 × 48 = 240, so there were 5 times as many strawberries. Joel ate 1/2 of 240, so 120 were left."
+          }
+        ],
+        "answerCheck": "There were 288 strawberries and blueberries at first."
+      },
+      "zh-Hans": {
+        "strategy": "先求草莓的总数，再求蓝莓，最后把它们加起来。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1条表示草莓的线段，分成5份。画1条表示蓝莓的线段，是1份。乔尔吃掉了草莓的1/2。"
+          },
+          {
+            "title": "求草莓的总数",
+            "text": "还剩120颗草莓，所以120是另外的1/2。草莓一共有2 × 120 = 240颗。"
+          },
+          {
+            "title": "求蓝莓",
+            "text": "草莓是5份，所以5份 → 240。1份 → 240 ÷ 5 = 48颗蓝莓。"
+          },
+          {
+            "title": "求原来的总数",
+            "text": "把蓝莓和草莓加起来。48 + 240 = 288。"
+          },
+          {
+            "title": "检查",
+            "text": "5 × 48 = 240，所以草莓是蓝莓的5倍。乔尔吃掉240的1/2，所以剩下120颗。"
+          }
+        ],
+        "answerCheck": "盒子里原来一共有288颗草莓和蓝莓。"
+      }
+    }
   },
   {
     "id": 5,
@@ -37,7 +245,63 @@
     "question": "There were 67 more boys than girls in a field. After 18 children had left the field, there were 373 children left. How many boys were there in the beginning?",
     "answer": "229 boys",
     "model": "bar-change",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Put the 18 who left back in to find the starting total. Set the 67 extra boys aside, split what remains into 2 equal parts, then hand the extras back to the boys.",
+    "questionZh": "一块空地上男孩比女孩多67人。18个孩子离开后，空地上还剩373个孩子。最初有多少个男孩？",
+    "hintZh": "先把离开的 18 人加回去，得到原来的总人数。把多出的 67 个男孩先放一边，把余下的分成 2 等份，再把多出的加回男孩那份。",
+    "solution": {
+      "en": {
+        "strategy": "Find the children at first, take away the 67 extra boys, then find the boys.",
+        "steps": [
+          {
+            "title": "Find the children at first",
+            "text": "18 children left and 373 stayed. Put them back together: 373 + 18 = 391."
+          },
+          {
+            "title": "Draw a model",
+            "text": "Draw 2 equal bars for girls and boys. Add 67 more to the boys' bar. Both bars make 391."
+          },
+          {
+            "title": "Find 1 unit",
+            "text": "Take away the 67 extra boys. 391 − 67 = 324. Now the 2 bars are equal. 1 unit → 324 ÷ 2 = 162."
+          },
+          {
+            "title": "Find the boys",
+            "text": "The boys are 1 unit plus 67. 162 + 67 = 229."
+          },
+          {
+            "title": "Check",
+            "text": "There were 162 girls. 229 − 162 = 67 more boys. 229 + 162 = 391, and 391 − 18 = 373."
+          }
+        ],
+        "answerCheck": "There were 229 boys in the beginning."
+      },
+      "zh-Hans": {
+        "strategy": "先求最初的孩子人数，再减去多出的67个男孩，最后求男孩人数。",
+        "steps": [
+          {
+            "title": "求最初的孩子人数",
+            "text": "18个孩子离开，373个留下。把他们合起来：373 + 18 = 391。"
+          },
+          {
+            "title": "画线段图",
+            "text": "画2条相等的线段表示女孩和男孩。男孩的线段再加长67。2条线段一共是391。"
+          },
+          {
+            "title": "求1份",
+            "text": "减去多出的67个男孩。391 − 67 = 324。现在2条线段相等。1份 → 324 ÷ 2 = 162。"
+          },
+          {
+            "title": "求男孩人数",
+            "text": "男孩是1份再加67。162 + 67 = 229。"
+          },
+          {
+            "title": "检查",
+            "text": "女孩有162人。229 − 162 = 67，男孩多67人。229 + 162 = 391，391 − 18 = 373。"
+          }
+        ],
+        "answerCheck": "最初有229个男孩。"
+      }
+    }
   },
   {
     "id": 6,
@@ -45,7 +309,63 @@
     "question": "Jessica had 2 times as many sweets as Linda and 25 fewer sweets than Zoe. They had 100 sweets altogether. How many sweets did Zoe have?",
     "answer": "55 sweets",
     "model": "bar-change",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Take Linda as 1 unit, so Jessica is 2 units and Zoe is 2 units plus 25. Remove that 25 from 100 before splitting the rest into equal units.",
+    "questionZh": "杰西卡的糖果数是琳达的2倍，并且比佐伊少25颗糖果。她们一共有100颗糖果。佐伊有多少颗糖果？",
+    "hintZh": "把琳达当作 1 份，杰西卡是 2 份，佐伊是 2 份再多 25。先从 100 里减去这 25，再把余下的平均分成等份。",
+    "solution": {
+      "en": {
+        "strategy": "Take away Zoe's extra 25, find 1 unit for Linda, then find Zoe's sweets.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Linda has 1 unit. Jessica has 2 times as many, so 2 units. Zoe has 25 more than Jessica, so 2 units + 25."
+          },
+          {
+            "title": "Find 5 units",
+            "text": "There are 1 + 2 + 2 = 5 units and 25 more. Take away the 25. 100 − 25 = 75."
+          },
+          {
+            "title": "Find 1 unit",
+            "text": "5 units → 75. So 1 unit → 75 ÷ 5 = 15. Linda had 15 sweets."
+          },
+          {
+            "title": "Find Zoe's sweets",
+            "text": "Zoe has 2 units + 25. 2 units → 2 × 15 = 30. 30 + 25 = 55."
+          },
+          {
+            "title": "Check",
+            "text": "Jessica has 30, which is 2 × 15. 55 − 30 = 25. 15 + 30 + 55 = 100, which is correct."
+          }
+        ],
+        "answerCheck": "Zoe had 55 sweets."
+      },
+      "zh-Hans": {
+        "strategy": "先去掉佐伊多出的25颗，求出琳达的1份，再求佐伊的糖果。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "琳达是1份。杰西卡是琳达的2倍，所以是2份。佐伊比杰西卡多25颗，所以是2份 + 25。"
+          },
+          {
+            "title": "求5份",
+            "text": "一共有1 + 2 + 2 = 5份，还多25。减去25。100 − 25 = 75。"
+          },
+          {
+            "title": "求1份",
+            "text": "5份 → 75。所以1份 → 75 ÷ 5 = 15。琳达有15颗糖果。"
+          },
+          {
+            "title": "求佐伊的糖果",
+            "text": "佐伊是2份 + 25。2份 → 2 × 15 = 30。30 + 25 = 55。"
+          },
+          {
+            "title": "检查",
+            "text": "杰西卡有30颗，是2 × 15。55 − 30 = 25。15 + 30 + 55 = 100，正确。"
+          }
+        ],
+        "answerCheck": "佐伊有55颗糖果。"
+      }
+    }
   },
   {
     "id": 7,
@@ -53,7 +373,63 @@
     "question": "315 children were going to the zoo. Each bus could seat 30 children. What was the least number of buses needed to take all the children to the zoo?",
     "answer": "11 buses",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Divide 315 by 30 and then look hard at the remainder: the children left over still need a bus of their own.",
+    "questionZh": "315个孩子要去动物园。每辆巴士可坐30个孩子。至少需要多少辆巴士才能把所有孩子送到动物园？",
+    "hintZh": "用 315 除以 30，然后仔细看余数：剩下的孩子仍然需要单独一辆车。",
+    "solution": {
+      "en": {
+        "strategy": "Find how many children 10 buses take, then add a bus for the children left.",
+        "steps": [
+          {
+            "title": "Find the buses for 300 children",
+            "text": "1 bus → 30 children. 10 buses → 10 × 30 = 300 children."
+          },
+          {
+            "title": "Find the children left",
+            "text": "315 − 300 = 15 children still need a seat."
+          },
+          {
+            "title": "Add a bus",
+            "text": "The 15 children cannot stay behind. So 1 more bus is needed for them."
+          },
+          {
+            "title": "Find the least number of buses",
+            "text": "10 + 1 = 11 buses."
+          },
+          {
+            "title": "Check",
+            "text": "11 buses seat 11 × 30 = 330, which is enough for 315. 10 buses seat only 300, not enough."
+          }
+        ],
+        "answerCheck": "The least number of buses needed was 11."
+      },
+      "zh-Hans": {
+        "strategy": "先求10辆巴士能坐多少个孩子，再为剩下的孩子加1辆巴士。",
+        "steps": [
+          {
+            "title": "求300个孩子要几辆巴士",
+            "text": "1辆巴士 → 30个孩子。10辆巴士 → 10 × 30 = 300个孩子。"
+          },
+          {
+            "title": "求剩下的孩子",
+            "text": "315 − 300 = 15，还有15个孩子没有座位。"
+          },
+          {
+            "title": "加1辆巴士",
+            "text": "这15个孩子不能留下。所以还要再加1辆巴士。"
+          },
+          {
+            "title": "求至少需要的巴士",
+            "text": "10 + 1 = 11辆巴士。"
+          },
+          {
+            "title": "检查",
+            "text": "11辆巴士能坐11 × 30 = 330人，够坐315人。10辆只能坐300人，不够。"
+          }
+        ],
+        "answerCheck": "至少需要11辆巴士。"
+      }
+    }
   },
   {
     "id": 8,
@@ -61,15 +437,127 @@
     "question": "Mrs Woods bought 12 packs of sweets and gave them to 26 students. When she gave each of them 4 sweets, she had 4 sweets left. How many sweets were there in each pack?",
     "answer": "9 sweets",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Rebuild the whole amount she started with: what the 26 students received plus the 4 not given out. Then share that total among the 12 packs.",
+    "questionZh": "伍兹太太买了12包糖果，分给26名学生。她给每人4颗糖果后，还剩4颗糖果。每包有多少颗糖果？",
+    "hintZh": "先还原她原有的总数：26 个学生拿到的，加上没发出的 4 颗。再把这个总数平均分给 12 包。",
+    "solution": {
+      "en": {
+        "strategy": "Find all the sweets she had, then share them among the 12 packs.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw a bar for all the sweets. 1 part is the sweets given to 26 students. The other part is the 4 left."
+          },
+          {
+            "title": "Find the sweets given out",
+            "text": "Each of the 26 students got 4 sweets. 26 × 4 = 104."
+          },
+          {
+            "title": "Find all the sweets",
+            "text": "Add the 4 sweets left. 104 + 4 = 108."
+          },
+          {
+            "title": "Find the sweets in each pack",
+            "text": "The 108 sweets came from 12 equal packs. 108 ÷ 12 = 9."
+          },
+          {
+            "title": "Check",
+            "text": "12 packs of 9 is 12 × 9 = 108. 108 − 104 = 4 left, which is correct."
+          }
+        ],
+        "answerCheck": "There were 9 sweets in each pack."
+      },
+      "zh-Hans": {
+        "strategy": "先求她一共有多少颗糖果，再平均分到12包里。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1条线段表示所有糖果。1部分是分给26名学生的糖果。另1部分是剩下的4颗。"
+          },
+          {
+            "title": "求分出去的糖果",
+            "text": "26名学生每人得到4颗。26 × 4 = 104。"
+          },
+          {
+            "title": "求糖果总数",
+            "text": "加上剩下的4颗。104 + 4 = 108。"
+          },
+          {
+            "title": "求每包的糖果",
+            "text": "这108颗糖果来自12包同样多的糖果。108 ÷ 12 = 9。"
+          },
+          {
+            "title": "检查",
+            "text": "12包、每包9颗是12 × 9 = 108颗。108 − 104 = 4，剩下4颗，正确。"
+          }
+        ],
+        "answerCheck": "每包有9颗糖果。"
+      }
+    }
   },
   {
     "id": 9,
     "topic": "The Four Operations of Whole Numbers",
-    "question": "A shopkeeper sold 254 eggs on Monday and 2 times as many eggs on Tuesday. He had 150 eggs left. If he had to sell all the eggs and the same number of eggs over 2 days, how many eggs would he need to sell each day?",
+    "question": "A shopkeeper sold 254 eggs on Monday and 2 times as many eggs on Tuesday. He had 150 eggs left. If he had to sell all the eggs and the same number of eggs over 2 days, how many eggs would he need to sell on each day?",
     "answer": "456 eggs",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Tuesday's count is built from Monday's, so work that out, then add the 150 still unsold to reach every egg he has. Only then split it across the 2 days.",
+    "questionZh": "店主星期一卖出254个鸡蛋，星期二卖出的鸡蛋是星期一的2倍。他还剩150个鸡蛋。如果他要在2天里卖完所有鸡蛋，并且每天卖的一样多，他每天要卖多少个鸡蛋？",
+    "hintZh": "星期二的数量要由星期一算出，再加上没卖出的 150 个，才是他所有的鸡蛋。最后才把总数平均分成 2 天。",
+    "solution": {
+      "en": {
+        "strategy": "Find the eggs sold, add the eggs left, then share them over 2 days.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 part of 254 for Monday. Draw 2 parts of 254 for Tuesday. Add a part of 150 for the eggs left."
+          },
+          {
+            "title": "Find the eggs sold",
+            "text": "Monday and Tuesday are 1 + 2 = 3 parts of 254. 3 × 254 = 762."
+          },
+          {
+            "title": "Find all the eggs",
+            "text": "Add the 150 eggs left. 762 + 150 = 912."
+          },
+          {
+            "title": "Find the eggs for each day",
+            "text": "He sells the same number on each of 2 days. 912 ÷ 2 = 456."
+          },
+          {
+            "title": "Check",
+            "text": "Tuesday was 2 × 254 = 508. 254 + 508 + 150 = 912. 456 + 456 = 912, which is correct."
+          }
+        ],
+        "answerCheck": "He would need to sell 456 eggs each day."
+      },
+      "zh-Hans": {
+        "strategy": "先求卖出的鸡蛋，再加上剩下的鸡蛋，最后平均分到2天。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1段254表示星期一。画2段254表示星期二。再画1段150表示剩下的鸡蛋。"
+          },
+          {
+            "title": "求卖出的鸡蛋",
+            "text": "星期一和星期二是1 + 2 = 3段254。3 × 254 = 762。"
+          },
+          {
+            "title": "求鸡蛋总数",
+            "text": "加上剩下的150个。762 + 150 = 912。"
+          },
+          {
+            "title": "求每天卖的鸡蛋",
+            "text": "2天每天卖得一样多。912 ÷ 2 = 456。"
+          },
+          {
+            "title": "检查",
+            "text": "星期二卖了2 × 254 = 508个。254 + 508 + 150 = 912。456 + 456 = 912，正确。"
+          }
+        ],
+        "answerCheck": "他每天要卖456个鸡蛋。"
+      }
+    }
   },
   {
     "id": 10,
@@ -77,7 +565,55 @@
     "question": "A pack of sweets was shared equally among 30 boys. 4 boys decided to give their sweets to the rest. As a result, the rest of the boys received 2 more sweets each. How many sweets were there in the pack at first?",
     "answer": "390 sweets",
     "model": "bar-change",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "The 4 boys' sweets get shared among the remaining 26, giving 2 extra each. Find what those 4 shares are worth, then a single share, then all 30.",
+    "questionZh": "一包糖果平均分给30个男孩。4个男孩决定把自己的糖果给其余男孩。结果，其余每个男孩多得2颗糖果。起初这包糖果有多少颗？",
+    "hintZh": "那 4 个男孩让出的糖被余下的 26 人分掉，每人多得 2 颗。先算出这 4 份是多少，再算 1 份，最后算 30 份。",
+    "solution": {
+      "en": {
+        "strategy": "Find the sweets the 4 boys gave away, then 1 boy's share, then the whole pack.",
+        "steps": [
+          {
+            "title": "Find the sweets given to the rest",
+            "text": "30 − 4 = 26 boys were left. Each got 2 more sweets. 2 × 26 = 52."
+          },
+          {
+            "title": "Find each of the 4 boys' sweets",
+            "text": "The 52 extra sweets came from the 4 boys. 52 ÷ 4 = 13 each."
+          },
+          {
+            "title": "Find the sweets in the pack",
+            "text": "At first every boy had 13 sweets. 13 × 30 = 13 × 10 × 3 = 130 × 3 = 390."
+          },
+          {
+            "title": "Check",
+            "text": "390 ÷ 26 = 15 sweets each. 15 − 13 = 2 more, which is correct."
+          }
+        ],
+        "answerCheck": "There were 390 sweets in the pack at first."
+      },
+      "zh-Hans": {
+        "strategy": "先求4个男孩送出的糖果，再求1个男孩的份数，最后求整包糖果。",
+        "steps": [
+          {
+            "title": "求其余男孩多得的糖果",
+            "text": "30 − 4 = 26，还剩26个男孩。每人多得2颗。2 × 26 = 52。"
+          },
+          {
+            "title": "求4个男孩每人送出的糖果",
+            "text": "这52颗糖果来自4个男孩。52 ÷ 4 = 13，每人13颗。"
+          },
+          {
+            "title": "求这包糖果的总数",
+            "text": "起初每个男孩有13颗。13 × 30 = 13 × 10 × 3 = 130 × 3 = 390。"
+          },
+          {
+            "title": "检查",
+            "text": "390 ÷ 26 = 15，每人15颗。15 − 13 = 2，多2颗，正确。"
+          }
+        ],
+        "answerCheck": "起初这包糖果有390颗。"
+      }
+    }
   },
   {
     "id": 11,
@@ -85,7 +621,55 @@
     "question": "There were 120 black chairs and 3 times as many white chairs in a room. The chairs were arranged in rows of 8. How many rows of chairs were there?",
     "answer": "60 rows",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Work out the white chairs from the black chairs, add both colours, then divide the whole lot by 8.",
+    "questionZh": "房间里有120把黑色椅子，白色椅子的数量是黑色椅子的3倍。椅子每8把排成一行。一共有多少行椅子？",
+    "hintZh": "先由黑椅子算出白椅子，把 2 种颜色相加，再把总数除以 8。",
+    "solution": {
+      "en": {
+        "strategy": "Find all the chairs, then divide them into rows of 8.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 part of 120 for black chairs. White chairs are 3 times as many, so draw 3 parts of 120."
+          },
+          {
+            "title": "Find all the chairs",
+            "text": "There are 1 + 3 = 4 parts of 120. 4 × 120 = 480."
+          },
+          {
+            "title": "Find the rows",
+            "text": "Each row has 8 chairs. 480 ÷ 8 = 60."
+          },
+          {
+            "title": "Check",
+            "text": "White chairs are 3 × 120 = 360. 120 + 360 = 480. 60 rows of 8 is 60 × 8 = 480."
+          }
+        ],
+        "answerCheck": "There were 60 rows of chairs."
+      },
+      "zh-Hans": {
+        "strategy": "先求椅子的总数，再按每行8把分行。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1段120表示黑色椅子。白色椅子是黑色的3倍，所以画3段120。"
+          },
+          {
+            "title": "求椅子的总数",
+            "text": "一共有1 + 3 = 4段120。4 × 120 = 480。"
+          },
+          {
+            "title": "求行数",
+            "text": "每行有8把椅子。480 ÷ 8 = 60。"
+          },
+          {
+            "title": "检查",
+            "text": "白色椅子有3 × 120 = 360把。120 + 360 = 480。60行、每行8把是60 × 8 = 480。"
+          }
+        ],
+        "answerCheck": "一共有60行椅子。"
+      }
+    }
   },
   {
     "id": 12,
@@ -93,7 +677,55 @@
     "question": "There were 120 yellow marbles and 2 times as many green marbles. The rest were blue marbles. If there were 74 blue marbles, how many marbles were there altogether?",
     "answer": "434 marbles",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "The green count is built from the yellow count, so make it before adding. Blue is already given and simply joins the sum at the end.",
+    "questionZh": "有120颗黄色弹珠，绿色弹珠的数量是黄色弹珠的2倍，其余的是蓝色弹珠。如果有74颗蓝色弹珠，一共有多少颗弹珠？",
+    "hintZh": "绿色弹珠要由黄色弹珠算出，先算好再相加。蓝色已经给出，最后加进总数即可。",
+    "solution": {
+      "en": {
+        "strategy": "Find the yellow and green marbles together, then add the blue marbles.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 part of 120 for yellow. Green is 2 times as many, so draw 2 parts of 120. Add a part of 74 for blue."
+          },
+          {
+            "title": "Find the yellow and green marbles",
+            "text": "There are 1 + 2 = 3 parts of 120. 3 × 120 = 360."
+          },
+          {
+            "title": "Find all the marbles",
+            "text": "Add the blue marbles. 360 + 74 = 434."
+          },
+          {
+            "title": "Check",
+            "text": "Green is 2 × 120 = 240. 434 − 120 − 240 = 74 blue, which is correct."
+          }
+        ],
+        "answerCheck": "There were 434 marbles altogether."
+      },
+      "zh-Hans": {
+        "strategy": "先求黄色和绿色弹珠的总数，再加上蓝色弹珠。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1段120表示黄色。绿色是黄色的2倍，所以画2段120。再画1段74表示蓝色。"
+          },
+          {
+            "title": "求黄色和绿色弹珠",
+            "text": "一共有1 + 2 = 3段120。3 × 120 = 360。"
+          },
+          {
+            "title": "求弹珠总数",
+            "text": "加上蓝色弹珠。360 + 74 = 434。"
+          },
+          {
+            "title": "检查",
+            "text": "绿色有2 × 120 = 240颗。434 − 120 − 240 = 74颗蓝色，正确。"
+          }
+        ],
+        "answerCheck": "一共有434颗弹珠。"
+      }
+    }
   },
   {
     "id": 13,
@@ -101,7 +733,55 @@
     "question": "Mr Gibb had 567 eggs. He sold 143 eggs and packed the remaining eggs equally into 8 boxes. How many eggs were there in each box?",
     "answer": "53 eggs",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Subtract the eggs sold before you divide; only the leftover eggs go into the 8 boxes.",
+    "questionZh": "吉布先生有567个鸡蛋。他卖了143个鸡蛋后，把剩下的鸡蛋平均装进8个盒子。每个盒子里有多少个鸡蛋？",
+    "hintZh": "先减去卖掉的鸡蛋再做除法；只有剩下的鸡蛋才装进 8 个盒子。",
+    "solution": {
+      "en": {
+        "strategy": "Find the eggs left after selling, then share them into 8 boxes.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw a bar of 567 eggs. Mark 143 eggs sold. The rest go into 8 boxes."
+          },
+          {
+            "title": "Find the eggs packed",
+            "text": "Take away the eggs he sold. 567 − 143 = 424."
+          },
+          {
+            "title": "Find the eggs in each box",
+            "text": "Share 424 equally into 8 boxes. 424 ÷ 8 = 53."
+          },
+          {
+            "title": "Check",
+            "text": "8 boxes of 53 is 8 × 53 = 424. 424 + 143 = 567, which is correct."
+          }
+        ],
+        "answerCheck": "There were 53 eggs in each box."
+      },
+      "zh-Hans": {
+        "strategy": "先求卖完后剩下的鸡蛋，再平均装进8个盒子。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1条线段表示567个鸡蛋。标出卖掉的143个。剩下的装进8个盒子。"
+          },
+          {
+            "title": "求装盒的鸡蛋",
+            "text": "减去卖掉的鸡蛋。567 − 143 = 424。"
+          },
+          {
+            "title": "求每盒的鸡蛋",
+            "text": "把424平均装进8个盒子。424 ÷ 8 = 53。"
+          },
+          {
+            "title": "检查",
+            "text": "8盒、每盒53个是8 × 53 = 424。424 + 143 = 567，正确。"
+          }
+        ],
+        "answerCheck": "每个盒子里有53个鸡蛋。"
+      }
+    }
   },
   {
     "id": 14,
@@ -109,7 +789,55 @@
     "question": "There were 720 orange balloons and 2 times as many yellow balloons. The rest were green balloons. If there were 2500 balloons altogether, how many green balloons were there?",
     "answer": "340 green balloons",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Find the yellow balloons from the orange balloons, add those 2 colours, then take the result away from the grand total of 2500.",
+    "questionZh": "有720个橙色气球，黄色气球的数量是橙色气球的2倍，其余的是绿色气球。如果一共有2500个气球，有多少个绿色气球？",
+    "hintZh": "先由橙色气球算出黄色气球，把这 2 种颜色相加，再用总数 2500 减去它。",
+    "solution": {
+      "en": {
+        "strategy": "Find the orange and yellow balloons together, then take them away from 2500.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 1 part of 720 for orange. Yellow is 2 times as many, so draw 2 parts of 720. The rest of 2500 is green."
+          },
+          {
+            "title": "Find the orange and yellow balloons",
+            "text": "There are 1 + 2 = 3 parts of 720. 3 × 720 = 2160."
+          },
+          {
+            "title": "Find the green balloons",
+            "text": "Green is what is left of 2500. 2500 − 2160 = 340."
+          },
+          {
+            "title": "Check",
+            "text": "Yellow is 2 × 720 = 1440. 720 + 1440 + 340 = 2500, which is correct."
+          }
+        ],
+        "answerCheck": "There were 340 green balloons."
+      },
+      "zh-Hans": {
+        "strategy": "先求橙色和黄色气球的总数，再从2500中减去它。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1段720表示橙色。黄色是橙色的2倍，所以画2段720。2500剩下的部分是绿色。"
+          },
+          {
+            "title": "求橙色和黄色气球",
+            "text": "一共有1 + 2 = 3段720。3 × 720 = 2160。"
+          },
+          {
+            "title": "求绿色气球",
+            "text": "绿色是2500剩下的部分。2500 − 2160 = 340。"
+          },
+          {
+            "title": "检查",
+            "text": "黄色有2 × 720 = 1440个。720 + 1440 + 340 = 2500，正确。"
+          }
+        ],
+        "answerCheck": "有340个绿色气球。"
+      }
+    }
   },
   {
     "id": 15,
@@ -117,7 +845,55 @@
     "question": "Samuel had 840 sweets. He had 4 times as many sweets as Cheryl. How many sweets did they have altogether?",
     "answer": "1050 sweets",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Mind the direction: Samuel's 840 is the larger amount, so Cheryl's share is found by dividing, not multiplying. Add the pair afterwards.",
+    "questionZh": "塞缪尔有840颗糖果。他的糖果数是谢丽尔的4倍。他们一共有多少颗糖果？",
+    "hintZh": "注意方向：塞缪尔的 840 是较多的一方，所以谢丽尔的数量要用除法算，而不是乘法。算好后再把 2 人相加。",
+    "solution": {
+      "en": {
+        "strategy": "Find Cheryl's sweets, then add both amounts.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Cheryl has 1 unit. Samuel has 4 times as many, so 4 units. 4 units → 840."
+          },
+          {
+            "title": "Find Cheryl's sweets",
+            "text": "Samuel has more, so divide to find Cheryl. 1 unit → 840 ÷ 4 = 210."
+          },
+          {
+            "title": "Find the sweets altogether",
+            "text": "Add their sweets. 840 + 210 = 1050."
+          },
+          {
+            "title": "Check",
+            "text": "4 × 210 = 840, which is Samuel's amount. Together they are 5 units, and 5 × 210 = 1050."
+          }
+        ],
+        "answerCheck": "They had 1050 sweets altogether."
+      },
+      "zh-Hans": {
+        "strategy": "先求谢丽尔的糖果，再把2人的糖果加起来。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "谢丽尔是1份。塞缪尔是她的4倍，所以是4份。4份 → 840。"
+          },
+          {
+            "title": "求谢丽尔的糖果",
+            "text": "塞缪尔的多，所以用除法求谢丽尔的。1份 → 840 ÷ 4 = 210。"
+          },
+          {
+            "title": "求糖果总数",
+            "text": "把他们的糖果加起来。840 + 210 = 1050。"
+          },
+          {
+            "title": "检查",
+            "text": "4 × 210 = 840，就是塞缪尔的数量。他们一共是5份，5 × 210 = 1050。"
+          }
+        ],
+        "answerCheck": "他们一共有1050颗糖果。"
+      }
+    }
   },
   {
     "id": 16,
@@ -125,7 +901,63 @@
     "question": "There were 250 fiction books and 180 non-fiction books on a bookshelf. There were 3 times as many non-fiction books as scientific books. How many books were there altogether?",
     "answer": "490 books",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Careful with the comparison: non-fiction is the larger group, so divide 180 by 3 to reach the scientific books before adding all 3 groups.",
+    "questionZh": "书架上有250本小说和180本非小说类书籍。非小说类书籍的数量是科学书籍的3倍。一共有多少本书？",
+    "hintZh": "注意比较的方向：非小说类是较多的一组，所以要用 180 除以 3 才得到科学类书本，再把 3 组相加。",
+    "solution": {
+      "en": {
+        "strategy": "Find the scientific books, then add all 3 kinds of books.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Scientific books are 1 unit. Non-fiction books are 3 times as many, so 3 units. 3 units → 180."
+          },
+          {
+            "title": "Find the scientific books",
+            "text": "Non-fiction is the bigger group, so divide. 1 unit → 180 ÷ 3 = 60."
+          },
+          {
+            "title": "Add fiction and non-fiction",
+            "text": "250 + 180 = 430."
+          },
+          {
+            "title": "Find all the books",
+            "text": "Add the scientific books. 430 + 60 = 490."
+          },
+          {
+            "title": "Check",
+            "text": "Work backwards: 490 − 250 − 180 = 60. 3 × 60 = 180, which is the non-fiction books."
+          }
+        ],
+        "answerCheck": "There were 490 books altogether."
+      },
+      "zh-Hans": {
+        "strategy": "先求科学书籍，再把3种书加起来。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "科学书籍是1份。非小说类书籍是它的3倍，所以是3份。3份 → 180。"
+          },
+          {
+            "title": "求科学书籍",
+            "text": "非小说类书籍更多，所以用除法。1份 → 180 ÷ 3 = 60。"
+          },
+          {
+            "title": "把小说和非小说类书籍加起来",
+            "text": "250 + 180 = 430。"
+          },
+          {
+            "title": "求书的总数",
+            "text": "加上科学书籍。430 + 60 = 490。"
+          },
+          {
+            "title": "检查",
+            "text": "倒推：490 − 250 − 180 = 60。3 × 60 = 180，就是非小说类书籍的数量。"
+          }
+        ],
+        "answerCheck": "一共有490本书。"
+      }
+    }
   },
   {
     "id": 17,
@@ -133,7 +965,55 @@
     "question": "The sum of 2 numbers is 185. 1 number is 15 more than the other number. What are the 2 numbers?",
     "answer": "85 and 100",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Take the extra 15 off the total, split what is left into 2 equal parts to get the smaller number, then add the 15 back on for the larger.",
+    "questionZh": "2个数的和是185。其中1个数比另1个数多15。这2个数分别是多少？",
+    "hintZh": "先从总和中减去多出的 15，把余下的分成 2 等份得到较小的数，再把 15 加回去得到较大的数。",
+    "solution": {
+      "en": {
+        "strategy": "Take away the extra 15, find the smaller number, then add 15 for the bigger number.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 2 equal bars. Add 15 more to 1 bar. Both bars together make 185."
+          },
+          {
+            "title": "Find the smaller number",
+            "text": "Take away the extra 15 so the bars are equal. 185 − 15 = 170. 1 unit → 170 ÷ 2 = 85."
+          },
+          {
+            "title": "Find the bigger number",
+            "text": "The bigger number is 15 more. 85 + 15 = 100."
+          },
+          {
+            "title": "Check",
+            "text": "85 + 100 = 185, and 100 − 85 = 15. Both facts are correct."
+          }
+        ],
+        "answerCheck": "The 2 numbers are 85 and 100."
+      },
+      "zh-Hans": {
+        "strategy": "先去掉多出的15，求出较小的数，再加15得到较大的数。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画2条相等的线段。其中1条再加长15。2条线段一共是185。"
+          },
+          {
+            "title": "求较小的数",
+            "text": "去掉多出的15，2条线段就相等了。185 − 15 = 170。1份 → 170 ÷ 2 = 85。"
+          },
+          {
+            "title": "求较大的数",
+            "text": "较大的数多15。85 + 15 = 100。"
+          },
+          {
+            "title": "检查",
+            "text": "85 + 100 = 185，100 − 85 = 15。2个条件都对。"
+          }
+        ],
+        "answerCheck": "这2个数是85和100。"
+      }
+    }
   },
   {
     "id": 18,
@@ -141,7 +1021,55 @@
     "question": "Mrs Drew baked 104 apple pies and 216 lemon pies. She packed the 2 types of pies separately into boxes of 4 each. How many more boxes of lemon pies than apple pies did she have?",
     "answer": "28 more boxes",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Divide each kind of pie by 4 on its own, then compare the box counts. Quicker still: find the gap between the pie counts and divide that by 4.",
+    "questionZh": "德鲁太太烤了104个苹果派和216个柠檬派。她分别把这2种派每4个装一盒。柠檬派的盒数比苹果派的盒数多多少？",
+    "hintZh": "把 2 种派各自除以 4，再比较盒数。更快的方法：先求出 2 种派的差，再除以 4。",
+    "solution": {
+      "en": {
+        "strategy": "Find the boxes of each kind of pie, then find the difference.",
+        "steps": [
+          {
+            "title": "Find the boxes of apple pies",
+            "text": "4 apple pies go in each box. 104 ÷ 4 = 26 boxes."
+          },
+          {
+            "title": "Find the boxes of lemon pies",
+            "text": "4 lemon pies go in each box. 216 ÷ 4 = 54 boxes."
+          },
+          {
+            "title": "Find the difference",
+            "text": "Compare the numbers of boxes. 54 − 26 = 28."
+          },
+          {
+            "title": "Check",
+            "text": "There are 216 − 104 = 112 more lemon pies. 112 ÷ 4 = 28 boxes, which matches."
+          }
+        ],
+        "answerCheck": "She had 28 more boxes of lemon pies than apple pies."
+      },
+      "zh-Hans": {
+        "strategy": "先分别求2种派的盒数，再求相差多少。",
+        "steps": [
+          {
+            "title": "求苹果派的盒数",
+            "text": "每盒装4个苹果派。104 ÷ 4 = 26盒。"
+          },
+          {
+            "title": "求柠檬派的盒数",
+            "text": "每盒装4个柠檬派。216 ÷ 4 = 54盒。"
+          },
+          {
+            "title": "求相差的盒数",
+            "text": "比较2种派的盒数。54 − 26 = 28。"
+          },
+          {
+            "title": "检查",
+            "text": "柠檬派比苹果派多216 − 104 = 112个。112 ÷ 4 = 28盒，结果一样。"
+          }
+        ],
+        "answerCheck": "柠檬派比苹果派多28盒。"
+      }
+    }
   },
   {
     "id": 19,
@@ -149,7 +1077,55 @@
     "question": "At a dog show, there were 2 times as many brown dogs as white dogs and 3 times as many grey dogs as white dogs. There were 342 dogs altogether. How many grey dogs were there?",
     "answer": "171 grey dogs",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Set white dogs as 1 unit; brown takes 2 units and grey takes 3 units, so 342 spreads over 6 units. Grey needs 3 of them.",
+    "questionZh": "在一次狗展上，棕色狗的数量是白色狗的2倍，灰色狗的数量是白色狗的3倍。一共有342只狗。有多少只灰色狗？",
+    "hintZh": "把白狗当作 1 份，棕狗是 2 份，灰狗是 3 份，342 一共是 6 份。灰狗占其中 3 份。",
+    "solution": {
+      "en": {
+        "strategy": "Find 1 unit for the white dogs, then find the 3 units of grey dogs.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "White dogs are 1 unit. Brown dogs are 2 times as many, so 2 units. Grey dogs are 3 times, so 3 units."
+          },
+          {
+            "title": "Find the white dogs",
+            "text": "There are 1 + 2 + 3 = 6 units. 6 units → 342. 1 unit → 342 ÷ 6 = 57."
+          },
+          {
+            "title": "Find the grey dogs",
+            "text": "Grey dogs are 3 units. 3 × 57 = 171."
+          },
+          {
+            "title": "Check",
+            "text": "Brown dogs are 2 × 57 = 114. 57 + 114 + 171 = 342, which is correct."
+          }
+        ],
+        "answerCheck": "There were 171 grey dogs."
+      },
+      "zh-Hans": {
+        "strategy": "先求白色狗的1份，再求灰色狗的3份。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "白色狗是1份。棕色狗是它的2倍，所以是2份。灰色狗是它的3倍，所以是3份。"
+          },
+          {
+            "title": "求白色狗",
+            "text": "一共有1 + 2 + 3 = 6份。6份 → 342。1份 → 342 ÷ 6 = 57。"
+          },
+          {
+            "title": "求灰色狗",
+            "text": "灰色狗是3份。3 × 57 = 171。"
+          },
+          {
+            "title": "检查",
+            "text": "棕色狗有2 × 57 = 114只。57 + 114 + 171 = 342，正确。"
+          }
+        ],
+        "answerCheck": "有171只灰色狗。"
+      }
+    }
   },
   {
     "id": 20,
@@ -157,7 +1133,63 @@
     "question": "A total of 2650 people were on a cruise ship. 1942 of them were adults. If there were 20 more boys than girls, how many girls were there?",
     "answer": "344 girls",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Strip out the adults to leave just the children. Set the 20 extra boys aside, split the remainder into 2 equal parts, and the girls are exactly 1 part.",
+    "questionZh": "一艘邮轮上共有2650人，其中1942人是成年人。如果男孩比女孩多20人，有多少个女孩？",
+    "hintZh": "先减去大人，只留下小孩。把多出的 20 个男孩放一边，把余下的分成 2 等份，女孩就是其中 1 份。",
+    "solution": {
+      "en": {
+        "strategy": "Find the children, take away the 20 extra boys, then find the girls.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw a bar of 2650 people. 1942 of them are adults. The rest are children."
+          },
+          {
+            "title": "Find the children",
+            "text": "Take away the adults. 2650 − 1942 = 708."
+          },
+          {
+            "title": "Find 2 units",
+            "text": "Draw equal bars for girls and boys, with 20 extra for boys. Take the 20 away. 708 − 20 = 688."
+          },
+          {
+            "title": "Find the girls",
+            "text": "2 units → 688. The girls are 1 unit. 688 ÷ 2 = 344."
+          },
+          {
+            "title": "Check",
+            "text": "Boys are 344 + 20 = 364. 344 + 364 = 708 children. 708 + 1942 = 2650, which is correct."
+          }
+        ],
+        "answerCheck": "There were 344 girls."
+      },
+      "zh-Hans": {
+        "strategy": "先求孩子人数，再去掉多出的20个男孩，最后求女孩人数。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1条线段表示2650人。其中1942人是成年人。剩下的是孩子。"
+          },
+          {
+            "title": "求孩子人数",
+            "text": "减去成年人。2650 − 1942 = 708。"
+          },
+          {
+            "title": "求2份",
+            "text": "画相等的线段表示女孩和男孩，男孩多20人。去掉这20人。708 − 20 = 688。"
+          },
+          {
+            "title": "求女孩人数",
+            "text": "2份 → 688。女孩是1份。688 ÷ 2 = 344。"
+          },
+          {
+            "title": "检查",
+            "text": "男孩有344 + 20 = 364人。344 + 364 = 708个孩子。708 + 1942 = 2650，正确。"
+          }
+        ],
+        "answerCheck": "有344个女孩。"
+      }
+    }
   },
   {
     "id": 21,
@@ -165,7 +1197,55 @@
     "question": "When a number is tripled, it is 16 more than 284. What is the number?",
     "answer": "100",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Read it in order: 284 raised by 16 gives the tripled value. Undo the tripling by dividing by 3.",
+    "questionZh": "一个数的3倍比284多16。这个数是多少？",
+    "hintZh": "按顺序读：284 加上 16 才是那个数的 3 倍。再除以 3 就能还原那个数。",
+    "solution": {
+      "en": {
+        "strategy": "Find the tripled number first, then divide it by 3.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw 3 equal units for the tripled number. Together they are 284 + 16."
+          },
+          {
+            "title": "Find the tripled number",
+            "text": "It is 16 more than 284, so add. 284 + 16 = 300."
+          },
+          {
+            "title": "Find the number",
+            "text": "Tripled means 3 times. Undo it by dividing. 300 ÷ 3 = 100."
+          },
+          {
+            "title": "Check",
+            "text": "3 × 100 = 300. 300 − 284 = 16, so it is 16 more than 284."
+          }
+        ],
+        "answerCheck": "The number is 100."
+      },
+      "zh-Hans": {
+        "strategy": "先求这个数的3倍，再除以3。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画3段相等的线段表示这个数的3倍。它们一共是284 + 16。"
+          },
+          {
+            "title": "求这个数的3倍",
+            "text": "它比284多16，所以用加法。284 + 16 = 300。"
+          },
+          {
+            "title": "求这个数",
+            "text": "3倍就是乘3。用除法倒回去。300 ÷ 3 = 100。"
+          },
+          {
+            "title": "检查",
+            "text": "3 × 100 = 300。300 − 284 = 16，所以比284多16。"
+          }
+        ],
+        "answerCheck": "这个数是100。"
+      }
+    }
   },
   {
     "id": 22,
@@ -173,7 +1253,55 @@
     "question": "There are 10 balloons in a pack. Christine buys 9 such packs. She blows them and ties them into bunches of 15. How many bunches of balloons does she have?",
     "answer": "6 bunches of balloons",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Get the total number of balloons from the packs before you group anything. Then divide by the size of a bunch, 15.",
+    "questionZh": "每包有10个气球。克里斯汀买了9包这样的气球。她把气球吹起来后，每15个扎成一束。她有多少束气球？",
+    "hintZh": "先用包数算出气球总数，再按每束 15 个来分组。",
+    "solution": {
+      "en": {
+        "strategy": "Find all the balloons, then divide them into bunches of 15.",
+        "steps": [
+          {
+            "title": "Find all the balloons",
+            "text": "Each pack has 10 balloons and she buys 9 packs. 9 × 10 = 90."
+          },
+          {
+            "title": "Use the times table",
+            "text": "Find how many 15s make 90. 15 × 6 = 90."
+          },
+          {
+            "title": "Find the bunches",
+            "text": "Each bunch has 15 balloons. So 90 ÷ 15 = 6."
+          },
+          {
+            "title": "Check",
+            "text": "6 bunches of 15 is 90 balloons. 90 ÷ 10 = 9 packs, which is correct."
+          }
+        ],
+        "answerCheck": "She has 6 bunches of balloons."
+      },
+      "zh-Hans": {
+        "strategy": "先求气球的总数，再每15个扎成1束。",
+        "steps": [
+          {
+            "title": "求气球的总数",
+            "text": "每包有10个气球，她买了9包。9 × 10 = 90。"
+          },
+          {
+            "title": "用乘法口诀",
+            "text": "想一想几个15是90。15 × 6 = 90。"
+          },
+          {
+            "title": "求束数",
+            "text": "每束有15个气球。所以90 ÷ 15 = 6。"
+          },
+          {
+            "title": "检查",
+            "text": "6束、每束15个是90个气球。90 ÷ 10 = 9包，正确。"
+          }
+        ],
+        "answerCheck": "她有6束气球。"
+      }
+    }
   },
   {
     "id": 23,
@@ -181,7 +1309,55 @@
     "question": "Andrew and Deon sold a total of 116 charity tickets. Andrew sold 3 times as many charity tickets as Deon. How many charity tickets did Andrew sell?",
     "answer": "87 charity tickets",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Deon is 1 unit and Andrew is 3 units, so 116 fills 4 units. Andrew's share is 3 of those units.",
+    "questionZh": "安德鲁和迪恩一共卖了116张慈善票。安德鲁卖出的慈善票数是迪恩的3倍。安德鲁卖了多少张慈善票？",
+    "hintZh": "迪恩是 1 份，安德鲁是 3 份，116 一共是 4 份。安德鲁占其中 3 份。",
+    "solution": {
+      "en": {
+        "strategy": "Find 1 unit for Deon, then find Andrew's 3 units.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Deon has 1 unit. Andrew sold 3 times as many, so 3 units. 1 + 3 = 4 units → 116."
+          },
+          {
+            "title": "Find Deon's tickets",
+            "text": "Share 116 into 4 equal units. 1 unit → 116 ÷ 4 = 29."
+          },
+          {
+            "title": "Find Andrew's tickets",
+            "text": "Andrew has 3 units. 3 × 29 = 87."
+          },
+          {
+            "title": "Check",
+            "text": "87 + 29 = 116 tickets. 87 ÷ 29 = 3, so Andrew sold 3 times as many."
+          }
+        ],
+        "answerCheck": "Andrew sold 87 charity tickets."
+      },
+      "zh-Hans": {
+        "strategy": "先求迪恩的1份，再求安德鲁的3份。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "迪恩是1份。安德鲁是他的3倍，所以是3份。1 + 3 = 4份 → 116。"
+          },
+          {
+            "title": "求迪恩卖的票",
+            "text": "把116平均分成4份。1份 → 116 ÷ 4 = 29。"
+          },
+          {
+            "title": "求安德鲁卖的票",
+            "text": "安德鲁是3份。3 × 29 = 87。"
+          },
+          {
+            "title": "检查",
+            "text": "87 + 29 = 116张。87 ÷ 29 = 3，所以安德鲁卖的是迪恩的3倍。"
+          }
+        ],
+        "answerCheck": "安德鲁卖了87张慈善票。"
+      }
+    }
   },
   {
     "id": 24,
@@ -189,7 +1365,63 @@
     "question": "In a car park, there were 198 cars. There were 54 more cars than vans and 36 more motorcycles than vans. How many vehicles were there altogether?",
     "answer": "522 vehicles",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Cars are the largest group here, so subtract to reach the vans, then add on to reach the motorcycles. All 3 counts go into the total.",
+    "questionZh": "一个停车场里有198辆汽车。汽车比面包车多54辆，摩托车比面包车多36辆。一共有多少辆交通工具？",
+    "hintZh": "汽车是最多的一组，所以要用减法求出货车，再用加法求出摩托车。3 种车都要算进总数。",
+    "solution": {
+      "en": {
+        "strategy": "Find the vans, then the motorcycles, then add all 3 kinds of vehicles.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw a bar for vans. The cars bar is 54 longer. The motorcycles bar is 36 longer than vans."
+          },
+          {
+            "title": "Find the vans",
+            "text": "There were 54 more cars than vans, so subtract. 198 − 54 = 144."
+          },
+          {
+            "title": "Find the motorcycles",
+            "text": "There were 36 more motorcycles than vans, so add. 144 + 36 = 180."
+          },
+          {
+            "title": "Find all the vehicles",
+            "text": "Add cars, vans and motorcycles. 198 + 144 = 342. 342 + 180 = 522."
+          },
+          {
+            "title": "Check",
+            "text": "198 − 144 = 54 and 180 − 144 = 36. 522 − 198 − 144 = 180, which is correct."
+          }
+        ],
+        "answerCheck": "There were 522 vehicles altogether."
+      },
+      "zh-Hans": {
+        "strategy": "先求面包车，再求摩托车，最后把3种交通工具加起来。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1条线段表示面包车。汽车的线段长54。摩托车的线段比面包车长36。"
+          },
+          {
+            "title": "求面包车",
+            "text": "汽车比面包车多54辆，所以用减法。198 − 54 = 144。"
+          },
+          {
+            "title": "求摩托车",
+            "text": "摩托车比面包车多36辆，所以用加法。144 + 36 = 180。"
+          },
+          {
+            "title": "求交通工具总数",
+            "text": "把汽车、面包车和摩托车加起来。198 + 144 = 342。342 + 180 = 522。"
+          },
+          {
+            "title": "检查",
+            "text": "198 − 144 = 54，180 − 144 = 36。522 − 198 − 144 = 180，正确。"
+          }
+        ],
+        "answerCheck": "一共有522辆交通工具。"
+      }
+    }
   },
   {
     "id": 25,
@@ -197,7 +1429,55 @@
     "question": "Mrs Campbell baked 7 trays of cookies. There were 48 butter cookies and 21 chocolate chip cookies on each tray. How many more butter cookies than chocolate chip cookies did Mrs Campbell bake?",
     "answer": "189 more butter cookies",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Find the gap between the 2 kinds of cookie on a single tray, then multiply that gap by the number of trays.",
+    "questionZh": "坎贝尔太太烤了7盘饼干。每盘有48块黄油饼干和21块巧克力豆饼干。坎贝尔太太烤的黄油饼干比巧克力豆饼干多多少块？",
+    "hintZh": "先求出 1 个托盘上 2 种饼干相差多少，再乘以托盘的数量。",
+    "solution": {
+      "en": {
+        "strategy": "Find the difference on 1 tray, then multiply it by 7 trays.",
+        "steps": [
+          {
+            "title": "Find the difference on 1 tray",
+            "text": "Each tray has 48 butter and 21 chocolate chip cookies. 48 − 21 = 27 more butter cookies."
+          },
+          {
+            "title": "Think about 7 trays",
+            "text": "Every tray has the same 27 more butter cookies. So 7 trays give 7 lots of 27."
+          },
+          {
+            "title": "Find the difference on 7 trays",
+            "text": "7 × 27 = 189."
+          },
+          {
+            "title": "Check",
+            "text": "Butter cookies: 7 × 48 = 336. Chocolate chip cookies: 7 × 21 = 147. 336 − 147 = 189, which matches."
+          }
+        ],
+        "answerCheck": "Mrs Campbell baked 189 more butter cookies than chocolate chip cookies."
+      },
+      "zh-Hans": {
+        "strategy": "先求每盘相差多少，再乘7盘。",
+        "steps": [
+          {
+            "title": "求每盘相差多少",
+            "text": "每盘有48块黄油饼干和21块巧克力豆饼干。48 − 21 = 27，黄油饼干多27块。"
+          },
+          {
+            "title": "想一想7盘",
+            "text": "每盘黄油饼干都多27块。所以7盘就是7个27。"
+          },
+          {
+            "title": "求7盘相差多少",
+            "text": "7 × 27 = 189。"
+          },
+          {
+            "title": "检查",
+            "text": "黄油饼干：7 × 48 = 336。巧克力豆饼干：7 × 21 = 147。336 − 147 = 189，结果一样。"
+          }
+        ],
+        "answerCheck": "坎贝尔太太烤的黄油饼干比巧克力豆饼干多189块。"
+      }
+    }
   },
   {
     "id": 26,
@@ -205,7 +1485,55 @@
     "question": "There were 24 eggs in a carton. Mr Taylor bought 4 cartons and used 18 eggs. He then packed the remaining eggs into boxes of 6. How many boxes of eggs did he have?",
     "answer": "13 boxes of eggs",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Multiply to get all the eggs in the cartons, take away the eggs used, and only then divide by the box size.",
+    "questionZh": "每盒有24个鸡蛋。泰勒先生买了4盒，用掉18个鸡蛋，然后把剩下的鸡蛋每6个装一盒。他有多少盒鸡蛋？",
+    "hintZh": "先用乘法算出所有纸箱里的鸡蛋，减去用掉的，最后才除以每盒装的数量。",
+    "solution": {
+      "en": {
+        "strategy": "Find all the eggs, take away the eggs used, then divide into boxes of 6.",
+        "steps": [
+          {
+            "title": "Find all the eggs",
+            "text": "Each carton has 24 eggs and he bought 4. 4 × 24 = 96."
+          },
+          {
+            "title": "Find the eggs left",
+            "text": "He used 18 eggs, so subtract. 96 − 18 = 78."
+          },
+          {
+            "title": "Find the boxes",
+            "text": "Each box holds 6 eggs. 78 ÷ 6 = 13."
+          },
+          {
+            "title": "Check",
+            "text": "13 boxes of 6 is 78. 78 + 18 = 96, which is 4 × 24."
+          }
+        ],
+        "answerCheck": "He had 13 boxes of eggs."
+      },
+      "zh-Hans": {
+        "strategy": "先求鸡蛋总数，减去用掉的，再每6个装1盒。",
+        "steps": [
+          {
+            "title": "求鸡蛋总数",
+            "text": "每盒有24个鸡蛋，他买了4盒。4 × 24 = 96。"
+          },
+          {
+            "title": "求剩下的鸡蛋",
+            "text": "他用掉18个，所以用减法。96 − 18 = 78。"
+          },
+          {
+            "title": "求盒数",
+            "text": "每盒装6个。78 ÷ 6 = 13。"
+          },
+          {
+            "title": "检查",
+            "text": "13盒、每盒6个是78个。78 + 18 = 96，就是4 × 24。"
+          }
+        ],
+        "answerCheck": "他有13盒鸡蛋。"
+      }
+    }
   },
   {
     "id": 27,
@@ -213,7 +1541,55 @@
     "question": "At a party, there were 8 groups of 55 children. Another 6 boys and 19 girls joined the party. How many children were there altogether?",
     "answer": "465 children",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Multiply the groups out to find the children already at the party, then add the newcomers of both kinds.",
+    "questionZh": "一次聚会上有8组孩子，每组55人。后来又有6个男孩和19个女孩加入。聚会上一共有多少个孩子？",
+    "hintZh": "先用乘法算出原本在派对上的小孩，再加上后来加入的男孩和女孩。",
+    "solution": {
+      "en": {
+        "strategy": "Find the children in the 8 groups, then add the children who joined.",
+        "steps": [
+          {
+            "title": "Find the children in the groups",
+            "text": "There were 8 groups of 55 children. 8 × 55 = 440."
+          },
+          {
+            "title": "Find the children who joined",
+            "text": "6 boys and 19 girls joined. 6 + 19 = 25."
+          },
+          {
+            "title": "Find all the children",
+            "text": "Add the new children. 440 + 25 = 465."
+          },
+          {
+            "title": "Check",
+            "text": "Work backwards: 465 − 19 − 6 = 440. 440 ÷ 8 = 55 in each group, which is correct."
+          }
+        ],
+        "answerCheck": "There were 465 children altogether."
+      },
+      "zh-Hans": {
+        "strategy": "先求8组的孩子人数，再加上新加入的孩子。",
+        "steps": [
+          {
+            "title": "求8组的孩子",
+            "text": "有8组，每组55人。8 × 55 = 440。"
+          },
+          {
+            "title": "求新加入的孩子",
+            "text": "6个男孩和19个女孩加入。6 + 19 = 25。"
+          },
+          {
+            "title": "求孩子总数",
+            "text": "加上新来的孩子。440 + 25 = 465。"
+          },
+          {
+            "title": "检查",
+            "text": "倒推：465 − 19 − 6 = 440。440 ÷ 8 = 55，每组55人，正确。"
+          }
+        ],
+        "answerCheck": "聚会上一共有465个孩子。"
+      }
+    }
   },
   {
     "id": 28,
@@ -221,7 +1597,55 @@
     "question": "Mr Smith sold 152 apples on Monday and 168 apples on Tuesday. He had 2 times as many apples left as the total number of apples sold. How many apples had he left?",
     "answer": "640 apples",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Add both days to get the amount sold, then note that the leftover is larger than that amount, so multiply rather than subtract.",
+    "questionZh": "史密斯先生星期一卖了152个苹果，星期二卖了168个苹果。他剩下的苹果数是已卖苹果总数的2倍。他还剩多少个苹果？",
+    "hintZh": "先把 2 天卖出的相加，再注意剩下的比卖出的多，所以要用乘法而不是减法。",
+    "solution": {
+      "en": {
+        "strategy": "Find the apples sold, then multiply by 2 to find the apples left.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw a bar for the apples sold: 152 and 168. Draw the apples left as 2 of these bars."
+          },
+          {
+            "title": "Find the apples sold",
+            "text": "Add both days. 152 + 168 = 320."
+          },
+          {
+            "title": "Find the apples left",
+            "text": "He had 2 times as many left, so multiply. 2 × 320 = 640."
+          },
+          {
+            "title": "Check",
+            "text": "640 ÷ 320 = 2. So the apples left are 2 times the apples sold."
+          }
+        ],
+        "answerCheck": "He had 640 apples left."
+      },
+      "zh-Hans": {
+        "strategy": "先求卖出的苹果，再乘2求剩下的苹果。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1条线段表示卖出的苹果：152和168。剩下的苹果画成2条这样的线段。"
+          },
+          {
+            "title": "求卖出的苹果",
+            "text": "把2天加起来。152 + 168 = 320。"
+          },
+          {
+            "title": "求剩下的苹果",
+            "text": "剩下的是卖出的2倍，所以用乘法。2 × 320 = 640。"
+          },
+          {
+            "title": "检查",
+            "text": "640 ÷ 320 = 2。所以剩下的苹果是卖出的2倍。"
+          }
+        ],
+        "answerCheck": "他还剩640个苹果。"
+      }
+    }
   },
   {
     "id": 29,
@@ -229,7 +1653,63 @@
     "question": "Calvin had 148 stamps. There were 3 times as many local stamps as foreign stamps. His mother gave him another 52 local stamps. How many local stamps did Calvin have in the end?",
     "answer": "163 local stamps",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Foreign stamps are 1 unit and local stamps are 3 units, so 148 fills 4 units. Work out the local units, then add his mother's gift at the very end.",
+    "questionZh": "卡尔文有148枚邮票。本地邮票的数量是外国邮票的3倍。他的母亲又给了他52枚本地邮票。最后卡尔文有多少枚本地邮票？",
+    "hintZh": "外国邮票是 1 份，本地邮票是 3 份，148 一共是 4 份。先算出本地邮票，最后再加上妈妈给的。",
+    "solution": {
+      "en": {
+        "strategy": "Find the foreign stamps, then the local stamps, then add the 52 new ones.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Foreign stamps are 1 unit. Local stamps are 3 times as many, so 3 units. 4 units → 148."
+          },
+          {
+            "title": "Find the foreign stamps",
+            "text": "Share 148 into 4 equal units. 1 unit → 148 ÷ 4 = 37."
+          },
+          {
+            "title": "Find the local stamps at first",
+            "text": "Local stamps are 3 units. 3 × 37 = 111."
+          },
+          {
+            "title": "Find the local stamps in the end",
+            "text": "His mother gave him 52 more local stamps. 111 + 52 = 163."
+          },
+          {
+            "title": "Check",
+            "text": "37 + 111 = 148 stamps at first. 163 − 52 = 111, which is 3 × 37."
+          }
+        ],
+        "answerCheck": "Calvin had 163 local stamps in the end."
+      },
+      "zh-Hans": {
+        "strategy": "先求外国邮票，再求本地邮票，最后加上新的52枚。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "外国邮票是1份。本地邮票是它的3倍，所以是3份。4份 → 148。"
+          },
+          {
+            "title": "求外国邮票",
+            "text": "把148平均分成4份。1份 → 148 ÷ 4 = 37。"
+          },
+          {
+            "title": "求原来的本地邮票",
+            "text": "本地邮票是3份。3 × 37 = 111。"
+          },
+          {
+            "title": "求最后的本地邮票",
+            "text": "母亲又给了他52枚本地邮票。111 + 52 = 163。"
+          },
+          {
+            "title": "检查",
+            "text": "37 + 111 = 148，原来有148枚。163 − 52 = 111，就是3 × 37。"
+          }
+        ],
+        "answerCheck": "最后卡尔文有163枚本地邮票。"
+      }
+    }
   },
   {
     "id": 30,
@@ -237,7 +1717,55 @@
     "question": "Ann gave 5 pencils to each of her friends. She then had 2 pencils left. If she had bought 8 boxes of 9 pencils, how many friends did she give the pencils to?",
     "answer": "14 friends",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Build the number of pencils she bought from the boxes, remove the leftovers, then divide by what each friend received.",
+    "questionZh": "安给她的每个朋友5支铅笔，之后还剩2支。如果她买了8盒铅笔，每盒9支，她把铅笔送给了多少个朋友？",
+    "hintZh": "先由盒数算出她买的铅笔总数，减去剩下的，再除以每位朋友拿到的数量。",
+    "solution": {
+      "en": {
+        "strategy": "Find all the pencils, take away the 2 left, then divide by 5.",
+        "steps": [
+          {
+            "title": "Find all the pencils",
+            "text": "She bought 8 boxes of 9 pencils. 8 × 9 = 72."
+          },
+          {
+            "title": "Find the pencils given away",
+            "text": "2 pencils were left, so subtract. 72 − 2 = 70."
+          },
+          {
+            "title": "Find the friends",
+            "text": "Each friend got 5 pencils. 70 ÷ 5 = 14."
+          },
+          {
+            "title": "Check",
+            "text": "14 friends × 5 = 70 pencils. 70 + 2 = 72, which is 8 × 9."
+          }
+        ],
+        "answerCheck": "She gave the pencils to 14 friends."
+      },
+      "zh-Hans": {
+        "strategy": "先求铅笔总数，减去剩下的2支，再除以5。",
+        "steps": [
+          {
+            "title": "求铅笔总数",
+            "text": "她买了8盒，每盒9支。8 × 9 = 72。"
+          },
+          {
+            "title": "求送出的铅笔",
+            "text": "还剩2支，所以用减法。72 − 2 = 70。"
+          },
+          {
+            "title": "求朋友人数",
+            "text": "每个朋友得到5支。70 ÷ 5 = 14。"
+          },
+          {
+            "title": "检查",
+            "text": "14个朋友 × 5 = 70支。70 + 2 = 72，就是8 × 9。"
+          }
+        ],
+        "answerCheck": "她把铅笔送给了14个朋友。"
+      }
+    }
   },
   {
     "id": 31,
@@ -245,7 +1773,71 @@
     "question": "There were 8 charity tickets in a booklet. Linda sold 16 booklets and Jill sold 4 times as many booklets as her. Mike sold 1/2 the number of booklets Linda sold. How many charity tickets did they sell altogether?",
     "answer": "704 charity tickets",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Count booklets before tickets: Jill's and Mike's are both built from Linda's 16. Add all the booklets, then multiply by the tickets in a booklet.",
+    "questionZh": "每本慈善票册有8张慈善票。琳达卖了16本，吉尔卖出的册数是琳达的4倍。迈克卖出的册数是琳达的1/2。他们一共卖了多少张慈善票？",
+    "hintZh": "先算本数再算票数：吉尔和迈克的本数都由琳达的 16 本算出。把所有本数相加，再乘以每本的票数。",
+    "solution": {
+      "en": {
+        "strategy": "Find the booklets each person sold, add them, then multiply by 8 tickets.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Linda's bar is 16 booklets. Jill's bar is 4 times as long. Mike's bar is 1/2 of Linda's."
+          },
+          {
+            "title": "Find Mike's booklets",
+            "text": "Mike sold 1/2 of 16. 16 ÷ 2 = 8, because 2 × 8 = 16."
+          },
+          {
+            "title": "Find Linda's and Jill's booklets",
+            "text": "Linda is 1 part of 16 and Jill is 4 parts. That makes 5 parts. 5 × 16 = 80."
+          },
+          {
+            "title": "Find all the booklets",
+            "text": "Add Mike's booklets. 80 + 8 = 88."
+          },
+          {
+            "title": "Find all the tickets",
+            "text": "Each booklet has 8 tickets. 8 × 88 = 704."
+          },
+          {
+            "title": "Check",
+            "text": "Jill sold 4 × 16 = 64 booklets. 16 + 64 + 8 = 88. 704 ÷ 8 = 88 booklets, which matches."
+          }
+        ],
+        "answerCheck": "They sold 704 charity tickets altogether."
+      },
+      "zh-Hans": {
+        "strategy": "先求每人卖的册数，加起来，再乘每册8张票。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "琳达的线段是16本。吉尔的线段是它的4倍。迈克的线段是琳达的1/2。"
+          },
+          {
+            "title": "求迈克卖的册数",
+            "text": "迈克卖了16的1/2。16 ÷ 2 = 8，因为2 × 8 = 16。"
+          },
+          {
+            "title": "求琳达和吉尔卖的册数",
+            "text": "琳达是1段16，吉尔是4段。合起来是5段。5 × 16 = 80。"
+          },
+          {
+            "title": "求总册数",
+            "text": "加上迈克的册数。80 + 8 = 88。"
+          },
+          {
+            "title": "求总票数",
+            "text": "每册有8张票。8 × 88 = 704。"
+          },
+          {
+            "title": "检查",
+            "text": "吉尔卖了4 × 16 = 64本。16 + 64 + 8 = 88。704 ÷ 8 = 88本，结果一样。"
+          }
+        ],
+        "answerCheck": "他们一共卖了704张慈善票。"
+      }
+    }
   },
   {
     "id": 32,
@@ -253,7 +1845,63 @@
     "question": "There were 15 more boys than girls in a class. 8 boys wore spectacles and 5 more girls than boys wore spectacles. If all the girls in the class wore spectacles, how many children were there in the class?",
     "answer": "41 children",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Every girl wore spectacles, so the girls who wore them are all the girls. Build that from the 8 boys who wore them, then work out the boys and add the 2 groups.",
+    "questionZh": "班上男孩比女孩多15人。8个男孩戴眼镜，戴眼镜的女孩比男孩多5人。如果班上所有女孩都戴眼镜，班上一共有多少个孩子？",
+    "hintZh": "所有女孩都戴眼镜，所以戴眼镜的女孩人数就是女孩总数。先由戴眼镜的 8 个男孩算出它，再求出男孩人数，把 2 组相加。",
+    "solution": {
+      "en": {
+        "strategy": "Find the girls, then the boys, then add them.",
+        "steps": [
+          {
+            "title": "Find the girls",
+            "text": "8 boys wore spectacles, and 5 more girls did. 8 + 5 = 13. All the girls wore them, so there were 13 girls."
+          },
+          {
+            "title": "Draw a model",
+            "text": "Draw a bar of 13 for the girls. The boys' bar is as long, plus 15 more."
+          },
+          {
+            "title": "Find the boys",
+            "text": "There were 15 more boys than girls, so add. 13 + 15 = 28."
+          },
+          {
+            "title": "Find all the children",
+            "text": "Add the girls and the boys. 13 + 28 = 41."
+          },
+          {
+            "title": "Check",
+            "text": "28 − 13 = 15 more boys. 13 − 8 = 5 more girls with spectacles. Both are correct."
+          }
+        ],
+        "answerCheck": "There were 41 children in the class."
+      },
+      "zh-Hans": {
+        "strategy": "先求女孩人数，再求男孩人数，最后加起来。",
+        "steps": [
+          {
+            "title": "求女孩人数",
+            "text": "8个男孩戴眼镜，戴眼镜的女孩多5人。8 + 5 = 13。所有女孩都戴眼镜，所以有13个女孩。"
+          },
+          {
+            "title": "画线段图",
+            "text": "画1条13的线段表示女孩。男孩的线段一样长，再多15。"
+          },
+          {
+            "title": "求男孩人数",
+            "text": "男孩比女孩多15人，所以用加法。13 + 15 = 28。"
+          },
+          {
+            "title": "求孩子总数",
+            "text": "把女孩和男孩加起来。13 + 28 = 41。"
+          },
+          {
+            "title": "检查",
+            "text": "28 − 13 = 15，男孩多15人。13 − 8 = 5，戴眼镜的女孩多5人。都正确。"
+          }
+        ],
+        "answerCheck": "班上一共有41个孩子。"
+      }
+    }
   },
   {
     "id": 33,
@@ -261,7 +1909,71 @@
     "question": "Mr Donald had 210 apples and 220 pears. He sold 2 times as many apples as pears and had 130 pieces of fruit left. How many apples did he sell?",
     "answer": "200 apples",
     "model": "unit-bar",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Add both fruits and take away what is left to find how many pieces were sold in all. Split that into 3 equal units, with apples taking 2 of them.",
+    "questionZh": "唐纳德先生有210个苹果和220个梨。他卖出的苹果数是梨的2倍，之后还剩130个水果。他卖了多少个苹果？",
+    "hintZh": "先把 2 种水果相加，再减去剩下的，得到卖出的总数。把它分成 3 等份，苹果占其中 2 份。",
+    "solution": {
+      "en": {
+        "strategy": "Find all the fruit sold, split it into 3 units, then find the apples sold.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Draw a bar of 210 + 220 fruit. Mark 130 left. The fruit sold is 2 units of apples and 1 unit of pears."
+          },
+          {
+            "title": "Find all the fruit",
+            "text": "Add the apples and pears. 210 + 220 = 430."
+          },
+          {
+            "title": "Find the fruit sold",
+            "text": "Take away the 130 left. 430 − 130 = 300."
+          },
+          {
+            "title": "Find the pears sold",
+            "text": "The fruit sold is 3 units. 1 unit → 300 ÷ 3 = 100 pears."
+          },
+          {
+            "title": "Find the apples sold",
+            "text": "He sold 2 times as many apples as pears. 2 × 100 = 200."
+          },
+          {
+            "title": "Check",
+            "text": "200 + 100 = 300 sold. 430 − 300 = 130 left, which is correct."
+          }
+        ],
+        "answerCheck": "He sold 200 apples."
+      },
+      "zh-Hans": {
+        "strategy": "先求卖出的水果总数，分成3份，再求卖出的苹果。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "画1条线段表示210 + 220个水果。标出剩下的130个。卖出的水果是2份苹果和1份梨。"
+          },
+          {
+            "title": "求水果总数",
+            "text": "把苹果和梨加起来。210 + 220 = 430。"
+          },
+          {
+            "title": "求卖出的水果",
+            "text": "减去剩下的130个。430 − 130 = 300。"
+          },
+          {
+            "title": "求卖出的梨",
+            "text": "卖出的水果是3份。1份 → 300 ÷ 3 = 100个梨。"
+          },
+          {
+            "title": "求卖出的苹果",
+            "text": "卖出的苹果是梨的2倍。2 × 100 = 200。"
+          },
+          {
+            "title": "检查",
+            "text": "200 + 100 = 300，卖出300个。430 − 300 = 130，剩下130个，正确。"
+          }
+        ],
+        "answerCheck": "他卖了200个苹果。"
+      }
+    }
   },
   {
     "id": 34,
@@ -269,6 +1981,62 @@
     "question": "Zoe had 6 times as many sweets as Malcolm. They had a total of 56 sweets. How many sweets must Zoe give to Malcolm so that they would have the same number of sweets?",
     "answer": "20 sweets",
     "model": "bar-change",
-    "hint": "Write the known quantities in a bar model. Find the equal unit before calculating the requested amount."
+    "hint": "Malcolm is 1 unit and Zoe is 6 units, so 56 covers 7 units. Find what each would hold when shared evenly; the amount moved is the gap from Zoe's present count.",
+    "questionZh": "佐伊的糖果数是马尔科姆的6倍。他们一共有56颗糖果。佐伊必须给马尔科姆多少颗糖果，他们的糖果数才会相同？",
+    "hintZh": "马尔科姆是 1 份，佐伊是 6 份，56 一共是 7 份。先算出平分后每人应有多少，佐伊要给出的就是她现有数量与它的差。",
+    "solution": {
+      "en": {
+        "strategy": "Find Malcolm's sweets, find the equal share, then find what Zoe must give.",
+        "steps": [
+          {
+            "title": "Draw a model",
+            "text": "Malcolm has 1 unit. Zoe has 6 times as many, so 6 units. 1 + 6 = 7 units → 56."
+          },
+          {
+            "title": "Find Malcolm's sweets",
+            "text": "1 unit → 56 ÷ 7 = 8, because 7 × 8 = 56."
+          },
+          {
+            "title": "Find the equal share",
+            "text": "The total stays 56 when Zoe gives sweets away. Share it equally: 56 ÷ 2 = 28 each."
+          },
+          {
+            "title": "Find what Zoe must give",
+            "text": "Malcolm has 8 and needs 28. 28 − 8 = 20."
+          },
+          {
+            "title": "Check",
+            "text": "Zoe has 6 × 8 = 48. 48 − 20 = 28 and 8 + 20 = 28. They have the same number."
+          }
+        ],
+        "answerCheck": "Zoe must give 20 sweets to Malcolm."
+      },
+      "zh-Hans": {
+        "strategy": "先求马尔科姆的糖果，再求平均每人的糖果，最后求佐伊要给多少。",
+        "steps": [
+          {
+            "title": "画线段图",
+            "text": "马尔科姆是1份。佐伊是他的6倍，所以是6份。1 + 6 = 7份 → 56。"
+          },
+          {
+            "title": "求马尔科姆的糖果",
+            "text": "1份 → 56 ÷ 7 = 8，因为7 × 8 = 56。"
+          },
+          {
+            "title": "求相同时每人的糖果",
+            "text": "佐伊给出糖果后，总数还是56。平均分：56 ÷ 2 = 28，每人28颗。"
+          },
+          {
+            "title": "求佐伊要给的糖果",
+            "text": "马尔科姆有8颗，要变成28颗。28 − 8 = 20。"
+          },
+          {
+            "title": "检查",
+            "text": "佐伊有6 × 8 = 48颗。48 − 20 = 28，8 + 20 = 28。他们一样多。"
+          }
+        ],
+        "answerCheck": "佐伊必须给马尔科姆20颗糖果。"
+      }
+    }
   }
 ]

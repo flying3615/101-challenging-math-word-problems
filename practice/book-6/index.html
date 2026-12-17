@@ -48,7 +48,7 @@
     const topicOrder=['All','The Four Operations of Whole Numbers','Measurement','Fractions','Distance, Speed and Time','Ratio','Percentage'];
     function persist(){localStorage.setItem('book6MathStoryActive',state.activeId);localStorage.setItem('book6MathStorySolved',JSON.stringify([...state.solved]));localStorage.setItem('book6MathStoryAttempted',JSON.stringify([...state.attempted]));localStorage.setItem('book6MathStoryHints',String(state.hints));}
     function norm(s){return String(s).toLowerCase().replace(/[^a-z0-9.]/g,'');}
-    function answerMatches(given,answer){const g=norm(given),a=norm(answer);if(!g)return false;if(g===a||a.includes(g)||g.includes(a))return true;const gd=(String(given).match(/\d+(?:\.\d+)?/g)||[]).join('|');const ad=(String(answer).match(/\d+(?:\.\d+)?/g)||[]).join('|');return gd.length>0&&gd===ad;}
+    function answerMatches(given,answer){const g=norm(given),a=norm(answer);if(!g)return false;if(g===a)return true;const nums=s=>(String(s).replace(/(\d),(?=\d{3}(?!\d))/g,'$1').replace(/([a-z])[23\u00b2\u00b3]/gi,'$1').match(/\d+(?:\.\d+)?/g)||[]).map(Number).join('|');const gd=nums(given);return gd.length>0&&gd===nums(answer);}
     function current(){return BANK.find(q=>q.id===state.activeId)||BANK[0]}
     function topicFor(q){return q.topic||'Whole Numbers'}
     function refreshMetrics(){ $('solvedCount').textContent=state.solved.size;$('totalProblems').textContent=BANK.length||101; }

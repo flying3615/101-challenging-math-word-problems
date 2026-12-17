@@ -48,7 +48,7 @@
     const topicOrder=['All','Addition within 100','Subtraction within 100','Multiplication','Division','Addition and Subtraction within 100','Addition and Multiplication within 100','Addition and Division within 100','Subtraction and Multiplication within 100','Subtraction and Division within 100','Multiplication and Division within 100','2-part Word Problems'];
     function persist(){localStorage.setItem('book1MathStoryActive',state.activeId);localStorage.setItem('book1MathStorySolved',JSON.stringify([...state.solved]));localStorage.setItem('book1MathStoryAttempted',JSON.stringify([...state.attempted]));localStorage.setItem('book1MathStoryHints',String(state.hints));}
     function norm(s){return String(s).toLowerCase().replace(/[^a-z0-9.]/g,'');}
-    function answerMatches(given,answer){const g=norm(given),a=norm(answer);if(!g)return false;if(g===a)return true;const gd=(String(given).match(/\d+(?:\.\d+)?/g)||[]).join('|');const ad=(String(answer).match(/\d+(?:\.\d+)?/g)||[]).join('|');return gd.length>0&&gd===ad;}
+    function answerMatches(given,answer){const g=norm(given),a=norm(answer);if(!g)return false;if(g===a)return true;const nums=s=>(String(s).replace(/(\d),(?=\d{3}(?!\d))/g,'$1').replace(/([a-z])[23\u00b2\u00b3]/gi,'$1').match(/\d+(?:\.\d+)?/g)||[]).map(Number).join('|');const gd=nums(given);return gd.length>0&&gd===nums(answer);}
     function current(){return BANK.find(q=>q.id===state.activeId)||BANK[0]}
     function topicFor(q){return q.topic||'Whole Numbers'}
     function refreshMetrics(){ $('solvedCount').textContent=state.solved.size;$('totalProblems').textContent=BANK.length||101; }
